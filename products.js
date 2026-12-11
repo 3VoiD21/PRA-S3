@@ -1,9 +1,8 @@
-/* Каталог товаров. Редактируйте поля name, price, manufacturer, type, image. */
+/* Каталог товаров. Редактируйте поля name, category, type, manufacturer, image. */
 window.PRODUCTS = [
   {
     "id": 1,
     "name": "Борошно  ТМ \"Аміна\" 50кг Аміна",
-    "price": 899.91,
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
@@ -12,7 +11,6 @@ window.PRODUCTS = [
   {
     "id": 2,
     "name": "Борошно в/г ТМ \"Аміна\"  10кг",
-    "price": 177.21,
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
@@ -21,7 +19,6 @@ window.PRODUCTS = [
   {
     "id": 3,
     "name": "Борошно в/г ТМ \"Аміна\"  25кг",
-    "price": 424.69,
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
@@ -30,7 +27,6 @@ window.PRODUCTS = [
   {
     "id": 4,
     "name": "Борошно в/г ТМ \"Аміна\" 1кг 1*12",
-    "price": 20.9,
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
@@ -39,7 +35,6 @@ window.PRODUCTS = [
   {
     "id": 5,
     "name": "Борошно в/г ТМ \"Аміна\" 2кг 1*8",
-    "price": 40.81,
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
@@ -48,7 +43,6 @@ window.PRODUCTS = [
   {
     "id": 6,
     "name": "Борошно в/г ТМ \"Аміна\" 3кг 1*6",
-    "price": 61.11,
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
@@ -57,7 +51,6 @@ window.PRODUCTS = [
   {
     "id": 7,
     "name": "Борошно в/г ТМ \"Аміна\" 5кг 1*4",
-    "price": 101.67,
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
@@ -66,7 +59,6 @@ window.PRODUCTS = [
   {
     "id": 8,
     "name": "Борошно житнє обдирне ТМ \"Аміна\" 1кг 1*12",
-    "price": 20.83,
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
@@ -75,7 +67,6 @@ window.PRODUCTS = [
   {
     "id": 9,
     "name": "Борошно Житнє ТМ \"Аміна\" 45кг",
-    "price": 782.93,
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
@@ -84,7 +75,6 @@ window.PRODUCTS = [
   {
     "id": 10,
     "name": "Борошно з твердих сортів клас ПРЕМІУМ ТМ \"Аміна\" 1кг 1*12",
-    "price": 24.5,
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
@@ -93,7 +83,6 @@ window.PRODUCTS = [
   {
     "id": 11,
     "name": "Борошно цельнозернове ТМ \"Аміна\" 1кг 1*12",
-    "price": 17.09,
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
@@ -102,7 +91,6 @@ window.PRODUCTS = [
   {
     "id": 12,
     "name": "Манна крупа фас. Аміна 1кг 1*12",
-    "price": 23.96,
     "category": "Бакалея",
     "type": "Манна крупа",
     "manufacturer": "Аміна",
@@ -111,7 +99,6 @@ window.PRODUCTS = [
   {
     "id": 13,
     "name": "Макарони ТМ \"Аміна\" 1кг Асорті 1*10",
-    "price": 32.14,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -120,7 +107,6 @@ window.PRODUCTS = [
   {
     "id": 14,
     "name": "Макарони ТМ \"Аміна\" 1кг Вермішель 1*10",
-    "price": 32.14,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -129,7 +115,6 @@ window.PRODUCTS = [
   {
     "id": 15,
     "name": "Макарони ТМ \"Аміна\" 1кг Локшина 1*10",
-    "price": 32.14,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -138,7 +123,6 @@ window.PRODUCTS = [
   {
     "id": 16,
     "name": "Макарони ТМ \"Аміна\" 1кг Перо 1*10",
-    "price": 32.14,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -147,7 +131,6 @@ window.PRODUCTS = [
   {
     "id": 17,
     "name": "Макарони ТМ \"Аміна\" 1кг Ракушка 1*10",
-    "price": 32.14,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -156,7 +139,6 @@ window.PRODUCTS = [
   {
     "id": 18,
     "name": "Макарони ТМ \"Аміна\" 1кг Ріжки 1*10",
-    "price": 32.14,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -165,7 +147,6 @@ window.PRODUCTS = [
   {
     "id": 19,
     "name": "Макарони ТМ \"Аміна\" 1кг Ріжки крупні 1*10",
-    "price": 32.14,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -174,7 +155,6 @@ window.PRODUCTS = [
   {
     "id": 20,
     "name": "Макарони ТМ \"Аміна\" 1кг Ріжки кручені 1*10",
-    "price": 32.14,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -183,7 +163,6 @@ window.PRODUCTS = [
   {
     "id": 21,
     "name": "Макарони ТМ \"Аміна\" 1кг Ріжки маленькі 1*10",
-    "price": 32.14,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -192,7 +171,6 @@ window.PRODUCTS = [
   {
     "id": 22,
     "name": "Макарони ТМ \"Аміна\" 1кг Сльоза 1*10",
-    "price": 32.14,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -201,7 +179,6 @@ window.PRODUCTS = [
   {
     "id": 23,
     "name": "Макарони ТМ \"Аміна\" 1кг Спіральки 1*10",
-    "price": 32.14,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -210,7 +187,6 @@ window.PRODUCTS = [
   {
     "id": 24,
     "name": "Макарони ТМ \"Аміна\" 1кг Хвилька 1*10",
-    "price": 32.14,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -219,7 +195,6 @@ window.PRODUCTS = [
   {
     "id": 25,
     "name": "Макарони ТМ \"Аміна\" 3кг Вермішель коротка",
-    "price": 96.2,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -228,7 +203,6 @@ window.PRODUCTS = [
   {
     "id": 26,
     "name": "Макарони ТМ \"Аміна\" 3кг Локшина",
-    "price": 96.2,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -237,7 +211,6 @@ window.PRODUCTS = [
   {
     "id": 27,
     "name": "Макарони ТМ \"Аміна\" 3кг Перо",
-    "price": 96.2,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -246,7 +219,6 @@ window.PRODUCTS = [
   {
     "id": 28,
     "name": "Макарони ТМ \"Аміна\" 3кг Ракушка",
-    "price": 96.2,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -255,7 +227,6 @@ window.PRODUCTS = [
   {
     "id": 29,
     "name": "Макарони ТМ \"Аміна\" 3кг Ріжок великий",
-    "price": 96.2,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -264,7 +235,6 @@ window.PRODUCTS = [
   {
     "id": 30,
     "name": "Макарони ТМ \"Аміна\" 3кг Ріжок кручений",
-    "price": 96.2,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -273,7 +243,6 @@ window.PRODUCTS = [
   {
     "id": 31,
     "name": "Макарони ТМ \"Аміна\" 3кг Ріжок маленький",
-    "price": 96.2,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -282,7 +251,6 @@ window.PRODUCTS = [
   {
     "id": 32,
     "name": "Макарони ТМ \"Аміна\" 3кг Ріжок рифлений",
-    "price": 96.2,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -291,7 +259,6 @@ window.PRODUCTS = [
   {
     "id": 33,
     "name": "Макарони ТМ \"Аміна\" 3кг Сльоза",
-    "price": 96.2,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -300,7 +267,6 @@ window.PRODUCTS = [
   {
     "id": 34,
     "name": "Макарони ТМ \"Аміна\" 3кг Спіраль",
-    "price": 96.2,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -309,7 +275,6 @@ window.PRODUCTS = [
   {
     "id": 35,
     "name": "Макарони ТМ \"Аміна\" 3кг Хвилька",
-    "price": 96.2,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -318,7 +283,6 @@ window.PRODUCTS = [
   {
     "id": 36,
     "name": "Макарони ТМ \"Аміна\" 5кг Вермішель коротка",
-    "price": 152.77,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -327,7 +291,6 @@ window.PRODUCTS = [
   {
     "id": 37,
     "name": "Макарони ТМ \"Аміна\" 5кг Локшина коротка",
-    "price": 152.77,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -336,7 +299,6 @@ window.PRODUCTS = [
   {
     "id": 38,
     "name": "Макарони ТМ \"Аміна\" 5кг Перо",
-    "price": 152.77,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -345,7 +307,6 @@ window.PRODUCTS = [
   {
     "id": 39,
     "name": "Макарони ТМ \"Аміна\" 5кг Ракушка",
-    "price": 152.77,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -354,7 +315,6 @@ window.PRODUCTS = [
   {
     "id": 40,
     "name": "Макарони ТМ \"Аміна\" 5кг Ріжки",
-    "price": 152.77,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -363,7 +323,6 @@ window.PRODUCTS = [
   {
     "id": 41,
     "name": "Макарони ТМ \"Аміна\" 5кг Ріжки крупні",
-    "price": 152.77,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -372,7 +331,6 @@ window.PRODUCTS = [
   {
     "id": 42,
     "name": "Макарони ТМ \"Аміна\" 5кг Ріжки маленькі",
-    "price": 152.77,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -381,7 +339,6 @@ window.PRODUCTS = [
   {
     "id": 43,
     "name": "Макарони ТМ \"Аміна\" 5кг Ріжок кручений",
-    "price": 152.77,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -390,7 +347,6 @@ window.PRODUCTS = [
   {
     "id": 44,
     "name": "Макарони ТМ \"Аміна\" 5кг Ріжок рифлений",
-    "price": 152.77,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -399,7 +355,6 @@ window.PRODUCTS = [
   {
     "id": 45,
     "name": "Макарони ТМ \"Аміна\" 5кг Сльоза",
-    "price": 152.77,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -408,7 +363,6 @@ window.PRODUCTS = [
   {
     "id": 46,
     "name": "Макарони ТМ \"Аміна\" 5кг Спіральки",
-    "price": 152.77,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -417,7 +371,6 @@ window.PRODUCTS = [
   {
     "id": 47,
     "name": "Макарони ТМ \"Аміна\" 5кг Хвилька",
-    "price": 152.77,
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
@@ -426,7 +379,6 @@ window.PRODUCTS = [
   {
     "id": 48,
     "name": "Батон Рошен Ігристий Трюфель 41г *180",
-    "price": 18.65,
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Батончики",
@@ -435,7 +387,6 @@ window.PRODUCTS = [
   {
     "id": 49,
     "name": "Батончик \"Марс\" 1+1 МАКС 70г 1*24",
-    "price": 45.5,
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Батончики",
@@ -444,7 +395,6 @@ window.PRODUCTS = [
   {
     "id": 50,
     "name": "Батончик \"Марс\" мол . 50г 1*40",
-    "price": 30.16,
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Батончики",
@@ -453,7 +403,6 @@ window.PRODUCTS = [
   {
     "id": 51,
     "name": "Батончик \"Снікерс\" 50г 1*40",
-    "price": 30.15,
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Батончики",
@@ -462,7 +411,6 @@ window.PRODUCTS = [
   {
     "id": 52,
     "name": "Батончик \"Супер снікерс\" 1+1+1 112,5г 1*20",
-    "price": 62.36,
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Батончики",
@@ -471,7 +419,6 @@ window.PRODUCTS = [
   {
     "id": 53,
     "name": "Батончик \"Твікс\" Кінг Сайз 75г 1*30*120",
-    "price": 45.93,
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Батончики",
@@ -480,7 +427,6 @@ window.PRODUCTS = [
   {
     "id": 54,
     "name": "Батончик \"Твікс\" мол. 50г 1*32*160",
-    "price": 35.78,
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Батончики",
@@ -489,7 +435,6 @@ window.PRODUCTS = [
   {
     "id": 55,
     "name": "Батончик Баунті мол. 57г 1*24*288",
-    "price": 38.94,
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Батончики",
@@ -498,7 +443,6 @@ window.PRODUCTS = [
   {
     "id": 56,
     "name": "Батончик Баунті ТРІО 85г 1*21*126",
-    "price": 45.51,
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Батончики",
@@ -507,7 +451,6 @@ window.PRODUCTS = [
   {
     "id": 57,
     "name": "Батончик Мілкі Вей суфле 21,5гр.*60",
-    "price": 18.35,
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Батончики",
@@ -516,7 +459,6 @@ window.PRODUCTS = [
   {
     "id": 58,
     "name": "Батончик Рошен \"Double peanuts\" 39г мол-шок  з арах. та арах.кремом   1*30*180",
-    "price": 17.59,
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Батончики",
@@ -525,7 +467,6 @@ window.PRODUCTS = [
   {
     "id": 59,
     "name": "Батончик Рошен 38г з арахісовою начинкою 1*30*180",
-    "price": 17.59,
     "category": "Снеки",
     "type": "Батончики",
     "manufacturer": "Батончики",
@@ -534,7 +475,6 @@ window.PRODUCTS = [
   {
     "id": 60,
     "name": "Батончик Рошен 38г Карамель 1*30*180",
-    "price": 17.59,
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Батончики",
@@ -543,7 +483,6 @@ window.PRODUCTS = [
   {
     "id": 61,
     "name": "Батончик Рошен 38г Крем-Брюле 1*30*180",
-    "price": 17.59,
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Батончики",
@@ -552,7 +491,6 @@ window.PRODUCTS = [
   {
     "id": 62,
     "name": "Батончик Рошен 38г мол-шок з кокосом та мигдалем 1*30*180",
-    "price": 17.59,
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Батончики",
@@ -561,7 +499,6 @@ window.PRODUCTS = [
   {
     "id": 63,
     "name": "Батончик Рошен 38г Шоколад Рошен 1*30*180",
-    "price": 17.59,
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Батончики",
@@ -570,7 +507,6 @@ window.PRODUCTS = [
   {
     "id": 64,
     "name": "Драже М&Мs 36г з рис. кульками у мол. шоколаді 1*24",
-    "price": 35.15,
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Батончики",
@@ -579,7 +515,6 @@ window.PRODUCTS = [
   {
     "id": 65,
     "name": "Драже М&Мs 45г арахіс та мол. шок. (жовтий) 1*36",
-    "price": 41.4,
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Батончики",
@@ -588,7 +523,6 @@ window.PRODUCTS = [
   {
     "id": 66,
     "name": "Драже М&Мs 45г шоколад 1*24",
-    "price": 35.15,
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Батончики",
@@ -597,7 +531,6 @@ window.PRODUCTS = [
   {
     "id": 67,
     "name": "Драже М&Мs 82г арахіс та мол. шок. (жовтий) 1*16",
-    "price": 61.68,
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Батончики",
@@ -606,7 +539,6 @@ window.PRODUCTS = [
   {
     "id": 68,
     "name": "Драже М&Мs 82г шоколад 1*16",
-    "price": 61.69,
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Батончики",
@@ -615,7 +547,6 @@ window.PRODUCTS = [
   {
     "id": 69,
     "name": "Спрайт 0,33л З/Б 1*12",
-    "price": 29.7,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -624,7 +555,6 @@ window.PRODUCTS = [
   {
     "id": 70,
     "name": "Спрайт 0,5л 1*12",
-    "price": 32.69,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -633,7 +563,6 @@ window.PRODUCTS = [
   {
     "id": 71,
     "name": "Спрайт 0,75л 1*12",
-    "price": 24.74,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -642,7 +571,6 @@ window.PRODUCTS = [
   {
     "id": 72,
     "name": "Спрайт 1,75л 1*6",
-    "price": 56.87,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -651,7 +579,6 @@ window.PRODUCTS = [
   {
     "id": 73,
     "name": "Фанта-Оранж 0,33л З/Б 1*12",
-    "price": 24.32,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -660,7 +587,6 @@ window.PRODUCTS = [
   {
     "id": 74,
     "name": "Фанта-Оранж 0,5л 1*12",
-    "price": 24.89,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -669,7 +595,6 @@ window.PRODUCTS = [
   {
     "id": 75,
     "name": "Фанта-Оранж 0,75л 1*12",
-    "price": 24.74,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -678,7 +603,6 @@ window.PRODUCTS = [
   {
     "id": 76,
     "name": "Фанта-Оранж 1,25л 1*6",
-    "price": 40.57,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -687,7 +611,6 @@ window.PRODUCTS = [
   {
     "id": 77,
     "name": "Фанта-Оранж 1,75л 1*6",
-    "price": 56.0,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -696,7 +619,6 @@ window.PRODUCTS = [
   {
     "id": 78,
     "name": "Вода Швепс 0,300 мл Ж/Б ГРАНАТ сильногаз. 1*12",
-    "price": 22.57,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -705,7 +627,6 @@ window.PRODUCTS = [
   {
     "id": 79,
     "name": "Вода Швепс 0,330 мл Ж/Б мандарин  сильногаз. 1*12",
-    "price": 21.55,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -714,7 +635,6 @@ window.PRODUCTS = [
   {
     "id": 80,
     "name": "Вода Швепс 0,330 мл Ж/Б Мохито сильногаз. 1*12",
-    "price": 22.57,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -723,7 +643,6 @@ window.PRODUCTS = [
   {
     "id": 81,
     "name": "Вода Швепс 0,330мл Ж/Б Лимон сильногаз. 1*12",
-    "price": 22.57,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -732,7 +651,6 @@ window.PRODUCTS = [
   {
     "id": 82,
     "name": "Вода Швепс 0,330мл Ж/Б Тонік сильногаз. 1*12",
-    "price": 22.57,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -741,7 +659,6 @@ window.PRODUCTS = [
   {
     "id": 83,
     "name": "Вода Швепс 1л ГРАНАТ сильногаз. 1*12",
-    "price": 37.76,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -750,7 +667,6 @@ window.PRODUCTS = [
   {
     "id": 84,
     "name": "Вода Швепс 1л Лимон сильногаз. 1*12",
-    "price": 37.76,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -759,7 +675,6 @@ window.PRODUCTS = [
   {
     "id": 85,
     "name": "Вода Швепс 1л Мохито сильногаз. 1*12",
-    "price": 35.99,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -768,7 +683,6 @@ window.PRODUCTS = [
   {
     "id": 86,
     "name": "Вода Швепс 1л Тонік сильногаз. 1*12",
-    "price": 37.76,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -777,7 +691,6 @@ window.PRODUCTS = [
   {
     "id": 87,
     "name": "Вода-чай Fuzetea 0,5л Лесная ягода/гибискус 1*12",
-    "price": 23.94,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -786,7 +699,6 @@ window.PRODUCTS = [
   {
     "id": 88,
     "name": "Вода-чай Fuzetea 0,5л Лимон 1*12",
-    "price": 23.94,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -795,7 +707,6 @@ window.PRODUCTS = [
   {
     "id": 89,
     "name": "Вода-чай Fuzetea 0,5л Персик 1*12",
-    "price": 23.94,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -804,7 +715,6 @@ window.PRODUCTS = [
   {
     "id": 90,
     "name": "Вода-чай Fuzetea 0,5л Полуниця Диня  1*12",
-    "price": 23.94,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -813,7 +723,6 @@ window.PRODUCTS = [
   {
     "id": 91,
     "name": "Вода-чай Fuzetea 1л Лимон 1*6",
-    "price": 38.3,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -822,7 +731,6 @@ window.PRODUCTS = [
   {
     "id": 92,
     "name": "Вода-чай Fuzetea 1л Манго/ромашка 1*6",
-    "price": 38.02,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -831,7 +739,6 @@ window.PRODUCTS = [
   {
     "id": 93,
     "name": "Вода-чай Fuzetea 1л Персик/роза 1*6",
-    "price": 38.3,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -840,7 +747,6 @@ window.PRODUCTS = [
   {
     "id": 94,
     "name": "Кока- кола 0,33л З/Б 1*24",
-    "price": 29.7,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -849,7 +755,6 @@ window.PRODUCTS = [
   {
     "id": 95,
     "name": "Кока- кола 0,5л 1*12",
-    "price": 32.69,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -858,7 +763,6 @@ window.PRODUCTS = [
   {
     "id": 96,
     "name": "Кока- кола 0,750л 1*12",
-    "price": 26.63,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -867,7 +771,6 @@ window.PRODUCTS = [
   {
     "id": 97,
     "name": "Кока- кола 1,250 л 1*6",
-    "price": 45.21,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -876,7 +779,6 @@ window.PRODUCTS = [
   {
     "id": 98,
     "name": "Кока- кола 1,75л 1*6",
-    "price": 58.67,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -885,7 +787,6 @@ window.PRODUCTS = [
   {
     "id": 99,
     "name": "Кока-кола 0,250л СКЛО 1*12",
-    "price": 36.7,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Кола",
@@ -894,7 +795,6 @@ window.PRODUCTS = [
   {
     "id": 100,
     "name": "Боржоми ПЭТ 0,750л 1*6",
-    "price": 68.28,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Миргород/Моршин",
@@ -903,7 +803,6 @@ window.PRODUCTS = [
   {
     "id": 101,
     "name": "Боржоми ПЭТ 1 л 1*6",
-    "price": 75.0,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Миргород/Моршин",
@@ -912,7 +811,6 @@ window.PRODUCTS = [
   {
     "id": 102,
     "name": "Боржоми ПЭТ 1,250л 1*6",
-    "price": 85.8,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Миргород/Моршин",
@@ -921,7 +819,6 @@ window.PRODUCTS = [
   {
     "id": 103,
     "name": "Боржомі скло 0,5л 1*12",
-    "price": 68.06,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Миргород/Моршин",
@@ -930,7 +827,6 @@ window.PRODUCTS = [
   {
     "id": 104,
     "name": "Вода Бювет 1,5л №3 Vital сл/газ 1*6",
-    "price": 14.94,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Миргород/Моршин",
@@ -939,7 +835,6 @@ window.PRODUCTS = [
   {
     "id": 105,
     "name": "Вода Бювет 1,5л №3 Негазована 1*6",
-    "price": 15.35,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Миргород/Моршин",
@@ -948,7 +843,6 @@ window.PRODUCTS = [
   {
     "id": 106,
     "name": "Вода Бювет 1,5л №5 Сильногазована 1*6",
-    "price": 20.58,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Миргород/Моршин",
@@ -957,7 +851,6 @@ window.PRODUCTS = [
   {
     "id": 107,
     "name": "Вода Бювет 1,5л №7 для шлунка сильногаз 1*6",
-    "price": 20.58,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Миргород/Моршин",
@@ -966,7 +859,6 @@ window.PRODUCTS = [
   {
     "id": 108,
     "name": "Вода Миргородська 1,5л Газ 1*6",
-    "price": 25.58,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Миргород/Моршин",
@@ -975,7 +867,6 @@ window.PRODUCTS = [
   {
     "id": 109,
     "name": "Вода Миргородська Лагідна  1,5л Сл/Газ 1*6",
-    "price": 16.42,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Миргород/Моршин",
@@ -984,7 +875,6 @@ window.PRODUCTS = [
   {
     "id": 110,
     "name": "Вода Моршинська 1,5л Газ 1*6",
-    "price": 30.84,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Миргород/Моршин",
@@ -993,7 +883,6 @@ window.PRODUCTS = [
   {
     "id": 111,
     "name": "Вода Моршинська 1,5л Негаз 1*6",
-    "price": 30.84,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Миргород/Моршин",
@@ -1002,7 +891,6 @@ window.PRODUCTS = [
   {
     "id": 112,
     "name": "Вода Моршинська 1,5л Сл/газ 1*6",
-    "price": 29.71,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Миргород/Моршин",
@@ -1011,7 +899,6 @@ window.PRODUCTS = [
   {
     "id": 113,
     "name": "Вода Моршинська Лимонад зі смаком Ягід  1,5л  1*6",
-    "price": 46.81,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Миргород/Моршин",
@@ -1020,7 +907,6 @@ window.PRODUCTS = [
   {
     "id": 114,
     "name": "Вода Моршинська Лимонад-Апельсін-Персік 1,5л  1*6",
-    "price": 46.81,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Миргород/Моршин",
@@ -1029,7 +915,6 @@ window.PRODUCTS = [
   {
     "id": 115,
     "name": "Напій енергетичний Нон-стоп 0,25л 1*24",
-    "price": 27.48,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1038,7 +923,6 @@ window.PRODUCTS = [
   {
     "id": 116,
     "name": "Напій енергетичний Нон-стоп 0.5 л 1*24",
-    "price": 33.55,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1047,7 +931,6 @@ window.PRODUCTS = [
   {
     "id": 117,
     "name": "Напій енергетичний Нон-стоп 0.750 л 1*24",
-    "price": 33.11,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1056,7 +939,6 @@ window.PRODUCTS = [
   {
     "id": 118,
     "name": "Напій енергетичний Піт буль 0,5л 1*12",
-    "price": 21.59,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1065,7 +947,6 @@ window.PRODUCTS = [
   {
     "id": 119,
     "name": "Напій енергетичний Піт буль 1л 1*12",
-    "price": 30.72,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1074,7 +955,6 @@ window.PRODUCTS = [
   {
     "id": 120,
     "name": "Напій Моджо Мята Лайм ж/б 0,330 1*24",
-    "price": 16.35,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1083,7 +963,6 @@ window.PRODUCTS = [
   {
     "id": 121,
     "name": "Пепсі 0,250л СКЛО 1*24",
-    "price": 34.51,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1092,7 +971,6 @@ window.PRODUCTS = [
   {
     "id": 122,
     "name": "Пепсі 0,33л З/Б 1*24",
-    "price": 27.51,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1101,7 +979,6 @@ window.PRODUCTS = [
   {
     "id": 123,
     "name": "Пепсі 0,5л 1*12",
-    "price": 34.68,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1110,7 +987,6 @@ window.PRODUCTS = [
   {
     "id": 124,
     "name": "Пепсі 0,750л ПЕТ 1*12",
-    "price": 35.13,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1119,7 +995,6 @@ window.PRODUCTS = [
   {
     "id": 125,
     "name": "Пепсі 033л ПЕТ 1*12",
-    "price": 19.83,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1128,7 +1003,6 @@ window.PRODUCTS = [
   {
     "id": 126,
     "name": "Пепсі 1,250 л 1*6",
-    "price": 50.46,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1137,7 +1011,6 @@ window.PRODUCTS = [
   {
     "id": 127,
     "name": "Пепсі 1,75л 1*6",
-    "price": 52.24,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1146,7 +1019,6 @@ window.PRODUCTS = [
   {
     "id": 128,
     "name": "Пепсі 1л 1*15",
-    "price": 43.95,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1155,7 +1027,6 @@ window.PRODUCTS = [
   {
     "id": 129,
     "name": "Садочок 0,2л Мультивітамін 1*27",
-    "price": 15.11,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1164,7 +1035,6 @@ window.PRODUCTS = [
   {
     "id": 130,
     "name": "Садочок 0,2л Мультифрукт 1*27",
-    "price": 15.11,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1173,7 +1043,6 @@ window.PRODUCTS = [
   {
     "id": 131,
     "name": "Садочок 0,2л Персик-яблуко 1*27",
-    "price": 15.1,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1182,7 +1051,6 @@ window.PRODUCTS = [
   {
     "id": 132,
     "name": "Садочок 0,2л Яблуко - полуничний  1*27",
-    "price": 15.11,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1191,7 +1059,6 @@ window.PRODUCTS = [
   {
     "id": 133,
     "name": "Садочок 0,2л Яблуко 1*27",
-    "price": 15.1,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1200,7 +1067,6 @@ window.PRODUCTS = [
   {
     "id": 134,
     "name": "Садочок 0,2л Яблуко-виноград білий 1*27",
-    "price": 15.11,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1209,7 +1075,6 @@ window.PRODUCTS = [
   {
     "id": 135,
     "name": "Садочок 0,5л Апельсин 1*15",
-    "price": 26.71,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1218,7 +1083,6 @@ window.PRODUCTS = [
   {
     "id": 136,
     "name": "Садочок 0,5л Мультивітамін 1*15",
-    "price": 26.71,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1227,7 +1091,6 @@ window.PRODUCTS = [
   {
     "id": 137,
     "name": "Садочок 0,5л Мультифрукт 1*15",
-    "price": 26.71,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1236,7 +1099,6 @@ window.PRODUCTS = [
   {
     "id": 138,
     "name": "Садочок 0,5л Персик 1*15",
-    "price": 26.71,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1245,7 +1107,6 @@ window.PRODUCTS = [
   {
     "id": 139,
     "name": "Садочок 0,5л Яблуко-Виноград (білий) 1*24",
-    "price": 22.99,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1254,7 +1115,6 @@ window.PRODUCTS = [
   {
     "id": 140,
     "name": "Садочок 1л Ананас-Яблуко 1*12",
-    "price": 41.43,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1263,7 +1123,6 @@ window.PRODUCTS = [
   {
     "id": 141,
     "name": "Садочок 1л Апельсин 1*12 Акційна ціна",
-    "price": 40.88,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1272,7 +1131,6 @@ window.PRODUCTS = [
   {
     "id": 142,
     "name": "Садочок 1л Виноград- аронія-вишня-полуниця  1*12",
-    "price": 68.94,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1281,7 +1139,6 @@ window.PRODUCTS = [
   {
     "id": 143,
     "name": "Садочок 1л Мульти-Вітамін 1*12",
-    "price": 56.2,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1290,7 +1147,6 @@ window.PRODUCTS = [
   {
     "id": 144,
     "name": "Садочок 1л Мульти-Фрукт 1*12",
-    "price": 56.2,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1299,7 +1155,6 @@ window.PRODUCTS = [
   {
     "id": 145,
     "name": "Садочок 1л Персик-Яблуко 1*12",
-    "price": 67.13,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1308,7 +1163,6 @@ window.PRODUCTS = [
   {
     "id": 146,
     "name": "Садочок 1л Томат з м'якоттю 1*12",
-    "price": 67.13,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1317,7 +1171,6 @@ window.PRODUCTS = [
   {
     "id": 147,
     "name": "Садочок 1л Яблоко--Ананас 1*12",
-    "price": 72.37,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1326,7 +1179,6 @@ window.PRODUCTS = [
   {
     "id": 148,
     "name": "Садочок 1л Яблоко--банан 1*12",
-    "price": 67.13,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1335,7 +1187,6 @@ window.PRODUCTS = [
   {
     "id": 149,
     "name": "Садочок 1л Яблоко-гранат 1*12",
-    "price": 57.82,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1344,7 +1195,6 @@ window.PRODUCTS = [
   {
     "id": 150,
     "name": "Садочок 1л Яблоко-маліна-суниця 1*12",
-    "price": 68.94,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1353,7 +1203,6 @@ window.PRODUCTS = [
   {
     "id": 151,
     "name": "Садочок 1л Яблуко 1*12",
-    "price": 39.9,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1362,7 +1211,6 @@ window.PRODUCTS = [
   {
     "id": 152,
     "name": "Садочок 1л Яблуко-Виноград (білий) 1*12",
-    "price": 46.9,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1371,7 +1219,6 @@ window.PRODUCTS = [
   {
     "id": 153,
     "name": "Садочок 1л Яблуко-Вишня 1*12",
-    "price": 57.82,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1380,7 +1227,6 @@ window.PRODUCTS = [
   {
     "id": 154,
     "name": "Холодний чай Ліптон 0,5л Зелений 1*12",
-    "price": 29.32,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1389,7 +1235,6 @@ window.PRODUCTS = [
   {
     "id": 155,
     "name": "Холодний чай Ліптон 0,5л Чорний лимон 1*12",
-    "price": 29.32,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1398,7 +1243,6 @@ window.PRODUCTS = [
   {
     "id": 156,
     "name": "Холодний чай Ліптон 1л Зелений 1*6",
-    "price": 41.47,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1407,7 +1251,6 @@ window.PRODUCTS = [
   {
     "id": 157,
     "name": "Холодний чай Ліптон 1л Чорний лимон 1*6",
-    "price": 41.48,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Пепсі/Нон Стоп",
@@ -1416,7 +1259,6 @@ window.PRODUCTS = [
   {
     "id": 158,
     "name": "Поляна Квасова 1,5л *6",
-    "price": 46.22,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Поляна",
@@ -1425,7 +1267,6 @@ window.PRODUCTS = [
   {
     "id": 159,
     "name": "Свалява 1,5л*6",
-    "price": 35.82,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Поляна",
@@ -1434,7 +1275,6 @@ window.PRODUCTS = [
   {
     "id": 160,
     "name": "Наш сік 0,95 Виноградно-яблучний зелений 1*12",
-    "price": 42.08,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1443,7 +1283,6 @@ window.PRODUCTS = [
   {
     "id": 161,
     "name": "Наш сік 0,95 Гранат 1*12",
-    "price": 42.08,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1452,7 +1291,6 @@ window.PRODUCTS = [
   {
     "id": 162,
     "name": "Наш сік 0,95 Мультивітамін 1*12",
-    "price": 42.08,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1461,7 +1299,6 @@ window.PRODUCTS = [
   {
     "id": 163,
     "name": "Наш сік 0,95 Мультифрукт 1*12",
-    "price": 42.08,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1470,7 +1307,6 @@ window.PRODUCTS = [
   {
     "id": 164,
     "name": "Наш сік 1,93л Мультивітамін 1*6",
-    "price": 83.09,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1479,7 +1315,6 @@ window.PRODUCTS = [
   {
     "id": 165,
     "name": "Наш сік 1,93л Мультифрукт 1*6",
-    "price": 83.09,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1488,7 +1323,6 @@ window.PRODUCTS = [
   {
     "id": 166,
     "name": "Наш сік 1,93л Яблуко-Виноград 1*6",
-    "price": 83.09,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1497,7 +1331,6 @@ window.PRODUCTS = [
   {
     "id": 167,
     "name": "Сік \"Ранок\" 0,2л Банан-Полуниця 1*27",
-    "price": 13.75,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1506,7 +1339,6 @@ window.PRODUCTS = [
   {
     "id": 168,
     "name": "Сік \"Ранок\" 0,2л Виноград-яблуко 1*27",
-    "price": 13.49,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1515,7 +1347,6 @@ window.PRODUCTS = [
   {
     "id": 169,
     "name": "Сік \"Ранок\" 0,2л Груша-яблуко 1*27",
-    "price": 13.49,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1524,7 +1355,6 @@ window.PRODUCTS = [
   {
     "id": 170,
     "name": "Сік \"Ранок\" 0,2л Мультімікс 1*27",
-    "price": 15.63,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1533,7 +1363,6 @@ window.PRODUCTS = [
   {
     "id": 171,
     "name": "Сік \"Ранок\" 0,2л Мультіфрукт 1*27",
-    "price": 13.49,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1542,7 +1371,6 @@ window.PRODUCTS = [
   {
     "id": 172,
     "name": "Сік \"Ранок\" 0,2л Персик 1*27",
-    "price": 13.75,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1551,7 +1379,6 @@ window.PRODUCTS = [
   {
     "id": 173,
     "name": "Сік \"Ранок\" 0,2л Яблоко-Полуниця 1*27",
-    "price": 13.49,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1560,7 +1387,6 @@ window.PRODUCTS = [
   {
     "id": 174,
     "name": "Сік \"Ранок\" 0,2л Яблуко 1*27",
-    "price": 13.49,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1569,7 +1395,6 @@ window.PRODUCTS = [
   {
     "id": 175,
     "name": "Сік \"Ранок\" 1,9 л Виноград-Яблуко 1*6",
-    "price": 75.56,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1578,7 +1403,6 @@ window.PRODUCTS = [
   {
     "id": 176,
     "name": "Сік \"Ранок\" 1,9 л Мультифрукт 1*6",
-    "price": 75.56,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1587,7 +1411,6 @@ window.PRODUCTS = [
   {
     "id": 177,
     "name": "Сік \"Ранок\" 1,9 л Персик 1*6",
-    "price": 75.56,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1596,7 +1419,6 @@ window.PRODUCTS = [
   {
     "id": 178,
     "name": "Сік \"Ранок\" 1л Апельсин 1*12",
-    "price": 64.85,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1605,7 +1427,6 @@ window.PRODUCTS = [
   {
     "id": 179,
     "name": "Сік \"Ранок\" 1л Банан-полуниця 1*12",
-    "price": 40.95,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1614,7 +1435,6 @@ window.PRODUCTS = [
   {
     "id": 180,
     "name": "Сік \"Ранок\" 1л Віноград-яблуко 1*12",
-    "price": 41.39,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1623,7 +1443,6 @@ window.PRODUCTS = [
   {
     "id": 181,
     "name": "Сік \"Ранок\" 1л Груша-яблуко 1*12",
-    "price": 41.39,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1632,7 +1451,6 @@ window.PRODUCTS = [
   {
     "id": 182,
     "name": "Сік \"Ранок\" 1л Мультіфрукт 1*12",
-    "price": 41.39,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1641,7 +1459,6 @@ window.PRODUCTS = [
   {
     "id": 183,
     "name": "Сік \"Ранок\" 1л Персик 1*12",
-    "price": 40.94,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1650,7 +1467,6 @@ window.PRODUCTS = [
   {
     "id": 184,
     "name": "Сік \"Ранок\" 1л Томат 1*12",
-    "price": 54.16,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1659,7 +1475,6 @@ window.PRODUCTS = [
   {
     "id": 185,
     "name": "Сік \"Ранок\" 1л Яблуко 1*12",
-    "price": 41.39,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1668,7 +1483,6 @@ window.PRODUCTS = [
   {
     "id": 186,
     "name": "Сік \"Ранок\" 1л Яблуко-Полуниця 1*12",
-    "price": 41.39,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Сік",
@@ -1677,7 +1491,6 @@ window.PRODUCTS = [
   {
     "id": 187,
     "name": "Умань Лимонад 0,5л СКЛО 1*12",
-    "price": 30.78,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Умань",
@@ -1686,7 +1499,6 @@ window.PRODUCTS = [
   {
     "id": 188,
     "name": "Умань Лимонад 1,5л 1*6",
-    "price": 40.83,
     "category": "Напитки",
     "type": "Вода/сок",
     "manufacturer": "Умань",
@@ -1695,7 +1507,6 @@ window.PRODUCTS = [
   {
     "id": 189,
     "name": "Кава зіп Армада 100г",
-    "price": 101.91,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1704,7 +1515,6 @@ window.PRODUCTS = [
   {
     "id": 190,
     "name": "Кава зіп Армада 50г",
-    "price": 53.44,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1713,7 +1523,6 @@ window.PRODUCTS = [
   {
     "id": 191,
     "name": "Кава зіп Армада 50г АКЦІЯ",
-    "price": 0.01,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1722,7 +1531,6 @@ window.PRODUCTS = [
   {
     "id": 192,
     "name": "Кава Зіп пакет 100г Вишня",
-    "price": 85.16,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1731,7 +1539,6 @@ window.PRODUCTS = [
   {
     "id": 193,
     "name": "Кава Зіп пакет 100г Ірландський віскі",
-    "price": 112.48,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1740,7 +1547,6 @@ window.PRODUCTS = [
   {
     "id": 194,
     "name": "Кава Зіп пакет 100г Карамель",
-    "price": 112.48,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1749,7 +1555,6 @@ window.PRODUCTS = [
   {
     "id": 195,
     "name": "Кава Зіп пакет 100г Лікер",
-    "price": 112.48,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1758,7 +1563,6 @@ window.PRODUCTS = [
   {
     "id": 196,
     "name": "Кава Зіп пакет 100г Лісовий горіх",
-    "price": 104.68,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1767,7 +1571,6 @@ window.PRODUCTS = [
   {
     "id": 197,
     "name": "Кава Зіп пакет 100г Ром",
-    "price": 112.48,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1776,7 +1579,6 @@ window.PRODUCTS = [
   {
     "id": 198,
     "name": "Кава Зіп пакет 100г Тірамісу",
-    "price": 112.48,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1785,7 +1587,6 @@ window.PRODUCTS = [
   {
     "id": 199,
     "name": "Кава Зіп пакет 100г Шоколад",
-    "price": 112.48,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1794,7 +1595,6 @@ window.PRODUCTS = [
   {
     "id": 200,
     "name": "Кава пл. банка Терра Росса 130г",
-    "price": 92.0,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1803,7 +1603,6 @@ window.PRODUCTS = [
   {
     "id": 201,
     "name": "Кава сублімована вагова 0,5кг (КАСІК)",
-    "price": 500.92,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1812,7 +1611,6 @@ window.PRODUCTS = [
   {
     "id": 202,
     "name": "Кава Жокей 100г Еспресо Італьяно мелена 1*20",
-    "price": 74.27,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1821,7 +1619,6 @@ window.PRODUCTS = [
   {
     "id": 203,
     "name": "Кава Жокей 100г Класична мелена 1*20",
-    "price": 74.27,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1830,7 +1627,6 @@ window.PRODUCTS = [
   {
     "id": 204,
     "name": "Кава Жокей 100г По-східному мелена 1*20",
-    "price": 74.27,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1839,7 +1635,6 @@ window.PRODUCTS = [
   {
     "id": 205,
     "name": "Кава Жокей 100г Традиційна мелена 1*20",
-    "price": 62.37,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1848,7 +1643,6 @@ window.PRODUCTS = [
   {
     "id": 206,
     "name": "Кава Жокей 150г Амаретто 1*20",
-    "price": 137.15,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1857,7 +1651,6 @@ window.PRODUCTS = [
   {
     "id": 207,
     "name": "Кава Жокей 150г Баварський шоколад 1*20",
-    "price": 137.15,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1866,7 +1659,6 @@ window.PRODUCTS = [
   {
     "id": 208,
     "name": "Кава Жокей 150г Ірландські вершки 1*20",
-    "price": 137.15,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1875,7 +1667,6 @@ window.PRODUCTS = [
   {
     "id": 209,
     "name": "Кава Жокей 225г Еспресо Італьяно мелена 1*20",
-    "price": 168.48,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1884,7 +1675,6 @@ window.PRODUCTS = [
   {
     "id": 210,
     "name": "Кава Жокей 225г Класична мелена 1*20",
-    "price": 168.48,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1893,7 +1683,6 @@ window.PRODUCTS = [
   {
     "id": 211,
     "name": "Кава Жокей 225г По-східному мелена 1*20",
-    "price": 162.06,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1902,7 +1691,6 @@ window.PRODUCTS = [
   {
     "id": 212,
     "name": "Кава Жокей 225г Традиційна мелена 1*20",
-    "price": 136.05,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1911,7 +1699,6 @@ window.PRODUCTS = [
   {
     "id": 213,
     "name": "Джамока зерно Оро (золоте) 1кг 1*12",
-    "price": 591.93,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1920,7 +1707,6 @@ window.PRODUCTS = [
   {
     "id": 214,
     "name": "Джамока зерно Россо (червоне) 1кг 1*12",
-    "price": 579.34,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1929,7 +1715,6 @@ window.PRODUCTS = [
   {
     "id": 215,
     "name": "Кава Амбассадор зерно  Сингл Оріджин Бразіл 400г Пакет  1*12",
-    "price": 373.93,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1938,7 +1723,6 @@ window.PRODUCTS = [
   {
     "id": 216,
     "name": "Кава Амбассадор зерно  Сингл Оріджин Колумбія 400г Пакет  1*12",
-    "price": 361.47,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1947,7 +1731,6 @@ window.PRODUCTS = [
   {
     "id": 217,
     "name": "Кава Амбассадор зерно 1кг Блю Лейбл  1*6",
-    "price": 666.73,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1956,7 +1739,6 @@ window.PRODUCTS = [
   {
     "id": 218,
     "name": "Кава Амбассадор зерно 1кг Еспрессо Бар 1*6",
-    "price": 567.95,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1965,7 +1747,6 @@ window.PRODUCTS = [
   {
     "id": 219,
     "name": "Кава Амбассадор зерно 1кг Крема 1*6",
-    "price": 666.73,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1974,7 +1755,6 @@ window.PRODUCTS = [
   {
     "id": 220,
     "name": "Кава Амбассадор зерно 1кг Мажестік  1*6",
-    "price": 683.6,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1983,7 +1763,6 @@ window.PRODUCTS = [
   {
     "id": 221,
     "name": "Кава Амбассадор зерно 1кг Неро 1*6",
-    "price": 537.08,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -1992,7 +1771,6 @@ window.PRODUCTS = [
   {
     "id": 222,
     "name": "Кава Амбассадор зерно 1кг Премиум  1*6",
-    "price": 654.03,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2001,7 +1779,6 @@ window.PRODUCTS = [
   {
     "id": 223,
     "name": "Кава Амбассадор зерно 1кг Стронг 1*6",
-    "price": 623.69,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2010,7 +1787,6 @@ window.PRODUCTS = [
   {
     "id": 224,
     "name": "Кава Лавацца 1кг зерно Крем Арома коричнева",
-    "price": 684.21,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2019,7 +1795,6 @@ window.PRODUCTS = [
   {
     "id": 225,
     "name": "Кава Лавацца 1кг зерно Крем Арома синя",
-    "price": 684.21,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2028,7 +1803,6 @@ window.PRODUCTS = [
   {
     "id": 226,
     "name": "Кава Лавацца 1кг зерно Крем Густо класік",
-    "price": 684.21,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2037,7 +1811,6 @@ window.PRODUCTS = [
   {
     "id": 227,
     "name": "Кава Лавацца 1кг зерно ОРО",
-    "price": 687.84,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2046,7 +1819,6 @@ window.PRODUCTS = [
   {
     "id": 228,
     "name": "Кава ФЕРАРРА 1 кг Арабіка 100% *6",
-    "price": 928.09,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2055,7 +1827,6 @@ window.PRODUCTS = [
   {
     "id": 229,
     "name": "Кава ФЕРАРРА 1 кг Блю еспрессо  *6",
-    "price": 838.89,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2064,7 +1835,6 @@ window.PRODUCTS = [
   {
     "id": 230,
     "name": "Кава ФЕРАРРА 1 кг Крема Ірландія 1*6",
-    "price": 923.62,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2073,7 +1843,6 @@ window.PRODUCTS = [
   {
     "id": 231,
     "name": "Кава ФЕРАРРА 1 кг Куба *6",
-    "price": 928.09,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2082,7 +1851,6 @@ window.PRODUCTS = [
   {
     "id": 232,
     "name": "Кава ФЕРАРРА 1 кг Полуничний Шоколад *6",
-    "price": 697.3,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2091,7 +1859,6 @@ window.PRODUCTS = [
   {
     "id": 233,
     "name": "Кава Чорна карта Арабіка  зерно 1кг  1*6",
-    "price": 629.68,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2100,7 +1867,6 @@ window.PRODUCTS = [
   {
     "id": 234,
     "name": "Гарячий шоколад (10шт) Лафеста 1*6",
-    "price": 83.56,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2109,7 +1875,6 @@ window.PRODUCTS = [
   {
     "id": 235,
     "name": "Какао Несквік Акція 140+140г 1*8",
-    "price": 116.73,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2118,7 +1883,6 @@ window.PRODUCTS = [
   {
     "id": 236,
     "name": "Капучино Лафеста Вершковий (10шт) 1*8",
-    "price": 64.32,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2127,7 +1891,6 @@ window.PRODUCTS = [
   {
     "id": 237,
     "name": "Маккофе 3в1 Айріш крім (20шт) 1*25 Акційна ціна",
-    "price": 119.89,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2136,7 +1899,6 @@ window.PRODUCTS = [
   {
     "id": 238,
     "name": "Маккофе 3в1 Амаретто (20шт) 1*25 Акційна ціна",
-    "price": 97.91,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2145,7 +1907,6 @@ window.PRODUCTS = [
   {
     "id": 239,
     "name": "Маккофе 3в1 Згущене молоко (20шт) 1*25 Акційна ціна",
-    "price": 119.89,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2154,7 +1915,6 @@ window.PRODUCTS = [
   {
     "id": 240,
     "name": "Маккофе 3в1 Капучіно ді Торіно (20*25г/уп) 1*20",
-    "price": 207.27,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2163,7 +1923,6 @@ window.PRODUCTS = [
   {
     "id": 241,
     "name": "Маккофе 3в1 Карамель (20шт) 1*25 Акційна ціна",
-    "price": 119.89,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2172,7 +1931,6 @@ window.PRODUCTS = [
   {
     "id": 242,
     "name": "Маккофе 3в1 Лате з аром. карамелі (20*22г/уп) 1*20",
-    "price": 137.76,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2181,7 +1939,6 @@ window.PRODUCTS = [
   {
     "id": 243,
     "name": "Маккофе 3в1 Лісовий горіх (20шт) 1*25 Акційна ціна",
-    "price": 97.91,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2190,7 +1947,6 @@ window.PRODUCTS = [
   {
     "id": 244,
     "name": "Маккофе 3в1 Французька ваніль (20шт) 1*25 Акційна ціна",
-    "price": 97.91,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2199,7 +1955,6 @@ window.PRODUCTS = [
   {
     "id": 245,
     "name": "Маккофе банка (160шт) 1*6",
-    "price": 965.09,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2208,7 +1963,6 @@ window.PRODUCTS = [
   {
     "id": 246,
     "name": "Маккофе банка (50шт) 1*12",
-    "price": 311.2,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2217,7 +1971,6 @@ window.PRODUCTS = [
   {
     "id": 247,
     "name": "Маккофе пакет (100шт) 1*5",
-    "price": 611.59,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2226,7 +1979,6 @@ window.PRODUCTS = [
   {
     "id": 248,
     "name": "Маккофе пакет (25шт) 1*40",
-    "price": 152.9,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2235,7 +1987,6 @@ window.PRODUCTS = [
   {
     "id": 249,
     "name": "Маккофе РНО міцний (20*24г/уп) 1*20",
-    "price": 204.15,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2244,7 +1995,6 @@ window.PRODUCTS = [
   {
     "id": 250,
     "name": "Нескафе 3в1 Карамель (24шт) 1*20",
-    "price": 149.24,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2253,7 +2003,6 @@ window.PRODUCTS = [
   {
     "id": 251,
     "name": "Нескафе 3в1 Коконат (20шт) 1*24",
-    "price": 117.69,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2262,7 +2011,6 @@ window.PRODUCTS = [
   {
     "id": 252,
     "name": "Нескафе 3в1 Крем (24шт) 1*20",
-    "price": 149.24,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2271,7 +2019,6 @@ window.PRODUCTS = [
   {
     "id": 253,
     "name": "Нескафе 3в1 Крем Ультра (20шт) 1*24",
-    "price": 117.69,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2280,7 +2027,6 @@ window.PRODUCTS = [
   {
     "id": 254,
     "name": "Нескафе 3в1 Крем-Карамель (20шт) 1*24",
-    "price": 117.69,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2289,7 +2035,6 @@ window.PRODUCTS = [
   {
     "id": 255,
     "name": "Нескафе 3в1 Оригінал (20шт) 1*24",
-    "price": 117.69,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2298,7 +2043,6 @@ window.PRODUCTS = [
   {
     "id": 256,
     "name": "Нескафе 3в1 Оригінал (24шт) 1*20",
-    "price": 149.24,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2307,7 +2051,6 @@ window.PRODUCTS = [
   {
     "id": 257,
     "name": "Нескафе 3в1 Стронг (20шт) 1*24",
-    "price": 116.97,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2316,7 +2059,6 @@ window.PRODUCTS = [
   {
     "id": 258,
     "name": "Нескафе 3в1 Стронг (24шт) 1*20",
-    "price": 149.24,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2325,7 +2067,6 @@ window.PRODUCTS = [
   {
     "id": 259,
     "name": "Нескафе 3в1 Турбо (20шт) 1*24",
-    "price": 116.97,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2334,7 +2075,6 @@ window.PRODUCTS = [
   {
     "id": 260,
     "name": "Нескафе 3в1 Турбо (24шт) 1*20",
-    "price": 149.24,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2343,7 +2083,6 @@ window.PRODUCTS = [
   {
     "id": 261,
     "name": "Нескафе Голд  30г 1*20",
-    "price": 94.78,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2352,7 +2091,6 @@ window.PRODUCTS = [
   {
     "id": 262,
     "name": "Нескафе Голд  50г 1*20",
-    "price": 137.34,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2361,7 +2099,6 @@ window.PRODUCTS = [
   {
     "id": 263,
     "name": "Нескафе Голд 100г 1*20",
-    "price": 246.99,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2370,7 +2107,6 @@ window.PRODUCTS = [
   {
     "id": 264,
     "name": "Нескафе Голд 200г 1*6",
-    "price": 392.16,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2379,7 +2115,6 @@ window.PRODUCTS = [
   {
     "id": 265,
     "name": "Нескафе Голд 280г+80г(б/кошт) 1*10",
-    "price": 754.44,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2388,7 +2123,6 @@ window.PRODUCTS = [
   {
     "id": 266,
     "name": "Нескафе Голд 400г 1*9",
-    "price": 599.45,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2397,7 +2131,6 @@ window.PRODUCTS = [
   {
     "id": 267,
     "name": "Нескафе класік  30г 1*20",
-    "price": 77.17,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2406,7 +2139,6 @@ window.PRODUCTS = [
   {
     "id": 268,
     "name": "Нескафе класік  50г 1*20",
-    "price": 95.89,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2415,7 +2147,6 @@ window.PRODUCTS = [
   {
     "id": 269,
     "name": "Нескафе класік 100г 1*8",
-    "price": 183.49,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2424,7 +2155,6 @@ window.PRODUCTS = [
   {
     "id": 270,
     "name": "Нескафе класік 100г з/б 1*24",
-    "price": 175.47,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2433,7 +2163,6 @@ window.PRODUCTS = [
   {
     "id": 271,
     "name": "Нескафе класік 230г 1*6",
-    "price": 329.75,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2442,7 +2171,6 @@ window.PRODUCTS = [
   {
     "id": 272,
     "name": "Нескафе класік 350г 1*12",
-    "price": 543.41,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2451,7 +2179,6 @@ window.PRODUCTS = [
   {
     "id": 273,
     "name": "Нескафе класік 450г 1*9",
-    "price": 614.74,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2460,7 +2187,6 @@ window.PRODUCTS = [
   {
     "id": 274,
     "name": "Нескафе класік 475г з/б 1*12",
-    "price": 575.22,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2469,7 +2195,6 @@ window.PRODUCTS = [
   {
     "id": 275,
     "name": "Нескафе стік Голд (25шт) 1*12",
-    "price": 160.75,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2478,7 +2203,6 @@ window.PRODUCTS = [
   {
     "id": 276,
     "name": "Нескафе стік Класік (25шт) 1*12",
-    "price": 127.6,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2487,7 +2211,6 @@ window.PRODUCTS = [
   {
     "id": 277,
     "name": "Нескафе стік Эспрессо (25шт) 1*12",
-    "price": 190.78,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2496,7 +2219,6 @@ window.PRODUCTS = [
   {
     "id": 278,
     "name": "Амбассадор Кава мелена Крема 225г вак. уп. 1*12",
-    "price": 162.04,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2505,7 +2227,6 @@ window.PRODUCTS = [
   {
     "id": 279,
     "name": "Амбассадор Кава Преміум 225г Вакуум 1*12",
-    "price": 174.5,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2514,7 +2235,6 @@ window.PRODUCTS = [
   {
     "id": 280,
     "name": "Кава розч. LeCafe Gold ск/б 190г *6",
-    "price": 201.59,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2523,7 +2243,6 @@ window.PRODUCTS = [
   {
     "id": 281,
     "name": "Кава розч. Чорна Карта Бразілія ск/б 190г *6",
-    "price": 238.98,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2532,7 +2251,6 @@ window.PRODUCTS = [
   {
     "id": 282,
     "name": "Кава розч. Чорна Карта Інтенз ск/б 190г *6",
-    "price": 238.96,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2541,7 +2259,6 @@ window.PRODUCTS = [
   {
     "id": 283,
     "name": "Кава ФЕРАРРА 250г Арабіка мелена вакуум 1*6",
-    "price": 237.03,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2550,7 +2267,6 @@ window.PRODUCTS = [
   {
     "id": 284,
     "name": "Кава ФЕРАРРА 250г еспрессо 1*6",
-    "price": 226.92,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2559,7 +2275,6 @@ window.PRODUCTS = [
   {
     "id": 285,
     "name": "Кава ФЕРАРРА 250г Крема Ірландія 1*6",
-    "price": 237.03,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2568,7 +2283,6 @@ window.PRODUCTS = [
   {
     "id": 286,
     "name": "Кава ФЕРАРРА 250г Куба Лібре з ромом 1*6",
-    "price": 159.79,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2577,7 +2291,6 @@ window.PRODUCTS = [
   {
     "id": 287,
     "name": "Кава ФЕРАРРА 250г Полуничний Шоколад 1*6",
-    "price": 178.57,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2586,7 +2299,6 @@ window.PRODUCTS = [
   {
     "id": 288,
     "name": "Кава ФЕРАРРА 250г Солона карамель 1*6",
-    "price": 237.03,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2595,7 +2307,6 @@ window.PRODUCTS = [
   {
     "id": 289,
     "name": "Форт Еліт 60г М/У Гранула 1*30",
-    "price": 66.2,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2604,7 +2315,6 @@ window.PRODUCTS = [
   {
     "id": 290,
     "name": "Форт кава мелена  90г м/уп 1*30",
-    "price": 57.83,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2613,7 +2323,6 @@ window.PRODUCTS = [
   {
     "id": 291,
     "name": "Форт кава мелена 250г Брикет 1*12",
-    "price": 134.93,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2622,7 +2331,6 @@ window.PRODUCTS = [
   {
     "id": 292,
     "name": "Форт кава мелена 500г Брикет 1*12",
-    "price": 248.35,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2631,7 +2339,6 @@ window.PRODUCTS = [
   {
     "id": 293,
     "name": "Цикорій розч. Еліт 100г женьшень та ехінацея 1*12",
-    "price": 48.91,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2640,7 +2347,6 @@ window.PRODUCTS = [
   {
     "id": 294,
     "name": "Цикорій розч. Еліт 100г з чорницею та брусницею 1*12",
-    "price": 48.91,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2649,7 +2355,6 @@ window.PRODUCTS = [
   {
     "id": 295,
     "name": "Цикорій розч. Еліт 100г шипшина і обліпиха 1*12",
-    "price": 48.91,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2658,7 +2363,6 @@ window.PRODUCTS = [
   {
     "id": 296,
     "name": "Цикорій розчинний Еліт пакет 100г 1*12",
-    "price": 48.43,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2667,7 +2371,6 @@ window.PRODUCTS = [
   {
     "id": 297,
     "name": "Чорна карта Голд  50г 1*36",
-    "price": 72.3,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2676,7 +2379,6 @@ window.PRODUCTS = [
   {
     "id": 298,
     "name": "Чорна карта Голд 100г 1*24",
-    "price": 137.26,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2685,7 +2387,6 @@ window.PRODUCTS = [
   {
     "id": 299,
     "name": "Чорна карта Голд 120г 1*20",
-    "price": 163.01,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2694,7 +2395,6 @@ window.PRODUCTS = [
   {
     "id": 300,
     "name": "Чорна карта Голд 200г 1*6",
-    "price": 263.43,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2703,7 +2403,6 @@ window.PRODUCTS = [
   {
     "id": 301,
     "name": "Чорна карта Голд 250г 1*10",
-    "price": 330.31,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2712,7 +2411,6 @@ window.PRODUCTS = [
   {
     "id": 302,
     "name": "Чорна карта Голд 285г 1*10",
-    "price": 298.88,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2721,7 +2419,6 @@ window.PRODUCTS = [
   {
     "id": 303,
     "name": "Чорна карта Голд 400г 1*10",
-    "price": 377.96,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2730,7 +2427,6 @@ window.PRODUCTS = [
   {
     "id": 304,
     "name": "Чорна карта Голд 500г 1*14",
-    "price": 475.83,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2739,7 +2435,6 @@ window.PRODUCTS = [
   {
     "id": 305,
     "name": "Чорна карта Голд 60г 1*10",
-    "price": 80.31,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2748,7 +2443,6 @@ window.PRODUCTS = [
   {
     "id": 306,
     "name": "Чорная карта Кава мелена Арабіка 230г 1*12",
-    "price": 147.92,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2757,7 +2451,6 @@ window.PRODUCTS = [
   {
     "id": 307,
     "name": "Чорная карта Кава мелена Для Турки 230г 1*12",
-    "price": 146.52,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2766,7 +2459,6 @@ window.PRODUCTS = [
   {
     "id": 308,
     "name": "Чорная карта Кава мелена Для Чашки 230г 1*12",
-    "price": 146.52,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2775,7 +2467,6 @@ window.PRODUCTS = [
   {
     "id": 309,
     "name": "Чорная карта Кава мелена Еспрессо 225г 1*12",
-    "price": 146.52,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2784,7 +2475,6 @@ window.PRODUCTS = [
   {
     "id": 310,
     "name": "Якобс 3в1 Дінамікс 12,3г (24шт) 1*10",
-    "price": 162.21,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2793,7 +2483,6 @@ window.PRODUCTS = [
   {
     "id": 311,
     "name": "Якобс 3в1 Інтенз 12г (24шт) 1*10",
-    "price": 162.21,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2802,7 +2491,6 @@ window.PRODUCTS = [
   {
     "id": 312,
     "name": "Якобс 3в1 Капучино 12,3г (24шт) 1*10",
-    "price": 162.21,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2811,7 +2499,6 @@ window.PRODUCTS = [
   {
     "id": 313,
     "name": "Якобс 3в1 Карамель 12,3г (24шт) 1*10",
-    "price": 162.21,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2820,7 +2507,6 @@ window.PRODUCTS = [
   {
     "id": 314,
     "name": "Якобс 3в1 Латте 13г (24шт) 1*10",
-    "price": 162.21,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2829,7 +2515,6 @@ window.PRODUCTS = [
   {
     "id": 315,
     "name": "Якобс 3в1 Мілка капучино 18г (10шт) 1*10",
-    "price": 158.88,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2838,7 +2523,6 @@ window.PRODUCTS = [
   {
     "id": 316,
     "name": "Якобс 3в1 Мокка 21,9г (10шт) 1*10",
-    "price": 158.88,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2847,7 +2531,6 @@ window.PRODUCTS = [
   {
     "id": 317,
     "name": "Якобс 3в1 Оригінал 12,3г (24шт) 1*10",
-    "price": 162.21,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2856,7 +2539,6 @@ window.PRODUCTS = [
   {
     "id": 318,
     "name": "Якобс Монарх  30г 1*24",
-    "price": 86.65,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2865,7 +2547,6 @@ window.PRODUCTS = [
   {
     "id": 319,
     "name": "Якобс Монарх  50г 1*16",
-    "price": 119.89,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2874,7 +2555,6 @@ window.PRODUCTS = [
   {
     "id": 320,
     "name": "Якобс Монарх 100г 1*24",
-    "price": 218.59,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2883,7 +2563,6 @@ window.PRODUCTS = [
   {
     "id": 321,
     "name": "Якобс Монарх 250г 1*11",
-    "price": 391.07,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2892,7 +2571,6 @@ window.PRODUCTS = [
   {
     "id": 322,
     "name": "Якобс Монарх 400г 1*8",
-    "price": 574.39,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2901,7 +2579,6 @@ window.PRODUCTS = [
   {
     "id": 323,
     "name": "Якобс стік 2гр (26шт) 1*20",
-    "price": 158.63,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Кава",
@@ -2910,7 +2587,6 @@ window.PRODUCTS = [
   {
     "id": 324,
     "name": "Ахмад 40пак Англ. №1 1*10",
-    "price": 49.34,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -2919,7 +2595,6 @@ window.PRODUCTS = [
   {
     "id": 325,
     "name": "Ахмад завтрак  25пак 1*16",
-    "price": 24.82,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -2928,7 +2603,6 @@ window.PRODUCTS = [
   {
     "id": 326,
     "name": "Ахмад завтрак  40 пак б/я 1*10",
-    "price": 49.34,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -2937,7 +2611,6 @@ window.PRODUCTS = [
   {
     "id": 327,
     "name": "Ахмад завтрак 100г (красный) 1*14",
-    "price": 61.23,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -2946,7 +2619,6 @@ window.PRODUCTS = [
   {
     "id": 328,
     "name": "Ахмад зелений 40пак 1*10",
-    "price": 16.5,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -2955,7 +2627,6 @@ window.PRODUCTS = [
   {
     "id": 329,
     "name": "Ахмад зеленый 25пак 1*16",
-    "price": 42.66,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -2964,7 +2635,6 @@ window.PRODUCTS = [
   {
     "id": 330,
     "name": "Ахмад Классический 100г 1*14",
-    "price": 46.24,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -2973,7 +2643,6 @@ window.PRODUCTS = [
   {
     "id": 331,
     "name": "Ахмад седой граф  25пак 1*16",
-    "price": 41.49,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -2982,7 +2651,6 @@ window.PRODUCTS = [
   {
     "id": 332,
     "name": "Ахмад седой граф  40 пак б/я 1*10",
-    "price": 49.34,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -2991,7 +2659,6 @@ window.PRODUCTS = [
   {
     "id": 333,
     "name": "Ахмад седой граф 100г 1*14",
-    "price": 83.22,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3000,7 +2667,6 @@ window.PRODUCTS = [
   {
     "id": 334,
     "name": "Батік 100г К/К ВОР 1*40",
-    "price": 77.17,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3009,7 +2675,6 @@ window.PRODUCTS = [
   {
     "id": 335,
     "name": "Батік 100г К/К СТС 1*30",
-    "price": 77.22,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3018,7 +2683,6 @@ window.PRODUCTS = [
   {
     "id": 336,
     "name": "Батік 100г м/у СТС 1*40",
-    "price": 67.72,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3027,7 +2691,6 @@ window.PRODUCTS = [
   {
     "id": 337,
     "name": "Батік 250г СТС м/у 1*18",
-    "price": 138.82,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3036,7 +2699,6 @@ window.PRODUCTS = [
   {
     "id": 338,
     "name": "Гринфілд  50пак З. меліса 1*15",
-    "price": 156.57,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3045,7 +2707,6 @@ window.PRODUCTS = [
   {
     "id": 339,
     "name": "Гринфілд 100г Г. Цейлон 1*14",
-    "price": 100.36,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3054,7 +2715,6 @@ window.PRODUCTS = [
   {
     "id": 340,
     "name": "Гринфілд 100г Грей фентезі 1*14",
-    "price": 100.49,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3063,7 +2723,6 @@ window.PRODUCTS = [
   {
     "id": 341,
     "name": "Гринфілд 100г Зел. Дракон 1*14",
-    "price": 100.49,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3072,7 +2731,6 @@ window.PRODUCTS = [
   {
     "id": 342,
     "name": "Гринфілд 100г Кеніан Санрайз 1*14",
-    "price": 100.49,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3081,7 +2739,6 @@ window.PRODUCTS = [
   {
     "id": 343,
     "name": "Гринфілд 100г Лимон 1*14",
-    "price": 100.49,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3090,7 +2747,6 @@ window.PRODUCTS = [
   {
     "id": 344,
     "name": "Гринфілд 100г Спрінг Мелоді 1*14",
-    "price": 100.49,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3099,7 +2755,6 @@ window.PRODUCTS = [
   {
     "id": 345,
     "name": "Гринфілд 100пак Г. Цейлон М/У 1*12",
-    "price": 301.07,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3108,7 +2763,6 @@ window.PRODUCTS = [
   {
     "id": 346,
     "name": "Гринфілд 100пак Грей фентезі М/У 1*12",
-    "price": 301.21,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3117,7 +2771,6 @@ window.PRODUCTS = [
   {
     "id": 347,
     "name": "Гринфілд 100пак З. Дракон 1*12",
-    "price": 301.07,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3126,7 +2779,6 @@ window.PRODUCTS = [
   {
     "id": 348,
     "name": "Гринфілд 100пак З. меліса 1*10",
-    "price": 306.96,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3135,7 +2787,6 @@ window.PRODUCTS = [
   {
     "id": 349,
     "name": "Гринфілд 100пак Малина 1*10",
-    "price": 306.8,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3144,7 +2795,6 @@ window.PRODUCTS = [
   {
     "id": 350,
     "name": "Гринфілд 100пак Спрінг Мелоді 1*10",
-    "price": 306.8,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3153,7 +2803,6 @@ window.PRODUCTS = [
   {
     "id": 351,
     "name": "Гринфілд 25пак Барберрі гарден 1*10",
-    "price": 91.0,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3162,7 +2811,6 @@ window.PRODUCTS = [
   {
     "id": 352,
     "name": "Гринфілд 25пак Вайлдберри ройбуш (суниця) 1*10",
-    "price": 91.0,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3171,7 +2819,6 @@ window.PRODUCTS = [
   {
     "id": 353,
     "name": "Гринфілд 25пак Г. Цейлон 1*15",
-    "price": 86.42,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3180,7 +2827,6 @@ window.PRODUCTS = [
   {
     "id": 354,
     "name": "Гринфілд 25пак Грей фентезі 1*15",
-    "price": 86.52,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3189,7 +2835,6 @@ window.PRODUCTS = [
   {
     "id": 355,
     "name": "Гринфілд 25пак Жасмін 1*15",
-    "price": 86.52,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3198,7 +2843,6 @@ window.PRODUCTS = [
   {
     "id": 356,
     "name": "Гринфілд 25пак Зел. Дракон 1*15",
-    "price": 86.52,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3207,7 +2851,6 @@ window.PRODUCTS = [
   {
     "id": 357,
     "name": "Гринфілд 25пак Інгліш едішн 1*15",
-    "price": 86.52,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3216,7 +2859,6 @@ window.PRODUCTS = [
   {
     "id": 358,
     "name": "Гринфілд 25пак Кеніан санрайз 1*15",
-    "price": 86.52,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3225,7 +2867,6 @@ window.PRODUCTS = [
   {
     "id": 359,
     "name": "Гринфілд 25пак Кориця 1*10",
-    "price": 90.93,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3234,7 +2875,6 @@ window.PRODUCTS = [
   {
     "id": 360,
     "name": "Гринфілд 25пак Лимон 1*10",
-    "price": 90.93,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3243,7 +2883,6 @@ window.PRODUCTS = [
   {
     "id": 361,
     "name": "Гринфілд 25пак Малина 1*10",
-    "price": 90.93,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3252,7 +2891,6 @@ window.PRODUCTS = [
   {
     "id": 362,
     "name": "Гринфілд 25пак Меліса 1*10",
-    "price": 91.0,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3261,7 +2899,6 @@ window.PRODUCTS = [
   {
     "id": 363,
     "name": "Гринфілд 25пак Полуниця 1*10",
-    "price": 91.0,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3270,7 +2907,6 @@ window.PRODUCTS = [
   {
     "id": 364,
     "name": "Гринфілд 25пак Річ. Камомайл 1*10",
-    "price": 90.93,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3279,7 +2915,6 @@ window.PRODUCTS = [
   {
     "id": 365,
     "name": "Гринфілд 25пак Спіріт мате 1*10",
-    "price": 91.0,
     "category": "Чай и кофе",
     "type": "Гринфілд",
     "manufacturer": "ате 1*10",
@@ -3288,7 +2923,6 @@ window.PRODUCTS = [
   {
     "id": 366,
     "name": "Гринфілд 25пак Спрінг Мелоді 1*10",
-    "price": 90.93,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3297,7 +2931,6 @@ window.PRODUCTS = [
   {
     "id": 367,
     "name": "Гринфілд 25пак Тропікал 1*10",
-    "price": 90.93,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3306,7 +2939,6 @@ window.PRODUCTS = [
   {
     "id": 368,
     "name": "Гринфілд 25пак Фестів Грейп 1*10",
-    "price": 91.0,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3315,7 +2947,6 @@ window.PRODUCTS = [
   {
     "id": 369,
     "name": "Гринфілд 25пак Флорал клауд (улун) 1*10",
-    "price": 91.0,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3324,7 +2955,6 @@ window.PRODUCTS = [
   {
     "id": 370,
     "name": "Алакозай 100пак Чорний 1*12",
-    "price": 117.82,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3333,7 +2963,6 @@ window.PRODUCTS = [
   {
     "id": 371,
     "name": "Алакозай 250 г СТС 1*24",
-    "price": 104.81,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3342,7 +2971,6 @@ window.PRODUCTS = [
   {
     "id": 372,
     "name": "Алакозай 25пак Чорний",
-    "price": 30.33,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3351,7 +2979,6 @@ window.PRODUCTS = [
   {
     "id": 373,
     "name": "Ліптон  25пак 1*32",
-    "price": 56.74,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3360,7 +2987,6 @@ window.PRODUCTS = [
   {
     "id": 374,
     "name": "Ліптон 100пак 1*8",
-    "price": 180.25,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3369,7 +2995,6 @@ window.PRODUCTS = [
   {
     "id": 375,
     "name": "Ліптон 50пак 1*16",
-    "price": 92.52,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3378,7 +3003,6 @@ window.PRODUCTS = [
   {
     "id": 376,
     "name": "Сан Гарденс 25пак Голден Цейлон",
-    "price": 34.0,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3387,7 +3011,6 @@ window.PRODUCTS = [
   {
     "id": 377,
     "name": "Сан Гарденс 90г Бергамот",
-    "price": 32.66,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3396,7 +3019,6 @@ window.PRODUCTS = [
   {
     "id": 378,
     "name": "Тянь-Шань 80г Зелений Ананас 1*36",
-    "price": 64.06,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3405,7 +3027,6 @@ window.PRODUCTS = [
   {
     "id": 379,
     "name": "Тянь-Шань 80г Зелений Лимон-Лайм 1*36",
-    "price": 64.06,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3414,7 +3035,6 @@ window.PRODUCTS = [
   {
     "id": 380,
     "name": "Тянь-Шань 80г Зелений Лісова ягода 1*36",
-    "price": 64.06,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3423,7 +3043,6 @@ window.PRODUCTS = [
   {
     "id": 381,
     "name": "Тянь-Шань 80г Зелений Полуниця 1*36",
-    "price": 64.06,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3432,7 +3051,6 @@ window.PRODUCTS = [
   {
     "id": 382,
     "name": "Тянь-Шань 80г Зелений Саусеп 1*36",
-    "price": 64.06,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3441,7 +3059,6 @@ window.PRODUCTS = [
   {
     "id": 383,
     "name": "Тянь-Шань 80г Зелений Тропічні фрукти 1*36",
-    "price": 64.06,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3450,7 +3067,6 @@ window.PRODUCTS = [
   {
     "id": 384,
     "name": "Тянь-Шань пирам. 20п Зелений Ананас 1*18",
-    "price": 55.66,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3459,7 +3075,6 @@ window.PRODUCTS = [
   {
     "id": 385,
     "name": "Тянь-Шань пирам. 20п Зелений Лимон 1*18",
-    "price": 55.66,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3468,7 +3083,6 @@ window.PRODUCTS = [
   {
     "id": 386,
     "name": "Тянь-Шань пирам. 20п Зелений Лісова пісня 1*18",
-    "price": 55.66,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3477,7 +3091,6 @@ window.PRODUCTS = [
   {
     "id": 387,
     "name": "Тянь-Шань пирам. 20п Зелений Малина 1*18",
-    "price": 55.66,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3486,7 +3099,6 @@ window.PRODUCTS = [
   {
     "id": 388,
     "name": "Тянь-Шань пирам. 20п Зелений Саусеп 1*18",
-    "price": 55.66,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3495,7 +3107,6 @@ window.PRODUCTS = [
   {
     "id": 389,
     "name": "Тянь-Шань пирам. 20п Зелений Тропік Мікс 1*18",
-    "price": 55.66,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3504,7 +3115,6 @@ window.PRODUCTS = [
   {
     "id": 390,
     "name": "Тянь-Шань пирам. 20п чорний Лимон-Лайм 1*18",
-    "price": 55.66,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3513,7 +3123,6 @@ window.PRODUCTS = [
   {
     "id": 391,
     "name": "Тянь-Шань пирам. 20п чорний Лісова ягода 1*18",
-    "price": 55.66,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3522,7 +3131,6 @@ window.PRODUCTS = [
   {
     "id": 392,
     "name": "Тянь-Шань пирам. 20п чорний Малина 1*18",
-    "price": 55.66,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3531,7 +3139,6 @@ window.PRODUCTS = [
   {
     "id": 393,
     "name": "Тянь-Шань пирам. 20п чорний Манго 1*18",
-    "price": 55.66,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3540,7 +3147,6 @@ window.PRODUCTS = [
   {
     "id": 394,
     "name": "Тянь-Шань пирам. 20п чорний Тропік 1*18",
-    "price": 55.66,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3549,7 +3155,6 @@ window.PRODUCTS = [
   {
     "id": 395,
     "name": "Тянь-Шань пирам. 25п Зелений 1*18",
-    "price": 55.66,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3558,7 +3163,6 @@ window.PRODUCTS = [
   {
     "id": 396,
     "name": "Тянь-Шань пирам. 25п Зелений Жасмин 1*18",
-    "price": 55.66,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3567,7 +3171,6 @@ window.PRODUCTS = [
   {
     "id": 397,
     "name": "Ловаре Чай Бленд Ройбуш та трав.чай з квітами 24*1,8г 1*12",
-    "price": 86.16,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3576,7 +3179,6 @@ window.PRODUCTS = [
   {
     "id": 398,
     "name": "Ловаре Чай Квітковий Асорті Ромашка 32пак(4вид.по 8шт)1*12",
-    "price": 87.38,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3585,7 +3187,6 @@ window.PRODUCTS = [
   {
     "id": 399,
     "name": "Ловаре Чай Ройбуш Асорті  32пак(4вид.по 8шт)1*12",
-    "price": 103.4,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3594,7 +3195,6 @@ window.PRODUCTS = [
   {
     "id": 400,
     "name": "Ловаре Чай Травьяний Асорті Імбирний  32пак(4вид.по 8шт)1*12",
-    "price": 103.4,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3603,7 +3203,6 @@ window.PRODUCTS = [
   {
     "id": 401,
     "name": "Ловаре Чай Травьяний Асорті Мята 32пак(4вид.по 8шт)1*12",
-    "price": 87.38,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3612,7 +3211,6 @@ window.PRODUCTS = [
   {
     "id": 402,
     "name": "Міцний 500г м/у Чорний Байх.Лист 1*18",
-    "price": 100.45,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3621,7 +3219,6 @@ window.PRODUCTS = [
   {
     "id": 403,
     "name": "Мономах  Кения 40+5*14",
-    "price": 71.8,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3630,7 +3227,6 @@ window.PRODUCTS = [
   {
     "id": 404,
     "name": "Мономах  Лимон 40+5*14",
-    "price": 60.92,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3639,7 +3235,6 @@ window.PRODUCTS = [
   {
     "id": 405,
     "name": "Мономах  Меліса  40+5*14",
-    "price": 64.31,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3648,7 +3243,6 @@ window.PRODUCTS = [
   {
     "id": 406,
     "name": "Мономах  Шампайн момент 40+5*14",
-    "price": 71.8,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3657,7 +3251,6 @@ window.PRODUCTS = [
   {
     "id": 407,
     "name": "Мономах 1001 нічь 40+5*22",
-    "price": 71.8,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3666,7 +3259,6 @@ window.PRODUCTS = [
   {
     "id": 408,
     "name": "Мономах 25пак  WILD BERRY 1*18",
-    "price": 61.95,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3675,7 +3267,6 @@ window.PRODUCTS = [
   {
     "id": 409,
     "name": "Мономах 25пак 1001 ніч 1*18",
-    "price": 71.36,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3684,7 +3275,6 @@ window.PRODUCTS = [
   {
     "id": 410,
     "name": "Мономах 25пак Champagne Moment (суниця) 1*18",
-    "price": 61.95,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3693,7 +3283,6 @@ window.PRODUCTS = [
   {
     "id": 411,
     "name": "Мономах 25пак Earl Grey 1*18",
-    "price": 71.36,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3702,7 +3291,6 @@ window.PRODUCTS = [
   {
     "id": 412,
     "name": "Мономах 25пак Gun Powder зеленый 1*18",
-    "price": 71.36,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3711,7 +3299,6 @@ window.PRODUCTS = [
   {
     "id": 413,
     "name": "Мономах 25пак Soursop зелений 1*18",
-    "price": 71.36,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3720,7 +3307,6 @@ window.PRODUCTS = [
   {
     "id": 414,
     "name": "Мономах 25пак Wild Berry 40+5 *18",
-    "price": 64.92,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3729,7 +3315,6 @@ window.PRODUCTS = [
   {
     "id": 415,
     "name": "Мономах 25пак Кенія 1*18",
-    "price": 71.36,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3738,7 +3323,6 @@ window.PRODUCTS = [
   {
     "id": 416,
     "name": "Мономах 25пак Лимон 1*18",
-    "price": 61.95,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3747,7 +3331,6 @@ window.PRODUCTS = [
   {
     "id": 417,
     "name": "Мономах 25пак Малина 1*18",
-    "price": 61.95,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3756,7 +3339,6 @@ window.PRODUCTS = [
   {
     "id": 418,
     "name": "Мономах 25пак Меліса 1*18",
-    "price": 61.95,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3765,7 +3347,6 @@ window.PRODUCTS = [
   {
     "id": 419,
     "name": "Мономах 25пак Стравбери зел. з ар.Суниці 1*18",
-    "price": 61.95,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3774,7 +3355,6 @@ window.PRODUCTS = [
   {
     "id": 420,
     "name": "Мономах 25пак Тропічні фрукти 1*18",
-    "price": 61.95,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3783,7 +3363,6 @@ window.PRODUCTS = [
   {
     "id": 421,
     "name": "Мономах 25пак Цейлон 1*18",
-    "price": 61.95,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3792,7 +3371,6 @@ window.PRODUCTS = [
   {
     "id": 422,
     "name": "Мономах 40+5  Вайлд Беррі  1*16",
-    "price": 71.8,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3801,7 +3379,6 @@ window.PRODUCTS = [
   {
     "id": 423,
     "name": "Мономах 80г  WILD BERRY  1*16",
-    "price": 95.58,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3810,7 +3387,6 @@ window.PRODUCTS = [
   {
     "id": 424,
     "name": "Мономах 80г 1001 ніч 1*16",
-    "price": 95.58,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3819,7 +3395,6 @@ window.PRODUCTS = [
   {
     "id": 425,
     "name": "Мономах 80г Champagne Moment (суниця) 1*16",
-    "price": 95.58,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3828,7 +3403,6 @@ window.PRODUCTS = [
   {
     "id": 426,
     "name": "Мономах 80г Малина 1*16",
-    "price": 95.58,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3837,7 +3411,6 @@ window.PRODUCTS = [
   {
     "id": 427,
     "name": "Мономах 80г Стравберрі 1*16",
-    "price": 95.58,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3846,7 +3419,6 @@ window.PRODUCTS = [
   {
     "id": 428,
     "name": "Мономах 80г Тропічні фрукти 1*16",
-    "price": 95.58,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3855,7 +3427,6 @@ window.PRODUCTS = [
   {
     "id": 429,
     "name": "Мономах 80г Цейлон 1*16",
-    "price": 71.73,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3864,7 +3435,6 @@ window.PRODUCTS = [
   {
     "id": 430,
     "name": "Мономах 90г  Soursop зелений 1*18",
-    "price": 95.58,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3873,7 +3443,6 @@ window.PRODUCTS = [
   {
     "id": 431,
     "name": "Мономах 90г ГОЛД Цейлон 1*16",
-    "price": 95.58,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3882,7 +3451,6 @@ window.PRODUCTS = [
   {
     "id": 432,
     "name": "Мономах 90г Ерл Грей 1*16",
-    "price": 95.58,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3891,7 +3459,6 @@ window.PRODUCTS = [
   {
     "id": 433,
     "name": "Мономах 90г Кенія 1*16",
-    "price": 95.58,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3900,7 +3467,6 @@ window.PRODUCTS = [
   {
     "id": 434,
     "name": "Мономах 90г Цейлон 1*16",
-    "price": 95.58,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3909,7 +3475,6 @@ window.PRODUCTS = [
   {
     "id": 435,
     "name": "Гита 85г СТС 1*30",
-    "price": 35.7,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3918,7 +3483,6 @@ window.PRODUCTS = [
   {
     "id": 436,
     "name": "Гіта 100пак 1*6",
-    "price": 114.76,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3927,7 +3491,6 @@ window.PRODUCTS = [
   {
     "id": 437,
     "name": "Гіта 24пак 1*24",
-    "price": 31.2,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3936,7 +3499,6 @@ window.PRODUCTS = [
   {
     "id": 438,
     "name": "Гіта 24пак Лимон 1*24",
-    "price": 31.2,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3945,7 +3507,6 @@ window.PRODUCTS = [
   {
     "id": 439,
     "name": "Гіта 24пак Малина 1*24",
-    "price": 31.2,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3954,7 +3515,6 @@ window.PRODUCTS = [
   {
     "id": 440,
     "name": "Гіта 24пак Полуниця 1*24",
-    "price": 31.2,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3963,7 +3523,6 @@ window.PRODUCTS = [
   {
     "id": 441,
     "name": "Гіта 45г СТС 1*30",
-    "price": 14.33,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3972,7 +3531,6 @@ window.PRODUCTS = [
   {
     "id": 442,
     "name": "Канді  25пак 1*24",
-    "price": 32.62,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3981,7 +3539,6 @@ window.PRODUCTS = [
   {
     "id": 443,
     "name": "Канді 100пак 1*6",
-    "price": 121.15,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3990,7 +3547,6 @@ window.PRODUCTS = [
   {
     "id": 444,
     "name": "Канді 180г Медіум 1*16",
-    "price": 85.88,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -3999,7 +3555,6 @@ window.PRODUCTS = [
   {
     "id": 445,
     "name": "Канді 45г 1*30",
-    "price": 22.7,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4008,7 +3563,6 @@ window.PRODUCTS = [
   {
     "id": 446,
     "name": "Канді 85г 1*30",
-    "price": 43.57,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4017,7 +3571,6 @@ window.PRODUCTS = [
   {
     "id": 447,
     "name": "Нурі  50пак високогірний 1*12",
-    "price": 76.46,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4026,7 +3579,6 @@ window.PRODUCTS = [
   {
     "id": 448,
     "name": "Нурі 100пак високогірний 1*6",
-    "price": 151.14,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4035,7 +3587,6 @@ window.PRODUCTS = [
   {
     "id": 449,
     "name": "Нурі 180г високогірний ВОР 1*16",
-    "price": 101.51,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4044,7 +3595,6 @@ window.PRODUCTS = [
   {
     "id": 450,
     "name": "Нурі 25пак високогірний ВОР 2г 1*24",
-    "price": 41.07,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4053,7 +3603,6 @@ window.PRODUCTS = [
   {
     "id": 451,
     "name": "Нурі 25пак лимон-імбир 1*24",
-    "price": 39.8,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4062,7 +3611,6 @@ window.PRODUCTS = [
   {
     "id": 452,
     "name": "Нурі 25пак Лісова ягода 1*24",
-    "price": 39.8,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4071,7 +3619,6 @@ window.PRODUCTS = [
   {
     "id": 453,
     "name": "Нурі 25пак Полунична казка 1*24",
-    "price": 39.8,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4080,7 +3627,6 @@ window.PRODUCTS = [
   {
     "id": 454,
     "name": "Нурі 25пак С. Граф 1*24",
-    "price": 39.88,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4089,7 +3635,6 @@ window.PRODUCTS = [
   {
     "id": 455,
     "name": "Нурі 45г високогірний ВОР 1*30",
-    "price": 27.12,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4098,7 +3643,6 @@ window.PRODUCTS = [
   {
     "id": 456,
     "name": "Нурі 85г високогірний ВОР 1*30",
-    "price": 51.02,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4107,7 +3651,6 @@ window.PRODUCTS = [
   {
     "id": 457,
     "name": "Нурі 85г Ерл Грей 1*14",
-    "price": 43.71,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4116,7 +3659,6 @@ window.PRODUCTS = [
   {
     "id": 458,
     "name": "Ява 180г зелений 1*16",
-    "price": 82.98,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4125,7 +3667,6 @@ window.PRODUCTS = [
   {
     "id": 459,
     "name": "Ява 25пак жасмин 1*24",
-    "price": 38.42,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4134,7 +3675,6 @@ window.PRODUCTS = [
   {
     "id": 460,
     "name": "Ява 25пак зелений 1*24",
-    "price": 36.48,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4143,7 +3683,6 @@ window.PRODUCTS = [
   {
     "id": 461,
     "name": "Ява 25пак каркаде липневий сад 1*24",
-    "price": 42.36,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4152,7 +3691,6 @@ window.PRODUCTS = [
   {
     "id": 462,
     "name": "Ява 25пак каркаде ягідна поляна 1*24",
-    "price": 42.23,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4161,7 +3699,6 @@ window.PRODUCTS = [
   {
     "id": 463,
     "name": "Ява 25пак Мікс полуниця і манго 1*24",
-    "price": 38.42,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4170,7 +3707,6 @@ window.PRODUCTS = [
   {
     "id": 464,
     "name": "Ява 25пак полуничний настрій 1*24",
-    "price": 42.23,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4179,7 +3715,6 @@ window.PRODUCTS = [
   {
     "id": 465,
     "name": "Ява 25пак соковитий лимон 1*24",
-    "price": 38.4,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4188,7 +3723,6 @@ window.PRODUCTS = [
   {
     "id": 466,
     "name": "Ява 25пак Чебрець та м'ята 1*24",
-    "price": 38.42,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4197,7 +3731,6 @@ window.PRODUCTS = [
   {
     "id": 467,
     "name": "Ява 85г жасмін зел. 1*30",
-    "price": 58.07,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4206,7 +3739,6 @@ window.PRODUCTS = [
   {
     "id": 468,
     "name": "Ява 85г зелений 1*30",
-    "price": 41.69,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4215,7 +3747,6 @@ window.PRODUCTS = [
   {
     "id": 469,
     "name": "Ява 85г лимон 1*30",
-    "price": 58.07,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4224,7 +3755,6 @@ window.PRODUCTS = [
   {
     "id": 470,
     "name": "Тесс 25пак Голдберрі 1*24",
-    "price": 58.31,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4233,7 +3763,6 @@ window.PRODUCTS = [
   {
     "id": 471,
     "name": "Тесс 25пак Лайм Грін 1*24",
-    "price": 58.31,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4242,7 +3771,6 @@ window.PRODUCTS = [
   {
     "id": 472,
     "name": "Тесс 25пак Оранж 1*24",
-    "price": 58.31,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4251,7 +3779,6 @@ window.PRODUCTS = [
   {
     "id": 473,
     "name": "Тесс 25пак Плежа чорний 1*24",
-    "price": 58.31,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4260,7 +3787,6 @@ window.PRODUCTS = [
   {
     "id": 474,
     "name": "Тесс 25пак С. Граф чорний 1*24",
-    "price": 58.31,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4269,7 +3795,6 @@ window.PRODUCTS = [
   {
     "id": 475,
     "name": "Тесс 25пак Санрайз чорний 1*24",
-    "price": 58.31,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4278,7 +3803,6 @@ window.PRODUCTS = [
   {
     "id": 476,
     "name": "Тесс 25пак Стайл Грін 1*24",
-    "price": 58.26,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4287,7 +3811,6 @@ window.PRODUCTS = [
   {
     "id": 477,
     "name": "Тесс 25пак Флейм (Каркаде+полуниця) 1*24",
-    "price": 58.31,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4296,7 +3819,6 @@ window.PRODUCTS = [
   {
     "id": 478,
     "name": "Тесс 25пак Флірт Зелений 1*24",
-    "price": 58.26,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4305,7 +3827,6 @@ window.PRODUCTS = [
   {
     "id": 479,
     "name": "Тесс 25пак Цейлон 1*24",
-    "price": 58.31,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4314,7 +3835,6 @@ window.PRODUCTS = [
   {
     "id": 480,
     "name": "Тесс 25пак Черрі 1*24",
-    "price": 58.31,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4323,7 +3843,6 @@ window.PRODUCTS = [
   {
     "id": 481,
     "name": "Тесс 80г Санрайз чорний 1*15",
-    "price": 75.23,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4332,7 +3851,6 @@ window.PRODUCTS = [
   {
     "id": 482,
     "name": "Тесс 90г Голдберри 1*15",
-    "price": 75.23,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4341,7 +3859,6 @@ window.PRODUCTS = [
   {
     "id": 483,
     "name": "Тесс 90г Ерл Грей 1*15",
-    "price": 75.23,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4350,7 +3867,6 @@ window.PRODUCTS = [
   {
     "id": 484,
     "name": "Тесс 90г Лайм Грин 1*15",
-    "price": 75.15,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4359,7 +3875,6 @@ window.PRODUCTS = [
   {
     "id": 485,
     "name": "Тесс 90г Оранж (апельсин) 1*15",
-    "price": 75.23,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4368,7 +3883,6 @@ window.PRODUCTS = [
   {
     "id": 486,
     "name": "Тесс 90г Плежа чорний 1*15",
-    "price": 75.23,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4377,7 +3891,6 @@ window.PRODUCTS = [
   {
     "id": 487,
     "name": "Тесс 90г Стайл Грін 1*14",
-    "price": 75.23,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4386,7 +3899,6 @@ window.PRODUCTS = [
   {
     "id": 488,
     "name": "Тесс 90г Тайм (лимон+чебрец) 1*15",
-    "price": 75.23,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4395,7 +3907,6 @@ window.PRODUCTS = [
   {
     "id": 489,
     "name": "Тесс 90г Флейм 1*15",
-    "price": 75.23,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4404,7 +3915,6 @@ window.PRODUCTS = [
   {
     "id": 490,
     "name": "Тесс 90г Флірт 1*15",
-    "price": 75.23,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4413,7 +3923,6 @@ window.PRODUCTS = [
   {
     "id": 491,
     "name": "Тесс 90г Цейлон 1*15",
-    "price": 75.23,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4422,7 +3931,6 @@ window.PRODUCTS = [
   {
     "id": 492,
     "name": "Тесс 90г Черрі 1*15",
-    "price": 75.23,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4431,7 +3939,6 @@ window.PRODUCTS = [
   {
     "id": 493,
     "name": "Тесс ас-ті №1 Плежа+Санрайз+Лайм 30шт 1*24",
-    "price": 62.15,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4440,7 +3947,6 @@ window.PRODUCTS = [
   {
     "id": 494,
     "name": "Тесс ас-ті №2 Голдбері + Санрайз+Флірт 30шт 1*24",
-    "price": 62.15,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4449,7 +3955,6 @@ window.PRODUCTS = [
   {
     "id": 495,
     "name": "Тесс ас-ті №4 Черрі/Санрайз/Оранж 30шт 1*24",
-    "price": 57.37,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4458,7 +3963,6 @@ window.PRODUCTS = [
   {
     "id": 496,
     "name": "Міцний 100пак Цейлон 1*6",
-    "price": 95.33,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4467,7 +3971,6 @@ window.PRODUCTS = [
   {
     "id": 497,
     "name": "Три слона 20пак Вишня Каркаде 1*16",
-    "price": 23.47,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4476,7 +3979,6 @@ window.PRODUCTS = [
   {
     "id": 498,
     "name": "Три слона 20пак Екзотік 1*16",
-    "price": 23.47,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4485,7 +3987,6 @@ window.PRODUCTS = [
   {
     "id": 499,
     "name": "Три слона 20пак Ківі полуниця 1*16",
-    "price": 23.47,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4494,7 +3995,6 @@ window.PRODUCTS = [
   {
     "id": 500,
     "name": "Три слона 20пак Лимон 1*16",
-    "price": 23.47,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4503,7 +4003,6 @@ window.PRODUCTS = [
   {
     "id": 501,
     "name": "Три слона 20пак Лісова ягода 1*16",
-    "price": 23.47,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4512,7 +4011,6 @@ window.PRODUCTS = [
   {
     "id": 502,
     "name": "Три слона 20пак М'ята 1*16",
-    "price": 23.47,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4521,7 +4019,6 @@ window.PRODUCTS = [
   {
     "id": 503,
     "name": "Три слона 20пак Малина 1*16",
-    "price": 23.47,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4530,7 +4027,6 @@ window.PRODUCTS = [
   {
     "id": 504,
     "name": "Три слона 20пак Меліса 1*16",
-    "price": 23.47,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4539,7 +4035,6 @@ window.PRODUCTS = [
   {
     "id": 505,
     "name": "Три слона 20пак Міцний 1*24",
-    "price": 20.86,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4548,7 +4043,6 @@ window.PRODUCTS = [
   {
     "id": 506,
     "name": "Три слона 20пак Персик 1*20",
-    "price": 23.47,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4557,7 +4051,6 @@ window.PRODUCTS = [
   {
     "id": 507,
     "name": "Три слона 20пак Ромашка 1*20",
-    "price": 23.47,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4566,7 +4059,6 @@ window.PRODUCTS = [
   {
     "id": 508,
     "name": "Три слона 20пак Суниця 1*16",
-    "price": 23.47,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4575,7 +4067,6 @@ window.PRODUCTS = [
   {
     "id": 509,
     "name": "Три слона 20пак Чорниця 1*16",
-    "price": 21.24,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4584,7 +4075,6 @@ window.PRODUCTS = [
   {
     "id": 510,
     "name": "Три слона 25пак Чорний бергамот з ниткою 1*18",
-    "price": 35.35,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4593,7 +4083,6 @@ window.PRODUCTS = [
   {
     "id": 511,
     "name": "Три слона 25пак Чорний з ниткою 1*18",
-    "price": 38.89,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4602,7 +4091,6 @@ window.PRODUCTS = [
   {
     "id": 512,
     "name": "Три слона 500г зел.крупнол. 1*11",
-    "price": 151.16,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4611,7 +4099,6 @@ window.PRODUCTS = [
   {
     "id": 513,
     "name": "Три слона 500г Міцний 1*9",
-    "price": 133.17,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4620,7 +4107,6 @@ window.PRODUCTS = [
   {
     "id": 514,
     "name": "Три слона 500г Міцний М/у  1*11",
-    "price": 125.51,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4629,7 +4115,6 @@ window.PRODUCTS = [
   {
     "id": 515,
     "name": "Три слона 70г Каркаде 1*30",
-    "price": 34.93,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4638,7 +4123,6 @@ window.PRODUCTS = [
   {
     "id": 516,
     "name": "Три слона 80г Міцний 1*16",
-    "price": 36.19,
     "category": "Чай и кофе",
     "type": "Кава-Чай",
     "manufacturer": "Чай",
@@ -4647,7 +4131,6 @@ window.PRODUCTS = [
   {
     "id": 517,
     "name": "Крупа Гречана Київ Мікс 1кг*10",
-    "price": 84.79,
     "category": "Бакалея",
     "type": "Київ Мікс",
     "manufacturer": "Київ Мікс",
@@ -4656,7 +4139,6 @@ window.PRODUCTS = [
   {
     "id": 518,
     "name": "Макарони Голден Паста Бантік 400г *25",
-    "price": 44.1,
     "category": "Бакалея",
     "type": "Київ Мікс",
     "manufacturer": "Київ Мікс",
@@ -4665,7 +4147,6 @@ window.PRODUCTS = [
   {
     "id": 519,
     "name": "Макарони Голден Паста Пірья 400г *25",
-    "price": 37.21,
     "category": "Бакалея",
     "type": "Київ Мікс",
     "manufacturer": "Київ Мікс",
@@ -4674,7 +4155,6 @@ window.PRODUCTS = [
   {
     "id": 520,
     "name": "Макарони Голден Паста Ріжки 400г Твердий сорт 1*25",
-    "price": 37.21,
     "category": "Бакалея",
     "type": "Київ Мікс",
     "manufacturer": "Київ Мікс",
@@ -4683,7 +4163,6 @@ window.PRODUCTS = [
   {
     "id": 521,
     "name": "Макарони Голден Паста Спагетті 400г *25",
-    "price": 37.21,
     "category": "Бакалея",
     "type": "Київ Мікс",
     "manufacturer": "Київ Мікс",
@@ -4692,7 +4171,6 @@ window.PRODUCTS = [
   {
     "id": 522,
     "name": "Макарони Голден Паста Спіралькіа 400г Твердий сорт 1*25",
-    "price": 37.21,
     "category": "Бакалея",
     "type": "Київ Мікс",
     "manufacturer": "Київ Мікс",
@@ -4701,7 +4179,6 @@ window.PRODUCTS = [
   {
     "id": 523,
     "name": "Макарони Київ Мікс (10шт/уп) Асорті",
-    "price": 408.07,
     "category": "Бакалея",
     "type": "Київ Мікс",
     "manufacturer": "Київ Мікс",
@@ -4710,7 +4187,6 @@ window.PRODUCTS = [
   {
     "id": 524,
     "name": "Макарони Київ Мікс 0,450кг Спагетті 1*20",
-    "price": 19.43,
     "category": "Бакалея",
     "type": "Київ Мікс",
     "manufacturer": "Київ Мікс",
@@ -4719,7 +4195,6 @@ window.PRODUCTS = [
   {
     "id": 525,
     "name": "Макарони Київ Мікс 1кг Вермішель",
-    "price": 40.71,
     "category": "Бакалея",
     "type": "Київ Мікс",
     "manufacturer": "Київ Мікс",
@@ -4728,7 +4203,6 @@ window.PRODUCTS = [
   {
     "id": 526,
     "name": "Макарони Київ Мікс 1кг Гребінці",
-    "price": 40.71,
     "category": "Бакалея",
     "type": "Київ Мікс",
     "manufacturer": "Київ Мікс",
@@ -4737,7 +4211,6 @@ window.PRODUCTS = [
   {
     "id": 527,
     "name": "Макарони Київ Мікс 1кг Квіточки",
-    "price": 40.71,
     "category": "Бакалея",
     "type": "Київ Мікс",
     "manufacturer": "Київ Мікс",
@@ -4746,7 +4219,6 @@ window.PRODUCTS = [
   {
     "id": 528,
     "name": "Макарони Київ Мікс 1кг Локшина",
-    "price": 40.71,
     "category": "Бакалея",
     "type": "Київ Мікс",
     "manufacturer": "Київ Мікс",
@@ -4755,7 +4227,6 @@ window.PRODUCTS = [
   {
     "id": 529,
     "name": "Макарони Київ Мікс 1кг Мушлі",
-    "price": 40.71,
     "category": "Бакалея",
     "type": "Київ Мікс",
     "manufacturer": "Київ Мікс",
@@ -4764,7 +4235,6 @@ window.PRODUCTS = [
   {
     "id": 530,
     "name": "Макарони Київ Мікс 1кг Мушлі маленькі",
-    "price": 40.71,
     "category": "Бакалея",
     "type": "Київ Мікс",
     "manufacturer": "Київ Мікс",
@@ -4773,7 +4243,6 @@ window.PRODUCTS = [
   {
     "id": 531,
     "name": "Макарони Київ Мікс 1кг Павутинка",
-    "price": 40.71,
     "category": "Бакалея",
     "type": "Київ Мікс",
     "manufacturer": "Київ Мікс",
@@ -4782,7 +4251,6 @@ window.PRODUCTS = [
   {
     "id": 532,
     "name": "Макарони Київ Мікс 1кг Перо",
-    "price": 40.71,
     "category": "Бакалея",
     "type": "Київ Мікс",
     "manufacturer": "Київ Мікс",
@@ -4791,7 +4259,6 @@ window.PRODUCTS = [
   {
     "id": 533,
     "name": "Макарони Київ Мікс 1кг Ріжки",
-    "price": 40.71,
     "category": "Бакалея",
     "type": "Київ Мікс",
     "manufacturer": "Київ Мікс",
@@ -4800,7 +4267,6 @@ window.PRODUCTS = [
   {
     "id": 534,
     "name": "Макарони Київ Мікс 1кг Ріжки маленькі",
-    "price": 40.71,
     "category": "Бакалея",
     "type": "Київ Мікс",
     "manufacturer": "Київ Мікс",
@@ -4809,7 +4275,6 @@ window.PRODUCTS = [
   {
     "id": 535,
     "name": "Макарони Київ Мікс 1кг Спагетті 1*10",
-    "price": 42.0,
     "category": "Бакалея",
     "type": "Київ Мікс",
     "manufacturer": "Київ Мікс",
@@ -4818,7 +4283,6 @@ window.PRODUCTS = [
   {
     "id": 536,
     "name": "Макарони Київ Мікс 1кг Спагеттіні 1*10",
-    "price": 42.0,
     "category": "Бакалея",
     "type": "Київ Мікс",
     "manufacturer": "Київ Мікс",
@@ -4827,7 +4291,6 @@ window.PRODUCTS = [
   {
     "id": 537,
     "name": "Макарони Київ Мікс 1кг Спіральки",
-    "price": 40.71,
     "category": "Бакалея",
     "type": "Київ Мікс",
     "manufacturer": "Київ Мікс",
@@ -4836,7 +4299,6 @@ window.PRODUCTS = [
   {
     "id": 538,
     "name": "Макарони Київ Мікс 1кг Трубочки маленька",
-    "price": 40.71,
     "category": "Бакалея",
     "type": "Київ Мікс",
     "manufacturer": "Київ Мікс",
@@ -4845,7 +4307,6 @@ window.PRODUCTS = [
   {
     "id": 539,
     "name": "Макарони Київ Мікс 1кг Черв'ячки",
-    "price": 40.71,
     "category": "Бакалея",
     "type": "Київ Мікс",
     "manufacturer": "Київ Мікс",
@@ -4854,7 +4315,6 @@ window.PRODUCTS = [
   {
     "id": 540,
     "name": "Макарони Чавдар Лапша 0.900кг *10",
-    "price": 44.35,
     "category": "Бакалея",
     "type": "Київ Мікс",
     "manufacturer": "Київ Мікс",
@@ -4863,7 +4323,6 @@ window.PRODUCTS = [
   {
     "id": 541,
     "name": "Квасоля Щедрий Пан  біла 0,460г. СКО  1*8",
-    "price": 36.51,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -4872,7 +4331,6 @@ window.PRODUCTS = [
   {
     "id": 542,
     "name": "Квасоля Щедрий Пан  томат 0460 г. Твіст СКО  1*8",
-    "price": 34.66,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -4881,7 +4339,6 @@ window.PRODUCTS = [
   {
     "id": 543,
     "name": "Ананас \"Лорадо\" 580г шматочки 1*24",
-    "price": 61.14,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -4890,7 +4347,6 @@ window.PRODUCTS = [
   {
     "id": 544,
     "name": "Ананас Валміс/Ананасофф кільцями в сиропі з/б 580мл 1*24",
-    "price": 68.83,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -4899,7 +4355,6 @@ window.PRODUCTS = [
   {
     "id": 545,
     "name": "Ананас Торедо 565г кільця 1*24",
-    "price": 72.81,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -4908,7 +4363,6 @@ window.PRODUCTS = [
   {
     "id": 546,
     "name": "Ананас Тропикана ж/б 580г шматочки 1*24",
-    "price": 66.5,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -4917,7 +4371,6 @@ window.PRODUCTS = [
   {
     "id": 547,
     "name": "Ананас Тропік Лайф  580г шматочки 1*24",
-    "price": 65.18,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -4926,7 +4379,6 @@ window.PRODUCTS = [
   {
     "id": 548,
     "name": "Ананас Тропікана 580мл Кільця 1*24",
-    "price": 72.33,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -4935,7 +4387,6 @@ window.PRODUCTS = [
   {
     "id": 549,
     "name": "Бабуш. грядка Горошок 500г с/б твіст 1*12",
-    "price": 38.02,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -4944,7 +4395,6 @@ window.PRODUCTS = [
   {
     "id": 550,
     "name": "Бабуш. грядка Ікра кабачкова 500г твіст 1*12",
-    "price": 40.06,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -4953,7 +4403,6 @@ window.PRODUCTS = [
   {
     "id": 551,
     "name": "Бабуш. грядка Квасоля Крупна в томаті 530г твіст 1*12",
-    "price": 56.9,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -4962,7 +4411,6 @@ window.PRODUCTS = [
   {
     "id": 552,
     "name": "Бабуш. грядка Квасоля Крупна натуральна Біла 520г твіст 1*12",
-    "price": 56.9,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -4971,7 +4419,6 @@ window.PRODUCTS = [
   {
     "id": 553,
     "name": "Бабуш. грядка Сік 1л Гарбузово-яблучний с/б твіст 1*6",
-    "price": 48.64,
     "category": "Напитки",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -4980,7 +4427,6 @@ window.PRODUCTS = [
   {
     "id": 554,
     "name": "Бабуш. грядка Сік 1л Морквяний с/б твіст 1*6",
-    "price": 48.64,
     "category": "Напитки",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -4989,7 +4435,6 @@ window.PRODUCTS = [
   {
     "id": 555,
     "name": "Бабуш. грядка Сік 1л Морквяно-яблучний с/б твіст 1*6",
-    "price": 48.64,
     "category": "Напитки",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -4998,7 +4443,6 @@ window.PRODUCTS = [
   {
     "id": 556,
     "name": "Бабуш. грядка Сік 1л Томатний ЧЕРІ с/б твіст 1*6",
-    "price": 62.94,
     "category": "Напитки",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5007,7 +4451,6 @@ window.PRODUCTS = [
   {
     "id": 557,
     "name": "Бабуш. грядка Соус Шашличний 0,37л твіст 1*20 СРОК",
-    "price": 11.0,
     "category": "Бакалея",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5016,7 +4459,6 @@ window.PRODUCTS = [
   {
     "id": 558,
     "name": "Бабуш. грядка Том. паста 1560г 1*6",
-    "price": 198.32,
     "category": "Бакалея",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5025,7 +4467,6 @@ window.PRODUCTS = [
   {
     "id": 559,
     "name": "Бабуш. грядка Том. паста 190г 1*20",
-    "price": 29.18,
     "category": "Бакалея",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5034,7 +4475,6 @@ window.PRODUCTS = [
   {
     "id": 560,
     "name": "Бабуш. грядка Том. паста 300г 1*20",
-    "price": 40.5,
     "category": "Бакалея",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5043,7 +4483,6 @@ window.PRODUCTS = [
   {
     "id": 561,
     "name": "Бабуш. грядка Томатна паста 400г с/б Твіст 1*20",
-    "price": 52.03,
     "category": "Бакалея",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5052,7 +4491,6 @@ window.PRODUCTS = [
   {
     "id": 562,
     "name": "Бабуш. грядка Томатна паста 510г с/б 1*12 Твіст",
-    "price": 69.12,
     "category": "Бакалея",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5061,7 +4499,6 @@ window.PRODUCTS = [
   {
     "id": 563,
     "name": "Бім-Бом Яловичина ГОСТ 0,47л СКО 1*12",
-    "price": 168.34,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5070,7 +4507,6 @@ window.PRODUCTS = [
   {
     "id": 564,
     "name": "Гірчиця 100г Порада 1*8",
-    "price": 14.83,
     "category": "Бакалея",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5079,7 +4515,6 @@ window.PRODUCTS = [
   {
     "id": 565,
     "name": "Гірчиця Віницька с/б 125г Твіст 1*20",
-    "price": 17.08,
     "category": "Бакалея",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5088,7 +4523,6 @@ window.PRODUCTS = [
   {
     "id": 566,
     "name": "Гірчиця Вінниця Французька в зернах с/б 190г ТВІСТ 1*20",
-    "price": 27.03,
     "category": "Бакалея",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5097,7 +4531,6 @@ window.PRODUCTS = [
   {
     "id": 567,
     "name": "Гірчиця Дербі 100г *8",
-    "price": 13.39,
     "category": "Бакалея",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5106,7 +4539,6 @@ window.PRODUCTS = [
   {
     "id": 568,
     "name": "Горошек Бабусин продукт з/б 420г ключ 1*12",
-    "price": 33.06,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5115,7 +4547,6 @@ window.PRODUCTS = [
   {
     "id": 569,
     "name": "Горошок зелений Щедрий нива  460г с/б Твіст 1*12",
-    "price": 33.77,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5124,7 +4555,6 @@ window.PRODUCTS = [
   {
     "id": 570,
     "name": "Гриби Бім-Бом Печериці мариновані 0,500 мл",
-    "price": 103.63,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5133,7 +4563,6 @@ window.PRODUCTS = [
   {
     "id": 571,
     "name": "Гриби Гливи (Вешанка) мариновані 500мл с/б 1*6",
-    "price": 62.58,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5142,7 +4571,6 @@ window.PRODUCTS = [
   {
     "id": 572,
     "name": "Гриби Долина Бажань Грибне асорті 580мг 1*12",
-    "price": 111.0,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5151,7 +4579,6 @@ window.PRODUCTS = [
   {
     "id": 573,
     "name": "Гриби Долина Бажань Грузді натуральні цілі 580мл 1*12",
-    "price": 113.04,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5160,7 +4587,6 @@ window.PRODUCTS = [
   {
     "id": 574,
     "name": "Гриби Долина Бажань Маслюки мариновані 580мг 1*12",
-    "price": 122.46,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5169,7 +4595,6 @@ window.PRODUCTS = [
   {
     "id": 575,
     "name": "Гриби Долина Бажань Опеньки 314мл 1*12",
-    "price": 69.92,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5178,7 +4603,6 @@ window.PRODUCTS = [
   {
     "id": 576,
     "name": "Гриби Долина Бажань Опеньки 580мл 1*12",
-    "price": 119.77,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5187,7 +4611,6 @@ window.PRODUCTS = [
   {
     "id": 577,
     "name": "Гриби Печериці Гурман цілі 0,460 мл СКО 1*8",
-    "price": 84.81,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5196,7 +4619,6 @@ window.PRODUCTS = [
   {
     "id": 578,
     "name": "Гриби Чемпіон Печериці мариновані 580мл 1*12",
-    "price": 111.63,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5205,7 +4627,6 @@ window.PRODUCTS = [
   {
     "id": 579,
     "name": "Екол Горошок 420г ж/б 1*12",
-    "price": 29.71,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5214,7 +4635,6 @@ window.PRODUCTS = [
   {
     "id": 580,
     "name": "Екол Кукурудза 425г ж/б Ключ 1*10",
-    "price": 34.09,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5223,7 +4643,6 @@ window.PRODUCTS = [
   {
     "id": 581,
     "name": "Екол Кукурудза СКЛО  390г  1*12",
-    "price": 37.21,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5232,7 +4651,6 @@ window.PRODUCTS = [
   {
     "id": 582,
     "name": "Ікра Горбуші Калинка 120г.1*45",
-    "price": 67.93,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5241,7 +4659,6 @@ window.PRODUCTS = [
   {
     "id": 583,
     "name": "Квасоля Дем'янович в томаті 540г с/б 1*12",
-    "price": 37.3,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5250,7 +4667,6 @@ window.PRODUCTS = [
   {
     "id": 584,
     "name": "Квасоля Демьянич в білому соусі 540г с/б 1*12",
-    "price": 37.3,
     "category": "Бакалея",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5259,7 +4675,6 @@ window.PRODUCTS = [
   {
     "id": 585,
     "name": "Квасоля Екоол біла 500г Твіст 1*12",
-    "price": 35.94,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5268,7 +4683,6 @@ window.PRODUCTS = [
   {
     "id": 586,
     "name": "Кукурудза Грин Экол 425г ж/б Ключ 1*12",
-    "price": 34.07,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5277,7 +4691,6 @@ window.PRODUCTS = [
   {
     "id": 587,
     "name": "Кукурудза Червоний мак  425г з/б КЛЮЧ 1*24",
-    "price": 30.49,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5286,7 +4699,6 @@ window.PRODUCTS = [
   {
     "id": 588,
     "name": "Маслини Куполіва Б/К 300г/314мл 1*12",
-    "price": 52.49,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5295,7 +4707,6 @@ window.PRODUCTS = [
   {
     "id": 589,
     "name": "Маслини Куполіва Б/К 350г/370мл 1*12",
-    "price": 76.55,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5304,7 +4715,6 @@ window.PRODUCTS = [
   {
     "id": 590,
     "name": "Маслини Куполіва З/К 300г/314мл 1*12",
-    "price": 52.49,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5313,7 +4723,6 @@ window.PRODUCTS = [
   {
     "id": 591,
     "name": "Маслини Куполіва З/К 350г/370мл 1*12",
-    "price": 78.9,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5322,7 +4731,6 @@ window.PRODUCTS = [
   {
     "id": 592,
     "name": "Маслини Олів ленд 300мл Без кісточки 1*12",
-    "price": 41.65,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5331,7 +4739,6 @@ window.PRODUCTS = [
   {
     "id": 593,
     "name": "Маслини Олів ленд 425мл Без кісточки 1*12",
-    "price": 64.57,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5340,7 +4747,6 @@ window.PRODUCTS = [
   {
     "id": 594,
     "name": "Масліни Валенсія Краун Б/К 280мл.*12",
-    "price": 43.82,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5349,7 +4755,6 @@ window.PRODUCTS = [
   {
     "id": 595,
     "name": "Масліни Валенсія Краун З/К  280мл.*12",
-    "price": 42.08,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5358,7 +4763,6 @@ window.PRODUCTS = [
   {
     "id": 596,
     "name": "Масліни Маестро де Оліва б/к 420г 1*12",
-    "price": 74.14,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5367,7 +4771,6 @@ window.PRODUCTS = [
   {
     "id": 597,
     "name": "Масліни Маестро де Оліва з/к 420г 1*12",
-    "price": 71.76,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5376,7 +4779,6 @@ window.PRODUCTS = [
   {
     "id": 598,
     "name": "Огірки \"Єкол\" 720мл 1*8",
-    "price": 69.42,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5385,7 +4787,6 @@ window.PRODUCTS = [
   {
     "id": 599,
     "name": "Оливки Олив ленд 300мл Б/К 1*12",
-    "price": 45.17,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5394,7 +4795,6 @@ window.PRODUCTS = [
   {
     "id": 600,
     "name": "Оливки Сеньорита 280мл з лимоном 1*12",
-    "price": 42.46,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5403,7 +4803,6 @@ window.PRODUCTS = [
   {
     "id": 601,
     "name": "Олівки Куполіва б/к 350/370мл 1*12",
-    "price": 71.39,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5412,7 +4811,6 @@ window.PRODUCTS = [
   {
     "id": 602,
     "name": "Олівки Куполіва з/к 314мл 1*12",
-    "price": 54.38,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5421,7 +4819,6 @@ window.PRODUCTS = [
   {
     "id": 603,
     "name": "Олівки Куполіва з/к 370мл 1*12",
-    "price": 78.9,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5430,7 +4827,6 @@ window.PRODUCTS = [
   {
     "id": 604,
     "name": "Паштет Лапетіт з курячою печінкою 1*24",
-    "price": 56.08,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5439,7 +4835,6 @@ window.PRODUCTS = [
   {
     "id": 605,
     "name": "Паштет Лапетіт печеночний говяжий  1*24",
-    "price": 56.23,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5448,7 +4843,6 @@ window.PRODUCTS = [
   {
     "id": 606,
     "name": "Паштет Лапетіт со слівочним маслом 1*24",
-    "price": 56.23,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5457,7 +4851,6 @@ window.PRODUCTS = [
   {
     "id": 607,
     "name": "Паштет ОПК печеночний говяжий 240г 1*24",
-    "price": 45.28,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5466,7 +4859,6 @@ window.PRODUCTS = [
   {
     "id": 608,
     "name": "Томатна паста\" Щедрий Пан\" 450г 1*8",
-    "price": 50.13,
     "category": "Бакалея",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5475,7 +4867,6 @@ window.PRODUCTS = [
   {
     "id": 609,
     "name": "Тушенка Бім-Бом Курка у власному соусі 0,5л СКО ГОСТ 1*12",
-    "price": 94.22,
     "category": "Бакалея",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5484,7 +4875,6 @@ window.PRODUCTS = [
   {
     "id": 610,
     "name": "Тушенка Бім-Бом Свинина Гост 500г с/б СКО 1*12",
-    "price": 155.45,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5493,7 +4883,6 @@ window.PRODUCTS = [
   {
     "id": 611,
     "name": "Тушенка Свіжина Селянська  500г (Тернопільский Комбінат) с/б 1*12",
-    "price": 84.77,
     "category": "Консервы и сгущёнка",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5502,7 +4891,6 @@ window.PRODUCTS = [
   {
     "id": 612,
     "name": "Хрін Вінниця ТВІСТ з буряком 125г 1*20",
-    "price": 22.09,
     "category": "Бакалея",
     "type": "Консерви",
     "manufacturer": "Консерви",
@@ -5511,7 +4899,6 @@ window.PRODUCTS = [
   {
     "id": 613,
     "name": "Бычок Аквамарин в т/с 230г 1*36",
-    "price": 75.39,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Аквамарін",
@@ -5520,7 +4907,6 @@ window.PRODUCTS = [
   {
     "id": 614,
     "name": "Кілька АКВАМАРИН в том. соусі 240г 1*36",
-    "price": 35.68,
     "category": "Бакалея",
     "type": "Консерви рибні",
     "manufacturer": "Аквамарін",
@@ -5529,7 +4915,6 @@ window.PRODUCTS = [
   {
     "id": 615,
     "name": "Лящ Аквамарін 230г*36",
-    "price": 58.15,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Аквамарін",
@@ -5538,7 +4923,6 @@ window.PRODUCTS = [
   {
     "id": 616,
     "name": "Сазан Аквамарін 230г*36",
-    "price": 58.15,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Аквамарін",
@@ -5547,7 +4931,6 @@ window.PRODUCTS = [
   {
     "id": 617,
     "name": "Сардина АКВАМАРИН 230г 1*36",
-    "price": 69.95,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Аквамарін",
@@ -5556,7 +4939,6 @@ window.PRODUCTS = [
   {
     "id": 618,
     "name": "Скумбрія Аквамарін 230г*36",
-    "price": 80.12,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Аквамарін",
@@ -5565,7 +4947,6 @@ window.PRODUCTS = [
   {
     "id": 619,
     "name": "Товстолобик Аквамарін 230г*36",
-    "price": 58.22,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Аквамарін",
@@ -5574,7 +4955,6 @@ window.PRODUCTS = [
   {
     "id": 620,
     "name": "Морський Мир Лосось норвезький натуральний кусочками 240г 1*48",
-    "price": 47.84,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Морський світ",
@@ -5583,7 +4963,6 @@ window.PRODUCTS = [
   {
     "id": 621,
     "name": "Морський Мир Лосось у томатному соусі 240г 1*48",
-    "price": 50.17,
     "category": "Бакалея",
     "type": "Консерви рибні",
     "manufacturer": "Морський світ",
@@ -5592,7 +4971,6 @@ window.PRODUCTS = [
   {
     "id": 622,
     "name": "Морський мир Салака балтійська у том.соусі 240г 1*48",
-    "price": 38.86,
     "category": "Бакалея",
     "type": "Консерви рибні",
     "manufacturer": "Морський світ",
@@ -5601,7 +4979,6 @@ window.PRODUCTS = [
   {
     "id": 623,
     "name": "Морський Мир Сардина атлант. в томатному соусі 240г 1*48",
-    "price": 45.93,
     "category": "Бакалея",
     "type": "Консерви рибні",
     "manufacturer": "Морський світ",
@@ -5610,7 +4987,6 @@ window.PRODUCTS = [
   {
     "id": 624,
     "name": "Морський Мир Товстолобик у томат. соусі 240г 1*48",
-    "price": 41.29,
     "category": "Бакалея",
     "type": "Консерви рибні",
     "manufacturer": "Морський світ",
@@ -5619,7 +4995,6 @@ window.PRODUCTS = [
   {
     "id": 625,
     "name": "Морський Мир Тунець в олії  240г 1*48",
-    "price": 52.36,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Морський світ",
@@ -5628,7 +5003,6 @@ window.PRODUCTS = [
   {
     "id": 626,
     "name": "Морський Мир Тунець натуральний  240г 1*48",
-    "price": 46.48,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Морський світ",
@@ -5637,7 +5011,6 @@ window.PRODUCTS = [
   {
     "id": 627,
     "name": "Морський Мир Хек у томатному соусі 240г 1*48",
-    "price": 49.47,
     "category": "Бакалея",
     "type": "Консерви рибні",
     "manufacturer": "Морський світ",
@@ -5646,7 +5019,6 @@ window.PRODUCTS = [
   {
     "id": 628,
     "name": "Морський Мир Шпроти в олії  150г 1*72",
-    "price": 40.73,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Морський світ",
@@ -5655,7 +5027,6 @@ window.PRODUCTS = [
   {
     "id": 629,
     "name": "Морський Мир Шпроти в олії  230г 1*48",
-    "price": 55.65,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Морський світ",
@@ -5664,7 +5035,6 @@ window.PRODUCTS = [
   {
     "id": 630,
     "name": "Морський Мир Шпроти в олії 130г 1*36",
-    "price": 38.98,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Морський світ",
@@ -5673,7 +5043,6 @@ window.PRODUCTS = [
   {
     "id": 631,
     "name": "Морський Мир/Веніса Кілька балтійська в т/с 230г 1*48",
-    "price": 26.36,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Морський світ",
@@ -5682,7 +5051,6 @@ window.PRODUCTS = [
   {
     "id": 632,
     "name": "Морський Мир/Веніса Кілька чорноморська з квасолею у Т/С 240г 1*48",
-    "price": 27.27,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Морський світ",
@@ -5691,7 +5059,6 @@ window.PRODUCTS = [
   {
     "id": 633,
     "name": "Морський Мир/Веніса Риба рублена в т/с 240г 1*48",
-    "price": 38.86,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Морський світ",
@@ -5700,7 +5067,6 @@ window.PRODUCTS = [
   {
     "id": 634,
     "name": "Морський Мир/Веніса Сардина Бланшована 230г 1*48",
-    "price": 58.15,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Морський світ",
@@ -5709,7 +5075,6 @@ window.PRODUCTS = [
   {
     "id": 635,
     "name": "Морський Мир/Веніса Сардини в олії 230г 1*48",
-    "price": 50.17,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Морський світ",
@@ -5718,7 +5083,6 @@ window.PRODUCTS = [
   {
     "id": 636,
     "name": "Морський Мир/Веніса Сардини в олії 240г 1*48",
-    "price": 45.01,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Морський світ",
@@ -5727,7 +5091,6 @@ window.PRODUCTS = [
   {
     "id": 637,
     "name": "Морський Мир/Веніса Скумбрия атлантична 240г 1*48",
-    "price": 52.86,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Морський світ",
@@ -5736,7 +5099,6 @@ window.PRODUCTS = [
   {
     "id": 638,
     "name": "Морський Мир/Веніса Сніданок туриста  240г 1*48",
-    "price": 26.32,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Морський світ",
@@ -5745,7 +5107,6 @@ window.PRODUCTS = [
   {
     "id": 639,
     "name": "Паштет Шпротний Даринка  160г 1*36",
-    "price": 38.86,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Морський світ",
@@ -5754,7 +5115,6 @@ window.PRODUCTS = [
   {
     "id": 640,
     "name": "Шпроти Супой  130г 1*36",
-    "price": 37.98,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Морський світ",
@@ -5763,7 +5123,6 @@ window.PRODUCTS = [
   {
     "id": 641,
     "name": "Тунець САН-ЕДУАРДО подрібленений в/с 120г з/б 1*12",
-    "price": 42.64,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5772,7 +5131,6 @@ window.PRODUCTS = [
   {
     "id": 642,
     "name": "Балтік сі Печінка тріски Преміум ключ 121г 1*12",
-    "price": 96.44,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5781,7 +5139,6 @@ window.PRODUCTS = [
   {
     "id": 643,
     "name": "Балтік сі Сардина атлантична в олії ключ 240г 1*24",
-    "price": 56.34,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5790,7 +5147,6 @@ window.PRODUCTS = [
   {
     "id": 644,
     "name": "Валміс Паштет шпротний Преміум ключ 160г 1*24",
-    "price": 36.82,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5799,7 +5155,6 @@ window.PRODUCTS = [
   {
     "id": 645,
     "name": "Валміс Печінка тріски ключ Делюкс 115г 1*12",
-    "price": 113.59,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5808,7 +5163,6 @@ window.PRODUCTS = [
   {
     "id": 646,
     "name": "Валміс Риба рублена в том. соусі ключ 240г 1*24",
-    "price": 48.5,
     "category": "Бакалея",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5817,7 +5171,6 @@ window.PRODUCTS = [
   {
     "id": 647,
     "name": "Валміс Сьомга у власному соку Де Люкс 240г 1*24",
-    "price": 74.37,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5826,7 +5179,6 @@ window.PRODUCTS = [
   {
     "id": 648,
     "name": "Валміс Тефтелі з лосося в соусі Бешамель 205г ключ 1*30 Акційна ціна",
-    "price": 41.8,
     "category": "Бакалея",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5835,7 +5187,6 @@ window.PRODUCTS = [
   {
     "id": 649,
     "name": "Валміс Том. паста 25% 460г 1*8",
-    "price": 49.58,
     "category": "Бакалея",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5844,7 +5195,6 @@ window.PRODUCTS = [
   {
     "id": 650,
     "name": "Валміс Тунець цілий у власному соку 150г з/б 1*24",
-    "price": 57.7,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5853,7 +5203,6 @@ window.PRODUCTS = [
   {
     "id": 651,
     "name": "Валміс Шпроти в олії Де люкс (СКЛО) 250г 1*12",
-    "price": 121.51,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5862,7 +5211,6 @@ window.PRODUCTS = [
   {
     "id": 652,
     "name": "Валміс Шпроти в олії Де люкс 240г ключ 1*24",
-    "price": 120.32,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5871,7 +5219,6 @@ window.PRODUCTS = [
   {
     "id": 653,
     "name": "Валміс Шпроти в олії Ризькі 240г ключ 1*24",
-    "price": 82.09,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5880,7 +5227,6 @@ window.PRODUCTS = [
   {
     "id": 654,
     "name": "Вентспілс Горбуша натуральна ключ 240г 1*24",
-    "price": 78.71,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5889,7 +5235,6 @@ window.PRODUCTS = [
   {
     "id": 655,
     "name": "Вентспілс Кілька обсмажена в томат. соусі ключ 190г hansa 1*36",
-    "price": 59.5,
     "category": "Бакалея",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5898,7 +5243,6 @@ window.PRODUCTS = [
   {
     "id": 656,
     "name": "Вентспілс Кілька обсмажена в томат. соусі ключ 240г 1*24",
-    "price": 58.86,
     "category": "Бакалея",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5907,7 +5251,6 @@ window.PRODUCTS = [
   {
     "id": 657,
     "name": "Вентспілс Риба рублена в т/с ключ 240г 1*24",
-    "price": 49.38,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5916,7 +5259,6 @@ window.PRODUCTS = [
   {
     "id": 658,
     "name": "Вентспілс Сардина атл. в олії ключ 240г 1*24",
-    "price": 71.94,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5925,7 +5267,6 @@ window.PRODUCTS = [
   {
     "id": 659,
     "name": "Вентспілс Сардина атл. в т/с ключ 240г 1*24",
-    "price": 71.94,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5934,7 +5275,6 @@ window.PRODUCTS = [
   {
     "id": 660,
     "name": "Вентспілс Скумбрія атлантична в олії ключ 240г 1*24",
-    "price": 84.76,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5943,7 +5283,6 @@ window.PRODUCTS = [
   {
     "id": 661,
     "name": "Вентспілс Скумбрія в т/с ключ 240г 1*24",
-    "price": 80.85,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5952,7 +5291,6 @@ window.PRODUCTS = [
   {
     "id": 662,
     "name": "Вентспілс Шпроти в олії ключ 160г 1*36",
-    "price": 78.68,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5961,7 +5299,6 @@ window.PRODUCTS = [
   {
     "id": 663,
     "name": "Вентспілс Шпроти в олії ключ 190г (hanza) 1*36 Срок",
-    "price": 44.0,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5970,7 +5307,6 @@ window.PRODUCTS = [
   {
     "id": 664,
     "name": "Вентспілс Шпроти в олії ключ 240г 1*24",
-    "price": 100.65,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5979,7 +5315,6 @@ window.PRODUCTS = [
   {
     "id": 665,
     "name": "Вентспілс Шпроти в олії Прозорі 240г 1*24",
-    "price": 113.51,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5988,7 +5323,6 @@ window.PRODUCTS = [
   {
     "id": 666,
     "name": "Шпроти в олії Скандівая 250г СКЛО 1*12",
-    "price": 105.58,
     "category": "Консервы и сгущёнка",
     "type": "Консерви рибні",
     "manufacturer": "Прибалтіка",
@@ -5997,7 +5331,6 @@ window.PRODUCTS = [
   {
     "id": 667,
     "name": "Корм для котів Kiani 8кг Курка (для стерилізованих)",
-    "price": 680.1,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Good Friend/ThankQ/Kiani",
@@ -6006,7 +5339,6 @@ window.PRODUCTS = [
   {
     "id": 668,
     "name": "Корм для котів Kiani 8кг Яловичина (для набору ваги)",
-    "price": 680.1,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Good Friend/ThankQ/Kiani",
@@ -6015,7 +5347,6 @@ window.PRODUCTS = [
   {
     "id": 669,
     "name": "Корм для котів ThankQ 10кг Курка",
-    "price": 766.71,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Good Friend/ThankQ/Kiani",
@@ -6024,7 +5355,6 @@ window.PRODUCTS = [
   {
     "id": 670,
     "name": "Корм для котів ThankQ 10кг Риба",
-    "price": 766.71,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Good Friend/ThankQ/Kiani",
@@ -6033,7 +5363,6 @@ window.PRODUCTS = [
   {
     "id": 671,
     "name": "Корм для котів Голден кет 10кг Курка",
-    "price": 573.74,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Good Friend/ThankQ/Kiani",
@@ -6042,7 +5371,6 @@ window.PRODUCTS = [
   {
     "id": 672,
     "name": "Корм для котів Голден кет 10кг Риба",
-    "price": 573.74,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Good Friend/ThankQ/Kiani",
@@ -6051,7 +5379,6 @@ window.PRODUCTS = [
   {
     "id": 673,
     "name": "Корм для котів Голден кет 10кг Яловичина",
-    "price": 573.74,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Good Friend/ThankQ/Kiani",
@@ -6060,7 +5387,6 @@ window.PRODUCTS = [
   {
     "id": 674,
     "name": "Корм для котів Голден кет 20кг Курка",
-    "price": 1056.81,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Good Friend/ThankQ/Kiani",
@@ -6069,7 +5395,6 @@ window.PRODUCTS = [
   {
     "id": 675,
     "name": "Корм для котів Голден кет 20кг Яловичина",
-    "price": 1056.81,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Good Friend/ThankQ/Kiani",
@@ -6078,7 +5403,6 @@ window.PRODUCTS = [
   {
     "id": 676,
     "name": "Корм для собак Good Friend 10кг Курка",
-    "price": 392.29,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Good Friend/ThankQ/Kiani",
@@ -6087,7 +5411,6 @@ window.PRODUCTS = [
   {
     "id": 677,
     "name": "Корм для собак Good Friend 10кг Яловичина",
-    "price": 392.29,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Good Friend/ThankQ/Kiani",
@@ -6096,7 +5419,6 @@ window.PRODUCTS = [
   {
     "id": 678,
     "name": "Корм для собак Good Friend 20кг Курка",
-    "price": 773.37,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Good Friend/ThankQ/Kiani",
@@ -6105,7 +5427,6 @@ window.PRODUCTS = [
   {
     "id": 679,
     "name": "Корм для собак Good Friend 20кг Яловичина",
-    "price": 773.37,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Good Friend/ThankQ/Kiani",
@@ -6114,7 +5435,6 @@ window.PRODUCTS = [
   {
     "id": 680,
     "name": "Корм для собак ThankQ 10кг ADVANCED Яловичина",
-    "price": 585.62,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Good Friend/ThankQ/Kiani",
@@ -6123,7 +5443,6 @@ window.PRODUCTS = [
   {
     "id": 681,
     "name": "Корм для собак ThankQ 10кг Стандарт Курка",
-    "price": 405.37,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Good Friend/ThankQ/Kiani",
@@ -6132,7 +5451,6 @@ window.PRODUCTS = [
   {
     "id": 682,
     "name": "Корм для собак ThankQ 10кг Стандарт Шинка",
-    "price": 405.37,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Good Friend/ThankQ/Kiani",
@@ -6141,7 +5459,6 @@ window.PRODUCTS = [
   {
     "id": 683,
     "name": "Корм для собак ThankQ 10кг Стандарт Ягня",
-    "price": 405.37,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Good Friend/ThankQ/Kiani",
@@ -6150,7 +5467,6 @@ window.PRODUCTS = [
   {
     "id": 684,
     "name": "Корм для собак ThankQ 10кг Стандарт Яловичина",
-    "price": 405.37,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Good Friend/ThankQ/Kiani",
@@ -6159,7 +5475,6 @@ window.PRODUCTS = [
   {
     "id": 685,
     "name": "Корм для собак ThankQ 20кг Стандарт Шинка",
-    "price": 806.43,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Good Friend/ThankQ/Kiani",
@@ -6168,7 +5483,6 @@ window.PRODUCTS = [
   {
     "id": 686,
     "name": "Корм для собак ThankQ 20кг Стандарт Яловичина",
-    "price": 806.43,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Good Friend/ThankQ/Kiani",
@@ -6177,7 +5491,6 @@ window.PRODUCTS = [
   {
     "id": 687,
     "name": "Корм для собак Голден дог 10кг Курка",
-    "price": 374.89,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Good Friend/ThankQ/Kiani",
@@ -6186,7 +5499,6 @@ window.PRODUCTS = [
   {
     "id": 688,
     "name": "Вайз дог Корм д/собак 10кг М'ясо та овочі Акційна ціна",
-    "price": 749.84,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Вайз кет, Міс кіс",
@@ -6195,7 +5507,6 @@ window.PRODUCTS = [
   {
     "id": 689,
     "name": "Вайз дог Корм д/собак 500г М'ясо та овочі Акційна ціна",
-    "price": 41.7,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Вайз кет, Міс кіс",
@@ -6204,7 +5515,6 @@ window.PRODUCTS = [
   {
     "id": 690,
     "name": "Вайз дог Корм д/цуценят 500г Юніор Акційна ціна",
-    "price": 42.32,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Вайз кет, Міс кіс",
@@ -6213,7 +5523,6 @@ window.PRODUCTS = [
   {
     "id": 691,
     "name": "Вайз Кет Корм д/котів 10кг Курка Акційна ціна",
-    "price": 743.66,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Вайз кет, Міс кіс",
@@ -6222,7 +5531,6 @@ window.PRODUCTS = [
   {
     "id": 692,
     "name": "Вайз Кет Корм д/котів 10кг Мікс Акційна ціна",
-    "price": 753.5,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Вайз кет, Міс кіс",
@@ -6231,7 +5539,6 @@ window.PRODUCTS = [
   {
     "id": 693,
     "name": "Вайз Кет Корм д/котів 10кг Телятина Акційна ціна",
-    "price": 749.84,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Вайз кет, Міс кіс",
@@ -6240,7 +5547,6 @@ window.PRODUCTS = [
   {
     "id": 694,
     "name": "Вайз Кет Корм д/котів 10кг Телятина з дом. птицею Акційна ціна",
-    "price": 749.84,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Вайз кет, Міс кіс",
@@ -6249,7 +5555,6 @@ window.PRODUCTS = [
   {
     "id": 695,
     "name": "Вайз Кет Корм д/котів 400г Індичка та печінка Акційна ціна",
-    "price": 34.63,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Вайз кет, Міс кіс",
@@ -6258,7 +5563,6 @@ window.PRODUCTS = [
   {
     "id": 696,
     "name": "Вайз Кет Корм д/котів 400г Качка Акційна ціна",
-    "price": 34.63,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Вайз кет, Міс кіс",
@@ -6267,7 +5571,6 @@ window.PRODUCTS = [
   {
     "id": 697,
     "name": "Вайз Кет Корм д/котів 400г Класік Акційна ціна",
-    "price": 33.36,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Вайз кет, Міс кіс",
@@ -6276,7 +5579,6 @@ window.PRODUCTS = [
   {
     "id": 698,
     "name": "Вайз Кет Корм д/котів 400г Курка Акційна ціна",
-    "price": 33.36,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Вайз кет, Міс кіс",
@@ -6285,7 +5587,6 @@ window.PRODUCTS = [
   {
     "id": 699,
     "name": "Вайз Кет Корм д/котів 400г Мікс Акційна ціна",
-    "price": 34.63,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Вайз кет, Міс кіс",
@@ -6294,7 +5595,6 @@ window.PRODUCTS = [
   {
     "id": 700,
     "name": "Вайз Кет Корм д/котів 400г Риба Акційна ціна",
-    "price": 33.36,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Вайз кет, Міс кіс",
@@ -6303,7 +5603,6 @@ window.PRODUCTS = [
   {
     "id": 701,
     "name": "Вайз Кет Корм д/котів 400г Телятина Акційна ціна",
-    "price": 34.63,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Вайз кет, Міс кіс",
@@ -6312,7 +5611,6 @@ window.PRODUCTS = [
   {
     "id": 702,
     "name": "Вайз Кет Корм д/котів 400г Телятина з дом. птицею Акційна ціна",
-    "price": 34.63,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Вайз кет, Міс кіс",
@@ -6321,7 +5619,6 @@ window.PRODUCTS = [
   {
     "id": 703,
     "name": "Вайз Кет Корм д/котів 400г Яловичина Акційна ціна",
-    "price": 33.36,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Вайз кет, Міс кіс",
@@ -6330,7 +5627,6 @@ window.PRODUCTS = [
   {
     "id": 704,
     "name": "Корм Міс Кіс 10кг Апетитна курка Акційна ціна",
-    "price": 680.68,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Вайз кет, Міс кіс",
@@ -6339,7 +5635,6 @@ window.PRODUCTS = [
   {
     "id": 705,
     "name": "Корм Міс Кіс 10кг М'ясне асорті Акційна ціна",
-    "price": 733.46,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Вайз кет, Міс кіс",
@@ -6348,7 +5643,6 @@ window.PRODUCTS = [
   {
     "id": 706,
     "name": "Корм Міс Кіс 10кг Ніжна телятина Акційна ціна",
-    "price": 680.68,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Вайз кет, Міс кіс",
@@ -6357,7 +5651,6 @@ window.PRODUCTS = [
   {
     "id": 707,
     "name": "Корм Міс Кіс 10кг Океанічна риба Акційна ціна",
-    "price": 680.68,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Вайз кет, Міс кіс",
@@ -6366,7 +5659,6 @@ window.PRODUCTS = [
   {
     "id": 708,
     "name": "Корм Міс Кіс 10кг Ягня з карпатськими травами Акційна ціна",
-    "price": 680.68,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Вайз кет, Міс кіс",
@@ -6375,7 +5667,6 @@ window.PRODUCTS = [
   {
     "id": 709,
     "name": "Біле меню пауч для котів 100г Яловичина 1*24",
-    "price": 9.5,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Ізі кук",
@@ -6384,7 +5675,6 @@ window.PRODUCTS = [
   {
     "id": 710,
     "name": "Ізі кук 10кг Корм для котів м'ясне асорті",
-    "price": 738.63,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Ізі кук",
@@ -6393,7 +5683,6 @@ window.PRODUCTS = [
   {
     "id": 711,
     "name": "Ізі кук 10кг Корм для собак м'ясне асорті",
-    "price": 702.56,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Ізі кук",
@@ -6402,7 +5691,6 @@ window.PRODUCTS = [
   {
     "id": 712,
     "name": "Корм для котів 1,5кг Карпатіан Adult 7+ для котів похилого віку , мала упаковка Акційна ціна",
-    "price": 239.88,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Карпатіан",
@@ -6411,7 +5699,6 @@ window.PRODUCTS = [
   {
     "id": 713,
     "name": "Корм для котів 1,5кг Карпатіан Optimal Care для дорос. котів від1до7р., мала упаковка Акційна ціна",
-    "price": 239.88,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Карпатіан",
@@ -6420,7 +5707,6 @@ window.PRODUCTS = [
   {
     "id": 714,
     "name": "Корм для котів 1,5кг Карпатіан Pregnant (для вагітних та лакт. кішок)  Акційна ціна",
-    "price": 224.87,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Карпатіан",
@@ -6429,7 +5715,6 @@ window.PRODUCTS = [
   {
     "id": 715,
     "name": "Корм для котів 12кг Карпатіан Adult 7+ для котів похилого віку Акційна ціна",
-    "price": 1610.26,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Карпатіан",
@@ -6438,7 +5723,6 @@ window.PRODUCTS = [
   {
     "id": 716,
     "name": "Корм для котів 12кг Карпатіан Inactive для малоакт, кастров., стерилізованих котів, Акційна ціна",
-    "price": 1766.96,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Карпатіан",
@@ -6447,7 +5731,6 @@ window.PRODUCTS = [
   {
     "id": 717,
     "name": "Корм для котів 12кг Карпатіан Optimal Care для дорос. котів від 1до7р., Акційна ціна",
-    "price": 1642.69,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Карпатіан",
@@ -6456,7 +5739,6 @@ window.PRODUCTS = [
   {
     "id": 718,
     "name": "Корм для котів 12кг Карпатіан Pregnant (для вагітних та лакт. кішок)  Акційна ціна",
-    "price": 1445.54,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Карпатіан",
@@ -6465,7 +5747,6 @@ window.PRODUCTS = [
   {
     "id": 719,
     "name": "Корм для котів 12кг Карпатіан Sensitive Digestive System, читливе травлення Акційна ціна",
-    "price": 1766.96,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Карпатіан",
@@ -6474,7 +5755,6 @@ window.PRODUCTS = [
   {
     "id": 720,
     "name": "Корм для котят 12кг Карпатіан Kittens, від 1 до 12 місяців Акційна ціна",
-    "price": 1610.27,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Карпатіан",
@@ -6483,7 +5763,6 @@ window.PRODUCTS = [
   {
     "id": 721,
     "name": "Корм для собак  3кг Карпатіан Active, активний спосіб життя, Акційна ціна",
-    "price": 404.18,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Карпатіан",
@@ -6492,7 +5771,6 @@ window.PRODUCTS = [
   {
     "id": 722,
     "name": "Корм для собак  3кг Карпатіан Junior, для цуценят всіх порід, Акційна ціна",
-    "price": 431.13,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Карпатіан",
@@ -6501,7 +5779,6 @@ window.PRODUCTS = [
   {
     "id": 723,
     "name": "Корм для собак 12кг Карпатіан Active, активний спосіб життя Акційна ціна",
-    "price": 1489.21,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Карпатіан",
@@ -6510,7 +5787,6 @@ window.PRODUCTS = [
   {
     "id": 724,
     "name": "Корм для собак 12кг Карпатіан Adult 7+, для собак похилого віку, Акційна ціна",
-    "price": 1361.67,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Карпатіан",
@@ -6519,7 +5795,6 @@ window.PRODUCTS = [
   {
     "id": 725,
     "name": "Корм для собак 12кг Карпатіан Junior, для цуценят всіх порід Акційна ціна",
-    "price": 1489.21,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Карпатіан",
@@ -6528,7 +5803,6 @@ window.PRODUCTS = [
   {
     "id": 726,
     "name": "Корм для собак 12кг Карпатіан Maxi Adult, для собак великих порід від 25кг, Акційна ціна",
-    "price": 1372.5,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Карпатіан",
@@ -6537,7 +5811,6 @@ window.PRODUCTS = [
   {
     "id": 727,
     "name": "Корм для собак 12кг Карпатіан Medium Adult, для дорослих собак середніх порід 11-25кг Акційна ціна",
-    "price": 1388.7,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Карпатіан",
@@ -6546,7 +5819,6 @@ window.PRODUCTS = [
   {
     "id": 728,
     "name": "Корм для собак 12кг Карпатіан Mini Adult, для дорослих собак малих порід до 11кг, Акційна ціна",
-    "price": 1502.18,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Карпатіан",
@@ -6555,7 +5827,6 @@ window.PRODUCTS = [
   {
     "id": 729,
     "name": "Наповнювач Бетонітовий ТМ Мурка  5кг середній",
-    "price": 92.16,
     "category": "Корма",
     "type": "Наповнювач",
     "manufacturer": "Мурка  5кг середній",
@@ -6564,7 +5835,6 @@ window.PRODUCTS = [
   {
     "id": 730,
     "name": "Наповнювач древесний гранули ТМ Моя Чистюля 15кг Ориджинал",
-    "price": 276.65,
     "category": "Корма",
     "type": "Наповнювач",
     "manufacturer": "Моя Чистюля 15кг Ориджинал",
@@ -6573,7 +5843,6 @@ window.PRODUCTS = [
   {
     "id": 731,
     "name": "Наповнювач древесний гранули ТМ Моя Чистюля 3кг Ориджинал 1*4",
-    "price": 73.66,
     "category": "Корма",
     "type": "Наповнювач",
     "manufacturer": "Моя Чистюля 3кг Ориджинал 1*4",
@@ -6582,7 +5851,6 @@ window.PRODUCTS = [
   {
     "id": 732,
     "name": "Наповнювач древесний гранули ТМ Моя Чистюля 6кг Ориджинал 1*2",
-    "price": 142.99,
     "category": "Корма",
     "type": "Наповнювач",
     "manufacturer": "Моя Чистюля 6кг Ориджинал 1*2",
@@ -6591,7 +5859,6 @@ window.PRODUCTS = [
   {
     "id": 733,
     "name": "Наповнювач природний універсальний  15кг ТМ Котя",
-    "price": 240.69,
     "category": "Корма",
     "type": "Наповнювач",
     "manufacturer": "Котя",
@@ -6600,7 +5867,6 @@ window.PRODUCTS = [
   {
     "id": 734,
     "name": "Наповнювач природний універсальний  6кг ТМ Котя",
-    "price": 135.76,
     "category": "Корма",
     "type": "Наповнювач",
     "manufacturer": "Котя",
@@ -6609,7 +5875,6 @@ window.PRODUCTS = [
   {
     "id": 735,
     "name": "Наповнювач природний універсальний 2,5кг ТМ Котя",
-    "price": 60.67,
     "category": "Корма",
     "type": "Наповнювач",
     "manufacturer": "Котя",
@@ -6618,7 +5883,6 @@ window.PRODUCTS = [
   {
     "id": 736,
     "name": "Корм \"Пан Кіт\" 400г Класік 1*20 Акційна ціна",
-    "price": 37.02,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пан Кот, Пес",
@@ -6627,7 +5891,6 @@ window.PRODUCTS = [
   {
     "id": 737,
     "name": "Корм \"Пан Кіт\" 400г Курка 1*20 Акційна ціна",
-    "price": 37.02,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пан Кот, Пес",
@@ -6636,7 +5899,6 @@ window.PRODUCTS = [
   {
     "id": 738,
     "name": "Корм \"Пан Кіт\" 400г Мікс 1*20 Акційна ціна",
-    "price": 38.04,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пан Кот, Пес",
@@ -6645,7 +5907,6 @@ window.PRODUCTS = [
   {
     "id": 739,
     "name": "Корм \"Пан Кіт\" 400г Риба 1*20 Акційна ціна",
-    "price": 37.02,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пан Кот, Пес",
@@ -6654,7 +5915,6 @@ window.PRODUCTS = [
   {
     "id": 740,
     "name": "Корм \"Пан Кіт\" 400г Яловичина 1*20 Акційна ціна",
-    "price": 37.02,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пан Кот, Пес",
@@ -6663,7 +5923,6 @@ window.PRODUCTS = [
   {
     "id": 741,
     "name": "Корм Пан Кіт Класік 10кг",
-    "price": 786.13,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пан Кот, Пес",
@@ -6672,7 +5931,6 @@ window.PRODUCTS = [
   {
     "id": 742,
     "name": "Корм Пан Кіт Курка 10кг",
-    "price": 786.13,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пан Кот, Пес",
@@ -6681,7 +5939,6 @@ window.PRODUCTS = [
   {
     "id": 743,
     "name": "Корм Пан Кіт Мікс 10кг",
-    "price": 795.88,
     "category": "Корма",
     "type": "Корм",
     "manufacturer": "ікс 10кг",
@@ -6690,7 +5947,6 @@ window.PRODUCTS = [
   {
     "id": 744,
     "name": "Корм Пан Кіт Риба 10кг",
-    "price": 786.13,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пан Кот, Пес",
@@ -6699,7 +5955,6 @@ window.PRODUCTS = [
   {
     "id": 745,
     "name": "Корм Пан Кіт Яловичина 10кг",
-    "price": 786.13,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пан Кот, Пес",
@@ -6708,7 +5963,6 @@ window.PRODUCTS = [
   {
     "id": 746,
     "name": "Корм Пан Пес Лайт 10кг",
-    "price": 682.18,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пан Кот, Пес",
@@ -6717,7 +5971,6 @@ window.PRODUCTS = [
   {
     "id": 747,
     "name": "Корм Пан Пес Лікар-А 10кг",
-    "price": 764.48,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пан Кот, Пес",
@@ -6726,7 +5979,6 @@ window.PRODUCTS = [
   {
     "id": 748,
     "name": "Корм Пан Пес Стандарт 10кг",
-    "price": 706.04,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пан Кот, Пес",
@@ -6735,7 +5987,6 @@ window.PRODUCTS = [
   {
     "id": 749,
     "name": "Корм Пан Пес Чемпіон 10кг",
-    "price": 786.13,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пан Кот, Пес",
@@ -6744,7 +5995,6 @@ window.PRODUCTS = [
   {
     "id": 750,
     "name": "Корм Пан Пес Юніор 10кг",
-    "price": 820.79,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пан Кот, Пес",
@@ -6753,7 +6003,6 @@ window.PRODUCTS = [
   {
     "id": 751,
     "name": "Корм Пан Кіт \"ПАУЧ\" індичка в соусі 100г 1*24 Акційна ціна",
-    "price": 9.85,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пауч",
@@ -6762,7 +6011,6 @@ window.PRODUCTS = [
   {
     "id": 752,
     "name": "Корм Пан Кіт \"ПАУЧ\" качка в желе 100г 1*24 Акційна ціна",
-    "price": 10.01,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пауч",
@@ -6771,7 +6019,6 @@ window.PRODUCTS = [
   {
     "id": 753,
     "name": "Корм Пан Кіт \"ПАУЧ\" кролик в соусі 100г 1*24 Акційна ціна",
-    "price": 9.85,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пауч",
@@ -6780,7 +6027,6 @@ window.PRODUCTS = [
   {
     "id": 754,
     "name": "Корм Пан Кіт \"ПАУЧ\" курка в соусі 100г 1*24 Акційна ціна",
-    "price": 9.85,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пауч",
@@ -6789,7 +6035,6 @@ window.PRODUCTS = [
   {
     "id": 755,
     "name": "Корм Пан Кіт \"ПАУЧ\" рагу з домашньою птицею та овочами 100г 1*24 Акційна ціна",
-    "price": 10.01,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пауч",
@@ -6798,7 +6043,6 @@ window.PRODUCTS = [
   {
     "id": 756,
     "name": "Корм Пан Кіт \"ПАУЧ\" риба в соусі 100г 1*24 Акційна ціна",
-    "price": 9.85,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пауч",
@@ -6807,7 +6051,6 @@ window.PRODUCTS = [
   {
     "id": 757,
     "name": "Корм Пан Кіт \"ПАУЧ\" ягня в соусі 100г (для кошенят) 1*24 Акційна ціна",
-    "price": 10.01,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пауч",
@@ -6816,7 +6059,6 @@ window.PRODUCTS = [
   {
     "id": 758,
     "name": "Корм Пан Кіт \"ПАУЧ\" яловичина в соусі 100г 1*24 Акційна ціна",
-    "price": 9.85,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пауч",
@@ -6825,7 +6067,6 @@ window.PRODUCTS = [
   {
     "id": 759,
     "name": "Корм Пан Пес \"ПАУЧ\" Міні Адулт з яловичиною в соусі 100г 1*24 Акційна ціна",
-    "price": 10.01,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пауч",
@@ -6834,7 +6075,6 @@ window.PRODUCTS = [
   {
     "id": 760,
     "name": "Корм Пан Пес \"ПАУЧ\" Юніор з куркою в соусі 100г 1*24 Акційна ціна",
-    "price": 10.01,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пауч",
@@ -6843,7 +6083,6 @@ window.PRODUCTS = [
   {
     "id": 761,
     "name": "Пауч Cat CarpathianPetFood, для виведення шерсті Качка в желе, 80г 1*24 Акційна ціна",
-    "price": 12.24,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пауч",
@@ -6852,7 +6091,6 @@ window.PRODUCTS = [
   {
     "id": 762,
     "name": "Пауч Cat CarpathianPetFood, для стерилізованих Індичка в желе, 80г 1*24 Акційна ціна",
-    "price": 12.24,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пауч",
@@ -6861,7 +6099,6 @@ window.PRODUCTS = [
   {
     "id": 763,
     "name": "Пауч Cat CarpathianPetFood, Лосось у соусі, 100г 1*24 Акційна ціна",
-    "price": 12.0,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пауч",
@@ -6870,7 +6107,6 @@ window.PRODUCTS = [
   {
     "id": 764,
     "name": "Пауч Cat CarpathianPetFood, Макрель з овочами у соусі, 100г 1*24 Акційна ціна",
-    "price": 12.96,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пауч",
@@ -6879,7 +6115,6 @@ window.PRODUCTS = [
   {
     "id": 765,
     "name": "Пауч Cat CarpathianPetFood, Телятина з качкою у соусі, 100г 1*24 Акційна ціна",
-    "price": 11.9,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пауч",
@@ -6888,7 +6123,6 @@ window.PRODUCTS = [
   {
     "id": 766,
     "name": "Пауч Cat CarpathianPetFood, Ягня у білому соусі, 100г 1*24 Акційна ціна",
-    "price": 12.96,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пауч",
@@ -6897,7 +6131,6 @@ window.PRODUCTS = [
   {
     "id": 767,
     "name": "Пауч Dog Junior CarpathianPetFood  Яловичина у соусі, 100г 1*24 Акційна ціна",
-    "price": 12.96,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пауч",
@@ -6906,7 +6139,6 @@ window.PRODUCTS = [
   {
     "id": 768,
     "name": "Пауч Dog Mini Carpathian М'ясне асорті (курка, яловичина, індичка, риба),100г 1*24 Акційна ціна",
-    "price": 12.0,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пауч",
@@ -6915,7 +6147,6 @@ window.PRODUCTS = [
   {
     "id": 769,
     "name": "Пауч Kittens CarpathianPetFood, Курка в соусі, 80г 1*24 Акційна ціна",
-    "price": 12.24,
     "category": "Корма",
     "type": "Корм для тварин",
     "manufacturer": "Пауч",
@@ -6924,7 +6155,6 @@ window.PRODUCTS = [
   {
     "id": 770,
     "name": "Гірчиця 100г К. Рішельє Козацька 1*15",
-    "price": 12.61,
     "category": "Бакалея",
     "type": "Королівський смак",
     "manufacturer": "Королівський смак",
@@ -6933,7 +6163,6 @@ window.PRODUCTS = [
   {
     "id": 771,
     "name": "Гірчиця 100г К. Смак 1*15",
-    "price": 14.32,
     "category": "Бакалея",
     "type": "Королівський смак",
     "manufacturer": "Королівський смак",
@@ -6942,7 +6171,6 @@ window.PRODUCTS = [
   {
     "id": 772,
     "name": "Гірчиця д/п Корол. смак міцна 130г 1*36",
-    "price": 17.95,
     "category": "Бакалея",
     "type": "Королівський смак",
     "manufacturer": "Королівський смак",
@@ -6951,7 +6179,6 @@ window.PRODUCTS = [
   {
     "id": 773,
     "name": "Кетчуп До шашлику 850мл Кор. Смак 1*15",
-    "price": 47.54,
     "category": "Бакалея",
     "type": "Королівський смак",
     "manufacturer": "Королівський смак",
@@ -6960,7 +6187,6 @@ window.PRODUCTS = [
   {
     "id": 774,
     "name": "Кетчуп Лагідний 850мл Кор. Смак 1*15",
-    "price": 47.54,
     "category": "Бакалея",
     "type": "Королівський смак",
     "manufacturer": "Королівський смак",
@@ -6969,7 +6195,6 @@ window.PRODUCTS = [
   {
     "id": 775,
     "name": "Май-з БУТ. Корол. Смак Легкий 850г 15% 1*15",
-    "price": 52.42,
     "category": "Бакалея",
     "type": "Королівський смак",
     "manufacturer": "Королівський смак",
@@ -6978,7 +6203,6 @@ window.PRODUCTS = [
   {
     "id": 776,
     "name": "Май-з Кор. Смак  \"Корол-й\" 1кг Д/п 67% 1*12",
-    "price": 157.41,
     "category": "Бакалея",
     "type": "Королівський смак",
     "manufacturer": "Королівський смак",
@@ -6987,7 +6211,6 @@ window.PRODUCTS = [
   {
     "id": 777,
     "name": "Май-з Кор. Смак \"Корол-й\" 160г Д/п 67% 1*50",
-    "price": 27.45,
     "category": "Бакалея",
     "type": "Королівський смак",
     "manufacturer": "Королівський смак",
@@ -6996,7 +6219,6 @@ window.PRODUCTS = [
   {
     "id": 778,
     "name": "Май-з Кор. Смак \"Корол-й\" 300г Д/п 67% со штуц. 1*30",
-    "price": 53.79,
     "category": "Бакалея",
     "type": "Королівський смак",
     "manufacturer": "Королівський смак",
@@ -7005,7 +6227,6 @@ window.PRODUCTS = [
   {
     "id": 779,
     "name": "Май-з Кор. Смак \"Корол-й\" 500г Д/п 67% со штуц. 1*16",
-    "price": 87.79,
     "category": "Бакалея",
     "type": "Королівський смак",
     "manufacturer": "Королівський смак",
@@ -7014,7 +6235,6 @@ window.PRODUCTS = [
   {
     "id": 780,
     "name": "Май-зний соус Корол. Смак Лагідний 160г Д/п 30% 1*50",
-    "price": 18.13,
     "category": "Бакалея",
     "type": "Королівський смак",
     "manufacturer": "Королівський смак",
@@ -7023,7 +6243,6 @@ window.PRODUCTS = [
   {
     "id": 781,
     "name": "Май-зний соус Корол. Смак Лагідний 1кг Д/п 30% 1*12",
-    "price": 100.36,
     "category": "Бакалея",
     "type": "Королівський смак",
     "manufacturer": "Королівський смак",
@@ -7032,7 +6251,6 @@ window.PRODUCTS = [
   {
     "id": 782,
     "name": "Май-зний соус Корол. Смак Лагідний 300г Д/п 30% 1*30",
-    "price": 37.73,
     "category": "Бакалея",
     "type": "Королівський смак",
     "manufacturer": "Королівський смак",
@@ -7041,7 +6259,6 @@ window.PRODUCTS = [
   {
     "id": 783,
     "name": "Май-зний соус Корол. Смак Лагідний 500г Д/п 30% 1*16",
-    "price": 56.52,
     "category": "Бакалея",
     "type": "Королівський смак",
     "manufacturer": "Королівський смак",
@@ -7050,7 +6267,6 @@ window.PRODUCTS = [
   {
     "id": 784,
     "name": "Том. паста 33 помидора  СОШЕ 70г 25% 1*45",
-    "price": 8.88,
     "category": "Бакалея",
     "type": "Королівський смак",
     "manufacturer": "Королівський смак",
@@ -7059,7 +6275,6 @@ window.PRODUCTS = [
   {
     "id": 785,
     "name": "Том. паста 480г Корол.Смак Твіст 1*12",
-    "price": 58.14,
     "category": "Бакалея",
     "type": "Королівський смак",
     "manufacturer": "Королівський смак",
@@ -7068,7 +6283,6 @@ window.PRODUCTS = [
   {
     "id": 786,
     "name": "Том. паста 70гр.25% Томатіно 1*70",
-    "price": 8.94,
     "category": "Бакалея",
     "type": "Королівський смак",
     "manufacturer": "Королівський смак",
@@ -7077,7 +6291,6 @@ window.PRODUCTS = [
   {
     "id": 787,
     "name": "Том. паста Власівська 70гр 25% Корол.Смак 1*45",
-    "price": 10.19,
     "category": "Бакалея",
     "type": "Королівський смак",
     "manufacturer": "Королівський смак",
@@ -7086,7 +6299,6 @@ window.PRODUCTS = [
   {
     "id": 788,
     "name": "Томатна паста МакМай Домашня 70г 25% соше 1*40",
-    "price": 10.29,
     "category": "Бакалея",
     "type": "Королівський смак",
     "manufacturer": "Королівський смак",
@@ -7095,7 +6307,6 @@ window.PRODUCTS = [
   {
     "id": 789,
     "name": "25кг Булгур",
-    "price": 1427.92,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7104,7 +6315,6 @@ window.PRODUCTS = [
   {
     "id": 790,
     "name": "25кг Булгур з вермішеллю",
-    "price": 991.57,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7113,7 +6323,6 @@ window.PRODUCTS = [
   {
     "id": 791,
     "name": "25кг Горох колотий",
-    "price": 397.46,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7122,7 +6331,6 @@ window.PRODUCTS = [
   {
     "id": 792,
     "name": "25кг Гречка",
-    "price": 2149.24,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7131,7 +6339,6 @@ window.PRODUCTS = [
   {
     "id": 793,
     "name": "25кг Крупа манная \"Лидер\"",
-    "price": 574.11,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7140,7 +6347,6 @@ window.PRODUCTS = [
   {
     "id": 794,
     "name": "25кг Крупа перлова",
-    "price": 338.58,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7149,7 +6355,6 @@ window.PRODUCTS = [
   {
     "id": 795,
     "name": "25кг Крупа пшенична",
-    "price": 294.42,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7158,7 +6363,6 @@ window.PRODUCTS = [
   {
     "id": 796,
     "name": "25кг Крупа пшенична Арнаут",
-    "price": 515.23,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7167,7 +6371,6 @@ window.PRODUCTS = [
   {
     "id": 797,
     "name": "25кг Крупа ячнева",
-    "price": 338.58,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7176,7 +6379,6 @@ window.PRODUCTS = [
   {
     "id": 798,
     "name": "25кг Пластівці вівсяні Геркулес",
-    "price": 853.81,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7185,7 +6387,6 @@ window.PRODUCTS = [
   {
     "id": 799,
     "name": "25кг Пшоно",
-    "price": 1001.01,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7194,7 +6395,6 @@ window.PRODUCTS = [
   {
     "id": 800,
     "name": "25кг Рис довгий",
-    "price": 1472.08,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7203,7 +6403,6 @@ window.PRODUCTS = [
   {
     "id": 801,
     "name": "25кг Рис круглий",
-    "price": 1413.19,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7212,7 +6411,6 @@ window.PRODUCTS = [
   {
     "id": 802,
     "name": "25кг Рис пропарений",
-    "price": 1530.96,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7221,7 +6419,6 @@ window.PRODUCTS = [
   {
     "id": 803,
     "name": "Булгур 700г Лідер 1*10",
-    "price": 47.7,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7230,7 +6427,6 @@ window.PRODUCTS = [
   {
     "id": 804,
     "name": "Булгур з вермішеллю 700г Лідер 1*10",
-    "price": 45.93,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7239,7 +6435,6 @@ window.PRODUCTS = [
   {
     "id": 805,
     "name": "Горох колотий Лідер 0,8 кг 1*10",
-    "price": 17.67,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7248,7 +6443,6 @@ window.PRODUCTS = [
   {
     "id": 806,
     "name": "Гречка Лідер 0,8 кг 1*10",
-    "price": 77.14,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7257,7 +6451,6 @@ window.PRODUCTS = [
   {
     "id": 807,
     "name": "Крупа манна Лідер 0,8 кг 1*10",
-    "price": 21.79,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7266,7 +6459,6 @@ window.PRODUCTS = [
   {
     "id": 808,
     "name": "Крупа перлова Лідер 0,8 кг 1*10",
-    "price": 15.91,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7275,7 +6467,6 @@ window.PRODUCTS = [
   {
     "id": 809,
     "name": "Крупа пшенична Артек Лідер 0,8кг 1*10",
-    "price": 21.2,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7284,7 +6475,6 @@ window.PRODUCTS = [
   {
     "id": 810,
     "name": "Крупа пшенична Лідер 0,8 кг 1*10",
-    "price": 14.73,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7293,7 +6483,6 @@ window.PRODUCTS = [
   {
     "id": 811,
     "name": "Крупа ячнева Лідер 0,8кг 1*10",
-    "price": 15.91,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7302,7 +6491,6 @@ window.PRODUCTS = [
   {
     "id": 812,
     "name": "Пластівці вівсяні Геркулес Лідер 0,4кг 1*10",
-    "price": 17.08,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7311,7 +6499,6 @@ window.PRODUCTS = [
   {
     "id": 813,
     "name": "Пшоно Лідер 0,8кг 1*10",
-    "price": 38.28,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7320,7 +6507,6 @@ window.PRODUCTS = [
   {
     "id": 814,
     "name": "Рис довгий Лідер 0,8кг 1*10",
-    "price": 54.18,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7329,7 +6515,6 @@ window.PRODUCTS = [
   {
     "id": 815,
     "name": "Рис круглий Лідер 0,8кг 1*10",
-    "price": 50.06,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7338,7 +6523,6 @@ window.PRODUCTS = [
   {
     "id": 816,
     "name": "Рис пропарений Лідер 0,8кг 1*10",
-    "price": 54.18,
     "category": "Бакалея",
     "type": "Крупи ТМ \"Лідер\"",
     "manufacturer": "Крупи ТМ \"Лідер\"",
@@ -7347,7 +6531,6 @@ window.PRODUCTS = [
   {
     "id": 817,
     "name": "Конф. Аркадія 3кг ФП Промо/Лукас",
-    "price": 439.87,
     "category": "Сладости",
     "type": "Лукас",
     "manufacturer": "Лукас",
@@ -7356,7 +6539,6 @@ window.PRODUCTS = [
   {
     "id": 818,
     "name": "Конф. Лукася абрикос 2,5кг ФП/Лукас",
-    "price": 413.59,
     "category": "Сладости",
     "type": "Лукас",
     "manufacturer": "Лукас",
@@ -7365,7 +6547,6 @@ window.PRODUCTS = [
   {
     "id": 819,
     "name": "Конф. Лукася вишня 2,5кг ФП/Лукас",
-    "price": 413.59,
     "category": "Сладости",
     "type": "Лукас",
     "manufacturer": "Лукас",
@@ -7374,7 +6555,6 @@ window.PRODUCTS = [
   {
     "id": 820,
     "name": "Конф. Птичье молоко  2,3кг ФП/Лукас",
-    "price": 388.6,
     "category": "Сладости",
     "type": "Лукас",
     "manufacturer": "Лукас",
@@ -7383,7 +6563,6 @@ window.PRODUCTS = [
   {
     "id": 821,
     "name": "Конф. Тузя 2,5кг ФП/Лукас",
-    "price": 378.98,
     "category": "Сладости",
     "type": "Лукас",
     "manufacturer": "Лукас",
@@ -7392,7 +6571,6 @@ window.PRODUCTS = [
   {
     "id": 822,
     "name": "Конф. Тузя Класік 2,5кг ФП/Лукас",
-    "price": 342.12,
     "category": "Сладости",
     "type": "Лукас",
     "manufacturer": "Лукас",
@@ -7401,7 +6579,6 @@ window.PRODUCTS = [
   {
     "id": 823,
     "name": "Конф.Одамер 2,5 кг",
-    "price": 416.87,
     "category": "Сладости",
     "type": "Лукас",
     "manufacturer": "Лукас",
@@ -7410,7 +6587,6 @@ window.PRODUCTS = [
   {
     "id": 824,
     "name": "Слойка Круасан абрикос 1,44кг ФП Лукас",
-    "price": 273.35,
     "category": "Сладости",
     "type": "Лукас",
     "manufacturer": "Лукас",
@@ -7419,7 +6595,6 @@ window.PRODUCTS = [
   {
     "id": 825,
     "name": "Слойка Круасан вишня 1,44кг ФП/Лукас",
-    "price": 273.35,
     "category": "Сладости",
     "type": "Лукас",
     "manufacturer": "Лукас",
@@ -7428,7 +6603,6 @@ window.PRODUCTS = [
   {
     "id": 826,
     "name": "Слойка Круасан Згущ. молоко 1,44кг ФП/Лукас",
-    "price": 307.69,
     "category": "Сладости",
     "type": "Лукас",
     "manufacturer": "Лукас",
@@ -7437,7 +6611,6 @@ window.PRODUCTS = [
   {
     "id": 827,
     "name": "Слойка Круасан Какао/крем 1,44кг ФП/Лукас",
-    "price": 263.86,
     "category": "Чай и кофе",
     "type": "Лукас",
     "manufacturer": "Лукас",
@@ -7446,7 +6619,6 @@ window.PRODUCTS = [
   {
     "id": 828,
     "name": "Слойка Круасан малина 1,44кг ФП/Лукас",
-    "price": 273.35,
     "category": "Сладости",
     "type": "Лукас",
     "manufacturer": "Лукас",
@@ -7455,7 +6627,6 @@ window.PRODUCTS = [
   {
     "id": 829,
     "name": "Слойка Круасан Маракуйя 1,44кг ФП Лукас",
-    "price": 228.54,
     "category": "Сладости",
     "type": "Лукас",
     "manufacturer": "Лукас",
@@ -7464,7 +6635,6 @@ window.PRODUCTS = [
   {
     "id": 830,
     "name": "Слойка Круасан мол-крем 1,44кг ФП Лукас",
-    "price": 307.69,
     "category": "Сладости",
     "type": "Лукас",
     "manufacturer": "Лукас",
@@ -7473,7 +6643,6 @@ window.PRODUCTS = [
   {
     "id": 831,
     "name": "Слойка Круасан полуниця 1,44кг ФП/Лукас",
-    "price": 273.35,
     "category": "Сладости",
     "type": "Лукас",
     "manufacturer": "Лукас",
@@ -7482,7 +6651,6 @@ window.PRODUCTS = [
   {
     "id": 832,
     "name": "Слойка Круасан фісташка1,44кг ФП/Лукас",
-    "price": 307.69,
     "category": "Сладости",
     "type": "Лукас",
     "manufacturer": "Лукас",
@@ -7491,7 +6659,6 @@ window.PRODUCTS = [
   {
     "id": 833,
     "name": "Грінка \"Добра Грінка\" 110г 1*20",
-    "price": 28.23,
     "category": "Снеки",
     "type": "Мерсі",
     "manufacturer": "Мерсі",
@@ -7500,7 +6667,6 @@ window.PRODUCTS = [
   {
     "id": 834,
     "name": "Грінка \"Добра Грінка\" 130г Пакет 1*20",
-    "price": 27.97,
     "category": "Снеки",
     "type": "Мерсі",
     "manufacturer": "Мерсі",
@@ -7509,7 +6675,6 @@ window.PRODUCTS = [
   {
     "id": 835,
     "name": "Грінка \"Добра Грінка\" 250г  Великий Пакет 1*20",
-    "price": 47.43,
     "category": "Снеки",
     "type": "Мерсі",
     "manufacturer": "Мерсі",
@@ -7518,7 +6683,6 @@ window.PRODUCTS = [
   {
     "id": 836,
     "name": "Мерсі Грінки 100г 1*35",
-    "price": 28.08,
     "category": "Сладости",
     "type": "Мерсі",
     "manufacturer": "Мерсі",
@@ -7527,7 +6691,6 @@ window.PRODUCTS = [
   {
     "id": 837,
     "name": "Мерсі Коржі для торта Медовик 500г 1*12",
-    "price": 65.31,
     "category": "Сладости",
     "type": "Мерсі",
     "manufacturer": "Мерсі",
@@ -7536,7 +6699,6 @@ window.PRODUCTS = [
   {
     "id": 838,
     "name": "Мерсі Коржі для торта Наполеон 400г 1*12",
-    "price": 64.03,
     "category": "Сладости",
     "type": "Мерсі",
     "manufacturer": "Мерсі",
@@ -7545,7 +6707,6 @@ window.PRODUCTS = [
   {
     "id": 839,
     "name": "Бат. АЕРО молочний 30г 1*30",
-    "price": 26.53,
     "category": "Сладости",
     "type": "Нестле",
     "manufacturer": "Мівіна/Батончики Нестле",
@@ -7554,7 +6715,6 @@ window.PRODUCTS = [
   {
     "id": 840,
     "name": "Бат. Кіт-Кат 40г 1*24*192",
-    "price": 35.9,
     "category": "Сладости",
     "type": "Нестле",
     "manufacturer": "Мівіна/Батончики Нестле",
@@ -7563,7 +6723,6 @@ window.PRODUCTS = [
   {
     "id": 841,
     "name": "Бат. Кіт-Кат 64г Кінг сайз 1+1 1*24*96",
-    "price": 52.51,
     "category": "Сладости",
     "type": "Нестле",
     "manufacturer": "Мівіна/Батончики Нестле",
@@ -7572,7 +6731,6 @@ window.PRODUCTS = [
   {
     "id": 842,
     "name": "Бат. Лайн 40г арахіс 1*48",
-    "price": 22.94,
     "category": "Снеки",
     "type": "Нестле",
     "manufacturer": "Мівіна/Батончики Нестле",
@@ -7581,7 +6739,6 @@ window.PRODUCTS = [
   {
     "id": 843,
     "name": "Бат. Лайн 42г стандарт 1*48",
-    "price": 22.94,
     "category": "Сладости",
     "type": "Нестле",
     "manufacturer": "Мівіна/Батончики Нестле",
@@ -7590,7 +6747,6 @@ window.PRODUCTS = [
   {
     "id": 844,
     "name": "Бат. Лайн 90г 2+1 1*24",
-    "price": 47.88,
     "category": "Сладости",
     "type": "Нестле",
     "manufacturer": "Мівіна/Батончики Нестле",
@@ -7599,7 +6755,6 @@ window.PRODUCTS = [
   {
     "id": 845,
     "name": "Бат. Лайн 90г 2+1 Арахіс 1*24",
-    "price": 47.88,
     "category": "Снеки",
     "type": "Нестле",
     "manufacturer": "Мівіна/Батончики Нестле",
@@ -7608,7 +6763,6 @@ window.PRODUCTS = [
   {
     "id": 846,
     "name": "Бат. Натс 42 г 1*24",
-    "price": 35.0,
     "category": "Сладости",
     "type": "Нестле",
     "manufacturer": "Мівіна/Батончики Нестле",
@@ -7617,7 +6771,6 @@ window.PRODUCTS = [
   {
     "id": 847,
     "name": "Бат. Натс 60г Кинг Сайз 1*24",
-    "price": 50.71,
     "category": "Сладости",
     "type": "Нестле",
     "manufacturer": "Мівіна/Батончики Нестле",
@@ -7626,7 +6779,6 @@ window.PRODUCTS = [
   {
     "id": 848,
     "name": "Вафлі Артек 71г класичні 1*45",
-    "price": 21.04,
     "category": "Сладости",
     "type": "Нестле",
     "manufacturer": "Мівіна/Батончики Нестле",
@@ -7635,7 +6787,6 @@ window.PRODUCTS = [
   {
     "id": 849,
     "name": "Вафлі Артек 71г шоколад 1*45",
-    "price": 21.04,
     "category": "Сладости",
     "type": "Нестле",
     "manufacturer": "Мівіна/Батончики Нестле",
@@ -7644,7 +6795,6 @@ window.PRODUCTS = [
   {
     "id": 850,
     "name": "Мівіна Вермішель ш/п 60г Курка 1*72",
-    "price": 16.89,
     "category": "Бакалея",
     "type": "Нестле",
     "manufacturer": "Мівіна/Батончики Нестле",
@@ -7653,7 +6803,6 @@ window.PRODUCTS = [
   {
     "id": 851,
     "name": "Мівіна Пр-ва 160г Курка 1*26",
-    "price": 40.35,
     "category": "Бакалея",
     "type": "Нестле",
     "manufacturer": "Мівіна/Батончики Нестле",
@@ -7662,7 +6811,6 @@ window.PRODUCTS = [
   {
     "id": 852,
     "name": "Мівіна Пр-ва 80г Грибна 1*60",
-    "price": 21.2,
     "category": "Бакалея",
     "type": "Нестле",
     "manufacturer": "Мівіна/Батончики Нестле",
@@ -7671,7 +6819,6 @@ window.PRODUCTS = [
   {
     "id": 853,
     "name": "Мівіна Пр-ва 80г Курка 1*60",
-    "price": 18.92,
     "category": "Бакалея",
     "type": "Нестле",
     "manufacturer": "Мівіна/Батончики Нестле",
@@ -7680,7 +6827,6 @@ window.PRODUCTS = [
   {
     "id": 854,
     "name": "Мівіна Пр-ва 80г М'ясна 1*60",
-    "price": 21.2,
     "category": "Бакалея",
     "type": "Нестле",
     "manufacturer": "Мівіна/Батончики Нестле",
@@ -7689,7 +6835,6 @@ window.PRODUCTS = [
   {
     "id": 855,
     "name": "Мівіна Пюре карт. 37г Вершки 1*30",
-    "price": 21.81,
     "category": "Бакалея",
     "type": "Нестле",
     "manufacturer": "Мівіна/Батончики Нестле",
@@ -7698,7 +6843,6 @@ window.PRODUCTS = [
   {
     "id": 856,
     "name": "Мівіна Пюре карт. 37г Курка 1*30",
-    "price": 21.81,
     "category": "Бакалея",
     "type": "Нестле",
     "manufacturer": "Мівіна/Батончики Нестле",
@@ -7707,7 +6851,6 @@ window.PRODUCTS = [
   {
     "id": 857,
     "name": "Мівіна Суп Курячий з грінками 12г 1*32",
-    "price": 17.46,
     "category": "Снеки",
     "type": "Нестле",
     "manufacturer": "Мівіна/Батончики Нестле",
@@ -7716,7 +6859,6 @@ window.PRODUCTS = [
   {
     "id": 858,
     "name": "Заправка для борща Торчин Болг перец 220г 1*33",
-    "price": 49.25,
     "category": "Бакалея",
     "type": "Нестле",
     "manufacturer": "Торчин",
@@ -7725,7 +6867,6 @@ window.PRODUCTS = [
   {
     "id": 859,
     "name": "Заправка для борща Торчин Буряк дой-пак 220г 1*33",
-    "price": 49.25,
     "category": "Бакалея",
     "type": "Нестле",
     "manufacturer": "Торчин",
@@ -7734,7 +6875,6 @@ window.PRODUCTS = [
   {
     "id": 860,
     "name": "Кетчуп Торчін Лагідний д/п 250г 1*40",
-    "price": 40.06,
     "category": "Бакалея",
     "type": "Нестле",
     "manufacturer": "Торчин",
@@ -7743,7 +6883,6 @@ window.PRODUCTS = [
   {
     "id": 861,
     "name": "Кетчуп Торчін Чілі д/п 250г 1*40",
-    "price": 40.06,
     "category": "Бакалея",
     "type": "Нестле",
     "manufacturer": "Торчин",
@@ -7752,7 +6891,6 @@ window.PRODUCTS = [
   {
     "id": 862,
     "name": "Кетчуп Торчін Шашличний 250г 1*40",
-    "price": 40.06,
     "category": "Бакалея",
     "type": "Нестле",
     "manufacturer": "Торчин",
@@ -7761,7 +6899,6 @@ window.PRODUCTS = [
   {
     "id": 863,
     "name": "Приправа Торчін 10 овочів 250г 1*7",
-    "price": 99.42,
     "category": "Бакалея",
     "type": "Нестле",
     "manufacturer": "Торчин",
@@ -7770,7 +6907,6 @@ window.PRODUCTS = [
   {
     "id": 864,
     "name": "Приправа Торчін 10 овочів 60г 1*20",
-    "price": 23.46,
     "category": "Бакалея",
     "type": "Нестле",
     "manufacturer": "Торчин",
@@ -7779,7 +6915,6 @@ window.PRODUCTS = [
   {
     "id": 865,
     "name": "Соус Соєвий Торчін Класичний 190г 1*12",
-    "price": 49.19,
     "category": "Бакалея",
     "type": "Нестле",
     "manufacturer": "Торчин",
@@ -7788,7 +6923,6 @@ window.PRODUCTS = [
   {
     "id": 866,
     "name": "Олія \"Повний літр\" раф. 1л 1*15",
-    "price": 78.75,
     "category": "Бакалея",
     "type": "Олія",
     "manufacturer": "Олія",
@@ -7797,7 +6931,6 @@ window.PRODUCTS = [
   {
     "id": 867,
     "name": "Олія \"Повний літр\" раф. 2л 1*6",
-    "price": 157.49,
     "category": "Бакалея",
     "type": "Олія",
     "manufacturer": "Олія",
@@ -7806,7 +6939,6 @@ window.PRODUCTS = [
   {
     "id": 868,
     "name": "Олія \"Повний літр\" раф. 3л 1*2",
-    "price": 233.31,
     "category": "Бакалея",
     "type": "Олія",
     "manufacturer": "Олія",
@@ -7815,7 +6947,6 @@ window.PRODUCTS = [
   {
     "id": 869,
     "name": "Олія \"Повний літр\" раф. 5л 1*2",
-    "price": 384.97,
     "category": "Бакалея",
     "type": "Олія",
     "manufacturer": "Олія",
@@ -7824,7 +6955,6 @@ window.PRODUCTS = [
   {
     "id": 870,
     "name": "Олія ЛЮБАВА раф. 10л *2",
-    "price": 632.82,
     "category": "Бакалея",
     "type": "Олія",
     "manufacturer": "Олія",
@@ -7833,7 +6963,6 @@ window.PRODUCTS = [
   {
     "id": 871,
     "name": "Олія Оливкова Маестро карсіа 250мл 1*12",
-    "price": 81.66,
     "category": "Бакалея",
     "type": "Олія",
     "manufacturer": "Олія",
@@ -7842,7 +6971,6 @@ window.PRODUCTS = [
   {
     "id": 872,
     "name": "Олія Оливкова Маестро карсіа 500мл 1*12",
-    "price": 134.16,
     "category": "Бакалея",
     "type": "Олія",
     "manufacturer": "Олія",
@@ -7851,7 +6979,6 @@ window.PRODUCTS = [
   {
     "id": 873,
     "name": "Олія сон. раф Золота Таврія 1л (Картон) 1*15",
-    "price": 72.09,
     "category": "Бакалея",
     "type": "Олія",
     "manufacturer": "Олія",
@@ -7860,7 +6987,6 @@ window.PRODUCTS = [
   {
     "id": 874,
     "name": "Олія сон. раф Радема 3л 1*4",
-    "price": 174.67,
     "category": "Бакалея",
     "type": "Олія",
     "manufacturer": "Олія",
@@ -7869,7 +6995,6 @@ window.PRODUCTS = [
   {
     "id": 875,
     "name": "Оцет 1л яблучний ПЕТ 1*8",
-    "price": 18.67,
     "category": "Бакалея",
     "type": "Олія",
     "manufacturer": "Олія",
@@ -7878,7 +7003,6 @@ window.PRODUCTS = [
   {
     "id": 876,
     "name": "Оцет 9% 1л Капелька  1*8",
-    "price": 16.34,
     "category": "Бакалея",
     "type": "Олія",
     "manufacturer": "Олія",
@@ -7887,7 +7011,6 @@ window.PRODUCTS = [
   {
     "id": 877,
     "name": "Оцет 9% 1л Смачний світ 1*12",
-    "price": 16.81,
     "category": "Бакалея",
     "type": "Олія",
     "manufacturer": "Олія",
@@ -7896,7 +7019,6 @@ window.PRODUCTS = [
   {
     "id": 878,
     "name": "Оцет Кухня яблучний 6% 500мл 1*15",
-    "price": 20.79,
     "category": "Бакалея",
     "type": "Олія",
     "manufacturer": "Олія",
@@ -7905,7 +7027,6 @@ window.PRODUCTS = [
   {
     "id": 879,
     "name": "Аірвейс Мята 14г 1*30",
-    "price": 19.09,
     "category": "Сладости",
     "type": "Орбіт",
     "manufacturer": "Орбіт",
@@ -7914,7 +7035,6 @@ window.PRODUCTS = [
   {
     "id": 880,
     "name": "Орбіт Вайт класік 14г 1*30",
-    "price": 20.33,
     "category": "Сладости",
     "type": "Орбіт",
     "manufacturer": "Орбіт",
@@ -7923,7 +7043,6 @@ window.PRODUCTS = [
   {
     "id": 881,
     "name": "Орбіт Весела лохина 14г 1*30",
-    "price": 20.33,
     "category": "Сладости",
     "type": "Орбіт",
     "manufacturer": "Орбіт",
@@ -7932,7 +7051,6 @@ window.PRODUCTS = [
   {
     "id": 882,
     "name": "Орбіт Вінтерфреш 14г 1*30",
-    "price": 20.33,
     "category": "Сладости",
     "type": "Орбіт",
     "manufacturer": "Орбіт",
@@ -7941,7 +7059,6 @@ window.PRODUCTS = [
   {
     "id": 883,
     "name": "Орбіт Евкаліпт 14г 1*30",
-    "price": 20.33,
     "category": "Сладости",
     "type": "Орбіт",
     "manufacturer": "Орбіт",
@@ -7950,7 +7067,6 @@ window.PRODUCTS = [
   {
     "id": 884,
     "name": "Орбіт Екстра Баблмінт 14г 1*30",
-    "price": 20.33,
     "category": "Сладости",
     "type": "Орбіт",
     "manufacturer": "Орбіт",
@@ -7959,7 +7075,6 @@ window.PRODUCTS = [
   {
     "id": 885,
     "name": "Орбіт Екстра м'ята 14г 1*30",
-    "price": 20.33,
     "category": "Сладости",
     "type": "Орбіт",
     "manufacturer": "Орбіт",
@@ -7968,7 +7083,6 @@ window.PRODUCTS = [
   {
     "id": 886,
     "name": "Орбіт ЕКСТРА Пейпермінт 14г 1*30",
-    "price": 20.33,
     "category": "Сладости",
     "type": "Орбіт",
     "manufacturer": "Орбіт",
@@ -7977,7 +7091,6 @@ window.PRODUCTS = [
   {
     "id": 887,
     "name": "Орбіт Екстра Полуниця 14г 1*30",
-    "price": 20.33,
     "category": "Сладости",
     "type": "Орбіт",
     "manufacturer": "Орбіт",
@@ -7986,7 +7099,6 @@ window.PRODUCTS = [
   {
     "id": 888,
     "name": "Орбіт Кавун 14г 1*30",
-    "price": 20.33,
     "category": "Сладости",
     "type": "Орбіт",
     "manufacturer": "Орбіт",
@@ -7995,7 +7107,6 @@ window.PRODUCTS = [
   {
     "id": 889,
     "name": "Орбіт Маліна-гранат 14г 1*30",
-    "price": 20.33,
     "category": "Сладости",
     "type": "Орбіт",
     "manufacturer": "аліна-гранат 14г 1*30",
@@ -8004,7 +7115,6 @@ window.PRODUCTS = [
   {
     "id": 890,
     "name": "Орбіт Прохолодна м'ята 14г 1*30",
-    "price": 20.33,
     "category": "Сладости",
     "type": "Орбіт",
     "manufacturer": "Орбіт",
@@ -8013,7 +7123,6 @@ window.PRODUCTS = [
   {
     "id": 891,
     "name": "Орбіт Солодка м'ята 14г 1*30",
-    "price": 20.33,
     "category": "Сладости",
     "type": "Орбіт",
     "manufacturer": "Орбіт",
@@ -8022,7 +7131,6 @@ window.PRODUCTS = [
   {
     "id": 892,
     "name": "Орбіт фруктовий коктейль 14г 1*30",
-    "price": 20.33,
     "category": "Сладости",
     "type": "Орбіт",
     "manufacturer": "Орбіт",
@@ -8031,7 +7139,6 @@ window.PRODUCTS = [
   {
     "id": 893,
     "name": "Орбіт Яблуко 14г 1*30",
-    "price": 20.33,
     "category": "Сладости",
     "type": "Орбіт",
     "manufacturer": "Орбіт",
@@ -8040,7 +7147,6 @@ window.PRODUCTS = [
   {
     "id": 894,
     "name": "ДЕКО Глазур зі смаком Ванілі біла 75г. 1*70",
-    "price": 8.9,
     "category": "Бакалея",
     "type": "Пасхальна продукція",
     "manufacturer": "Пасхальна продукція",
@@ -8049,7 +7155,6 @@ window.PRODUCTS = [
   {
     "id": 895,
     "name": "Деко Набір барвників для яєць 5 кольорів 15г *20",
-    "price": 8.98,
     "category": "Прочее",
     "type": "Пасхальна продукція",
     "manufacturer": "Пасхальна продукція",
@@ -8058,7 +7163,6 @@ window.PRODUCTS = [
   {
     "id": 896,
     "name": "ЛЮБ Паперові Форми для випічки Ассорті 100г. 70*85 *50",
-    "price": 3.91,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пасхальна продукція",
     "manufacturer": "Пасхальна продукція",
@@ -8067,7 +7171,6 @@ window.PRODUCTS = [
   {
     "id": 897,
     "name": "ЛЮБ Паперові Форми для випічки Ассорті 200г. 90*85 *50",
-    "price": 5.01,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пасхальна продукція",
     "manufacturer": "Пасхальна продукція",
@@ -8076,7 +7179,6 @@ window.PRODUCTS = [
   {
     "id": 898,
     "name": "ЛЮБ Паперові Форми для випічки Ассорті 300г. 110*85 *50",
-    "price": 5.75,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пасхальна продукція",
     "manufacturer": "Пасхальна продукція",
@@ -8085,7 +7187,6 @@ window.PRODUCTS = [
   {
     "id": 899,
     "name": "ЛЮБ Паперові Форми для випічки Ассорті 500г. 130*85 *50",
-    "price": 6.73,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пасхальна продукція",
     "manufacturer": "Пасхальна продукція",
@@ -8094,7 +7195,6 @@ window.PRODUCTS = [
   {
     "id": 900,
     "name": "ЛЮБ Посипка МІКС Асорті Фігурна 5г*25*400",
-    "price": 1.96,
     "category": "Бакалея",
     "type": "Пасхальна продукція",
     "manufacturer": "Пасхальна продукція",
@@ -8103,7 +7203,6 @@ window.PRODUCTS = [
   {
     "id": 901,
     "name": "ЛЮБ Посипка МІКС Кругла 5г*25* 400",
-    "price": 1.22,
     "category": "Бакалея",
     "type": "Пасхальна продукція",
     "manufacturer": "Пасхальна продукція",
@@ -8112,7 +7211,6 @@ window.PRODUCTS = [
   {
     "id": 902,
     "name": "ЛЮБ Посипка МІКС Паличка 5г*25* 400",
-    "price": 1.22,
     "category": "Бакалея",
     "type": "Пасхальна продукція",
     "manufacturer": "Пасхальна продукція",
@@ -8121,7 +7219,6 @@ window.PRODUCTS = [
   {
     "id": 903,
     "name": "ЛЮБ Посипка стік 3шт Класична мікс 15г*100",
-    "price": 8.56,
     "category": "Бакалея",
     "type": "Пасхальна продукція",
     "manufacturer": "Пасхальна продукція",
@@ -8130,7 +7227,6 @@ window.PRODUCTS = [
   {
     "id": 904,
     "name": "ЛЮБ Посипка стік 4шт.№1 Перламутро",
-    "price": 9.78,
     "category": "Бакалея",
     "type": "Пасхальна продукція",
     "manufacturer": "Пасхальна продукція",
@@ -8139,7 +7235,6 @@ window.PRODUCTS = [
   {
     "id": 905,
     "name": "ЛЮБ Прикраса Маленкі бджілки",
-    "price": 30.56,
     "category": "Прочее",
     "type": "Пасхальна продукція",
     "manufacturer": "Пасхальна продукція",
@@ -8148,7 +7243,6 @@ window.PRODUCTS = [
   {
     "id": 906,
     "name": "ЛЮБ Прикраса Маленкі бедрики",
-    "price": 30.56,
     "category": "Прочее",
     "type": "Пасхальна продукція",
     "manufacturer": "Пасхальна продукція",
@@ -8157,7 +7251,6 @@ window.PRODUCTS = [
   {
     "id": 907,
     "name": "ЛЮБ Прикраса Метелики казкові",
-    "price": 47.66,
     "category": "Прочее",
     "type": "Пасхальна продукція",
     "manufacturer": "Пасхальна продукція",
@@ -8166,7 +7259,6 @@ window.PRODUCTS = [
   {
     "id": 908,
     "name": "ЛЮБ Прикраса Сонячний Луг",
-    "price": 42.78,
     "category": "Прочее",
     "type": "Пасхальна продукція",
     "manufacturer": "Пасхальна продукція",
@@ -8175,7 +7267,6 @@ window.PRODUCTS = [
   {
     "id": 909,
     "name": "ЛЮБ Термозбіжка пасхальна АССОРІ 1*10",
-    "price": 3.97,
     "category": "Прочее",
     "type": "Пасхальна продукція",
     "manufacturer": "Пасхальна продукція",
@@ -8184,7 +7275,6 @@ window.PRODUCTS = [
   {
     "id": 910,
     "name": "ПС ЛЮБ Прикраса Зайчик з метеликами *24",
-    "price": 36.63,
     "category": "Прочее",
     "type": "Пасхальна продукція",
     "manufacturer": "Пасхальна продукція",
@@ -8193,7 +7283,6 @@ window.PRODUCTS = [
   {
     "id": 911,
     "name": "ПС ЛЮБ Прикраса Кумедні курчатка *40",
-    "price": 26.88,
     "category": "Прочее",
     "type": "Пасхальна продукція",
     "manufacturer": "Пасхальна продукція",
@@ -8202,7 +7291,6 @@ window.PRODUCTS = [
   {
     "id": 912,
     "name": "ПС ЛЮБ Прикраса Курчата в шкарлупі *21",
-    "price": 47.66,
     "category": "Прочее",
     "type": "Пасхальна продукція",
     "manufacturer": "Пасхальна продукція",
@@ -8211,7 +7299,6 @@ window.PRODUCTS = [
   {
     "id": 913,
     "name": "ПС ЛЮБ Прикраса Набір пасхальний№1  *24",
-    "price": 37.88,
     "category": "Прочее",
     "type": "Пасхальна продукція",
     "manufacturer": "Пасхальна продукція",
@@ -8220,7 +7307,6 @@ window.PRODUCTS = [
   {
     "id": 914,
     "name": "ПС ЛЮБ Прикраса Фіалка з посипкою *28",
-    "price": 22.4,
     "category": "Прочее",
     "type": "Пасхальна продукція",
     "manufacturer": "Пасхальна продукція",
@@ -8229,7 +7315,6 @@ window.PRODUCTS = [
   {
     "id": 915,
     "name": "ПС ЛЮБ Прикраса ХВ з квітами та посипкою *28",
-    "price": 22.4,
     "category": "Прочее",
     "type": "Пасхальна продукція",
     "manufacturer": "Пасхальна продукція",
@@ -8238,7 +7323,6 @@ window.PRODUCTS = [
   {
     "id": 916,
     "name": "ПС ЛЮБ Прикраса Хрестик з посипкой *28",
-    "price": 22.4,
     "category": "Прочее",
     "type": "Пасхальна продукція",
     "manufacturer": "Пасхальна продукція",
@@ -8247,7 +7331,6 @@ window.PRODUCTS = [
   {
     "id": 917,
     "name": "ПС ЛЮБ Прикраса Янголятко з посипкою *28",
-    "price": 22.4,
     "category": "Прочее",
     "type": "Пасхальна продукція",
     "manufacturer": "Пасхальна продукція",
@@ -8256,7 +7339,6 @@ window.PRODUCTS = [
   {
     "id": 918,
     "name": "Пр-ва Іделія 12 овочів та трав  60г  1*20",
-    "price": 23.47,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8265,7 +7347,6 @@ window.PRODUCTS = [
   {
     "id": 919,
     "name": "Вермішель РОЛТІК зі смаком курки 60г *104",
-    "price": 8.83,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8274,7 +7355,6 @@ window.PRODUCTS = [
   {
     "id": 920,
     "name": "Ріва В-ль Гриби 75г (тарілка) 1*24",
-    "price": 36.26,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8283,7 +7363,6 @@ window.PRODUCTS = [
   {
     "id": 921,
     "name": "Ріва В-ль Курка 75г (тарілка) 1*24",
-    "price": 36.26,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8292,7 +7371,6 @@ window.PRODUCTS = [
   {
     "id": 922,
     "name": "Ріва В-ль Свинина 75г (тарілка) 1*24",
-    "price": 34.57,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8301,7 +7379,6 @@ window.PRODUCTS = [
   {
     "id": 923,
     "name": "Ріва В-ль Яловичина 75г (тарілка) 1*24",
-    "price": 36.26,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8310,7 +7387,6 @@ window.PRODUCTS = [
   {
     "id": 924,
     "name": "Ріва Вермішель Курка ЕКСПОРТ 65г 1*24",
-    "price": 20.41,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8319,7 +7395,6 @@ window.PRODUCTS = [
   {
     "id": 925,
     "name": "Ріва Вермішель ш/п 60г Гриби 1*60",
-    "price": 12.12,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8328,7 +7403,6 @@ window.PRODUCTS = [
   {
     "id": 926,
     "name": "Ріва Вермішель ш/п 60г Курка 1*60",
-    "price": 14.85,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8337,7 +7411,6 @@ window.PRODUCTS = [
   {
     "id": 927,
     "name": "Ріва Вермішель ш/п 60г Курка гостра 1*60",
-    "price": 12.12,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8346,7 +7419,6 @@ window.PRODUCTS = [
   {
     "id": 928,
     "name": "Ріва Вермішель ш/п 60г Сир та бекон 1*60",
-    "price": 12.12,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8355,7 +7427,6 @@ window.PRODUCTS = [
   {
     "id": 929,
     "name": "Ріва Крем-суп Грибний/крутони 15,5г 1*28",
-    "price": 18.32,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8364,7 +7435,6 @@ window.PRODUCTS = [
   {
     "id": 930,
     "name": "Ріва Крем-суп курка/крутони 17г 1*28",
-    "price": 18.32,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8373,7 +7443,6 @@ window.PRODUCTS = [
   {
     "id": 931,
     "name": "Ріва Крем-суп Курячий з локшиною 17г 1*28",
-    "price": 18.32,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8382,7 +7451,6 @@ window.PRODUCTS = [
   {
     "id": 932,
     "name": "Ріва Локшина Курка 85г 1*20",
-    "price": 23.8,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8391,7 +7459,6 @@ window.PRODUCTS = [
   {
     "id": 933,
     "name": "Ріва Локшина Смажена Курка 85г 1*20",
-    "price": 23.8,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8400,7 +7467,6 @@ window.PRODUCTS = [
   {
     "id": 934,
     "name": "Ріва Локшина Яловичина 85г 1*20",
-    "price": 23.8,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8409,7 +7475,6 @@ window.PRODUCTS = [
   {
     "id": 935,
     "name": "Ріва Пр-ва 12 овочів 60г 1*28",
-    "price": 16.36,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8418,7 +7483,6 @@ window.PRODUCTS = [
   {
     "id": 936,
     "name": "Ріва Пр-ва 150г Курка 1*20",
-    "price": 29.17,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8427,7 +7491,6 @@ window.PRODUCTS = [
   {
     "id": 937,
     "name": "Ріва Пр-ва 80г Грибна 1*25",
-    "price": 16.36,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8436,7 +7499,6 @@ window.PRODUCTS = [
   {
     "id": 938,
     "name": "Ріва Пр-ва 80г Курка 1*25",
-    "price": 21.37,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8445,7 +7507,6 @@ window.PRODUCTS = [
   {
     "id": 939,
     "name": "Ріва Пр-ва 80г М'ясна 1*25",
-    "price": 16.36,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8454,7 +7515,6 @@ window.PRODUCTS = [
   {
     "id": 940,
     "name": "Ріва Пюре пакет 40г Білий Гриб 1*24",
-    "price": 25.95,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8463,7 +7523,6 @@ window.PRODUCTS = [
   {
     "id": 941,
     "name": "Ріва Пюре пакет 40г Вершки 1*24",
-    "price": 25.95,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8472,7 +7531,6 @@ window.PRODUCTS = [
   {
     "id": 942,
     "name": "Ріва Пюре пакет 40г Курка 1*24",
-    "price": 25.95,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8481,7 +7539,6 @@ window.PRODUCTS = [
   {
     "id": 943,
     "name": "Ріва Пюре пакет 40г Яловичина 1*24",
-    "price": 25.95,
     "category": "Бакалея",
     "type": "Ріва",
     "manufacturer": "Ріва",
@@ -8490,7 +7547,6 @@ window.PRODUCTS = [
   {
     "id": 944,
     "name": "Ваф. цукерки Сливки-ленивки 1кг",
-    "price": 236.04,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8499,7 +7555,6 @@ window.PRODUCTS = [
   {
     "id": 945,
     "name": "Вафельні батончики Рошетто Милк 34г 1*25*200",
-    "price": 9.22,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8508,7 +7563,6 @@ window.PRODUCTS = [
   {
     "id": 946,
     "name": "Вафельні батончики Рошетто Пенат 34г 1*25*200",
-    "price": 9.21,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8517,7 +7571,6 @@ window.PRODUCTS = [
   {
     "id": 947,
     "name": "Вафельні трубочки Konafetto горіхова начинка 156г",
-    "price": 31.85,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8526,7 +7579,6 @@ window.PRODUCTS = [
   {
     "id": 948,
     "name": "Вафельні трубочки глазуровані Konafetto BLANC 1кг 1*5",
-    "price": 266.64,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8535,7 +7587,6 @@ window.PRODUCTS = [
   {
     "id": 949,
     "name": "Вафельні трубочки глазуровані Konafetto NERO 1кг 1*5",
-    "price": 266.64,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8544,7 +7595,6 @@ window.PRODUCTS = [
   {
     "id": 950,
     "name": "Вафлі Ваферс кранч",
-    "price": 37.96,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8553,7 +7603,6 @@ window.PRODUCTS = [
   {
     "id": 951,
     "name": "Вафлі глазуровані Ленива Корівка 1кг Рошен",
-    "price": 240.76,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8562,7 +7611,6 @@ window.PRODUCTS = [
   {
     "id": 952,
     "name": "Вафлі Рошен Ваферс 216г чоко 1*24",
-    "price": 53.33,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8571,7 +7619,6 @@ window.PRODUCTS = [
   {
     "id": 953,
     "name": "Вафлі Рошен Ваферс 72г молоко 1*22",
-    "price": 17.34,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8580,7 +7627,6 @@ window.PRODUCTS = [
   {
     "id": 954,
     "name": "Галаретка Рошен цукерки 1кг 1*9",
-    "price": 247.59,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8589,7 +7635,6 @@ window.PRODUCTS = [
   {
     "id": 955,
     "name": "Джеллі цукерки 1кг 1*10",
-    "price": 133.11,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8598,7 +7643,6 @@ window.PRODUCTS = [
   {
     "id": 956,
     "name": "ІРИС Milky Splash (Стакан молока) 1кг 1*5",
-    "price": 236.04,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8607,7 +7651,6 @@ window.PRODUCTS = [
   {
     "id": 957,
     "name": "ІРИС Minky Binky з желейною начинкою 1кг 1*6",
-    "price": 154.92,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8616,7 +7659,6 @@ window.PRODUCTS = [
   {
     "id": 958,
     "name": "ІРИС Тоффі Юміс Рошен 1кг 1*7",
-    "price": 158.72,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8625,7 +7667,6 @@ window.PRODUCTS = [
   {
     "id": 959,
     "name": "К-ль Барбарис (Карамелькино) Рошен 1кг 1*8",
-    "price": 124.91,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8634,7 +7675,6 @@ window.PRODUCTS = [
   {
     "id": 960,
     "name": "К-ль Бері  1*8",
-    "price": 133.11,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8643,7 +7683,6 @@ window.PRODUCTS = [
   {
     "id": 961,
     "name": "К-ль Бім-Бом 1кг 1*8",
-    "price": 124.91,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8652,7 +7691,6 @@ window.PRODUCTS = [
   {
     "id": 962,
     "name": "К-ль ДЖУС Мікс 1кг 1*8",
-    "price": 124.91,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8661,7 +7699,6 @@ window.PRODUCTS = [
   {
     "id": 963,
     "name": "К-ль Дюшес Рошен 1кг 1*8",
-    "price": 127.4,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8670,7 +7707,6 @@ window.PRODUCTS = [
   {
     "id": 964,
     "name": "К-ль ЕВКАЛІПТ-ментол 1кг 1*8",
-    "price": 133.11,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8679,7 +7715,6 @@ window.PRODUCTS = [
   {
     "id": 965,
     "name": "К-ль Еклер 1кг 1*7",
-    "price": 190.45,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8688,7 +7723,6 @@ window.PRODUCTS = [
   {
     "id": 966,
     "name": "К-ль Коконат 1 кг*7",
-    "price": 144.03,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8697,7 +7731,6 @@ window.PRODUCTS = [
   {
     "id": 967,
     "name": "К-ль КофеLike 1кг 1*7",
-    "price": 164.85,
     "category": "Чай и кофе",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8706,7 +7739,6 @@ window.PRODUCTS = [
   {
     "id": 968,
     "name": "К-ль Мінтекс +Лемон  1кг 1*9",
-    "price": 133.11,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8715,7 +7747,6 @@ window.PRODUCTS = [
   {
     "id": 969,
     "name": "К-ль Мінтекс +Лісова ягода  1кг 1*9",
-    "price": 133.11,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8724,7 +7755,6 @@ window.PRODUCTS = [
   {
     "id": 970,
     "name": "К-ль Мінтекс мінт 1кг 1*9",
-    "price": 133.11,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8733,7 +7763,6 @@ window.PRODUCTS = [
   {
     "id": 971,
     "name": "К-ль Молочна краплина 1кг 1*7",
-    "price": 164.85,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8742,7 +7771,6 @@ window.PRODUCTS = [
   {
     "id": 972,
     "name": "К-ль Рачки Рошен 1кг 1*7",
-    "price": 164.85,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8751,7 +7779,6 @@ window.PRODUCTS = [
   {
     "id": 973,
     "name": "К-ль Рошен Yogurtini 1кг 1*8",
-    "price": 141.74,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8760,7 +7787,6 @@ window.PRODUCTS = [
   {
     "id": 974,
     "name": "К-ль Рошен Баттер-Мілк 1кг 1*8",
-    "price": 151.01,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8769,7 +7795,6 @@ window.PRODUCTS = [
   {
     "id": 975,
     "name": "К-ль Цитрусовий Мікс 1кг 1*7",
-    "price": 124.91,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8778,7 +7803,6 @@ window.PRODUCTS = [
   {
     "id": 976,
     "name": "К-ль Шипучка 1 кг*7",
-    "price": 154.03,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8787,7 +7811,6 @@ window.PRODUCTS = [
   {
     "id": 977,
     "name": "Канді Нат м\"яка карамель з арахісом (крас) 1кг 1*8",
-    "price": 236.04,
     "category": "Снеки",
     "type": "Канді",
     "manufacturer": "яка карамель з арахісом (крас) 1кг 1*8",
@@ -8796,7 +7819,6 @@ window.PRODUCTS = [
   {
     "id": 978,
     "name": "Канді Нат Нуга карамель з арахісом (чорна) 1кг 1*5",
-    "price": 236.04,
     "category": "Снеки",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8805,7 +7827,6 @@ window.PRODUCTS = [
   {
     "id": 979,
     "name": "Корівка Roshen 1кг 1*7",
-    "price": 142.01,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8814,7 +7835,6 @@ window.PRODUCTS = [
   {
     "id": 980,
     "name": "Лолліпопс Гум кола 0,92кг 1*9",
-    "price": 146.01,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8823,7 +7843,6 @@ window.PRODUCTS = [
   {
     "id": 981,
     "name": "Лолліпопс Гум фруктовий мікс 0,92кг 1*9",
-    "price": 146.01,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8832,7 +7851,6 @@ window.PRODUCTS = [
   {
     "id": 982,
     "name": "Лолліпопс з йогуртовими смаками 0,92кг 1*9",
-    "price": 146.01,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8841,7 +7859,6 @@ window.PRODUCTS = [
   {
     "id": 983,
     "name": "Лолліпопс з коктельними смаками 0,92кг 1*9",
-    "price": 146.01,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8850,7 +7867,6 @@ window.PRODUCTS = [
   {
     "id": 984,
     "name": "Мрія Ванілін 2г 1*98",
-    "price": 3.44,
     "category": "Бакалея",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8859,7 +7875,6 @@ window.PRODUCTS = [
   {
     "id": 985,
     "name": "Мрія Ванільний цукор 10г 1*58",
-    "price": 1.9,
     "category": "Бакалея",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8868,7 +7883,6 @@ window.PRODUCTS = [
   {
     "id": 986,
     "name": "Мрія Желатин 25г 1*42",
-    "price": 16.41,
     "category": "Бакалея",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8877,7 +7891,6 @@ window.PRODUCTS = [
   {
     "id": 987,
     "name": "Мрія Желе Ананас 78г 1*56",
-    "price": 16.51,
     "category": "Бакалея",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8886,7 +7899,6 @@ window.PRODUCTS = [
   {
     "id": 988,
     "name": "Мрія Желе Апельсин 78г 1*56",
-    "price": 16.51,
     "category": "Бакалея",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8895,7 +7907,6 @@ window.PRODUCTS = [
   {
     "id": 989,
     "name": "Мрія Желе Вишня 78г 1*56",
-    "price": 16.51,
     "category": "Бакалея",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8904,7 +7915,6 @@ window.PRODUCTS = [
   {
     "id": 990,
     "name": "Мрія Желе Екзотік 78г 1*56",
-    "price": 16.51,
     "category": "Бакалея",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8913,7 +7923,6 @@ window.PRODUCTS = [
   {
     "id": 991,
     "name": "Мрія Желе Ківі 78г 1*56",
-    "price": 16.51,
     "category": "Бакалея",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8922,7 +7931,6 @@ window.PRODUCTS = [
   {
     "id": 992,
     "name": "Мрія Желе Лісові ягоди 78г 1*56",
-    "price": 16.51,
     "category": "Бакалея",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8931,7 +7939,6 @@ window.PRODUCTS = [
   {
     "id": 993,
     "name": "Мрія Желе Полуниця 78г 1*56",
-    "price": 16.51,
     "category": "Бакалея",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8940,7 +7947,6 @@ window.PRODUCTS = [
   {
     "id": 994,
     "name": "Мрія Какао-порошок 22% ЕКСТРА 60г 1*26",
-    "price": 69.31,
     "category": "Бакалея",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8949,7 +7955,6 @@ window.PRODUCTS = [
   {
     "id": 995,
     "name": "Мрія Какао-порошок 80г 1*40",
-    "price": 75.66,
     "category": "Бакалея",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8958,7 +7963,6 @@ window.PRODUCTS = [
   {
     "id": 996,
     "name": "Мрія Кориця мелена 15г 1*38",
-    "price": 8.38,
     "category": "Бакалея",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8967,7 +7971,6 @@ window.PRODUCTS = [
   {
     "id": 997,
     "name": "Мрія Лавровий лист УБ 10г 1*80",
-    "price": 9.65,
     "category": "Бакалея",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8976,7 +7979,6 @@ window.PRODUCTS = [
   {
     "id": 998,
     "name": "Мрія Лимона кислота 100г 1*48",
-    "price": 15.02,
     "category": "Бакалея",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8985,7 +7987,6 @@ window.PRODUCTS = [
   {
     "id": 999,
     "name": "Мрія Лимона кислота 170г Велика 1*26",
-    "price": 27.04,
     "category": "Бакалея",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -8994,7 +7995,6 @@ window.PRODUCTS = [
   {
     "id": 1000,
     "name": "Мрія Паприка Копчена Мелена 20г 1*34",
-    "price": 15.16,
     "category": "Бакалея",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9003,7 +8003,6 @@ window.PRODUCTS = [
   {
     "id": 1001,
     "name": "Мрія Паприка Мелена 20г 1*34",
-    "price": 8.28,
     "category": "Бакалея",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9012,7 +8011,6 @@ window.PRODUCTS = [
   {
     "id": 1002,
     "name": "Мрія Перець Духмяний Горошок 15г 1*30",
-    "price": 19.27,
     "category": "Бакалея",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9021,7 +8019,6 @@ window.PRODUCTS = [
   {
     "id": 1003,
     "name": "Мрія Перець ЧЕРВОНИЙ Мелений 20г 1*38",
-    "price": 7.06,
     "category": "Бакалея",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9030,7 +8027,6 @@ window.PRODUCTS = [
   {
     "id": 1004,
     "name": "Мрія Перець Чорний горошок 20г 1*32",
-    "price": 15.69,
     "category": "Бакалея",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9039,7 +8035,6 @@ window.PRODUCTS = [
   {
     "id": 1005,
     "name": "Мрія Перець Чорний Мелений 20г 1*38",
-    "price": 15.69,
     "category": "Бакалея",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9048,7 +8043,6 @@ window.PRODUCTS = [
   {
     "id": 1006,
     "name": "Мрія Часник гран. сушений 15г 1*42",
-    "price": 14.27,
     "category": "Бакалея",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9057,7 +8051,6 @@ window.PRODUCTS = [
   {
     "id": 1007,
     "name": "Печиво до кави Пряжене молоко Рошен 185г 1*28",
-    "price": 22.68,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9066,7 +8059,6 @@ window.PRODUCTS = [
   {
     "id": 1008,
     "name": "Печиво до кави Пряжене молоко Рошен 370г 1*24",
-    "price": 45.38,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9075,7 +8067,6 @@ window.PRODUCTS = [
   {
     "id": 1009,
     "name": "Печиво Ловіта 127г Фундук",
-    "price": 36.66,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9084,7 +8075,6 @@ window.PRODUCTS = [
   {
     "id": 1010,
     "name": "Печиво Ловіта 135г Джеллі з клуб. нач.",
-    "price": 37.07,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9093,7 +8083,6 @@ window.PRODUCTS = [
   {
     "id": 1011,
     "name": "Печиво Ловіта 150г Чоко",
-    "price": 36.66,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9102,7 +8091,6 @@ window.PRODUCTS = [
   {
     "id": 1012,
     "name": "Фуджента цукерки 0,785кг 1*9",
-    "price": 111.47,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9111,7 +8099,6 @@ window.PRODUCTS = [
   {
     "id": 1013,
     "name": "Цукерки Crispelle 1кг 1*6",
-    "price": 354.02,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9120,7 +8107,6 @@ window.PRODUCTS = [
   {
     "id": 1014,
     "name": "Цукерки Ice Cherry 1кг 1*9",
-    "price": 247.59,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9129,7 +8115,6 @@ window.PRODUCTS = [
   {
     "id": 1015,
     "name": "Цукерки Sparkling snow 1кг 1*5",
-    "price": 334.54,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9138,7 +8123,6 @@ window.PRODUCTS = [
   {
     "id": 1016,
     "name": "Цукерки Бо! Бер 1кг *5",
-    "price": 234.89,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9147,7 +8131,6 @@ window.PRODUCTS = [
   {
     "id": 1017,
     "name": "Цукерки Бо! Бер Halloween 1кг *5",
-    "price": 236.39,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9156,7 +8139,6 @@ window.PRODUCTS = [
   {
     "id": 1018,
     "name": "Цукерки Джоні Крокер Peanat 1кг 1*4",
-    "price": 266.64,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9165,7 +8147,6 @@ window.PRODUCTS = [
   {
     "id": 1019,
     "name": "Цукерки Джоні Крокер Коко Нат 1кг 1*4",
-    "price": 218.13,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9174,7 +8155,6 @@ window.PRODUCTS = [
   {
     "id": 1020,
     "name": "Цукерки Джоні Крокер Мілк 1кг 1*4",
-    "price": 266.64,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9183,7 +8163,6 @@ window.PRODUCTS = [
   {
     "id": 1021,
     "name": "Цукерки Джоні Крокер Чоко 1кг 1*4",
-    "price": 266.64,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9192,7 +8171,6 @@ window.PRODUCTS = [
   {
     "id": 1022,
     "name": "Цукерки Крок з арахісовою пастою 1кг 1*8",
-    "price": 198.29,
     "category": "Снеки",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9201,7 +8179,6 @@ window.PRODUCTS = [
   {
     "id": 1023,
     "name": "Цукерки Крок&Го з арахісом 1кг 1*7",
-    "price": 203.16,
     "category": "Снеки",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9210,7 +8187,6 @@ window.PRODUCTS = [
   {
     "id": 1024,
     "name": "Цукерки Мілаксі 1кг *4",
-    "price": 224.27,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9219,7 +8195,6 @@ window.PRODUCTS = [
   {
     "id": 1025,
     "name": "Цукерки Сорренто 2кг 1*5",
-    "price": 373.88,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9228,7 +8203,6 @@ window.PRODUCTS = [
   {
     "id": 1026,
     "name": "Цукерки Флаксі кокос 0,5кг*8",
-    "price": 118.02,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9237,7 +8211,6 @@ window.PRODUCTS = [
   {
     "id": 1027,
     "name": "Цукерки Флексі какао 0,5кг 1*8",
-    "price": 118.02,
     "category": "Чай и кофе",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9246,7 +8219,6 @@ window.PRODUCTS = [
   {
     "id": 1028,
     "name": "Чоколатерія Цукерки шок та пралінові коробка 184г",
-    "price": 328.86,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9255,7 +8227,6 @@ window.PRODUCTS = [
   {
     "id": 1029,
     "name": "Шалена Бджілка Фруті 1кг 1*9",
-    "price": 161.9,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9264,7 +8235,6 @@ window.PRODUCTS = [
   {
     "id": 1030,
     "name": "Шок. цукерки Кара-Кум РОШЕН 1кг 1*7",
-    "price": 440.34,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9273,7 +8243,6 @@ window.PRODUCTS = [
   {
     "id": 1031,
     "name": "Шок. цукерки Ко-ко Choko White 1кг 1*5",
-    "price": 354.02,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9282,7 +8251,6 @@ window.PRODUCTS = [
   {
     "id": 1032,
     "name": "Шок. цукерки Ліщина 1кг 1*6",
-    "price": 440.34,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9291,7 +8259,6 @@ window.PRODUCTS = [
   {
     "id": 1033,
     "name": "Шок. цукерки Ромашка РОШЕН 1кг 1*9",
-    "price": 218.13,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9300,7 +8267,6 @@ window.PRODUCTS = [
   {
     "id": 1034,
     "name": "Шок. цукерки Червоний мак РОШЕН 1кг 1*7",
-    "price": 361.97,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9309,7 +8275,6 @@ window.PRODUCTS = [
   {
     "id": 1035,
     "name": "Шоколад Лакмі  85г мололчний пористий з молочною нач. з кріспі 1*17",
-    "price": 41.11,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9318,7 +8283,6 @@ window.PRODUCTS = [
   {
     "id": 1036,
     "name": "Шоколад Лакмі  90г молочний 1*22",
-    "price": 38.02,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9327,7 +8291,6 @@ window.PRODUCTS = [
   {
     "id": 1037,
     "name": "Шоколад Лакмі  90г молочний з арахісом ,карам.та арах. начнкою 87г 1*22",
-    "price": 41.11,
     "category": "Снеки",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9336,7 +8299,6 @@ window.PRODUCTS = [
   {
     "id": 1038,
     "name": "Шоколад Лакмі  90г молочний з мол. нач. та вафлею 1*18",
-    "price": 41.11,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9345,7 +8307,6 @@ window.PRODUCTS = [
   {
     "id": 1039,
     "name": "Шоколад Лакмі  90г молочний з нач. Полунична панакота 1*22",
-    "price": 41.11,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9354,7 +8315,6 @@ window.PRODUCTS = [
   {
     "id": 1040,
     "name": "Шоколад Лакмі  90г молочний з сезамом 1*22",
-    "price": 38.02,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9363,7 +8323,6 @@ window.PRODUCTS = [
   {
     "id": 1041,
     "name": "Шоколад Лакмі 100г мол.з молочною нач., карамеллю та печивом з какао 1*18",
-    "price": 41.11,
     "category": "Чай и кофе",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9372,7 +8331,6 @@ window.PRODUCTS = [
   {
     "id": 1042,
     "name": "Шоколад Лакмі 100г мололчний з молочною нач. та печивом 1*18",
-    "price": 41.11,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9381,7 +8339,6 @@ window.PRODUCTS = [
   {
     "id": 1043,
     "name": "Шоколад Лакмі 260г Молочний 1*15",
-    "price": 120.81,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9390,7 +8347,6 @@ window.PRODUCTS = [
   {
     "id": 1044,
     "name": "Шоколад Лакмі 280г Молочний з мигдалем та кокосом 1*12",
-    "price": 120.81,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9399,7 +8355,6 @@ window.PRODUCTS = [
   {
     "id": 1045,
     "name": "Шоколад Лакмі 290г молочний з шокол-горіховою нач.та печивом 1*12",
-    "price": 120.81,
     "category": "Снеки",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9408,7 +8363,6 @@ window.PRODUCTS = [
   {
     "id": 1046,
     "name": "Шоколад Лакмі 295г з молочною та шок. начинкою, вафлею з какао 1*12",
-    "price": 120.81,
     "category": "Чай и кофе",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9417,7 +8371,6 @@ window.PRODUCTS = [
   {
     "id": 1047,
     "name": "Шоколад Лакмі 295г Молочний Арахіс/карамель 1*12",
-    "price": 120.81,
     "category": "Снеки",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9426,7 +8379,6 @@ window.PRODUCTS = [
   {
     "id": 1048,
     "name": "Шоколад Лакмі мол.з шоколадною нач.та вафлею 90г 1*18",
-    "price": 30.8,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9435,7 +8387,6 @@ window.PRODUCTS = [
   {
     "id": 1049,
     "name": "Шоколад Рошен Молочний ВКФ 90г 1*24",
-    "price": 62.02,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9444,7 +8395,6 @@ window.PRODUCTS = [
   {
     "id": 1050,
     "name": "Шоколад Рошен пористий білий  80г 1*20",
-    "price": 33.48,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9453,7 +8403,6 @@ window.PRODUCTS = [
   {
     "id": 1051,
     "name": "Шоколад Рошен пористий білий карамельний 80г 1*20",
-    "price": 33.48,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9462,7 +8411,6 @@ window.PRODUCTS = [
   {
     "id": 1052,
     "name": "Шоколад Рошен пористий екстрачорний  80г 1*20",
-    "price": 28.74,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9471,7 +8419,6 @@ window.PRODUCTS = [
   {
     "id": 1053,
     "name": "Шоколад Рошен Пористий Єкстрачорний 80г 1*20",
-    "price": 41.11,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9480,7 +8427,6 @@ window.PRODUCTS = [
   {
     "id": 1054,
     "name": "Шоколад Рошен пористий молочний  80г 1*20",
-    "price": 41.11,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9489,7 +8435,6 @@ window.PRODUCTS = [
   {
     "id": 1055,
     "name": "Шоколад Рошен Чорний з цілим лісовим горіхом 90г 1*18",
-    "price": 75.2,
     "category": "Снеки",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9498,7 +8443,6 @@ window.PRODUCTS = [
   {
     "id": 1056,
     "name": "Шоколапки цукерки 1кг 1*7",
-    "price": 236.04,
     "category": "Сладости",
     "type": "Рошен",
     "manufacturer": "Рошен",
@@ -9507,7 +8451,6 @@ window.PRODUCTS = [
   {
     "id": 1057,
     "name": "Руна Аджика Абхазька 212г 1*6",
-    "price": 36.25,
     "category": "Бакалея",
     "type": "Руна",
     "manufacturer": "Руна",
@@ -9516,7 +8459,6 @@ window.PRODUCTS = [
   {
     "id": 1058,
     "name": "Руна Аджика По- грузинськи 212г 1*6",
-    "price": 36.25,
     "category": "Бакалея",
     "type": "Руна",
     "manufacturer": "Руна",
@@ -9525,7 +8467,6 @@ window.PRODUCTS = [
   {
     "id": 1059,
     "name": "Руна Аджика По- домашньому 485г 1*12",
-    "price": 54.25,
     "category": "Бакалея",
     "type": "Руна",
     "manufacturer": "Руна",
@@ -9534,7 +8475,6 @@ window.PRODUCTS = [
   {
     "id": 1060,
     "name": "Руна Аджика По- кавказьки 212г 1*6",
-    "price": 33.9,
     "category": "Бакалея",
     "type": "Руна",
     "manufacturer": "Руна",
@@ -9543,7 +8483,6 @@ window.PRODUCTS = [
   {
     "id": 1061,
     "name": "Руна Гірчиця Діжонська з естрагоном 210г 1*6",
-    "price": 24.32,
     "category": "Бакалея",
     "type": "Руна",
     "manufacturer": "Руна",
@@ -9552,7 +8491,6 @@ window.PRODUCTS = [
   {
     "id": 1062,
     "name": "Руна Гірчиця міцна 210г 1*6",
-    "price": 24.5,
     "category": "Бакалея",
     "type": "Руна",
     "manufacturer": "Руна",
@@ -9561,7 +8499,6 @@ window.PRODUCTS = [
   {
     "id": 1063,
     "name": "Руна Гірчиця французька зерниста 210г 1*6",
-    "price": 24.5,
     "category": "Бакалея",
     "type": "Руна",
     "manufacturer": "Руна",
@@ -9570,7 +8507,6 @@ window.PRODUCTS = [
   {
     "id": 1064,
     "name": "Руна соус з Грибами 485г 1*12",
-    "price": 53.66,
     "category": "Бакалея",
     "type": "Руна",
     "manufacturer": "Руна",
@@ -9579,7 +8515,6 @@ window.PRODUCTS = [
   {
     "id": 1065,
     "name": "Руна соус з Кінзою 485г 1*12",
-    "price": 44.28,
     "category": "Бакалея",
     "type": "Руна",
     "manufacturer": "Руна",
@@ -9588,7 +8523,6 @@ window.PRODUCTS = [
   {
     "id": 1066,
     "name": "Руна соус Кетча 485г 1*12",
-    "price": 50.34,
     "category": "Бакалея",
     "type": "Руна",
     "manufacturer": "Руна",
@@ -9597,7 +8531,6 @@ window.PRODUCTS = [
   {
     "id": 1067,
     "name": "Руна соус Лечо 485г 1*12",
-    "price": 53.66,
     "category": "Бакалея",
     "type": "Руна",
     "manufacturer": "Руна",
@@ -9606,7 +8539,6 @@ window.PRODUCTS = [
   {
     "id": 1068,
     "name": "Руна соус Сацебелі 485г 1*12",
-    "price": 49.59,
     "category": "Бакалея",
     "type": "Руна",
     "manufacturer": "Руна",
@@ -9615,7 +8547,6 @@ window.PRODUCTS = [
   {
     "id": 1069,
     "name": "Руна соус Солодкий чилі 490г 1*12",
-    "price": 57.05,
     "category": "Бакалея",
     "type": "Руна",
     "manufacturer": "Руна",
@@ -9624,7 +8555,6 @@ window.PRODUCTS = [
   {
     "id": 1070,
     "name": "Руна соус Томатний чилі 485г 1*12",
-    "price": 42.98,
     "category": "Бакалея",
     "type": "Руна",
     "manufacturer": "Руна",
@@ -9633,7 +8563,6 @@ window.PRODUCTS = [
   {
     "id": 1071,
     "name": "Руна соус Український 485г 1*12",
-    "price": 45.5,
     "category": "Бакалея",
     "type": "Руна",
     "manufacturer": "Руна",
@@ -9642,7 +8571,6 @@ window.PRODUCTS = [
   {
     "id": 1072,
     "name": "Руна соус Шашличний 485г 1*12",
-    "price": 49.59,
     "category": "Бакалея",
     "type": "Руна",
     "manufacturer": "Руна",
@@ -9651,7 +8579,6 @@ window.PRODUCTS = [
   {
     "id": 1073,
     "name": "Кондитерская глазурь \"Капля\" белая 1кг",
-    "price": 101.42,
     "category": "Бакалея",
     "type": "Сладости",
     "manufacturer": "Стив Кондитерка",
@@ -9660,7 +8587,6 @@ window.PRODUCTS = [
   {
     "id": 1074,
     "name": "Кондитерская глазурь белая  3 кг",
-    "price": 293.23,
     "category": "Бакалея",
     "type": "Сладости",
     "manufacturer": "Стив Кондитерка",
@@ -9669,7 +8595,6 @@ window.PRODUCTS = [
   {
     "id": 1075,
     "name": "Кондитерская глазурь черно-белая  3 кг",
-    "price": 293.23,
     "category": "Бакалея",
     "type": "Сладости",
     "manufacturer": "Стив Кондитерка",
@@ -9678,7 +8603,6 @@ window.PRODUCTS = [
   {
     "id": 1076,
     "name": "Крекер Рыбки (Забава) 4кг",
-    "price": 222.7,
     "category": "Снеки",
     "type": "Сладости",
     "manufacturer": "Стив Кондитерка",
@@ -9687,7 +8611,6 @@ window.PRODUCTS = [
   {
     "id": 1077,
     "name": "Крекер Фигурки (Забава) 4кг",
-    "price": 222.7,
     "category": "Снеки",
     "type": "Сладости",
     "manufacturer": "Стив Кондитерка",
@@ -9696,7 +8619,6 @@ window.PRODUCTS = [
   {
     "id": 1078,
     "name": "Соломка солёная (Хлебный дом) 3кг",
-    "price": 266.77,
     "category": "Снеки",
     "type": "Сладости",
     "manufacturer": "Стив Кондитерка",
@@ -9705,7 +8627,6 @@ window.PRODUCTS = [
   {
     "id": 1079,
     "name": "Яйцо шокол. деш. Щенячий патруль 1*24*144",
-    "price": 7.96,
     "category": "Сладости",
     "type": "Сладости",
     "manufacturer": "Фараон",
@@ -9714,7 +8635,6 @@ window.PRODUCTS = [
   {
     "id": 1080,
     "name": "Арахіс смажений в шкарлупі 180г 1*30",
-    "price": 38.08,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Насіння Сонечко",
@@ -9723,7 +8643,6 @@ window.PRODUCTS = [
   {
     "id": 1081,
     "name": "Казинаки соняшникові 1 кг",
-    "price": 128.33,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Насіння Сонечко",
@@ -9732,7 +8651,6 @@ window.PRODUCTS = [
   {
     "id": 1082,
     "name": "Насіння гарбузове смажене 100г 1*10*40",
-    "price": 26.38,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Насіння Сонечко",
@@ -9741,7 +8659,6 @@ window.PRODUCTS = [
   {
     "id": 1083,
     "name": "Насіння гарбузове смажене 100г Підсолене 1*10*40",
-    "price": 27.25,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Насіння Сонечко",
@@ -9750,7 +8667,6 @@ window.PRODUCTS = [
   {
     "id": 1084,
     "name": "Насіння гарбузове смажене Сонечко в долонці 50г 1*10*40",
-    "price": 13.94,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Насіння Сонечко",
@@ -9759,7 +8675,6 @@ window.PRODUCTS = [
   {
     "id": 1085,
     "name": "Насіння сон. смажене відбірне 130г Крупняшки метал. уп 1*20*80",
-    "price": 32.85,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Насіння Сонечко",
@@ -9768,7 +8683,6 @@ window.PRODUCTS = [
   {
     "id": 1086,
     "name": "Насіння сон. смажене відбірне 130г Крупняшки уп 1*20*80",
-    "price": 32.85,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Насіння Сонечко",
@@ -9777,7 +8691,6 @@ window.PRODUCTS = [
   {
     "id": 1087,
     "name": "Насіння сон. смажене відбірне 75г Крупняшки метал. уп 1*20*100",
-    "price": 19.1,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Насіння Сонечко",
@@ -9786,7 +8699,6 @@ window.PRODUCTS = [
   {
     "id": 1088,
     "name": "Насіння сон. смажене відбірне 75г Крупняшки Підсолене метал. уп 1*20*100",
-    "price": 19.42,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Насіння Сонечко",
@@ -9795,7 +8707,6 @@ window.PRODUCTS = [
   {
     "id": 1089,
     "name": "Насіння сон. смажене Сонечко в долонці 200г 1*10*40",
-    "price": 35.72,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Насіння Сонечко",
@@ -9804,7 +8715,6 @@ window.PRODUCTS = [
   {
     "id": 1090,
     "name": "Насіння сон. смажене Сонечко в долонці 70г ПОЛОСАТА 1*20*100",
-    "price": 16.05,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Насіння Сонечко",
@@ -9813,7 +8723,6 @@ window.PRODUCTS = [
   {
     "id": 1091,
     "name": "Насіння сон. смажене Сонечко в долонці 70г ПОЛОСАТА СІЛЬ 1*20*100",
-    "price": 16.67,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Насіння Сонечко",
@@ -9822,7 +8731,6 @@ window.PRODUCTS = [
   {
     "id": 1092,
     "name": "Насіння сон. смажене Сонечко в долонці 80г 1*20*100",
-    "price": 14.25,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Насіння Сонечко",
@@ -9831,7 +8739,6 @@ window.PRODUCTS = [
   {
     "id": 1093,
     "name": "Насіння сон. смажене Сонечко в долонці 80г Підсолене 1*20*100",
-    "price": 14.93,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Насіння Сонечко",
@@ -9840,7 +8747,6 @@ window.PRODUCTS = [
   {
     "id": 1094,
     "name": "Ядро сон. смажене 220г 1*10*40",
-    "price": 30.92,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Насіння Сонечко",
@@ -9849,7 +8755,6 @@ window.PRODUCTS = [
   {
     "id": 1095,
     "name": "Ядро сон. смажене 220г Підсолене 1*10*40",
-    "price": 32.16,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Насіння Сонечко",
@@ -9858,7 +8763,6 @@ window.PRODUCTS = [
   {
     "id": 1096,
     "name": "Ядро сон. смажене Сонечко в долонці 80г 1*10*40",
-    "price": 12.08,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Насіння Сонечко",
@@ -9867,7 +8771,6 @@ window.PRODUCTS = [
   {
     "id": 1097,
     "name": "Грінки житньо-пшеничні Кабаноси та гірчиця 90 г.",
-    "price": 24.92,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Сухарики Флінт",
@@ -9876,7 +8779,6 @@ window.PRODUCTS = [
   {
     "id": 1098,
     "name": "Грінки житньо-пшеничні Часник  90 г.",
-    "price": 25.09,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Сухарики Флінт",
@@ -9885,7 +8787,6 @@ window.PRODUCTS = [
   {
     "id": 1099,
     "name": "Сухарики Флінт 100/110гр пшен.-жит. червона ікра 1*45",
-    "price": 30.11,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Сухарики Флінт",
@@ -9894,7 +8795,6 @@ window.PRODUCTS = [
   {
     "id": 1100,
     "name": "Сухарики Флінт 100гр пшен.-жит. бекон 1*45",
-    "price": 30.11,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Сухарики Флінт",
@@ -9903,7 +8803,6 @@ window.PRODUCTS = [
   {
     "id": 1101,
     "name": "Сухарики Флінт 100гр пшен.-жит. Грибна пательня 1*45",
-    "price": 21.22,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Сухарики Флінт",
@@ -9912,7 +8811,6 @@ window.PRODUCTS = [
   {
     "id": 1102,
     "name": "Сухарики Флінт 100гр пшен.-жит. Краб 1*45",
-    "price": 30.11,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Сухарики Флінт",
@@ -9921,7 +8819,6 @@ window.PRODUCTS = [
   {
     "id": 1103,
     "name": "Сухарики Флінт 100гр пшен.-жит. Рулька з печі 1*45",
-    "price": 21.22,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Сухарики Флінт",
@@ -9930,7 +8827,6 @@ window.PRODUCTS = [
   {
     "id": 1104,
     "name": "Сухарики Флінт 100гр пшен.-жит. Сир 1*45",
-    "price": 30.11,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Сухарики Флінт",
@@ -9939,7 +8835,6 @@ window.PRODUCTS = [
   {
     "id": 1105,
     "name": "Сухарики Флінт 100гр пшен.-жит. Сметана-зелень 1*45",
-    "price": 30.11,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Сухарики Флінт",
@@ -9948,7 +8843,6 @@ window.PRODUCTS = [
   {
     "id": 1106,
     "name": "Сухарики Флінт 100гр пшен.-жит. Холодець з хріном 1*45",
-    "price": 30.11,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Сухарики Флінт",
@@ -9957,7 +8851,6 @@ window.PRODUCTS = [
   {
     "id": 1107,
     "name": "Сухарики Флінт 140гр пшен.-жит. краб 1*40",
-    "price": 39.92,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Сухарики Флінт",
@@ -9966,7 +8859,6 @@ window.PRODUCTS = [
   {
     "id": 1108,
     "name": "Сухарики Флінт 140гр пшен.-жит. салямі 1*40",
-    "price": 39.92,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Сухарики Флінт",
@@ -9975,7 +8867,6 @@ window.PRODUCTS = [
   {
     "id": 1109,
     "name": "Сухарики Флінт 140гр пшен.-жит. сметана-зелень 1*40",
-    "price": 32.2,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Сухарики Флінт",
@@ -9984,7 +8875,6 @@ window.PRODUCTS = [
   {
     "id": 1110,
     "name": "Сухарики Флінт 140гр пшен.-жит. Холодець з хроном 1*40",
-    "price": 39.92,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Сухарики Флінт",
@@ -9993,7 +8883,6 @@ window.PRODUCTS = [
   {
     "id": 1111,
     "name": "Сухарики Флінт 60гр пшен.-жит. бекон 1*65",
-    "price": 19.93,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Сухарики Флінт",
@@ -10002,7 +8891,6 @@ window.PRODUCTS = [
   {
     "id": 1112,
     "name": "Сухарики Флінт 60гр пшен.-жит. краб 1*75",
-    "price": 19.93,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Сухарики Флінт",
@@ -10011,7 +8899,6 @@ window.PRODUCTS = [
   {
     "id": 1113,
     "name": "Сухарики Флінт 60гр пшен.-жит. сметана-зелень 1*75",
-    "price": 19.93,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Сухарики Флінт",
@@ -10020,7 +8907,6 @@ window.PRODUCTS = [
   {
     "id": 1114,
     "name": "Сухарики Флінт 60гр пшен.-жит. холодець з хріном 1*75",
-    "price": 16.1,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Сухарики Флінт",
@@ -10029,7 +8915,6 @@ window.PRODUCTS = [
   {
     "id": 1115,
     "name": "Сухарики Флінт 65+15гр ковбаски BBQ+кетчуп 1*55",
-    "price": 31.93,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Сухарики Флінт",
@@ -10038,7 +8923,6 @@ window.PRODUCTS = [
   {
     "id": 1116,
     "name": "Сухарики Флінт 65+15гр пшен-жит. Зел цибуля+соус сирний 1*55",
-    "price": 31.93,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Сухарики Флінт",
@@ -10047,7 +8931,6 @@ window.PRODUCTS = [
   {
     "id": 1117,
     "name": "Сухарики Флінт 65+15гр пшен-жит. Креветки+соус тартар 1*55",
-    "price": 25.2,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Сухарики Флінт",
@@ -10056,7 +8939,6 @@ window.PRODUCTS = [
   {
     "id": 1118,
     "name": "Лейз Чіпси  60г Бекон 1*28",
-    "price": 32.55,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Лейз",
@@ -10065,7 +8947,6 @@ window.PRODUCTS = [
   {
     "id": 1119,
     "name": "Лейз Чіпси  60г Зелена цибуля 1*28",
-    "price": 29.5,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Лейз",
@@ -10074,7 +8955,6 @@ window.PRODUCTS = [
   {
     "id": 1120,
     "name": "Лейз Чіпси  60г Краб 1*28",
-    "price": 32.54,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Лейз",
@@ -10083,7 +8963,6 @@ window.PRODUCTS = [
   {
     "id": 1121,
     "name": "Лейз Чіпси  60г Паприка 1*28",
-    "price": 29.5,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Лейз",
@@ -10092,7 +8971,6 @@ window.PRODUCTS = [
   {
     "id": 1122,
     "name": "Лейз Чіпси  60г Сир 1*28",
-    "price": 32.55,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Лейз",
@@ -10101,7 +8979,6 @@ window.PRODUCTS = [
   {
     "id": 1123,
     "name": "Лейз Чіпси  60г Сіль 1*28",
-    "price": 29.5,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Лейз",
@@ -10110,7 +8987,6 @@ window.PRODUCTS = [
   {
     "id": 1124,
     "name": "Лейз Чіпси  60г Сметана/Зелень 1*28",
-    "price": 32.55,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Лейз",
@@ -10119,7 +8995,6 @@ window.PRODUCTS = [
   {
     "id": 1125,
     "name": "Лейз Чіпси 120г Бекон 1*21",
-    "price": 56.16,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Лейз",
@@ -10128,7 +9003,6 @@ window.PRODUCTS = [
   {
     "id": 1126,
     "name": "Лейз Чіпси 120г Білі гриби зі сметаною 1*21",
-    "price": 56.16,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Лейз",
@@ -10137,7 +9011,6 @@ window.PRODUCTS = [
   {
     "id": 1127,
     "name": "Лейз Чіпси 120г Зелена цибуля 1*21",
-    "price": 56.16,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Лейз",
@@ -10146,7 +9019,6 @@ window.PRODUCTS = [
   {
     "id": 1128,
     "name": "Лейз Чіпси 120г Краб 1*21",
-    "price": 56.16,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Лейз",
@@ -10155,7 +9027,6 @@ window.PRODUCTS = [
   {
     "id": 1129,
     "name": "Лейз Чіпси 120г М'ясна пательня з грибами 1*21",
-    "price": 55.33,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Лейз",
@@ -10164,7 +9035,6 @@ window.PRODUCTS = [
   {
     "id": 1130,
     "name": "Лейз Чіпси 120г Паприка  1*21",
-    "price": 56.16,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Лейз",
@@ -10173,7 +9043,6 @@ window.PRODUCTS = [
   {
     "id": 1131,
     "name": "Лейз Чіпси 120г Рифлені Сметана та цибуля 1*21",
-    "price": 48.99,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Лейз",
@@ -10182,7 +9051,6 @@ window.PRODUCTS = [
   {
     "id": 1132,
     "name": "Лейз Чіпси 120г Сир 1*21",
-    "price": 56.16,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Лейз",
@@ -10191,7 +9059,6 @@ window.PRODUCTS = [
   {
     "id": 1133,
     "name": "Лейз Чіпси 120г Сметана та зелень 1*21",
-    "price": 56.16,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Лейз",
@@ -10200,7 +9067,6 @@ window.PRODUCTS = [
   {
     "id": 1134,
     "name": "Лейз Чіпси 140г Сіль 1*21",
-    "price": 41.53,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Лейз",
@@ -10209,7 +9075,6 @@ window.PRODUCTS = [
   {
     "id": 1135,
     "name": "Лейз Чіпси 95г зі смаком ковбаса чорізо та цибуля 1*21",
-    "price": 49.14,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Лейз",
@@ -10218,7 +9083,6 @@ window.PRODUCTS = [
   {
     "id": 1136,
     "name": "Лейз Чіпси 95г зі смаком лобстера 1*21",
-    "price": 49.13,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Лейз",
@@ -10227,7 +9091,6 @@ window.PRODUCTS = [
   {
     "id": 1137,
     "name": "Лейз Чіпси 95г зі смаком сальси  1*21",
-    "price": 49.14,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Лейз",
@@ -10236,7 +9099,6 @@ window.PRODUCTS = [
   {
     "id": 1138,
     "name": "Лейз Чіпси 95г зі смаком чилі та лайму стронг 1*21",
-    "price": 49.13,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Лейз",
@@ -10245,7 +9107,6 @@ window.PRODUCTS = [
   {
     "id": 1139,
     "name": "Лейз Чіпси 95г Корол.сир рифлені 1*21",
-    "price": 49.14,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Лейз",
@@ -10254,7 +9115,6 @@ window.PRODUCTS = [
   {
     "id": 1140,
     "name": "Лейз Чіпси 95г сметана та цибуля рифлені  1*21",
-    "price": 49.13,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Лейз",
@@ -10263,7 +9123,6 @@ window.PRODUCTS = [
   {
     "id": 1141,
     "name": "Чіпси Люкс РИФ 125г Лисички 1*22",
-    "price": 64.26,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Лейз",
@@ -10272,7 +9131,6 @@ window.PRODUCTS = [
   {
     "id": 1142,
     "name": "Чипсы Люкс  71г Краб 1*42",
-    "price": 26.83,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Люкс",
@@ -10281,7 +9139,6 @@ window.PRODUCTS = [
   {
     "id": 1143,
     "name": "Чипсы Люкс  71г Сметана-Лук 1*42",
-    "price": 26.83,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Люкс",
@@ -10290,7 +9147,6 @@ window.PRODUCTS = [
   {
     "id": 1144,
     "name": "Чіпси Люкс  170г Краб 1*18",
-    "price": 62.87,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Люкс",
@@ -10299,7 +9155,6 @@ window.PRODUCTS = [
   {
     "id": 1145,
     "name": "Чіпси Люкс  71г Бекон 1*42",
-    "price": 31.67,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Люкс",
@@ -10308,7 +9163,6 @@ window.PRODUCTS = [
   {
     "id": 1146,
     "name": "Чіпси Люкс 125г Бекон 1*22",
-    "price": 49.07,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Люкс",
@@ -10317,7 +9171,6 @@ window.PRODUCTS = [
   {
     "id": 1147,
     "name": "Чіпси Люкс 125г Краб 1*22",
-    "price": 48.62,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Люкс",
@@ -10326,7 +9179,6 @@ window.PRODUCTS = [
   {
     "id": 1148,
     "name": "Чіпси Люкс 125г Сир 1*22",
-    "price": 48.62,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Люкс",
@@ -10335,7 +9187,6 @@ window.PRODUCTS = [
   {
     "id": 1149,
     "name": "Чіпси Люкс 125г Сметана- зелень 1*22",
-    "price": 64.26,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Люкс",
@@ -10344,7 +9195,6 @@ window.PRODUCTS = [
   {
     "id": 1150,
     "name": "Чіпси Люкс 125г Сметана- цибуля 1*22",
-    "price": 49.07,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Люкс",
@@ -10353,7 +9203,6 @@ window.PRODUCTS = [
   {
     "id": 1151,
     "name": "Чіпси Люкс 133г Мікс Сирних смаків 1*22",
-    "price": 64.26,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Люкс",
@@ -10362,7 +9211,6 @@ window.PRODUCTS = [
   {
     "id": 1152,
     "name": "Чіпси Люкс 133г Паприка 1*22",
-    "price": 48.62,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Люкс",
@@ -10371,7 +9219,6 @@ window.PRODUCTS = [
   {
     "id": 1153,
     "name": "Чіпси Люкс РИФ 125г Лисички 1*22",
-    "price": 46.54,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Люкс",
@@ -10380,7 +9227,6 @@ window.PRODUCTS = [
   {
     "id": 1154,
     "name": "Чіпси Люкс РИФ 125г Лосось 1*22",
-    "price": 48.62,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Люкс",
@@ -10389,7 +9235,6 @@ window.PRODUCTS = [
   {
     "id": 1155,
     "name": "Чіпси Chipster\"s 100г Смак борщу 1*16",
-    "price": 48.93,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10398,7 +9243,6 @@ window.PRODUCTS = [
   {
     "id": 1156,
     "name": "Чіпси Chipster\"s 110г Васабі 1*16",
-    "price": 46.13,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10407,7 +9251,6 @@ window.PRODUCTS = [
   {
     "id": 1157,
     "name": "Чіпси Chipster\"s 110г Гриби з вершк. соусом 1*16",
-    "price": 48.93,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10416,7 +9259,6 @@ window.PRODUCTS = [
   {
     "id": 1158,
     "name": "Чіпси Chipster\"s 110г Ковбаски з гірчицею 1*16",
-    "price": 48.93,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10425,7 +9267,6 @@ window.PRODUCTS = [
   {
     "id": 1159,
     "name": "Чіпси Chipster\"s 110г Томат спайсі 1*16",
-    "price": 48.93,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10434,7 +9275,6 @@ window.PRODUCTS = [
   {
     "id": 1160,
     "name": "Чіпси Chipster\"s 120г Бекон 1*16",
-    "price": 48.93,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10443,7 +9283,6 @@ window.PRODUCTS = [
   {
     "id": 1161,
     "name": "Чіпси Chipster\"s 120г Краб 1*16",
-    "price": 48.93,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10452,7 +9291,6 @@ window.PRODUCTS = [
   {
     "id": 1162,
     "name": "Чіпси Chipster\"s 120г Крильця барбекю 1*16",
-    "price": 48.93,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10461,7 +9299,6 @@ window.PRODUCTS = [
   {
     "id": 1163,
     "name": "Чіпси Chipster\"s 120г М'ясо гриль  1*16",
-    "price": 48.93,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10470,7 +9307,6 @@ window.PRODUCTS = [
   {
     "id": 1164,
     "name": "Чіпси Chipster\"s 120г Сир 1*16",
-    "price": 47.53,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10479,7 +9315,6 @@ window.PRODUCTS = [
   {
     "id": 1165,
     "name": "Чіпси Chipster\"s 120г Сир та цибуля 1*16",
-    "price": 48.93,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10488,7 +9323,6 @@ window.PRODUCTS = [
   {
     "id": 1166,
     "name": "Чіпси Chipster\"s 120г Сметана-зелень 1*16",
-    "price": 48.93,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10497,7 +9331,6 @@ window.PRODUCTS = [
   {
     "id": 1167,
     "name": "Чіпси Chipster\"s 130г Ковбаски гриль  1*16",
-    "price": 46.13,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10506,7 +9339,6 @@ window.PRODUCTS = [
   {
     "id": 1168,
     "name": "Чіпси Chipster\"s 130г Пекельний халапеньо 1*16",
-    "price": 46.13,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10515,7 +9347,6 @@ window.PRODUCTS = [
   {
     "id": 1169,
     "name": "Чіпси Chipster\"s 130г Чеддер BBQ 1*16",
-    "price": 46.15,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10524,7 +9355,6 @@ window.PRODUCTS = [
   {
     "id": 1170,
     "name": "Чіпси Chipster\"s 150г Краб 1*18",
-    "price": 64.93,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10533,7 +9363,6 @@ window.PRODUCTS = [
   {
     "id": 1171,
     "name": "Чіпси Chipster\"s 160г Сир 1*18",
-    "price": 64.93,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10542,7 +9371,6 @@ window.PRODUCTS = [
   {
     "id": 1172,
     "name": "Чіпси Chipster\"s 160г Сметана та цибуля 1*18",
-    "price": 64.93,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10551,7 +9379,6 @@ window.PRODUCTS = [
   {
     "id": 1173,
     "name": "Чіпси Chipster\"s 170г Краб 1*18",
-    "price": 66.84,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10560,7 +9387,6 @@ window.PRODUCTS = [
   {
     "id": 1174,
     "name": "Чіпси Chipster\"s 170г Сметана та цибуля 1*18",
-    "price": 66.84,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10569,7 +9395,6 @@ window.PRODUCTS = [
   {
     "id": 1175,
     "name": "Чіпси Chipster\"s 180г Техаський стейк  1*18",
-    "price": 64.93,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10578,7 +9403,6 @@ window.PRODUCTS = [
   {
     "id": 1176,
     "name": "Чіпси Chipster\"s 60г Бекон 1*28",
-    "price": 29.71,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10587,7 +9411,6 @@ window.PRODUCTS = [
   {
     "id": 1177,
     "name": "Чіпси Chipster\"s 60г краб 1*28",
-    "price": 29.71,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10596,7 +9419,6 @@ window.PRODUCTS = [
   {
     "id": 1178,
     "name": "Чіпси Chipster\"s 60г Сир 1*28",
-    "price": 29.71,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10605,7 +9427,6 @@ window.PRODUCTS = [
   {
     "id": 1179,
     "name": "Чіпси Chipster\"s 60г Сметана та цибуля 1*28",
-    "price": 29.71,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10614,7 +9435,6 @@ window.PRODUCTS = [
   {
     "id": 1180,
     "name": "Чіпси Chipster\"s 60г Сметана-зелень 1*28",
-    "price": 29.71,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10623,7 +9443,6 @@ window.PRODUCTS = [
   {
     "id": 1181,
     "name": "Чіпси Chipster\"s 88г з сіллю 1*16",
-    "price": 27.65,
     "category": "Снеки",
     "type": "Снеки",
     "manufacturer": "Чіпси Чіпстерз/соломка",
@@ -10632,7 +9451,6 @@ window.PRODUCTS = [
   {
     "id": 1182,
     "name": "Амоній харчовий 30г Юна 1*30*270",
-    "price": 5.06,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10641,7 +9459,6 @@ window.PRODUCTS = [
   {
     "id": 1183,
     "name": "Базилік 10г 1*10*70",
-    "price": 4.29,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10650,7 +9467,6 @@ window.PRODUCTS = [
   {
     "id": 1184,
     "name": "Ванілін 2г Юна 1*50*650",
-    "price": 1.4,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10659,7 +9475,6 @@ window.PRODUCTS = [
   {
     "id": 1185,
     "name": "Ванільний цукор 10г Юна 1*50*300",
-    "price": 1.38,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10668,7 +9483,6 @@ window.PRODUCTS = [
   {
     "id": 1186,
     "name": "Гвоздика ціла 10г Клевер 1*30*120",
-    "price": 11.49,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10677,7 +9491,6 @@ window.PRODUCTS = [
   {
     "id": 1187,
     "name": "Гвоздика ціла 10г Ямуна 1*50",
-    "price": 14.66,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10686,7 +9499,6 @@ window.PRODUCTS = [
   {
     "id": 1188,
     "name": "Гірчиця горошок ціла 20г ТМ \"Юна\" 1*30*120",
-    "price": 5.06,
     "category": "Бакалея",
     "type": "Гірчиця",
     "manufacturer": "Юна",
@@ -10695,7 +9507,6 @@ window.PRODUCTS = [
   {
     "id": 1189,
     "name": "Гірчичний порошок 100г Юна 1*25",
-    "price": 14.64,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10704,7 +9515,6 @@ window.PRODUCTS = [
   {
     "id": 1190,
     "name": "Гірчичний порошок 50г Юна 1*50",
-    "price": 8.36,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10713,7 +9523,6 @@ window.PRODUCTS = [
   {
     "id": 1191,
     "name": "Глазур зі смаком ванілі 70г 1*10*40",
-    "price": 7.25,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10722,7 +9531,6 @@ window.PRODUCTS = [
   {
     "id": 1192,
     "name": "Глазур зі смаком вершків 70г 1*10*40",
-    "price": 7.25,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10731,7 +9539,6 @@ window.PRODUCTS = [
   {
     "id": 1193,
     "name": "Глазур зі смаком шоколада 70г 1*40",
-    "price": 8.92,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10740,7 +9547,6 @@ window.PRODUCTS = [
   {
     "id": 1194,
     "name": "Желатин швидкорозчинний 15г Юна 1*40*480",
-    "price": 9.95,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10749,7 +9555,6 @@ window.PRODUCTS = [
   {
     "id": 1195,
     "name": "Желатин швидкорозчинний 25г Юна 1*30*360",
-    "price": 14.03,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10758,7 +9563,6 @@ window.PRODUCTS = [
   {
     "id": 1196,
     "name": "Желе 80г Апельсин Юна 1*40",
-    "price": 13.95,
     "category": "Сладости",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10767,7 +9571,6 @@ window.PRODUCTS = [
   {
     "id": 1197,
     "name": "Желе 80г Вишня Юна 1*40",
-    "price": 13.95,
     "category": "Сладости",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10776,7 +9579,6 @@ window.PRODUCTS = [
   {
     "id": 1198,
     "name": "Желе 80г Ківі Юна 1*40",
-    "price": 13.95,
     "category": "Сладости",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10785,7 +9587,6 @@ window.PRODUCTS = [
   {
     "id": 1199,
     "name": "Желе 80г Лимон Юна 1*40",
-    "price": 13.95,
     "category": "Сладости",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10794,7 +9595,6 @@ window.PRODUCTS = [
   {
     "id": 1200,
     "name": "Желе 80г Малина Юна 1*40",
-    "price": 13.95,
     "category": "Сладости",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10803,7 +9603,6 @@ window.PRODUCTS = [
   {
     "id": 1201,
     "name": "Желе 80г Полуниця Юна 1*40",
-    "price": 13.95,
     "category": "Сладости",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10812,7 +9611,6 @@ window.PRODUCTS = [
   {
     "id": 1202,
     "name": "Згущувач харчовий 12г Юна 1*20*160",
-    "price": 3.76,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10821,7 +9619,6 @@ window.PRODUCTS = [
   {
     "id": 1203,
     "name": "Зелень Кропу суш. 8г ТМ \"Юна\" 1*120",
-    "price": 4.14,
     "category": "Бакалея",
     "type": "Зелень",
     "manufacturer": "Юна",
@@ -10830,7 +9627,6 @@ window.PRODUCTS = [
   {
     "id": 1204,
     "name": "Зелень Петрушки суш. 8г ТМ \"Юна\" 1*100",
-    "price": 4.14,
     "category": "Бакалея",
     "type": "Зелень",
     "manufacturer": "Юна",
@@ -10839,7 +9635,6 @@ window.PRODUCTS = [
   {
     "id": 1205,
     "name": "Ізюм ваговий 121 5кг",
-    "price": 1038.73,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10848,7 +9643,6 @@ window.PRODUCTS = [
   {
     "id": 1206,
     "name": "Ізюм ваговий Дамський пальчик 10кг",
-    "price": 2352.58,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10857,7 +9651,6 @@ window.PRODUCTS = [
   {
     "id": 1207,
     "name": "Ізюм ваговий золотий (7000) 5кг",
-    "price": 1197.05,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10866,7 +9659,6 @@ window.PRODUCTS = [
   {
     "id": 1208,
     "name": "Імбир мелений 10г Юна 1*10*200",
-    "price": 4.91,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10875,7 +9667,6 @@ window.PRODUCTS = [
   {
     "id": 1209,
     "name": "Какао темне 80г Юна 1*30",
-    "price": 42.09,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10884,7 +9675,6 @@ window.PRODUCTS = [
   {
     "id": 1210,
     "name": "Кисіль 60г Юна Вишня 1*50",
-    "price": 10.04,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10893,7 +9683,6 @@ window.PRODUCTS = [
   {
     "id": 1211,
     "name": "Кисіль 60г Юна Журавлина 1*50",
-    "price": 10.04,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10902,7 +9691,6 @@ window.PRODUCTS = [
   {
     "id": 1212,
     "name": "Кисіль 60г Юна Лісова ягода 1*50",
-    "price": 10.04,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10911,7 +9699,6 @@ window.PRODUCTS = [
   {
     "id": 1213,
     "name": "Кисіль 60г Юна Малина 1*50",
-    "price": 10.04,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10920,7 +9707,6 @@ window.PRODUCTS = [
   {
     "id": 1214,
     "name": "Кисіль 60г Юна Персик 1*50",
-    "price": 10.04,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10929,7 +9715,6 @@ window.PRODUCTS = [
   {
     "id": 1215,
     "name": "Кисіль 60г Юна Полуниця 1*50",
-    "price": 10.04,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10938,7 +9723,6 @@ window.PRODUCTS = [
   {
     "id": 1216,
     "name": "Кмин цілий Юна 15г 1*30*120",
-    "price": 6.97,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10947,7 +9731,6 @@ window.PRODUCTS = [
   {
     "id": 1217,
     "name": "Кокосова стружка біла 20г Юна 1*30*180",
-    "price": 9.27,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10956,7 +9739,6 @@ window.PRODUCTS = [
   {
     "id": 1218,
     "name": "Кокосова стружка біла ВЕЛИКА 100г Юна 1*50",
-    "price": 37.03,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10965,7 +9747,6 @@ window.PRODUCTS = [
   {
     "id": 1219,
     "name": "Кокосова стружка кольорова 20г Юна 1*30*180",
-    "price": 9.27,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10974,7 +9755,6 @@ window.PRODUCTS = [
   {
     "id": 1220,
     "name": "Кориця мелена 15г Юна/Завжди літо 1*30*120",
-    "price": 6.36,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10983,7 +9763,6 @@ window.PRODUCTS = [
   {
     "id": 1221,
     "name": "Коріандр горошок 15г Юна 1*20*80",
-    "price": 4.68,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -10992,7 +9771,6 @@ window.PRODUCTS = [
   {
     "id": 1222,
     "name": "Коріандр мелений 15г Юна 1*30*120",
-    "price": 4.68,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11001,7 +9779,6 @@ window.PRODUCTS = [
   {
     "id": 1223,
     "name": "Крохмаль 200г Юна 1*20",
-    "price": 22.99,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11010,7 +9787,6 @@ window.PRODUCTS = [
   {
     "id": 1224,
     "name": "Крохмаль 350г Юна 1*30",
-    "price": 37.04,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11019,7 +9795,6 @@ window.PRODUCTS = [
   {
     "id": 1225,
     "name": "Кунжут 10г ТМ Юна 1*20*160",
-    "price": 4.76,
     "category": "Бакалея",
     "type": "Кунжут",
     "manufacturer": "Юна 1*20*160",
@@ -11028,7 +9803,6 @@ window.PRODUCTS = [
   {
     "id": 1226,
     "name": "Курага (вагова) 10кг",
-    "price": 2108.12,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11037,7 +9811,6 @@ window.PRODUCTS = [
   {
     "id": 1227,
     "name": "Курага (вагова) 5кг",
-    "price": 1035.02,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11046,7 +9819,6 @@ window.PRODUCTS = [
   {
     "id": 1228,
     "name": "Куркума мелена 10г ТМ Юна 1*10*200",
-    "price": 4.68,
     "category": "Бакалея",
     "type": "Куркума",
     "manufacturer": "Юна 1*10*200",
@@ -11055,7 +9827,6 @@ window.PRODUCTS = [
   {
     "id": 1229,
     "name": "Кутя Різдвяна 400г ТМ Юна 1*30",
-    "price": 15.94,
     "category": "Бакалея",
     "type": "Кутя",
     "manufacturer": "Юна 1*30",
@@ -11064,7 +9835,6 @@ window.PRODUCTS = [
   {
     "id": 1230,
     "name": "Лаврове листя мелене 10г Юна 1*30*120",
-    "price": 6.67,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11073,7 +9843,6 @@ window.PRODUCTS = [
   {
     "id": 1231,
     "name": "Лаврове листя ціле 20г Юна 1*80",
-    "price": 12.77,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11082,7 +9851,6 @@ window.PRODUCTS = [
   {
     "id": 1232,
     "name": "Лимонна кислота 100г Юна 1*130",
-    "price": 15.32,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11091,7 +9859,6 @@ window.PRODUCTS = [
   {
     "id": 1233,
     "name": "Лимонна кислота 20г Юна 1*30*360",
-    "price": 3.14,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11100,7 +9867,6 @@ window.PRODUCTS = [
   {
     "id": 1234,
     "name": "Майоран 10г 1*10*70",
-    "price": 3.77,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11109,7 +9875,6 @@ window.PRODUCTS = [
   {
     "id": 1235,
     "name": "Мак 100г ТМ Юна 1*30",
-    "price": 25.53,
     "category": "Бакалея",
     "type": "Мак",
     "manufacturer": "Юна 1*30",
@@ -11118,7 +9883,6 @@ window.PRODUCTS = [
   {
     "id": 1236,
     "name": "Мускатний горіх мелений 10г 1*10*200",
-    "price": 6.37,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11127,7 +9891,6 @@ window.PRODUCTS = [
   {
     "id": 1237,
     "name": "Насіння Льону 100г 1*35",
-    "price": 11.27,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11136,7 +9899,6 @@ window.PRODUCTS = [
   {
     "id": 1238,
     "name": "Насіння Чіа 100г 1*35",
-    "price": 42.09,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11145,7 +9907,6 @@ window.PRODUCTS = [
   {
     "id": 1239,
     "name": "Орегано 10г 1*10*70",
-    "price": 4.68,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11154,7 +9915,6 @@ window.PRODUCTS = [
   {
     "id": 1240,
     "name": "Паприка мелена 15г Юна 1*30*120",
-    "price": 5.44,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11163,7 +9923,6 @@ window.PRODUCTS = [
   {
     "id": 1241,
     "name": "Паприка мелена Копчена 15г Юна 1*30*120",
-    "price": 8.12,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11172,7 +9931,6 @@ window.PRODUCTS = [
   {
     "id": 1242,
     "name": "Перець духмяний горошок 15г Юна 1*20*240",
-    "price": 16.56,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11181,7 +9939,6 @@ window.PRODUCTS = [
   {
     "id": 1243,
     "name": "Перець червоний мелений 20г Юна 1*30*120",
-    "price": 5.59,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11190,7 +9947,6 @@ window.PRODUCTS = [
   {
     "id": 1244,
     "name": "Перець чорний горошок 20г Юна 1*20*240",
-    "price": 15.64,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11199,7 +9955,6 @@ window.PRODUCTS = [
   {
     "id": 1245,
     "name": "Перець чорний мелений 20г Юна В/Г 1*30*120",
-    "price": 14.03,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11208,7 +9963,6 @@ window.PRODUCTS = [
   {
     "id": 1246,
     "name": "Посипка Кулька 1*20*500",
-    "price": 1.23,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11217,7 +9971,6 @@ window.PRODUCTS = [
   {
     "id": 1247,
     "name": "Посипка Паличка 1*20*500",
-    "price": 1.23,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11226,7 +9979,6 @@ window.PRODUCTS = [
   {
     "id": 1248,
     "name": "Посипка Фігурна мікс 1*20*500",
-    "price": 1.61,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11235,7 +9987,6 @@ window.PRODUCTS = [
   {
     "id": 1249,
     "name": "Пр-ва до грилю та барбекю 25г Пані Спеція 1*10*70",
-    "price": 8.89,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11244,7 +9995,6 @@ window.PRODUCTS = [
   {
     "id": 1250,
     "name": "Пр-ва до картоплі 25г Пані Спеція 1*10*70",
-    "price": 8.89,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11253,7 +10003,6 @@ window.PRODUCTS = [
   {
     "id": 1251,
     "name": "Пр-ва до курки 25г Пані Спеція 1*10*70",
-    "price": 8.89,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11262,7 +10011,6 @@ window.PRODUCTS = [
   {
     "id": 1252,
     "name": "Пр-ва до м'яса 25г Пані Спеція 1*10*70",
-    "price": 8.89,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11271,7 +10019,6 @@ window.PRODUCTS = [
   {
     "id": 1253,
     "name": "Пр-ва до моркви гостра 25г Пані Спеція 1*10*70",
-    "price": 8.89,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11280,7 +10027,6 @@ window.PRODUCTS = [
   {
     "id": 1254,
     "name": "Пр-ва до моркви по-корейськи ніжна 25г Пані Спеція 1*10*70",
-    "price": 8.89,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11289,7 +10035,6 @@ window.PRODUCTS = [
   {
     "id": 1255,
     "name": "Пр-ва до плову 25г Пані Спеція 1*10*70",
-    "price": 8.89,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11298,7 +10043,6 @@ window.PRODUCTS = [
   {
     "id": 1256,
     "name": "Пр-ва до рибальської ухи 25г Пані Спеція 1*10*70",
-    "price": 8.89,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11307,7 +10051,6 @@ window.PRODUCTS = [
   {
     "id": 1257,
     "name": "Пр-ва до риби 25г Пані Спеція 1*10*70",
-    "price": 8.89,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11316,7 +10059,6 @@ window.PRODUCTS = [
   {
     "id": 1258,
     "name": "Пр-ва до сала гостра 25г Пані Спеція 1*10*70",
-    "price": 8.89,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11325,7 +10067,6 @@ window.PRODUCTS = [
   {
     "id": 1259,
     "name": "Пр-ва до сала пікантна 25г Пані Спеція 1*10*70",
-    "price": 8.89,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11334,7 +10075,6 @@ window.PRODUCTS = [
   {
     "id": 1260,
     "name": "Пр-ва до фаршу і котлет 25г Пані Спеція 1*10*70",
-    "price": 7.75,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11343,7 +10083,6 @@ window.PRODUCTS = [
   {
     "id": 1261,
     "name": "Пр-ва до шашлику 25г Пані Спеція 1*10*70",
-    "price": 8.89,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11352,7 +10091,6 @@ window.PRODUCTS = [
   {
     "id": 1262,
     "name": "Пр-ва з Желатином 20г до заливної риби 1*70",
-    "price": 11.04,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11361,7 +10099,6 @@ window.PRODUCTS = [
   {
     "id": 1263,
     "name": "Пр-ва з Желатином 20г до холодцю 1*70",
-    "price": 12.35,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11370,7 +10107,6 @@ window.PRODUCTS = [
   {
     "id": 1264,
     "name": "Пр-ва Карі 25г Пані Спеція 1*10*70",
-    "price": 8.89,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11379,7 +10115,6 @@ window.PRODUCTS = [
   {
     "id": 1265,
     "name": "Пр-ва Хмелі- Сунелі 25г Пані Спеція 1*10*50",
-    "price": 8.89,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11388,7 +10123,6 @@ window.PRODUCTS = [
   {
     "id": 1266,
     "name": "Приправа до Глітвейну 25г 1*10*70",
-    "price": 7.28,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11397,7 +10131,6 @@ window.PRODUCTS = [
   {
     "id": 1267,
     "name": "Родзинки 100г Юна 1*30",
-    "price": 28.09,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11406,7 +10139,6 @@ window.PRODUCTS = [
   {
     "id": 1268,
     "name": "Розпушувач тіста 18г Юна 1*20*120",
-    "price": 4.14,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11415,7 +10147,6 @@ window.PRODUCTS = [
   {
     "id": 1269,
     "name": "Розпушувач тіста 18г Юна 1*20*160",
-    "price": 4.14,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11424,7 +10155,6 @@ window.PRODUCTS = [
   {
     "id": 1270,
     "name": "Сіль екстра 350г 1*25",
-    "price": 15.26,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11433,7 +10163,6 @@ window.PRODUCTS = [
   {
     "id": 1271,
     "name": "Сода харчова 400г червона Юна 1*21",
-    "price": 24.27,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11442,7 +10171,6 @@ window.PRODUCTS = [
   {
     "id": 1272,
     "name": "Суміш перців горошок \"Гаряча п'ятірка\" 15г 1*20*80",
-    "price": 15.18,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11451,7 +10179,6 @@ window.PRODUCTS = [
   {
     "id": 1273,
     "name": "Суміш перців мелена \"Гаряча п'ятірка\" 15г 1*30*120",
-    "price": 11.35,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11460,7 +10187,6 @@ window.PRODUCTS = [
   {
     "id": 1274,
     "name": "Сухарі панірувальні 90г Юна 1*30",
-    "price": 9.89,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11469,7 +10195,6 @@ window.PRODUCTS = [
   {
     "id": 1275,
     "name": "Цукати 100г 1*30",
-    "price": 34.37,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11478,7 +10203,6 @@ window.PRODUCTS = [
   {
     "id": 1276,
     "name": "Цукрова пудра 200г Юна 1*25",
-    "price": 17.17,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11487,7 +10211,6 @@ window.PRODUCTS = [
   {
     "id": 1277,
     "name": "Цукрова пудра 400г Юна 1*30",
-    "price": 30.51,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11496,7 +10219,6 @@ window.PRODUCTS = [
   {
     "id": 1278,
     "name": "Часник сушений гранульований Юна 15гр 1*20*160",
-    "price": 7.97,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11505,7 +10227,6 @@ window.PRODUCTS = [
   {
     "id": 1279,
     "name": "Чорнослив (ваговий) 5кг",
-    "price": 1216.0,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11514,7 +10235,6 @@ window.PRODUCTS = [
   {
     "id": 1280,
     "name": "Ямуна Лімонна кислота 100г 1*25",
-    "price": 9.33,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11523,7 +10243,6 @@ window.PRODUCTS = [
   {
     "id": 1281,
     "name": "Ямуна Сода 300г 1*25",
-    "price": 10.49,
     "category": "Бакалея",
     "type": "Спеції ТМ \"Юна Пак\"",
     "manufacturer": "Спеції ТМ \"Юна Пак\"",
@@ -11532,7 +10251,6 @@ window.PRODUCTS = [
   {
     "id": 1282,
     "name": "Ямуна Ванилин",
-    "price": 0.94,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11541,7 +10259,6 @@ window.PRODUCTS = [
   {
     "id": 1283,
     "name": "Ямуна Згущувач Сметанка",
-    "price": 3.11,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11550,7 +10267,6 @@ window.PRODUCTS = [
   {
     "id": 1284,
     "name": "Ямуна крахмал кукурудзяний 200г 1*35",
-    "price": 18.26,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11559,7 +10275,6 @@ window.PRODUCTS = [
   {
     "id": 1285,
     "name": "Ямуна Приправа До Картофелю 25г.",
-    "price": 8.16,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11568,7 +10283,6 @@ window.PRODUCTS = [
   {
     "id": 1286,
     "name": "Ямуна Приправа Морковь по корейски 25г",
-    "price": 8.17,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11577,7 +10291,6 @@ window.PRODUCTS = [
   {
     "id": 1287,
     "name": "Ямуна Смесь Перцев 20 г*40",
-    "price": 12.75,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11586,7 +10299,6 @@ window.PRODUCTS = [
   {
     "id": 1288,
     "name": "Галина Бланка  Грибная 10г 1*48",
-    "price": 3.71,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11595,7 +10307,6 @@ window.PRODUCTS = [
   {
     "id": 1289,
     "name": "Галіна Бланка  Куряча 10г 1*48",
-    "price": 4.39,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11604,7 +10315,6 @@ window.PRODUCTS = [
   {
     "id": 1290,
     "name": "Дріжджі Львівські 100г 1*30",
-    "price": 35.09,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11613,7 +10323,6 @@ window.PRODUCTS = [
   {
     "id": 1291,
     "name": "Дріжджі Львівські МАЛ. 12г 1*60",
-    "price": 9.63,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11622,7 +10331,6 @@ window.PRODUCTS = [
   {
     "id": 1292,
     "name": "Згущене молоко 8,5% (ПМКК) 1кг 1*10 Акційна ціна",
-    "price": 150.29,
     "category": "Консервы и сгущёнка",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11631,7 +10339,6 @@ window.PRODUCTS = [
   {
     "id": 1293,
     "name": "Згущене молоко 8,5% (ПМКК) 290г д/п 1*20",
-    "price": 43.69,
     "category": "Консервы и сгущёнка",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11640,7 +10347,6 @@ window.PRODUCTS = [
   {
     "id": 1294,
     "name": "Згущене молоко 8,5% (ПМКК) 440г д/п 1*20",
-    "price": 72.72,
     "category": "Консервы и сгущёнка",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11649,7 +10355,6 @@ window.PRODUCTS = [
   {
     "id": 1295,
     "name": "Згущене молоко 8,5% (ПМКК) 7,8кг Пляшка 1*2",
-    "price": 807.98,
     "category": "Консервы и сгущёнка",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11658,7 +10363,6 @@ window.PRODUCTS = [
   {
     "id": 1296,
     "name": "Згущене молоко 8,5% (ПМКК) 900г Пет Пляшка 1*9",
-    "price": 141.79,
     "category": "Консервы и сгущёнка",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11667,7 +10371,6 @@ window.PRODUCTS = [
   {
     "id": 1297,
     "name": "Згущене молоко 8,5% (ПМКК) з/б 15*370г",
-    "price": 70.16,
     "category": "Консервы и сгущёнка",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11676,7 +10379,6 @@ window.PRODUCTS = [
   {
     "id": 1298,
     "name": "Згущене молоко 8,5% (ПМКК) Іриска Хлопчик 500г с/б 1*12",
-    "price": 76.67,
     "category": "Консервы и сгущёнка",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11685,7 +10387,6 @@ window.PRODUCTS = [
   {
     "id": 1299,
     "name": "Лекорна Бризолі білі 50г 1*15",
-    "price": 32.88,
     "category": "Снеки",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11694,7 +10395,6 @@ window.PRODUCTS = [
   {
     "id": 1300,
     "name": "Лекорна Бризолі ржані 50г 1*40",
-    "price": 30.88,
     "category": "Снеки",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11703,7 +10403,6 @@ window.PRODUCTS = [
   {
     "id": 1301,
     "name": "Лекорна Вафельні Кошики 38г Шоубокс 1*16",
-    "price": 22.34,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11712,7 +10411,6 @@ window.PRODUCTS = [
   {
     "id": 1302,
     "name": "Лекорна Коржи ваф. Класика 90г 1*18",
-    "price": 39.72,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11721,7 +10419,6 @@ window.PRODUCTS = [
   {
     "id": 1303,
     "name": "Лекорна Коржи ваф.Малинка 90г 1*18",
-    "price": 34.44,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11730,7 +10427,6 @@ window.PRODUCTS = [
   {
     "id": 1304,
     "name": "Макова начинка прямоугольна прозора 470г 1*12",
-    "price": 42.58,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11739,7 +10435,6 @@ window.PRODUCTS = [
   {
     "id": 1305,
     "name": "Начинка макова СУДОЧОК \"Сластена\" 500г 1*12",
-    "price": 47.78,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11748,7 +10443,6 @@ window.PRODUCTS = [
   {
     "id": 1306,
     "name": "Пластівці вівсяні Haferfiocken Extra 0.5кг 1*20",
-    "price": 46.67,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11757,7 +10451,6 @@ window.PRODUCTS = [
   {
     "id": 1307,
     "name": "Пластівці вівсяні Геркулес Екстра 700г 1*12",
-    "price": 40.04,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11766,7 +10459,6 @@ window.PRODUCTS = [
   {
     "id": 1308,
     "name": "Приправа Перчик Гранульована Куряча 150г",
-    "price": 27.78,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11775,7 +10467,6 @@ window.PRODUCTS = [
   {
     "id": 1309,
     "name": "Сіль  1кг 1*10",
-    "price": 14.3,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11784,7 +10475,6 @@ window.PRODUCTS = [
   {
     "id": 1310,
     "name": "Сіль 1кг 1*20",
-    "price": 19.37,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11793,7 +10483,6 @@ window.PRODUCTS = [
   {
     "id": 1311,
     "name": "Соус соєвий Роял тайгер 200гр",
-    "price": 21.95,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11802,7 +10491,6 @@ window.PRODUCTS = [
   {
     "id": 1312,
     "name": "Соус соєвий Роял Тігер 0,500 мл 1*12",
-    "price": 27.06,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11811,7 +10499,6 @@ window.PRODUCTS = [
   {
     "id": 1313,
     "name": "Соус соєвий Роял Тігер 1л. 1*6",
-    "price": 41.35,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11820,7 +10507,6 @@ window.PRODUCTS = [
   {
     "id": 1314,
     "name": "Суп гороховий \"Тетя Соня\" традиція 180г 1*24",
-    "price": 35.13,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11829,7 +10515,6 @@ window.PRODUCTS = [
   {
     "id": 1315,
     "name": "Сухарики Діатоста Канапе 90г 1*20",
-    "price": 35.88,
     "category": "Снеки",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11838,7 +10523,6 @@ window.PRODUCTS = [
   {
     "id": 1316,
     "name": "Тости Мінігриль Діатоста пшеничні 90г 1*20",
-    "price": 35.54,
     "category": "Снеки",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11847,7 +10531,6 @@ window.PRODUCTS = [
   {
     "id": 1317,
     "name": "Ямуна ЖЕЛИРУЮЩАЯ смесь Желефікс 20г",
-    "price": 13.19,
     "category": "Бакалея",
     "type": "Спеції/Сгущенка",
     "manufacturer": "Спеції/Сгущенка",
@@ -11856,7 +10539,6 @@ window.PRODUCTS = [
   {
     "id": 1318,
     "name": "Нутелла 200г Фереро 1*15",
-    "price": 102.65,
     "category": "Сладости",
     "type": "Фереро",
     "manufacturer": "Фереро",
@@ -11865,7 +10547,6 @@ window.PRODUCTS = [
   {
     "id": 1319,
     "name": "Нутелла 400г Фереро 1*15",
-    "price": 153.41,
     "category": "Сладости",
     "type": "Фереро",
     "manufacturer": "Фереро",
@@ -11874,7 +10555,6 @@ window.PRODUCTS = [
   {
     "id": 1320,
     "name": "Рафаелло Т-15 1*6",
-    "price": 185.08,
     "category": "Сладости",
     "type": "Фереро",
     "manufacturer": "Фереро",
@@ -11883,7 +10563,6 @@ window.PRODUCTS = [
   {
     "id": 1321,
     "name": "Шоколад Кіндер 100г Т-8 (4*10)",
-    "price": 48.68,
     "category": "Сладости",
     "type": "Фереро",
     "manufacturer": "Фереро",
@@ -11892,7 +10571,6 @@ window.PRODUCTS = [
   {
     "id": 1322,
     "name": "Шоколад Кіндер 50г Т-4 (8*20)",
-    "price": 43.73,
     "category": "Сладости",
     "type": "Фереро",
     "manufacturer": "Фереро",
@@ -11901,7 +10579,6 @@ window.PRODUCTS = [
   {
     "id": 1323,
     "name": "Яйце шок. Кіндер Аватар 1*72",
-    "price": 36.66,
     "category": "Сладости",
     "type": "Фереро",
     "manufacturer": "Фереро",
@@ -11910,7 +10587,6 @@ window.PRODUCTS = [
   {
     "id": 1324,
     "name": "Яйце шок. Кіндер Джой  1*72",
-    "price": 69.41,
     "category": "Сладости",
     "type": "Фереро",
     "manufacturer": "Фереро",
@@ -11919,7 +10595,6 @@ window.PRODUCTS = [
   {
     "id": 1325,
     "name": "Яйце шок. Кіндер Джой для хлопчиків та дівчаток 1*72",
-    "price": 44.4,
     "category": "Сладости",
     "type": "Фереро",
     "manufacturer": "Фереро",
@@ -11928,7 +10603,6 @@ window.PRODUCTS = [
   {
     "id": 1326,
     "name": "Яйце шок. Кіндер Сюрприз 20г для дівчаток 1*72",
-    "price": 56.03,
     "category": "Сладости",
     "type": "Фереро",
     "manufacturer": "Фереро",
@@ -11937,7 +10611,6 @@ window.PRODUCTS = [
   {
     "id": 1327,
     "name": "Яйце шок. Кіндер Сюрприз 20г для хлопчиків 1*36",
-    "price": 44.4,
     "category": "Сладости",
     "type": "Фереро",
     "manufacturer": "Фереро",
@@ -11946,7 +10619,6 @@ window.PRODUCTS = [
   {
     "id": 1328,
     "name": "Яйце шок. Кіндер Сюрприз 20г для хлопчиків 1*72",
-    "price": 56.03,
     "category": "Сладости",
     "type": "Фереро",
     "manufacturer": "Фереро",
@@ -11955,7 +10627,6 @@ window.PRODUCTS = [
   {
     "id": 1329,
     "name": "Арахіс смажений солоний Цілий В/Г 1кг 1*10",
-    "price": 156.97,
     "category": "Снеки",
     "type": "Холодильник",
     "manufacturer": "Рибні снеки",
@@ -11964,7 +10635,6 @@ window.PRODUCTS = [
   {
     "id": 1330,
     "name": "Фісташка Преміум Америка 1кг 1*15",
-    "price": 676.6,
     "category": "Снеки",
     "type": "Холодильник",
     "manufacturer": "Рибні снеки",
@@ -11973,7 +10643,6 @@ window.PRODUCTS = [
   {
     "id": 1331,
     "name": "Кришка купольна з отвором Преміум 95 (300-500мл 14-20oz) 100шт/уп 1*10",
-    "price": 128.55,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -11982,7 +10651,6 @@ window.PRODUCTS = [
   {
     "id": 1332,
     "name": "Кришка на стакан 175мл (50шт/уп) ST-69 Біла 1*80",
-    "price": 38.28,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -11991,7 +10659,6 @@ window.PRODUCTS = [
   {
     "id": 1333,
     "name": "Кришка на стакан 250мл (50шт/уп) ST-75 Біла 1*70",
-    "price": 40.44,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12000,7 +10667,6 @@ window.PRODUCTS = [
   {
     "id": 1334,
     "name": "Кришка на стакан 340мл (50шт/уп) ST-80 Помаранчева 1*40",
-    "price": 41.89,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12009,7 +10675,6 @@ window.PRODUCTS = [
   {
     "id": 1335,
     "name": "Кришка на стакан 500мл (50шт/уп) ST-90 Біла 1*40",
-    "price": 48.39,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12018,7 +10683,6 @@ window.PRODUCTS = [
   {
     "id": 1336,
     "name": "Мішалка Стандарт 14см (береза) 140*5*1,3мм (800шт/уп) 1*40",
-    "price": 83.77,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12027,7 +10691,6 @@ window.PRODUCTS = [
   {
     "id": 1337,
     "name": "Пакет паперовий Куточок для гамбургера 160*160 (100шт/уп)",
-    "price": 55.99,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12036,7 +10699,6 @@ window.PRODUCTS = [
   {
     "id": 1338,
     "name": "Стакан купольний Преміум 300мл 50шт/уп 14oz (кришка 95) 1*20",
-    "price": 155.27,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12045,7 +10707,6 @@ window.PRODUCTS = [
   {
     "id": 1339,
     "name": "Стакан купольний Преміум 400мл 50шт/уп 16oz (кришка 95) 1*20",
-    "price": 166.1,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12054,7 +10715,6 @@ window.PRODUCTS = [
   {
     "id": 1340,
     "name": "Стакан купольний Преміум 500мл 50шт/уп 20oz (кришка 95) 1*20",
-    "price": 182.71,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12063,7 +10723,6 @@ window.PRODUCTS = [
   {
     "id": 1341,
     "name": "Стакан паперовий 110мл \"Jast Drink\" 60*45*60 185г/м2 (50шт/уп) 1*40",
-    "price": 38.67,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12072,7 +10731,6 @@ window.PRODUCTS = [
   {
     "id": 1342,
     "name": "Стакан паперовий 175мл  69*45*80 195г/м2 (50шт/уп) 1*40",
-    "price": 38.28,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12081,7 +10739,6 @@ window.PRODUCTS = [
   {
     "id": 1343,
     "name": "Стакан паперовий 175мл \"Jast Drink\" 69*45*80 195г/м2 (50шт/уп) 1*40",
-    "price": 39.72,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12090,7 +10747,6 @@ window.PRODUCTS = [
   {
     "id": 1344,
     "name": "Стакан паперовий 250мл \"Jast Drink\" 75*53*90 245г/м2 (50шт/уп) 1*40",
-    "price": 57.06,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12099,7 +10755,6 @@ window.PRODUCTS = [
   {
     "id": 1345,
     "name": "Стакан паперовий 340мл \"Coffee first\" 80*51*117 275г/м2 (50шт/уп) 1*20",
-    "price": 63.1,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12108,7 +10763,6 @@ window.PRODUCTS = [
   {
     "id": 1346,
     "name": "Стакан паперовий 340мл \"Jast Drink\" 80*51*117 275г/м2 (50шт/уп) 1*20",
-    "price": 72.22,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12117,7 +10771,6 @@ window.PRODUCTS = [
   {
     "id": 1347,
     "name": "Стакан паперовий 500мл \"Jast Drink\" 90*60*1357 295г/м2 (50шт/уп) 1*20",
-    "price": 128.9,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12126,7 +10779,6 @@ window.PRODUCTS = [
   {
     "id": 1348,
     "name": "Термочохол гофра на стакан великий 340-500мл 1*25*1000",
-    "price": 0.91,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12135,7 +10787,6 @@ window.PRODUCTS = [
   {
     "id": 1349,
     "name": "Термочохол гофра на стакан малий 210-340мл 1*25*1000",
-    "price": 0.86,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12144,7 +10795,6 @@ window.PRODUCTS = [
   {
     "id": 1350,
     "name": "Тримач для 2-х стаканів Натуральний 1*10",
-    "price": 3.15,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12153,7 +10803,6 @@ window.PRODUCTS = [
   {
     "id": 1351,
     "name": "Тримач для 2-х стаканів Стандарт 1*10*260",
-    "price": 3.15,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12162,7 +10811,6 @@ window.PRODUCTS = [
   {
     "id": 1352,
     "name": "Тримач для 2-х стаканів темний 1*50*600",
-    "price": 3.62,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12171,7 +10819,6 @@ window.PRODUCTS = [
   {
     "id": 1353,
     "name": "Тримач для 4-х стаканів Стандарт 1*10*110",
-    "price": 4.28,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12180,7 +10827,6 @@ window.PRODUCTS = [
   {
     "id": 1354,
     "name": "Трубочка гофра в інд. уп. пластик 21см d=5 (200шт/уп) мікс 1*25",
-    "price": 80.88,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12189,7 +10835,6 @@ window.PRODUCTS = [
   {
     "id": 1355,
     "name": "Трубочка гофра в інд. уп. пластик 21см d=5 (200шт/уп) чорна 1*25",
-    "price": 80.88,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12198,7 +10843,6 @@ window.PRODUCTS = [
   {
     "id": 1356,
     "name": "Трубочка для напоїв РР в інд пак. чорна (200шт)",
-    "price": 66.44,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12207,7 +10851,6 @@ window.PRODUCTS = [
   {
     "id": 1357,
     "name": "Трубочка для напоїв Фреш 7,1мм в інд. уп. Папір (200шт/уп) асорті 1*28",
-    "price": 96.77,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12216,7 +10859,6 @@ window.PRODUCTS = [
   {
     "id": 1358,
     "name": "Трубочка однор. харчова гофра чорна (1000шт/уп) 1*12",
-    "price": 219.54,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12225,7 +10867,6 @@ window.PRODUCTS = [
   {
     "id": 1359,
     "name": "Трубочка Фреш мікс 21см (500шт/уп) 1*20",
-    "price": 111.21,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12234,7 +10875,6 @@ window.PRODUCTS = [
   {
     "id": 1360,
     "name": "Фільтр пакет під чай середній в карт. коробці (100шт/уп) 1*100",
-    "price": 39.0,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Посуд",
@@ -12243,7 +10883,6 @@ window.PRODUCTS = [
   {
     "id": 1361,
     "name": "Джоні Тічер Сироп 0,9кг Амаретто 1*9 Акційна ціна",
-    "price": 86.9,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12252,7 +10891,6 @@ window.PRODUCTS = [
   {
     "id": 1362,
     "name": "Джоні Тічер Сироп 0,9кг Банан жовтий 1*9 Акційна ціна",
-    "price": 86.9,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12261,7 +10899,6 @@ window.PRODUCTS = [
   {
     "id": 1363,
     "name": "Джоні Тічер Сироп 0,9кг Ваніль 1*9 Акційна ціна",
-    "price": 86.9,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12270,7 +10907,6 @@ window.PRODUCTS = [
   {
     "id": 1364,
     "name": "Джоні Тічер Сироп 0,9кг Гранат (Гренадін) 1*9 Акційна ціна",
-    "price": 86.9,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12279,7 +10915,6 @@ window.PRODUCTS = [
   {
     "id": 1365,
     "name": "Джоні Тічер Сироп 0,9кг Диня жовта 1*9 Акційна ціна",
-    "price": 86.9,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12288,7 +10923,6 @@ window.PRODUCTS = [
   {
     "id": 1366,
     "name": "Джоні Тічер Сироп 0,9кг Лісова ягода 1*9 Акційна ціна",
-    "price": 86.9,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12297,7 +10931,6 @@ window.PRODUCTS = [
   {
     "id": 1367,
     "name": "Джоні Тічер Сироп 0,9кг Манго 1*9 Акційна ціна",
-    "price": 86.9,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12306,7 +10939,6 @@ window.PRODUCTS = [
   {
     "id": 1368,
     "name": "Джоні Тічер Сироп 0,9кг Шоколад білий 1*9 Акційна ціна",
-    "price": 86.9,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12315,7 +10947,6 @@ window.PRODUCTS = [
   {
     "id": 1369,
     "name": "Джоні Тічер Чай 50г Вишневий глінтвейн 1*10*100",
-    "price": 13.2,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12324,7 +10955,6 @@ window.PRODUCTS = [
   {
     "id": 1370,
     "name": "Джоні Тічер Чай 50г Журавлина-апельсин  1*10*100",
-    "price": 13.2,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12333,7 +10963,6 @@ window.PRODUCTS = [
   {
     "id": 1371,
     "name": "Джоні Тічер Чай 50г Імбирно-медовий 1*10*100",
-    "price": 13.2,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12342,7 +10971,6 @@ window.PRODUCTS = [
   {
     "id": 1372,
     "name": "Джоні Тічер Чай 50г Лохина-яливець  1*10*100",
-    "price": 13.2,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12351,7 +10979,6 @@ window.PRODUCTS = [
   {
     "id": 1373,
     "name": "Джоні Тічер Чай 50г Малиновий 1*10*100",
-    "price": 13.2,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12360,7 +10987,6 @@ window.PRODUCTS = [
   {
     "id": 1374,
     "name": "Джоні Тічер Чай 50г Манго-лайм 1*10*100",
-    "price": 13.2,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12369,7 +10995,6 @@ window.PRODUCTS = [
   {
     "id": 1375,
     "name": "Джоні Тічер Чай 50г Обліпихово-медовий 1*10*100",
-    "price": 13.2,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12378,7 +11003,6 @@ window.PRODUCTS = [
   {
     "id": 1376,
     "name": "Джоні Тічер Чай 50г Пряна Калина  1*10*100",
-    "price": 13.2,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12387,7 +11011,6 @@ window.PRODUCTS = [
   {
     "id": 1377,
     "name": "Джоні Тічер Чай 50г Різдвяний (Яблуко Кориця)   1*10*100",
-    "price": 13.2,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12396,7 +11019,6 @@ window.PRODUCTS = [
   {
     "id": 1378,
     "name": "Джоні Тічер Чай 50г Шипшина-лемонграс   1*10*100",
-    "price": 13.2,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12405,7 +11027,6 @@ window.PRODUCTS = [
   {
     "id": 1379,
     "name": "Концентрат напою Чай Апельсин-Імбир-Кориця Йонаго 50г 1*20",
-    "price": 21.49,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12414,7 +11035,6 @@ window.PRODUCTS = [
   {
     "id": 1380,
     "name": "Концентрат напою Чай Журвлина-Лайм  Йонаго 50г 1*20",
-    "price": 21.49,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12423,7 +11043,6 @@ window.PRODUCTS = [
   {
     "id": 1381,
     "name": "Концентрат напою Чай Імбир-Лимон-Мед  Йонаго 50г 1*20",
-    "price": 21.49,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12432,7 +11051,6 @@ window.PRODUCTS = [
   {
     "id": 1382,
     "name": "Концентрат напою Чай Малина-Обліпиха Йонаго 50г 1*20",
-    "price": 21.49,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12441,7 +11059,6 @@ window.PRODUCTS = [
   {
     "id": 1383,
     "name": "Концентрат напою Чай Манго-маракуйя Йонаго 50г 1*20",
-    "price": 21.49,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12450,7 +11067,6 @@ window.PRODUCTS = [
   {
     "id": 1384,
     "name": "Концентрат напою Чай Обліпиха-Імбир Йонаго 50г 1*20",
-    "price": 21.49,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12459,7 +11075,6 @@ window.PRODUCTS = [
   {
     "id": 1385,
     "name": "Концентрат напою Чай Полуниця-Маракуйя-М'ята Йонаго 50г 1*20",
-    "price": 21.49,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12468,7 +11083,6 @@ window.PRODUCTS = [
   {
     "id": 1386,
     "name": "Концентрат напою Чай Чорна смородина-Базилік  Йонаго 50г 1*20",
-    "price": 21.49,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12477,7 +11091,6 @@ window.PRODUCTS = [
   {
     "id": 1387,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Амаретто 1*9",
-    "price": 92.5,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12486,7 +11099,6 @@ window.PRODUCTS = [
   {
     "id": 1388,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Ананас 1*9",
-    "price": 99.81,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12495,7 +11107,6 @@ window.PRODUCTS = [
   {
     "id": 1389,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Банан 1*9",
-    "price": 99.81,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12504,7 +11115,6 @@ window.PRODUCTS = [
   {
     "id": 1390,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Банан-Полуниця 1*9",
-    "price": 99.81,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12513,7 +11123,6 @@ window.PRODUCTS = [
   {
     "id": 1391,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Баунті 1*9",
-    "price": 92.5,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12522,7 +11131,6 @@ window.PRODUCTS = [
   {
     "id": 1392,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Бейліз 1*9",
-    "price": 99.81,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12531,7 +11139,6 @@ window.PRODUCTS = [
   {
     "id": 1393,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Бейліз Полуничний 1*9",
-    "price": 99.81,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12540,7 +11147,6 @@ window.PRODUCTS = [
   {
     "id": 1394,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Блю Кюрасао 1*9",
-    "price": 99.81,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12549,7 +11155,6 @@ window.PRODUCTS = [
   {
     "id": 1395,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Ваніль  1*9",
-    "price": 92.5,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12558,7 +11163,6 @@ window.PRODUCTS = [
   {
     "id": 1396,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Вишня 1*9",
-    "price": 99.81,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12567,7 +11171,6 @@ window.PRODUCTS = [
   {
     "id": 1397,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Вишня в шоколаді 1*9",
-    "price": 92.5,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12576,7 +11179,6 @@ window.PRODUCTS = [
   {
     "id": 1398,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Гренадін 1*9",
-    "price": 90.99,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12585,7 +11187,6 @@ window.PRODUCTS = [
   {
     "id": 1399,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Груша 1*9",
-    "price": 92.5,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12594,7 +11195,6 @@ window.PRODUCTS = [
   {
     "id": 1400,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Джандуя 1*9",
-    "price": 90.99,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12603,7 +11203,6 @@ window.PRODUCTS = [
   {
     "id": 1401,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Диня 1*9",
-    "price": 92.5,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12612,7 +11211,6 @@ window.PRODUCTS = [
   {
     "id": 1402,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Зелений банан 1*9",
-    "price": 99.81,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12621,7 +11219,6 @@ window.PRODUCTS = [
   {
     "id": 1403,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Імбирний пряник 1*9",
-    "price": 90.99,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12630,7 +11227,6 @@ window.PRODUCTS = [
   {
     "id": 1404,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Ірландський крем 1*9",
-    "price": 90.99,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12639,7 +11235,6 @@ window.PRODUCTS = [
   {
     "id": 1405,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Кавун 1*9",
-    "price": 99.81,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12648,7 +11243,6 @@ window.PRODUCTS = [
   {
     "id": 1406,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Кактус Агава 1*9",
-    "price": 99.81,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12657,7 +11251,6 @@ window.PRODUCTS = [
   {
     "id": 1407,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Карамель 1*9",
-    "price": 99.81,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12666,7 +11259,6 @@ window.PRODUCTS = [
   {
     "id": 1408,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Карамель Ванільна 1*9",
-    "price": 90.99,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12675,7 +11267,6 @@ window.PRODUCTS = [
   {
     "id": 1409,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Карибський ром 1*9",
-    "price": 90.99,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12684,7 +11275,6 @@ window.PRODUCTS = [
   {
     "id": 1410,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Кокос 1*9",
-    "price": 99.81,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12693,7 +11283,6 @@ window.PRODUCTS = [
   {
     "id": 1411,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Лимон 1*9",
-    "price": 90.99,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12702,7 +11291,6 @@ window.PRODUCTS = [
   {
     "id": 1412,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Лісова ягода 1*9",
-    "price": 92.5,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12711,7 +11299,6 @@ window.PRODUCTS = [
   {
     "id": 1413,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Макадамський горіх 1*9",
-    "price": 99.81,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12720,7 +11307,6 @@ window.PRODUCTS = [
   {
     "id": 1414,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Макарон 1*9",
-    "price": 90.99,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12729,7 +11315,6 @@ window.PRODUCTS = [
   {
     "id": 1415,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Малина 1*9",
-    "price": 92.5,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12738,7 +11323,6 @@ window.PRODUCTS = [
   {
     "id": 1416,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Маракуйя 1*9",
-    "price": 99.81,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12747,7 +11331,6 @@ window.PRODUCTS = [
   {
     "id": 1417,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Мохіто 1*9",
-    "price": 90.99,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12756,7 +11339,6 @@ window.PRODUCTS = [
   {
     "id": 1418,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Орео 1*9",
-    "price": 90.99,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12765,7 +11347,6 @@ window.PRODUCTS = [
   {
     "id": 1419,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Персік 1*9",
-    "price": 92.5,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12774,7 +11355,6 @@ window.PRODUCTS = [
   {
     "id": 1420,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Піна Колада 1*9",
-    "price": 99.81,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12783,7 +11363,6 @@ window.PRODUCTS = [
   {
     "id": 1421,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Полуниця 1*9",
-    "price": 99.81,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12792,7 +11371,6 @@ window.PRODUCTS = [
   {
     "id": 1422,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Полуничний мохіто 1*9",
-    "price": 99.81,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12801,7 +11379,6 @@ window.PRODUCTS = [
   {
     "id": 1423,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Пряжене молоко 1*9",
-    "price": 92.5,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12810,7 +11387,6 @@ window.PRODUCTS = [
   {
     "id": 1424,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Синабон 1*9",
-    "price": 99.81,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12819,7 +11395,6 @@ window.PRODUCTS = [
   {
     "id": 1425,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Снікерс 1*9",
-    "price": 90.99,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12828,7 +11403,6 @@ window.PRODUCTS = [
   {
     "id": 1426,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Солона Карамель 1*9",
-    "price": 99.81,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12837,7 +11411,6 @@ window.PRODUCTS = [
   {
     "id": 1427,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Фісташка 1*9",
-    "price": 99.81,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12846,7 +11419,6 @@ window.PRODUCTS = [
   {
     "id": 1428,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Фундук 1*9",
-    "price": 92.5,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12855,7 +11427,6 @@ window.PRODUCTS = [
   {
     "id": 1429,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Червоний оксамит 1*9",
-    "price": 90.99,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12864,7 +11435,6 @@ window.PRODUCTS = [
   {
     "id": 1430,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Чорниця  1*9",
-    "price": 99.81,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12873,7 +11443,6 @@ window.PRODUCTS = [
   {
     "id": 1431,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Шоколад 1*9",
-    "price": 99.81,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12882,7 +11451,6 @@ window.PRODUCTS = [
   {
     "id": 1432,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Шоколадний сендвіч  1*9",
-    "price": 90.99,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12891,7 +11459,6 @@ window.PRODUCTS = [
   {
     "id": 1433,
     "name": "Ред&Блек Сироп 0,7л/0,9кг Яблуко 1*9",
-    "price": 99.81,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12900,7 +11467,6 @@ window.PRODUCTS = [
   {
     "id": 1434,
     "name": "Топпінг Ред&Блек 0,28кг Вишня 1*12",
-    "price": 43.87,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12909,7 +11475,6 @@ window.PRODUCTS = [
   {
     "id": 1435,
     "name": "Топпінг Ред&Блек 0,28кг Карамель 1*12",
-    "price": 43.87,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12918,7 +11483,6 @@ window.PRODUCTS = [
   {
     "id": 1436,
     "name": "Топпінг Ред&Блек 0,28кг Малина 1*12",
-    "price": 43.87,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12927,7 +11491,6 @@ window.PRODUCTS = [
   {
     "id": 1437,
     "name": "Топпінг Ред&Блек 0,28кг Полуниця 1*12",
-    "price": 43.87,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12936,7 +11499,6 @@ window.PRODUCTS = [
   {
     "id": 1438,
     "name": "Топпінг Ред&Блек 0,28кг Солона карамель 1*12",
-    "price": 43.87,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12945,7 +11507,6 @@ window.PRODUCTS = [
   {
     "id": 1439,
     "name": "Топпінг Ред&Блек 0,28кг Шоколадний 1*12",
-    "price": 49.79,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12954,7 +11515,6 @@ window.PRODUCTS = [
   {
     "id": 1440,
     "name": "Топпінг Ред&Блек 0,6кг Бабл Гам 1*12",
-    "price": 64.05,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12963,7 +11523,6 @@ window.PRODUCTS = [
   {
     "id": 1441,
     "name": "Топпінг Ред&Блек 0,6кг Вишня 1*12",
-    "price": 68.83,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12972,7 +11531,6 @@ window.PRODUCTS = [
   {
     "id": 1442,
     "name": "Топпінг Ред&Блек 0,6кг Карамель 1*12",
-    "price": 64.05,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12981,7 +11539,6 @@ window.PRODUCTS = [
   {
     "id": 1443,
     "name": "Топпінг Ред&Блек 0,6кг Карамель Солона 1*12",
-    "price": 64.05,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12990,7 +11547,6 @@ window.PRODUCTS = [
   {
     "id": 1444,
     "name": "Топпінг Ред&Блек 0,6кг Ківі 1*12",
-    "price": 64.05,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -12999,7 +11555,6 @@ window.PRODUCTS = [
   {
     "id": 1445,
     "name": "Топпінг Ред&Блек 0,6кг Малина 1*12",
-    "price": 64.05,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -13008,7 +11563,6 @@ window.PRODUCTS = [
   {
     "id": 1446,
     "name": "Топпінг Ред&Блек 0,6кг Полуниця 1*12",
-    "price": 64.05,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -13017,7 +11571,6 @@ window.PRODUCTS = [
   {
     "id": 1447,
     "name": "Топпінг Ред&Блек 0,6кг Шоколад 1*12",
-    "price": 75.97,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -13026,7 +11579,6 @@ window.PRODUCTS = [
   {
     "id": 1448,
     "name": "Цукор стік 5г Юна 1*200*2000",
-    "price": 0.31,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "ХоРеКа",
     "manufacturer": "Сироп/чай",
@@ -13035,7 +11587,6 @@ window.PRODUCTS = [
   {
     "id": 1449,
     "name": "Конті Вафлі Джек 4кг",
-    "price": 1081.11,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13044,7 +11595,6 @@ window.PRODUCTS = [
   {
     "id": 1450,
     "name": "Крекер ТУК 100г Сир 1*24",
-    "price": 39.23,
     "category": "Снеки",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13053,7 +11603,6 @@ window.PRODUCTS = [
   {
     "id": 1451,
     "name": "Крекер ТУК 100г Сіль 1*24",
-    "price": 33.06,
     "category": "Снеки",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13062,7 +11611,6 @@ window.PRODUCTS = [
   {
     "id": 1452,
     "name": "П-е Контік-Супер 90г ваніль 1*36",
-    "price": 22.24,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13071,7 +11619,6 @@ window.PRODUCTS = [
   {
     "id": 1453,
     "name": "П-е Контік-Супер 90г горіх в шоколаді 1*36",
-    "price": 22.24,
     "category": "Снеки",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13080,7 +11627,6 @@ window.PRODUCTS = [
   {
     "id": 1454,
     "name": "П-е Контік-Супер 90г Згущ. молоко 1*36",
-    "price": 22.24,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13089,7 +11635,6 @@ window.PRODUCTS = [
   {
     "id": 1455,
     "name": "П-е Контік-Супер 90г кокос 1*50",
-    "price": 21.07,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13098,7 +11643,6 @@ window.PRODUCTS = [
   {
     "id": 1456,
     "name": "П-е Контік-Супер 90г Молоко 1*36",
-    "price": 22.24,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13107,7 +11651,6 @@ window.PRODUCTS = [
   {
     "id": 1457,
     "name": "Печ. Контік 45г ваніль в глазурі 1*90",
-    "price": 9.27,
     "category": "Бакалея",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13116,7 +11659,6 @@ window.PRODUCTS = [
   {
     "id": 1458,
     "name": "Печ. Контік 45г горіх в шок. глазурі 1*72",
-    "price": 9.27,
     "category": "Бакалея",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13125,7 +11667,6 @@ window.PRODUCTS = [
   {
     "id": 1459,
     "name": "Печ. Контік 45г кокос в глазурі 1*90",
-    "price": 9.27,
     "category": "Бакалея",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13134,7 +11675,6 @@ window.PRODUCTS = [
   {
     "id": 1460,
     "name": "Печ. Контік 45г шоколад 1*90",
-    "price": 9.27,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13143,7 +11683,6 @@ window.PRODUCTS = [
   {
     "id": 1461,
     "name": "Печиво Орео 110г 1*16",
-    "price": 42.78,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13152,7 +11691,6 @@ window.PRODUCTS = [
   {
     "id": 1462,
     "name": "Печиво Орео 95г 1*28",
-    "price": 30.79,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13161,7 +11699,6 @@ window.PRODUCTS = [
   {
     "id": 1463,
     "name": "Печиво Орео 95г Ваніль 1*28",
-    "price": 31.67,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13170,7 +11707,6 @@ window.PRODUCTS = [
   {
     "id": 1464,
     "name": "Ш-д \"Шогеттен\" 100г Черный (Dark)1*15",
-    "price": 32.98,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13179,7 +11715,6 @@ window.PRODUCTS = [
   {
     "id": 1465,
     "name": "Шок. Мілленіум 85г білий пористий 1*28",
-    "price": 50.02,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13188,7 +11723,6 @@ window.PRODUCTS = [
   {
     "id": 1466,
     "name": "Шок. Мілленіум 85г молочний пористий 1*28",
-    "price": 50.02,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13197,7 +11731,6 @@ window.PRODUCTS = [
   {
     "id": 1467,
     "name": "Шок. Мілленіум 85г чорний пористий 1*28",
-    "price": 50.02,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13206,7 +11739,6 @@ window.PRODUCTS = [
   {
     "id": 1468,
     "name": "Шок. Мілленіум Бабл кар. бисквіт білий порістий 85г 1*25",
-    "price": 50.02,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13215,7 +11747,6 @@ window.PRODUCTS = [
   {
     "id": 1469,
     "name": "Шок. Мілленіум Бабл Хазелнат молочний порістий 85г 1*25",
-    "price": 50.02,
     "category": "Сладости",
     "type": "Шок",
     "manufacturer": "олочний порістий 85г 1*25",
@@ -13224,7 +11755,6 @@ window.PRODUCTS = [
   {
     "id": 1470,
     "name": "Шок. Мілленіум ГОЛД 100г Білий з горіхом 1*25",
-    "price": 63.94,
     "category": "Снеки",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13233,7 +11763,6 @@ window.PRODUCTS = [
   {
     "id": 1471,
     "name": "Шок. Мілленіум ГОЛД 100г Молочний з цілим  Горіхом 1*25",
-    "price": 63.34,
     "category": "Снеки",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13242,7 +11771,6 @@ window.PRODUCTS = [
   {
     "id": 1472,
     "name": "Шок. Мілленіум ГОЛД 100г Молочний з цілим  Мігдалем та курагою 1*25",
-    "price": 58.44,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13251,7 +11779,6 @@ window.PRODUCTS = [
   {
     "id": 1473,
     "name": "Шок. Мілленіум ГОЛД 100г Молочний з цілим  Мігдалем та родзинками 1*25",
-    "price": 58.44,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13260,7 +11787,6 @@ window.PRODUCTS = [
   {
     "id": 1474,
     "name": "Шок. Мілленіум ГОЛД 100г Молочний Мигдаль 1*25",
-    "price": 67.33,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13269,7 +11795,6 @@ window.PRODUCTS = [
   {
     "id": 1475,
     "name": "Шок. Мілленіум ГОЛД 100г Чорний з цілим горіхом 1*25",
-    "price": 63.34,
     "category": "Снеки",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13278,7 +11803,6 @@ window.PRODUCTS = [
   {
     "id": 1476,
     "name": "Шок. Мілленіум ГОЛД 100г Чорний з цілим мигдалем 1*25",
-    "price": 58.44,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13287,7 +11811,6 @@ window.PRODUCTS = [
   {
     "id": 1477,
     "name": "Шоколад Корона 85г молочний 1*25",
-    "price": 54.32,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13296,7 +11819,6 @@ window.PRODUCTS = [
   {
     "id": 1478,
     "name": "Шоколад Корона 85г чорний 1*25",
-    "price": 65.99,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13305,7 +11827,6 @@ window.PRODUCTS = [
   {
     "id": 1479,
     "name": "Шоколад Мілка  100г Родзинки 1*23",
-    "price": 57.93,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13314,7 +11835,6 @@ window.PRODUCTS = [
   {
     "id": 1480,
     "name": "Шоколад Мілка  80г Горіх 1*25",
-    "price": 62.54,
     "category": "Снеки",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13323,7 +11843,6 @@ window.PRODUCTS = [
   {
     "id": 1481,
     "name": "Шоколад Мілка  85г Дарк 1*16",
-    "price": 57.93,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13332,7 +11851,6 @@ window.PRODUCTS = [
   {
     "id": 1482,
     "name": "Шоколад Мілка  90г Вишня 1*24",
-    "price": 57.93,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13341,7 +11859,6 @@ window.PRODUCTS = [
   {
     "id": 1483,
     "name": "Шоколад Мілка  90г Горіх 1*24",
-    "price": 63.7,
     "category": "Снеки",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13350,7 +11867,6 @@ window.PRODUCTS = [
   {
     "id": 1484,
     "name": "Шоколад Мілка  90г Молочна 1*24",
-    "price": 56.07,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13359,7 +11875,6 @@ window.PRODUCTS = [
   {
     "id": 1485,
     "name": "Шоколад Мілка  90г Ноисете 1*25",
-    "price": 57.93,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13368,7 +11883,6 @@ window.PRODUCTS = [
   {
     "id": 1486,
     "name": "Шоколад Мілка  90г Полуниця 1*24",
-    "price": 57.93,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13377,7 +11891,6 @@ window.PRODUCTS = [
   {
     "id": 1487,
     "name": "Шоколад Мілка  90г Цілий Горіх 1*17",
-    "price": 70.08,
     "category": "Снеки",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13386,7 +11899,6 @@ window.PRODUCTS = [
   {
     "id": 1488,
     "name": "Шоколад Мілка  90г Цілий Миндаль 1*21",
-    "price": 55.03,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13395,7 +11907,6 @@ window.PRODUCTS = [
   {
     "id": 1489,
     "name": "Шоколад Мілка 100г Орео біле 1*22",
-    "price": 59.88,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13404,7 +11915,6 @@ window.PRODUCTS = [
   {
     "id": 1490,
     "name": "Шоколад Мілка 100г Орео сендвіч 1*15",
-    "price": 59.88,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13413,7 +11923,6 @@ window.PRODUCTS = [
   {
     "id": 1491,
     "name": "Шоколад Мілка 270г Молочна 1*16",
-    "price": 156.33,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13422,7 +11931,6 @@ window.PRODUCTS = [
   {
     "id": 1492,
     "name": "Шоколад Мілка 270г Нуссіні 1*13",
-    "price": 158.64,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13431,7 +11939,6 @@ window.PRODUCTS = [
   {
     "id": 1493,
     "name": "Шоколад Мілка 270г Цілий горіх 1*13",
-    "price": 156.33,
     "category": "Снеки",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13440,7 +11947,6 @@ window.PRODUCTS = [
   {
     "id": 1494,
     "name": "Шоколад Мілка 276г Арахіс/карамель 1*13",
-    "price": 158.64,
     "category": "Снеки",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13449,7 +11955,6 @@ window.PRODUCTS = [
   {
     "id": 1495,
     "name": "Шоколад Мілка 300г Арахіс 1*13",
-    "price": 156.33,
     "category": "Снеки",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13458,7 +11963,6 @@ window.PRODUCTS = [
   {
     "id": 1496,
     "name": "Шоколад Мілка 300г Какао 1*16",
-    "price": 156.33,
     "category": "Чай и кофе",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13467,7 +11971,6 @@ window.PRODUCTS = [
   {
     "id": 1497,
     "name": "Шоколад Мілка 300г Орео 1*12",
-    "price": 158.64,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13476,7 +11979,6 @@ window.PRODUCTS = [
   {
     "id": 1498,
     "name": "Шоколад Мілка 300г Полуничний чізкейк 1*12",
-    "price": 158.64,
     "category": "Сладости",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13485,7 +11987,6 @@ window.PRODUCTS = [
   {
     "id": 1499,
     "name": "Шоколад Мілка 300г Тоффі горіх карамель 1*12",
-    "price": 160.46,
     "category": "Снеки",
     "type": "Шоколад/вафлі",
     "manufacturer": "Шоколад/вафлі",
@@ -13494,7 +11995,6 @@ window.PRODUCTS = [
   {
     "id": 1500,
     "name": "Альбатрос Серветка 33*33 2-слойна Різдвяна 1*24",
-    "price": 21.02,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13503,7 +12003,6 @@ window.PRODUCTS = [
   {
     "id": 1501,
     "name": "Вугілля деревне 2,5 кг",
-    "price": 166.1,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13512,7 +12011,6 @@ window.PRODUCTS = [
   {
     "id": 1502,
     "name": "Вугілля деревне 5 кг",
-    "price": 325.8,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13521,7 +12019,6 @@ window.PRODUCTS = [
   {
     "id": 1503,
     "name": "ДоДому Рушники паперові 2шар (2р/уп) білі 1*24",
-    "price": 46.06,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13530,7 +12027,6 @@ window.PRODUCTS = [
   {
     "id": 1504,
     "name": "Каховинка Паперовий рушник 80м 300 відривів 1*6",
-    "price": 52.02,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13539,7 +12035,6 @@ window.PRODUCTS = [
   {
     "id": 1505,
     "name": "Каховинка Паперовий рушник W-складання (170шт) сірі 1*25",
-    "price": 32.29,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13548,7 +12043,6 @@ window.PRODUCTS = [
   {
     "id": 1506,
     "name": "Каховинка Туалетний папір Антисептичний Рожевий 1*48",
-    "price": 11.36,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13557,7 +12051,6 @@ window.PRODUCTS = [
   {
     "id": 1507,
     "name": "Каховинка Туалетний папір Економ 1*48",
-    "price": 9.61,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13566,7 +12059,6 @@ window.PRODUCTS = [
   {
     "id": 1508,
     "name": "Каховинка Туалетний папір Класичний 1*48",
-    "price": 10.42,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13575,7 +12067,6 @@ window.PRODUCTS = [
   {
     "id": 1509,
     "name": "Каховинська папірня Туалетний папір на гільзі 2-х шар. (4 рул*19м) Смарагд 165 відривів 1*10",
-    "price": 54.67,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13584,7 +12075,6 @@ window.PRODUCTS = [
   {
     "id": 1510,
     "name": "Каховинська папірня Туалетний папір на гільзі 3-х шар. (4 рул*19,55м) Дитячий 160 відривів 1*10",
-    "price": 78.24,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13593,7 +12083,6 @@ window.PRODUCTS = [
   {
     "id": 1511,
     "name": "Каховинська папірня Туалетний папір на гільзі 4-х шар. (4 рул*18м) Золото 155 відривів 1*10",
-    "price": 88.09,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13602,7 +12091,6 @@ window.PRODUCTS = [
   {
     "id": 1512,
     "name": "Обухівська серветка біла 40шт/уп 1-шар 230/240",
-    "price": 9.02,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13611,7 +12099,6 @@ window.PRODUCTS = [
   {
     "id": 1513,
     "name": "Обухівський Рушник паперовий 2-шар (2шт) 1*24",
-    "price": 34.83,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13620,7 +12107,6 @@ window.PRODUCTS = [
   {
     "id": 1514,
     "name": "Обухівський Туалетний папір 2-шар (4шт) 1*24",
-    "price": 36.41,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13629,7 +12115,6 @@ window.PRODUCTS = [
   {
     "id": 1515,
     "name": "Плівка харчова  50м/29см 12мкм Супер чойс 1*70",
-    "price": 28.28,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13638,7 +12123,6 @@ window.PRODUCTS = [
   {
     "id": 1516,
     "name": "Плівка харчова 100 м/29см 12мкм Супер чойс 1*65",
-    "price": 32.13,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13647,7 +12131,6 @@ window.PRODUCTS = [
   {
     "id": 1517,
     "name": "Плівка харчова 300 м/29см 12мкм Супер чойс 1*35",
-    "price": 97.05,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13656,7 +12139,6 @@ window.PRODUCTS = [
   {
     "id": 1518,
     "name": "Плівка харчова 500 м Енергія 1*25",
-    "price": 100.63,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13665,7 +12147,6 @@ window.PRODUCTS = [
   {
     "id": 1519,
     "name": "Рукавички гумові Блек сайз L 50пар 1*40",
-    "price": 285.3,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13674,7 +12155,6 @@ window.PRODUCTS = [
   {
     "id": 1520,
     "name": "Рукавички гумові Блек сайз M 50пар 1*40",
-    "price": 285.3,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13683,7 +12163,6 @@ window.PRODUCTS = [
   {
     "id": 1521,
     "name": "Рукавички харчові \"ХВГ\" (100шт)",
-    "price": 21.67,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13692,7 +12171,6 @@ window.PRODUCTS = [
   {
     "id": 1522,
     "name": "Рушник паперовий Диво арома 2-шаровий (2рулона) 1*20",
-    "price": 45.98,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13701,7 +12179,6 @@ window.PRODUCTS = [
   {
     "id": 1523,
     "name": "Сірники Ровно (Козачок) 1*100",
-    "price": 10.02,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13710,7 +12187,6 @@ window.PRODUCTS = [
   {
     "id": 1524,
     "name": "Сірники Червоний мак  1*100",
-    "price": 9.48,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13719,7 +12195,6 @@ window.PRODUCTS = [
   {
     "id": 1525,
     "name": "Туалетний папір \"Обухів\" 1*48",
-    "price": 16.1,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13728,7 +12203,6 @@ window.PRODUCTS = [
   {
     "id": 1526,
     "name": "Туалетний папір \"Обухів\" 1*8",
-    "price": 16.1,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13737,7 +12211,6 @@ window.PRODUCTS = [
   {
     "id": 1527,
     "name": "Цінник маленький (10шт) Велика намотка",
-    "price": 116.74,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13746,7 +12219,6 @@ window.PRODUCTS = [
   {
     "id": 1528,
     "name": "Цінник середній (7шт)",
-    "price": 106.84,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Все для магазина",
     "manufacturer": "Все для магазина",
@@ -13755,7 +12227,6 @@ window.PRODUCTS = [
   {
     "id": 1529,
     "name": "Газ 100мл Tom gas Туреччина 1*12",
-    "price": 45.44,
     "category": "Прочее",
     "type": "Запальнички/Ліхтарики",
     "manufacturer": "Запальнички/Ліхтарики",
@@ -13764,7 +12235,6 @@ window.PRODUCTS = [
   {
     "id": 1530,
     "name": "Газ Польша 1*10*100",
-    "price": 52.49,
     "category": "Прочее",
     "type": "Запальнички/Ліхтарики",
     "manufacturer": "Запальнички/Ліхтарики",
@@ -13773,7 +12243,6 @@ window.PRODUCTS = [
   {
     "id": 1531,
     "name": "З-ка Кремінь в чохлі 1*50*1000",
-    "price": 16.0,
     "category": "Прочее",
     "type": "Запальнички/Ліхтарики",
     "manufacturer": "Запальнички/Ліхтарики",
@@ -13782,7 +12251,6 @@ window.PRODUCTS = [
   {
     "id": 1532,
     "name": "З-ка Крікет Оригінал 1*25*500",
-    "price": 26.12,
     "category": "Прочее",
     "type": "Запальнички/Ліхтарики",
     "manufacturer": "Запальнички/Ліхтарики",
@@ -13791,7 +12259,6 @@ window.PRODUCTS = [
   {
     "id": 1533,
     "name": "З-ка п'еза з фон. Фокс 1*50*1000",
-    "price": 9.13,
     "category": "Прочее",
     "type": "Запальнички/Ліхтарики",
     "manufacturer": "Запальнички/Ліхтарики",
@@ -13800,7 +12267,6 @@ window.PRODUCTS = [
   {
     "id": 1534,
     "name": "З-ка п'єза Фокс з ліхтариком прозора 1*50",
-    "price": 9.91,
     "category": "Прочее",
     "type": "Запальнички/Ліхтарики",
     "manufacturer": "Запальнички/Ліхтарики",
@@ -13809,7 +12275,6 @@ window.PRODUCTS = [
   {
     "id": 1535,
     "name": "З-ка П'єзо Фокс чорна гума з клапаном 1*50*1000",
-    "price": 10.1,
     "category": "Прочее",
     "type": "Запальнички/Ліхтарики",
     "manufacturer": "Запальнички/Ліхтарики",
@@ -13818,7 +12283,6 @@ window.PRODUCTS = [
   {
     "id": 1536,
     "name": "З-ка Пьезо ФОКС 189  Чорна гума клапан 1*24",
-    "price": 10.33,
     "category": "Прочее",
     "type": "Запальнички/Ліхтарики",
     "manufacturer": "Запальнички/Ліхтарики",
@@ -13827,7 +12291,6 @@ window.PRODUCTS = [
   {
     "id": 1537,
     "name": "З-ка Пьезо ФОКС 189 Чорна гума клапан 1*50",
-    "price": 9.53,
     "category": "Прочее",
     "type": "Запальнички/Ліхтарики",
     "manufacturer": "Запальнички/Ліхтарики",
@@ -13836,7 +12299,6 @@ window.PRODUCTS = [
   {
     "id": 1538,
     "name": "З-ка турбо з ліхтариком Фокс 809 кольорова 1*50*1000",
-    "price": 21.28,
     "category": "Прочее",
     "type": "Запальнички/Ліхтарики",
     "manufacturer": "Запальнички/Ліхтарики",
@@ -13845,7 +12307,6 @@ window.PRODUCTS = [
   {
     "id": 1539,
     "name": "З-ка турбо з ліхтариком Фокс 809 Чорна 1*25",
-    "price": 19.81,
     "category": "Прочее",
     "type": "Запальнички/Ліхтарики",
     "manufacturer": "Запальнички/Ліхтарики",
@@ -13854,7 +12315,6 @@ window.PRODUCTS = [
   {
     "id": 1540,
     "name": "З-ка турбо з ліхтариком Фокс чорна 1*12",
-    "price": 19.88,
     "category": "Прочее",
     "type": "Запальнички/Ліхтарики",
     "manufacturer": "Запальнички/Ліхтарики",
@@ -13863,7 +12323,6 @@ window.PRODUCTS = [
   {
     "id": 1541,
     "name": "З-ка турбо ККК Д916 чорна гума 1*50*1000",
-    "price": 17.19,
     "category": "Прочее",
     "type": "Запальнички/Ліхтарики",
     "manufacturer": "Запальнички/Ліхтарики",
@@ -13872,7 +12331,6 @@ window.PRODUCTS = [
   {
     "id": 1542,
     "name": "З-ка турбо ЛАОБАН 806 НС кольорова клапан 1*50*1000",
-    "price": 18.01,
     "category": "Прочее",
     "type": "Запальнички/Ліхтарики",
     "manufacturer": "Запальнички/Ліхтарики",
@@ -13881,7 +12339,6 @@ window.PRODUCTS = [
   {
     "id": 1543,
     "name": "З-ка турбо с фон. Фокс резина 1*25*1000",
-    "price": 14.55,
     "category": "Прочее",
     "type": "Запальнички/Ліхтарики",
     "manufacturer": "Запальнички/Ліхтарики",
@@ -13890,7 +12347,6 @@ window.PRODUCTS = [
   {
     "id": 1544,
     "name": "З-ка турбо ФОКС 809 кольорова 1*24",
-    "price": 13.73,
     "category": "Прочее",
     "type": "Запальнички/Ліхтарики",
     "manufacturer": "Запальнички/Ліхтарики",
@@ -13899,7 +12355,6 @@ window.PRODUCTS = [
   {
     "id": 1545,
     "name": "Ліхтарик  BL-513 Zoom micro-YSB",
-    "price": 80.89,
     "category": "Прочее",
     "type": "Запальнички/Ліхтарики",
     "manufacturer": "Запальнички/Ліхтарики",
@@ -13908,7 +12363,6 @@ window.PRODUCTS = [
   {
     "id": 1546,
     "name": "Ліхтарик  Космос МАГНІТ  3+3 LED №15628",
-    "price": 72.23,
     "category": "Прочее",
     "type": "Запальнички/Ліхтарики",
     "manufacturer": "Запальнички/Ліхтарики",
@@ -13917,7 +12371,6 @@ window.PRODUCTS = [
   {
     "id": 1547,
     "name": "Ліхтарик 3*R03/1Led B11-LM * 24",
-    "price": 50.08,
     "category": "Прочее",
     "type": "Запальнички/Ліхтарики",
     "manufacturer": "Запальнички/Ліхтарики",
@@ -13926,7 +12379,6 @@ window.PRODUCTS = [
   {
     "id": 1548,
     "name": "Альбом для мал. 12л на скобі з перфорацією Бріск 1*24",
-    "price": 14.87,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -13935,7 +12387,6 @@ window.PRODUCTS = [
   {
     "id": 1549,
     "name": "Альбом для мал. 16арк на скобі з перфарацією Бріск 1*8",
-    "price": 19.38,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -13944,7 +12395,6 @@ window.PRODUCTS = [
   {
     "id": 1550,
     "name": "Альбом для мал. 30арк на скобі з перфарацією Бріск 1*12",
-    "price": 34.74,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -13953,7 +12403,6 @@ window.PRODUCTS = [
   {
     "id": 1551,
     "name": "Доска для пластилина А5 220*150мм Ирбис",
-    "price": 6.99,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -13962,7 +12411,6 @@ window.PRODUCTS = [
   {
     "id": 1552,
     "name": "Картон білий А4 8л Фреш ап",
-    "price": 18.1,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -13971,7 +12419,6 @@ window.PRODUCTS = [
   {
     "id": 1553,
     "name": "Картон кольоровий А4 10л Фреш ап",
-    "price": 24.13,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -13980,7 +12427,6 @@ window.PRODUCTS = [
   {
     "id": 1554,
     "name": "Картон кольоровий двосторонній А4 10 кол 10л Лідер",
-    "price": 28.57,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -13989,7 +12435,6 @@ window.PRODUCTS = [
   {
     "id": 1555,
     "name": "Корректор клапан пиш. вузел, 4983 8мл Шольц",
-    "price": 12.62,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -13998,7 +12443,6 @@ window.PRODUCTS = [
   {
     "id": 1556,
     "name": "Маркер перманентний 2,5-4,5мм чорний 400м 223-09 Норма 1*10",
-    "price": 6.12,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14007,7 +12451,6 @@ window.PRODUCTS = [
   {
     "id": 1557,
     "name": "Маркер перманентний 8576 чорний клиновидний Центропен 1*10",
-    "price": 18.71,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14016,7 +12459,6 @@ window.PRODUCTS = [
   {
     "id": 1558,
     "name": "Обложка для книг Полимер 200мкм 10-11 класс регулируемая 7шт/уп",
-    "price": 28.18,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14025,7 +12467,6 @@ window.PRODUCTS = [
   {
     "id": 1559,
     "name": "Обложка для книг Полимер 200мкм 2 класс регулируемая 5шт/уп",
-    "price": 19.42,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14034,7 +12475,6 @@ window.PRODUCTS = [
   {
     "id": 1560,
     "name": "Обложка для книг Полимер 200мкм 3 класс регулируемая 5шт/уп",
-    "price": 19.42,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14043,7 +12483,6 @@ window.PRODUCTS = [
   {
     "id": 1561,
     "name": "Обложка для книг Полимер 200мкм 4 класс регулируемая 5шт/уп",
-    "price": 19.42,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14052,7 +12491,6 @@ window.PRODUCTS = [
   {
     "id": 1562,
     "name": "Обложка для книг Полимер 200мкм 5 класс регулируемая 7шт/уп",
-    "price": 28.18,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14061,7 +12499,6 @@ window.PRODUCTS = [
   {
     "id": 1563,
     "name": "Обложка для книг Полимер 200мкм 6 класс регулируемая 7шт/уп",
-    "price": 28.18,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14070,7 +12507,6 @@ window.PRODUCTS = [
   {
     "id": 1564,
     "name": "Обложка для книг Полимер 200мкм 7 класс регулируемая 7шт/уп",
-    "price": 28.18,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14079,7 +12515,6 @@ window.PRODUCTS = [
   {
     "id": 1565,
     "name": "Обложка для книг Полимер 200мкм 8 класс регулируемая 8шт/уп",
-    "price": 28.18,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14088,7 +12523,6 @@ window.PRODUCTS = [
   {
     "id": 1566,
     "name": "Обложка для книг Полимер 200мкм 9 класс регулируемая 8шт/уп",
-    "price": 28.18,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14097,7 +12531,6 @@ window.PRODUCTS = [
   {
     "id": 1567,
     "name": "Олівці кольорові 12 кол. Барвінок",
-    "price": 29.24,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14106,7 +12539,6 @@ window.PRODUCTS = [
   {
     "id": 1568,
     "name": "Олівці кольорові 6 кол. пластик Барвінок",
-    "price": 13.05,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14115,7 +12547,6 @@ window.PRODUCTS = [
   {
     "id": 1569,
     "name": "Олівці кольорові трикутні 12 кол. Преміум клас",
-    "price": 36.7,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14124,7 +12555,6 @@ window.PRODUCTS = [
   {
     "id": 1570,
     "name": "Палитра",
-    "price": 7.18,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14133,7 +12563,6 @@ window.PRODUCTS = [
   {
     "id": 1571,
     "name": "Папір А-4 (500шт)",
-    "price": 209.94,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14142,7 +12571,6 @@ window.PRODUCTS = [
   {
     "id": 1572,
     "name": "Папір кольоровий А4 8арк 8кол Фреш ап",
-    "price": 8.48,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14151,7 +12579,6 @@ window.PRODUCTS = [
   {
     "id": 1573,
     "name": "Папір кольоровий двостор. А4 14арк офсет",
-    "price": 16.35,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14160,7 +12587,6 @@ window.PRODUCTS = [
   {
     "id": 1574,
     "name": "Папка на змейке для ручек",
-    "price": 31.11,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14169,7 +12595,6 @@ window.PRODUCTS = [
   {
     "id": 1575,
     "name": "Папка на змейке для тетрадей",
-    "price": 31.11,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14178,7 +12603,6 @@ window.PRODUCTS = [
   {
     "id": 1576,
     "name": "Папка на змейке для труда",
-    "price": 45.46,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14187,7 +12611,6 @@ window.PRODUCTS = [
   {
     "id": 1577,
     "name": "Пластилін Чисті руки Максі 12кол. 20гр ЕКО Класс",
-    "price": 72.23,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14196,7 +12619,6 @@ window.PRODUCTS = [
   {
     "id": 1578,
     "name": "Пластилін Чисті руки Максі 6кол. 20гр ЕКО Класс",
-    "price": 48.65,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14205,7 +12627,6 @@ window.PRODUCTS = [
   {
     "id": 1579,
     "name": "Пластилін Чисті руки Максі 8кол. 20гр ЕКО Класс",
-    "price": 57.07,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14214,7 +12635,6 @@ window.PRODUCTS = [
   {
     "id": 1580,
     "name": "Ручка \"Монтекс\" черная 1*12*144",
-    "price": 8.1,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14223,7 +12643,6 @@ window.PRODUCTS = [
   {
     "id": 1581,
     "name": "Ручка 10км синя 1*12*144",
-    "price": 23.74,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14232,7 +12651,6 @@ window.PRODUCTS = [
   {
     "id": 1582,
     "name": "Ручка 555 синя 1*50*1000",
-    "price": 2.29,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14241,7 +12659,6 @@ window.PRODUCTS = [
   {
     "id": 1583,
     "name": "Ручка 555 чорна 1*50*1000",
-    "price": 2.29,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14250,7 +12667,6 @@ window.PRODUCTS = [
   {
     "id": 1584,
     "name": "Ручка №RD_805 1*12",
-    "price": 11.21,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14259,7 +12675,6 @@ window.PRODUCTS = [
   {
     "id": 1585,
     "name": "Ручка гелева синя 1*12*144",
-    "price": 6.8,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14268,7 +12683,6 @@ window.PRODUCTS = [
   {
     "id": 1586,
     "name": "Ручка Карвіна синя 1*50*1000",
-    "price": 2.29,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14277,7 +12691,6 @@ window.PRODUCTS = [
   {
     "id": 1587,
     "name": "Ручка Карвіна чорна 1*50*1000",
-    "price": 2.29,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14286,7 +12699,6 @@ window.PRODUCTS = [
   {
     "id": 1588,
     "name": "Ручка Максрайтер синя (+1 в подарунок) 1*10*100",
-    "price": 8.13,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14295,7 +12707,6 @@ window.PRODUCTS = [
   {
     "id": 1589,
     "name": "Ручка масляна синя врайт меттер бол 743 1*12",
-    "price": 18.25,
     "category": "Канцтовари",
     "type": "Ручка",
     "manufacturer": "еттер бол 743 1*12",
@@ -14304,7 +12715,6 @@ window.PRODUCTS = [
   {
     "id": 1590,
     "name": "Ручка Монтекс синя 1*12*144",
-    "price": 8.82,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14313,7 +12723,6 @@ window.PRODUCTS = [
   {
     "id": 1591,
     "name": "Ручка ТL-023 1*20",
-    "price": 2.51,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14322,7 +12731,6 @@ window.PRODUCTS = [
   {
     "id": 1592,
     "name": "Супер пластилін лекий 12кол 108г зі стеками",
-    "price": 35.71,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14331,7 +12739,6 @@ window.PRODUCTS = [
   {
     "id": 1593,
     "name": "Супер пластилін лекий 24кол 216г зі стеками",
-    "price": 71.43,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14340,7 +12747,6 @@ window.PRODUCTS = [
   {
     "id": 1594,
     "name": "Супер пластилін лекий 36кол 324г зі стеками",
-    "price": 107.13,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14349,7 +12755,6 @@ window.PRODUCTS = [
   {
     "id": 1595,
     "name": "Тетрадь 12л кол клітинка 1*25",
-    "price": 5.47,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14358,7 +12763,6 @@ window.PRODUCTS = [
   {
     "id": 1596,
     "name": "Тетрадь 12л кол КОСА Лінія 1*25",
-    "price": 5.47,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14367,7 +12771,6 @@ window.PRODUCTS = [
   {
     "id": 1597,
     "name": "Тетрадь 12л кол Лінія 1*25",
-    "price": 5.47,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14376,7 +12779,6 @@ window.PRODUCTS = [
   {
     "id": 1598,
     "name": "Тетрадь 12л фон клітинка 1*25",
-    "price": 4.14,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14385,7 +12787,6 @@ window.PRODUCTS = [
   {
     "id": 1599,
     "name": "Тетрадь 12л фон коса лінія 1*25",
-    "price": 4.14,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14394,7 +12795,6 @@ window.PRODUCTS = [
   {
     "id": 1600,
     "name": "Тетрадь 12л фон лінія 1*25",
-    "price": 4.14,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14403,7 +12803,6 @@ window.PRODUCTS = [
   {
     "id": 1601,
     "name": "Тетрадь 18л кол клітинка 1*20",
-    "price": 6.99,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14412,7 +12811,6 @@ window.PRODUCTS = [
   {
     "id": 1602,
     "name": "Тетрадь 18л кол лінія 1*20",
-    "price": 6.99,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14421,7 +12819,6 @@ window.PRODUCTS = [
   {
     "id": 1603,
     "name": "Тетрадь 18л фон клітинка 1*25",
-    "price": 5.8,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14430,7 +12827,6 @@ window.PRODUCTS = [
   {
     "id": 1604,
     "name": "Тетрадь 18л фон лінія 1*25",
-    "price": 5.8,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14439,7 +12835,6 @@ window.PRODUCTS = [
   {
     "id": 1605,
     "name": "Тетрадь 24л кол клітинка 1*20",
-    "price": 8.56,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14448,7 +12843,6 @@ window.PRODUCTS = [
   {
     "id": 1606,
     "name": "Тетрадь 24л кол лінія 1*20",
-    "price": 8.56,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14457,7 +12851,6 @@ window.PRODUCTS = [
   {
     "id": 1607,
     "name": "Тетрадь 24л фон клітинка 1*20",
-    "price": 7.37,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14466,7 +12859,6 @@ window.PRODUCTS = [
   {
     "id": 1608,
     "name": "Тетрадь 24л фон лінія 1*20",
-    "price": 7.37,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14475,7 +12867,6 @@ window.PRODUCTS = [
   {
     "id": 1609,
     "name": "Тетрадь 36л кол клітинка 1*10",
-    "price": 12.05,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14484,7 +12875,6 @@ window.PRODUCTS = [
   {
     "id": 1610,
     "name": "Тетрадь 36л кол лінія 1*20",
-    "price": 12.05,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14493,7 +12883,6 @@ window.PRODUCTS = [
   {
     "id": 1611,
     "name": "Тетрадь 48л кол клітинка 1*15",
-    "price": 15.0,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14502,7 +12891,6 @@ window.PRODUCTS = [
   {
     "id": 1612,
     "name": "Тетрадь 48л кол лінія 1*15",
-    "price": 15.0,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14511,7 +12899,6 @@ window.PRODUCTS = [
   {
     "id": 1613,
     "name": "Тетрадь 60л кол клітинка 1*15",
-    "price": 18.42,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14520,7 +12907,6 @@ window.PRODUCTS = [
   {
     "id": 1614,
     "name": "Тетрадь 60л кол лінія 1*15",
-    "price": 18.42,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14529,7 +12915,6 @@ window.PRODUCTS = [
   {
     "id": 1615,
     "name": "Тетрадь 96л кол клітинка 1*10",
-    "price": 27.66,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14538,7 +12923,6 @@ window.PRODUCTS = [
   {
     "id": 1616,
     "name": "Тетрадь 96л кол лінія 1*10",
-    "price": 27.66,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14547,7 +12931,6 @@ window.PRODUCTS = [
   {
     "id": 1617,
     "name": "Фарба акварельна з пензликом 12 кольорів Умка",
-    "price": 34.02,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14556,7 +12939,6 @@ window.PRODUCTS = [
   {
     "id": 1618,
     "name": "Фарба акварельна з пензликом 6 кольорів Умка",
-    "price": 19.78,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14565,7 +12947,6 @@ window.PRODUCTS = [
   {
     "id": 1619,
     "name": "Фарби гуашеві 12 кольорів по 20мл, Пресіум, Класс",
-    "price": 132.39,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14574,7 +12955,6 @@ window.PRODUCTS = [
   {
     "id": 1620,
     "name": "Фарби гуашеві 6 кольорів по 20мл, Пресіум, Класс",
-    "price": 79.86,
     "category": "Канцтовари",
     "type": "Канцтовари",
     "manufacturer": "Канцтовари",
@@ -14583,7 +12963,6 @@ window.PRODUCTS = [
   {
     "id": 1621,
     "name": "Виделка ПРЕМІУМ 180 мм Прозора PS (100шт) 1*32",
-    "price": 149.99,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14592,7 +12971,6 @@ window.PRODUCTS = [
   {
     "id": 1622,
     "name": "Виделка харчова (100шт)",
-    "price": 73.33,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14601,7 +12979,6 @@ window.PRODUCTS = [
   {
     "id": 1623,
     "name": "Ложка ПРЕМІУМ 180 мм Прозора PS (100шт) 1*32",
-    "price": 149.99,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14610,7 +12987,6 @@ window.PRODUCTS = [
   {
     "id": 1624,
     "name": "Ложка харчова велика (100шт)",
-    "price": 83.6,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14619,7 +12995,6 @@ window.PRODUCTS = [
   {
     "id": 1625,
     "name": "Ложка харчова маленька (100шт)",
-    "price": 37.33,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14628,7 +13003,6 @@ window.PRODUCTS = [
   {
     "id": 1626,
     "name": "Мішалка харчова (1000шт) дерево",
-    "price": 40.0,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14637,7 +13011,6 @@ window.PRODUCTS = [
   {
     "id": 1627,
     "name": "Ніж харч. пластиковий білий однор. (90шт) 1*50",
-    "price": 46.66,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14646,7 +13019,6 @@ window.PRODUCTS = [
   {
     "id": 1628,
     "name": "Стакан 500 мл з міткою СУПЕР (50шт) 1*30",
-    "price": 101.37,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14655,7 +13027,6 @@ window.PRODUCTS = [
   {
     "id": 1629,
     "name": "Стакан картон харчовий 110мл (50шт)",
-    "price": 24.7,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14664,7 +13035,6 @@ window.PRODUCTS = [
   {
     "id": 1630,
     "name": "Стакан картон харчовий 175мл (50шт)",
-    "price": 26.66,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14673,7 +13043,6 @@ window.PRODUCTS = [
   {
     "id": 1631,
     "name": "Стакан картон харчовий 250мл (50шт)",
-    "price": 39.36,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14682,7 +13051,6 @@ window.PRODUCTS = [
   {
     "id": 1632,
     "name": "Стакан картон харчовий 340мл (50шт) 1*45",
-    "price": 45.33,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14691,7 +13059,6 @@ window.PRODUCTS = [
   {
     "id": 1633,
     "name": "Стакан однораз.  харч. 100мл рюмка (100шт) 1*48",
-    "price": 48.33,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14700,7 +13067,6 @@ window.PRODUCTS = [
   {
     "id": 1634,
     "name": "Стакан однораз.  харч. 85мл рюмка (100шт)",
-    "price": 39.93,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14709,7 +13075,6 @@ window.PRODUCTS = [
   {
     "id": 1635,
     "name": "Стакан однораз. харч. 160мл (100шт) 1*30 Теплодар",
-    "price": 48.61,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14718,7 +13083,6 @@ window.PRODUCTS = [
   {
     "id": 1636,
     "name": "Стакан однораз. харч. 180мл (100шт) 1*28",
-    "price": 74.91,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14727,7 +13091,6 @@ window.PRODUCTS = [
   {
     "id": 1637,
     "name": "Стакан однораз. харч. 270мл (50шт) 1*30 Теплодар",
-    "price": 46.66,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14736,7 +13099,6 @@ window.PRODUCTS = [
   {
     "id": 1638,
     "name": "Стакан однораз. харч. 300мл (100шт) 1*30",
-    "price": 99.66,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14745,7 +13107,6 @@ window.PRODUCTS = [
   {
     "id": 1639,
     "name": "Стакан однораз. харч. 300мл (50шт) 1*60",
-    "price": 47.94,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14754,7 +13115,6 @@ window.PRODUCTS = [
   {
     "id": 1640,
     "name": "Стакан однораз. харч. 440мл (50шт) 1*30 Теплодар",
-    "price": 59.99,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14763,7 +13123,6 @@ window.PRODUCTS = [
   {
     "id": 1641,
     "name": "Стакан однораз. харч. 480мл (50шт) 1*30 АНД",
-    "price": 56.66,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14772,7 +13131,6 @@ window.PRODUCTS = [
   {
     "id": 1642,
     "name": "Тар-ка Миска 500 мл PS  ЕКОНОМ (100шт) 1*40",
-    "price": 169.57,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14781,7 +13139,6 @@ window.PRODUCTS = [
   {
     "id": 1643,
     "name": "Тарілка 205 мм 1-секційна PS ЕКОНОМ (100шт) 1*32",
-    "price": 169.57,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14790,7 +13147,6 @@ window.PRODUCTS = [
   {
     "id": 1644,
     "name": "Тарілка одноразова харч. d205 (100шт)",
-    "price": 190.09,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14799,7 +13155,6 @@ window.PRODUCTS = [
   {
     "id": 1645,
     "name": "Тарілка одноразова харч. d205 (50шт)",
-    "price": 86.66,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14808,7 +13163,6 @@ window.PRODUCTS = [
   {
     "id": 1646,
     "name": "Тарілка одноразова харч. PS d165 (100шт) Економ 1*60",
-    "price": 142.07,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14817,7 +13171,6 @@ window.PRODUCTS = [
   {
     "id": 1647,
     "name": "Тарілка одноразова харч. супова (100шт) 1*40",
-    "price": 190.09,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14826,7 +13179,6 @@ window.PRODUCTS = [
   {
     "id": 1648,
     "name": "Тарілка ПРЕМІУМ Біла Овальна PР d260 (50шт) 1*22",
-    "price": 406.76,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14835,7 +13187,6 @@ window.PRODUCTS = [
   {
     "id": 1649,
     "name": "Тарілка ПРЕМІУМ Біла Овальна PР d310 (50шт) 1*10",
-    "price": 451.37,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14844,7 +13195,6 @@ window.PRODUCTS = [
   {
     "id": 1650,
     "name": "Тарілка ПРЕМІУМ Біла Плоска PД d220 (25шт) 1*24",
-    "price": 203.38,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14853,7 +13203,6 @@ window.PRODUCTS = [
   {
     "id": 1651,
     "name": "Тарілка ПРЕМІУМ Біла Плоска PР d240 (50шт) 1*20",
-    "price": 406.76,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14862,7 +13211,6 @@ window.PRODUCTS = [
   {
     "id": 1652,
     "name": "Тарілка ПРЕМІУМ Біла Плоска PР d260 (50шт) 1*20",
-    "price": 406.76,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14871,7 +13219,6 @@ window.PRODUCTS = [
   {
     "id": 1653,
     "name": "Тарілка ПРЕМІУМ Чорна PР d176 (50шт) 1*28",
-    "price": 222.35,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14880,7 +13227,6 @@ window.PRODUCTS = [
   {
     "id": 1654,
     "name": "Тарілка ПРЕМІУМ Чорна Глибока PР 350мл (50шт) 1*24",
-    "price": 222.35,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд",
     "manufacturer": "Одноразовий посуд",
@@ -14889,7 +13235,6 @@ window.PRODUCTS = [
   {
     "id": 1655,
     "name": "Пб БМВ №4 Нікапласт (50шт) 1*10",
-    "price": 105.44,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "великі",
@@ -14898,7 +13243,6 @@ window.PRODUCTS = [
   {
     "id": 1656,
     "name": "Пб БМВ №4 Нікапласт 40*60 51мкм (50шт) 1*10",
-    "price": 181.98,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "великі",
@@ -14907,7 +13251,6 @@ window.PRODUCTS = [
   {
     "id": 1657,
     "name": "Пб БМВ №5 Нікапласт (50шт) 1*10",
-    "price": 153.1,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "великі",
@@ -14916,7 +13259,6 @@ window.PRODUCTS = [
   {
     "id": 1658,
     "name": "Пб БМВ №5 Нікапласт ЛЮКС (50шт) 1*5",
-    "price": 202.2,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "великі",
@@ -14925,7 +13267,6 @@ window.PRODUCTS = [
   {
     "id": 1659,
     "name": "Пб Майка Дякую №4 36*60 51мкм ХВГ (25шт) 1*20",
-    "price": 83.41,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "великі",
@@ -14934,7 +13275,6 @@ window.PRODUCTS = [
   {
     "id": 1660,
     "name": "Пб Майка Дякую Кіт 45*68 35мкм ХВГ (25шт) 1*20",
-    "price": 76.99,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "великі",
@@ -14943,7 +13283,6 @@ window.PRODUCTS = [
   {
     "id": 1661,
     "name": "Пб Полуниця №3,5 Нікапаст сред. ОРАНЖ (100шт) 1*10",
-    "price": 140.1,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "великі",
@@ -14952,7 +13291,6 @@ window.PRODUCTS = [
   {
     "id": 1662,
     "name": "Пб Полуниця №3,5 Нікапласт 30*55 51мкм (50шт) 1*10",
-    "price": 150.21,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "великі",
@@ -14961,7 +13299,6 @@ window.PRODUCTS = [
   {
     "id": 1663,
     "name": "Пб Полуниця №3,5 Нікапласт дорога (100шт) 1*10",
-    "price": 171.88,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "великі",
@@ -14970,7 +13307,6 @@ window.PRODUCTS = [
   {
     "id": 1664,
     "name": "Пб Полуниця ХВГ №3,5 51мкм 30*54 (50шт) Міцна 1*10",
-    "price": 125.75,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "великі",
@@ -14979,7 +13315,6 @@ window.PRODUCTS = [
   {
     "id": 1665,
     "name": "Майка №0 (250шт) Нікапласт",
-    "price": 50.56,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "майка",
@@ -14988,7 +13323,6 @@ window.PRODUCTS = [
   {
     "id": 1666,
     "name": "Майка №1 (200шт) 220*380 Нікапласт 1*30",
-    "price": 56.33,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "майка",
@@ -14997,7 +13331,6 @@ window.PRODUCTS = [
   {
     "id": 1667,
     "name": "Майка №2 (200шт) 240*430 Нікапласт 1*20",
-    "price": 75.83,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "майка",
@@ -15006,7 +13339,6 @@ window.PRODUCTS = [
   {
     "id": 1668,
     "name": "Майка №3 (200шт) 280*480 Нікапласт 1*15 VIP",
-    "price": 122.28,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "майка",
@@ -15015,7 +13347,6 @@ window.PRODUCTS = [
   {
     "id": 1669,
     "name": "Майка ХВГ №1 22*37 (200шт) 7мкм 1*30",
-    "price": 108.81,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "майка",
@@ -15024,7 +13355,6 @@ window.PRODUCTS = [
   {
     "id": 1670,
     "name": "Майка ХВГ №2 24*43 (200шт) 9мкм 1*20",
-    "price": 122.77,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "майка",
@@ -15033,7 +13363,6 @@ window.PRODUCTS = [
   {
     "id": 1671,
     "name": "Майка ХВГ №3 28*47 (100шт) 51мкм Міцна 1*10",
-    "price": 312.7,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "майка",
@@ -15042,7 +13371,6 @@ window.PRODUCTS = [
   {
     "id": 1672,
     "name": "Майка ХВГ №3 28*47 (200шт) 1*15",
-    "price": 192.58,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "майка",
@@ -15051,7 +13379,6 @@ window.PRODUCTS = [
   {
     "id": 1673,
     "name": "Майка ХВГ №4 36*58 (25шт) 51мкм Міцна 1*20",
-    "price": 126.02,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "майка",
@@ -15060,7 +13387,6 @@ window.PRODUCTS = [
   {
     "id": 1674,
     "name": "Пакет з пластмас. ручкою 36*37 Маленькі 1*10",
-    "price": 16.91,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакет",
     "manufacturer": "ас. ручкою 36*37 Маленькі 1*10",
@@ -15069,7 +13395,6 @@ window.PRODUCTS = [
   {
     "id": 1675,
     "name": "Пакет з пластмас. ручкою 40*40 Великі 1*10",
-    "price": 17.7,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакет",
     "manufacturer": "ас. ручкою 40*40 Великі 1*10",
@@ -15078,7 +13403,6 @@ window.PRODUCTS = [
   {
     "id": 1676,
     "name": "Пакет с пластмас. ручкой Супер 1*10",
-    "price": 19.15,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакет",
     "manufacturer": "ас. ручкой Супер 1*10",
@@ -15087,7 +13411,6 @@ window.PRODUCTS = [
   {
     "id": 1677,
     "name": "Петлева ручка RICH 40*40 1*25*250",
-    "price": 12.14,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "петля",
@@ -15096,7 +13419,6 @@ window.PRODUCTS = [
   {
     "id": 1678,
     "name": "Петлева ручка RICH 45*43 1*25*250",
-    "price": 13.65,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "петля",
@@ -15105,7 +13427,6 @@ window.PRODUCTS = [
   {
     "id": 1679,
     "name": "Петлева ручка дор. №3 (25шт) 25*30",
-    "price": 4.87,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "петля",
@@ -15114,7 +13435,6 @@ window.PRODUCTS = [
   {
     "id": 1680,
     "name": "Петлева ручка дор. №4 (25шт) 38*34",
-    "price": 9.3,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "петля",
@@ -15123,7 +13443,6 @@ window.PRODUCTS = [
   {
     "id": 1681,
     "name": "Петлева ручка дор. №5 (25шт) 40*45",
-    "price": 10.79,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "петля",
@@ -15132,7 +13451,6 @@ window.PRODUCTS = [
   {
     "id": 1682,
     "name": "Петлевая ручка дор. №4 (25 шт) Диор",
-    "price": 5.78,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "петля",
@@ -15141,7 +13459,6 @@ window.PRODUCTS = [
   {
     "id": 1683,
     "name": "Пс Дякую №3 ХВГ 28*47 (100шт) 51мкм Міцна 1*10",
-    "price": 316.31,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "сенсбери",
@@ -15150,7 +13467,6 @@ window.PRODUCTS = [
   {
     "id": 1684,
     "name": "Пс Дякую №3 ХВГ 28*47 (200шт) 15мкм 1*15",
-    "price": 218.58,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "сенсбери",
@@ -15159,7 +13475,6 @@ window.PRODUCTS = [
   {
     "id": 1685,
     "name": "Пакет Н. Год фольга 20*35 (100 шт)",
-    "price": 179.65,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "фасовка",
@@ -15168,7 +13483,6 @@ window.PRODUCTS = [
   {
     "id": 1686,
     "name": "Фасовка Грінлайн Фаворит 10*22 Жовта 1*30",
-    "price": 80.63,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "фасовка",
@@ -15177,7 +13491,6 @@ window.PRODUCTS = [
   {
     "id": 1687,
     "name": "Фасовка Грінлайн Фаворит 14*26 Жовта 1*20",
-    "price": 119.58,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "фасовка",
@@ -15186,7 +13499,6 @@ window.PRODUCTS = [
   {
     "id": 1688,
     "name": "Фасовка Грінлайн Фаворит 14*32 Жовта 1*20",
-    "price": 143.48,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "фасовка",
@@ -15195,7 +13507,6 @@ window.PRODUCTS = [
   {
     "id": 1689,
     "name": "Фасовка Грінлайн Фаворит 18*35 Жовта 1*15",
-    "price": 161.25,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "фасовка",
@@ -15204,7 +13515,6 @@ window.PRODUCTS = [
   {
     "id": 1690,
     "name": "Фасовка Еко Грін 10*22 1*",
-    "price": 67.44,
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети",
     "manufacturer": "фасовка",
@@ -15213,7 +13523,6 @@ window.PRODUCTS = [
   {
     "id": 1691,
     "name": "Презерватив Гороскоп 1*24",
-    "price": 17.58,
     "category": "Прочее",
     "type": "Презервативи",
     "manufacturer": "Презервативи",
@@ -15222,7 +13531,6 @@ window.PRODUCTS = [
   {
     "id": 1692,
     "name": "Презерватив Єротика дешевий 1*24",
-    "price": 8.05,
     "category": "Прочее",
     "type": "Презервативи",
     "manufacturer": "Презервативи",
@@ -15231,7 +13539,6 @@ window.PRODUCTS = [
   {
     "id": 1693,
     "name": "Носові хустинки 1-шар без аромату (10шт) 1*10",
-    "price": 2.18,
     "category": "Хозтовары",
     "type": "Серветки",
     "manufacturer": "Серветки",
@@ -15240,7 +13547,6 @@ window.PRODUCTS = [
   {
     "id": 1694,
     "name": "Платок нос бум 10шт",
-    "price": 31.21,
     "category": "Хозтовары",
     "type": "Серветки",
     "manufacturer": "Серветки",
@@ -15249,7 +13555,6 @@ window.PRODUCTS = [
   {
     "id": 1695,
     "name": "Серветка Антошка (40шт) біла 1*20",
-    "price": 5.56,
     "category": "Хозтовары",
     "type": "Серветки",
     "manufacturer": "Серветки",
@@ -15258,7 +13563,6 @@ window.PRODUCTS = [
   {
     "id": 1696,
     "name": "Серветка волога  (15шт) Фрешмейкер дитяча 1*200",
-    "price": 3.85,
     "category": "Хозтовары",
     "type": "Серветки",
     "manufacturer": "Серветки",
@@ -15267,7 +13571,6 @@ window.PRODUCTS = [
   {
     "id": 1697,
     "name": "Серветка волога (15шт) Біолі Антибактеріальна 1*180",
-    "price": 4.14,
     "category": "Хозтовары",
     "type": "Серветки",
     "manufacturer": "Серветки",
@@ -15276,7 +13579,6 @@ window.PRODUCTS = [
   {
     "id": 1698,
     "name": "Серветка волога (15шт) Біолі Дитяча 0+ 1*180",
-    "price": 4.74,
     "category": "Хозтовары",
     "type": "Серветки",
     "manufacturer": "Серветки",
@@ -15285,7 +13587,6 @@ window.PRODUCTS = [
   {
     "id": 1699,
     "name": "Серветка волога з клапаном (120шт) Бебі Анжел 1*12",
-    "price": 31.39,
     "category": "Хозтовары",
     "type": "Серветки",
     "manufacturer": "Серветки",
@@ -15294,7 +13595,6 @@ window.PRODUCTS = [
   {
     "id": 1700,
     "name": "Серветка волога з клапаном (120шт) Біолі дитяча 1*10",
-    "price": 36.59,
     "category": "Хозтовары",
     "type": "Серветки",
     "manufacturer": "Серветки",
@@ -15303,7 +13603,6 @@ window.PRODUCTS = [
   {
     "id": 1701,
     "name": "Серветка Двошарова Метелик (50шт) 1*10*20",
-    "price": 39.0,
     "category": "Хозтовары",
     "type": "Серветки",
     "manufacturer": "Серветки",
@@ -15312,7 +13611,6 @@ window.PRODUCTS = [
   {
     "id": 1702,
     "name": "Серветка Лілія (35шт) біла 1*14*70",
-    "price": 6.19,
     "category": "Хозтовары",
     "type": "Серветки",
     "manufacturer": "Серветки",
@@ -15321,7 +13619,6 @@ window.PRODUCTS = [
   {
     "id": 1703,
     "name": "Серветка Лілія (35шт) кольорова 1*14*70",
-    "price": 6.19,
     "category": "Хозтовары",
     "type": "Серветки",
     "manufacturer": "Серветки",
@@ -15330,7 +13627,6 @@ window.PRODUCTS = [
   {
     "id": 1704,
     "name": "Серветка Столова біла 1-шар 22*24 (100шт) 1*8",
-    "price": 21.73,
     "category": "Хозтовары",
     "type": "Серветки",
     "manufacturer": "Серветки",
@@ -15339,7 +13635,6 @@ window.PRODUCTS = [
   {
     "id": 1705,
     "name": "Серветка тришарова з малюнком Марго 1*15",
-    "price": 41.89,
     "category": "Хозтовары",
     "type": "Серветки",
     "manufacturer": "Серветки",
@@ -15348,7 +13643,6 @@ window.PRODUCTS = [
   {
     "id": 1706,
     "name": "Гель для рук (Антисептик) Д-Пантенол 50мл",
-    "price": 25.14,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15357,7 +13651,6 @@ window.PRODUCTS = [
   {
     "id": 1707,
     "name": "Гель для рук (Антисептик) Д-Пантенол 50мл Орхидея",
-    "price": 25.14,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15366,7 +13659,6 @@ window.PRODUCTS = [
   {
     "id": 1708,
     "name": "Гель для рук (Антисептик) Д-Пантенол 50мл Роза",
-    "price": 25.14,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15375,7 +13667,6 @@ window.PRODUCTS = [
   {
     "id": 1709,
     "name": "Губка кух. Мирабелла 20шт",
-    "price": 19.8,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15384,7 +13675,6 @@ window.PRODUCTS = [
   {
     "id": 1710,
     "name": "Спрей для рук фито-лосьен (Антисептик) 50мл Алоэ",
-    "price": 24.19,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15393,7 +13683,6 @@ window.PRODUCTS = [
   {
     "id": 1711,
     "name": "Амальгама Крем для рук рідкий 100мл 1*12",
-    "price": 52.46,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15402,7 +13691,6 @@ window.PRODUCTS = [
   {
     "id": 1712,
     "name": "Амальгама Крем для рук рідкий 200мл з дозатором 1*12",
-    "price": 121.7,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15411,7 +13699,6 @@ window.PRODUCTS = [
   {
     "id": 1713,
     "name": "Арко Бальзам після гоління 200мл Насіння конопель 1*6",
-    "price": 171.28,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15420,7 +13707,6 @@ window.PRODUCTS = [
   {
     "id": 1714,
     "name": "Арко Бальзам після гоління 200мл Сенсітів 1*6",
-    "price": 171.28,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15429,7 +13715,6 @@ window.PRODUCTS = [
   {
     "id": 1715,
     "name": "Арко Гель для гоління 200+40мл Сенситів",
-    "price": 105.2,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15438,7 +13723,6 @@ window.PRODUCTS = [
   {
     "id": 1716,
     "name": "Арко Гель для гоління 200мл Кул",
-    "price": 132.83,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15447,7 +13731,6 @@ window.PRODUCTS = [
   {
     "id": 1717,
     "name": "Арко Гель для гоління 200мл Насіння конопель",
-    "price": 132.83,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15456,7 +13739,6 @@ window.PRODUCTS = [
   {
     "id": 1718,
     "name": "Арко Крем для гоління Кул 65мл 1*12*72",
-    "price": 58.62,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15465,7 +13747,6 @@ window.PRODUCTS = [
   {
     "id": 1719,
     "name": "Арко Крем для гоління Сенсітів 65мл 1*12*72",
-    "price": 58.62,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15474,7 +13755,6 @@ window.PRODUCTS = [
   {
     "id": 1720,
     "name": "Арко Крем після гоління 50мл Сенсітів 1*6*24",
-    "price": 54.49,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15483,7 +13763,6 @@ window.PRODUCTS = [
   {
     "id": 1721,
     "name": "Арко Мен антиперспірант кульковий 50мл Грін дрім",
-    "price": 48.21,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15492,7 +13771,6 @@ window.PRODUCTS = [
   {
     "id": 1722,
     "name": "Арко Мен антиперспірант кульковий 50мл Кул фреш",
-    "price": 48.21,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15501,7 +13779,6 @@ window.PRODUCTS = [
   {
     "id": 1723,
     "name": "Арко Мен антиперспірант кульковий 50мл Селф конфіденс",
-    "price": 48.21,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15510,7 +13787,6 @@ window.PRODUCTS = [
   {
     "id": 1724,
     "name": "Арко Мен Гель д/душу 260мл 2в1 Кристал+",
-    "price": 84.47,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15519,7 +13795,6 @@ window.PRODUCTS = [
   {
     "id": 1725,
     "name": "Арко Мен Гель д/душу 260мл 2в1 Прохолода",
-    "price": 84.47,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15528,7 +13803,6 @@ window.PRODUCTS = [
   {
     "id": 1726,
     "name": "Арко Мен Гель д/душу 260мл 2в1 Чорний+",
-    "price": 84.47,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15537,7 +13811,6 @@ window.PRODUCTS = [
   {
     "id": 1727,
     "name": "Арко Мен дезодорант-спрей 150мл Блек Альфа",
-    "price": 88.06,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15546,7 +13819,6 @@ window.PRODUCTS = [
   {
     "id": 1728,
     "name": "Арко Мен дезодорант-спрей 150мл Найт фаєр",
-    "price": 88.06,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15555,7 +13827,6 @@ window.PRODUCTS = [
   {
     "id": 1729,
     "name": "Арко мен станок для гоління Т2 Регулар (3шт/уп)",
-    "price": 26.93,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15564,7 +13835,6 @@ window.PRODUCTS = [
   {
     "id": 1730,
     "name": "Арко Піна для гоління 200мл Кул 1*6",
-    "price": 88.25,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15573,7 +13843,6 @@ window.PRODUCTS = [
   {
     "id": 1731,
     "name": "Арко Піна для гоління 200мл Сенсітів 1*6",
-    "price": 88.25,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15582,7 +13851,6 @@ window.PRODUCTS = [
   {
     "id": 1732,
     "name": "Арко Піна для гоління 300мл Кул 1*6",
-    "price": 88.25,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15591,7 +13859,6 @@ window.PRODUCTS = [
   {
     "id": 1733,
     "name": "Арко Піна для гоління 300мл Масло насіння конопель 1*6",
-    "price": 79.6,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15600,7 +13867,6 @@ window.PRODUCTS = [
   {
     "id": 1734,
     "name": "Арко Піна для гоління 300мл Сенситів 1*6",
-    "price": 88.25,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15609,7 +13875,6 @@ window.PRODUCTS = [
   {
     "id": 1735,
     "name": "Арко Софт тач Гель для гоління д/жінок 200мл тропічний вітер",
-    "price": 112.08,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15618,7 +13883,6 @@ window.PRODUCTS = [
   {
     "id": 1736,
     "name": "Бі еко 3,7л Гель для прання Універсал",
-    "price": 110.0,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15627,7 +13891,6 @@ window.PRODUCTS = [
   {
     "id": 1737,
     "name": "Гель антибакт. для рук Активекс 100мл",
-    "price": 38.5,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15636,7 +13899,6 @@ window.PRODUCTS = [
   {
     "id": 1738,
     "name": "Гель для стирки Пурокс Колор 4,3л ПЭТ",
-    "price": 159.24,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15645,7 +13907,6 @@ window.PRODUCTS = [
   {
     "id": 1739,
     "name": "Гель для стирки Пурокс Колор 4,9л",
-    "price": 220.75,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15654,7 +13915,6 @@ window.PRODUCTS = [
   {
     "id": 1740,
     "name": "Гель для стирки Пурокс Универсал 5,3л",
-    "price": 223.07,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15663,7 +13923,6 @@ window.PRODUCTS = [
   {
     "id": 1741,
     "name": "Дженерал фреш Гель-блок для унітазу 55мл Лісовий",
-    "price": 49.5,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15672,7 +13931,6 @@ window.PRODUCTS = [
   {
     "id": 1742,
     "name": "Дженерал фреш Диски для унітазів гелеві 36мл Ліс",
-    "price": 36.3,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15681,7 +13939,6 @@ window.PRODUCTS = [
   {
     "id": 1743,
     "name": "Дуру  Крем-гель д/душу 250мл Кокосова олія та ваніль 1*12",
-    "price": 71.17,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15690,7 +13947,6 @@ window.PRODUCTS = [
   {
     "id": 1744,
     "name": "Дуру  Крем-гель д/душу 250мл Ніжний догляд 1*12",
-    "price": 71.17,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15699,7 +13955,6 @@ window.PRODUCTS = [
   {
     "id": 1745,
     "name": "Дуру гель д/душу 250мл Сакура 1*12",
-    "price": 66.43,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15708,7 +13963,6 @@ window.PRODUCTS = [
   {
     "id": 1746,
     "name": "Дуру гель д/душу 450мл Алоє Вера",
-    "price": 93.79,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15717,7 +13971,6 @@ window.PRODUCTS = [
   {
     "id": 1747,
     "name": "Дуру гель д/душу 450мл Свіжість океану",
-    "price": 93.79,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15726,7 +13979,6 @@ window.PRODUCTS = [
   {
     "id": 1748,
     "name": "Дуру мило 2в1 100г Білий лотос 1*48",
-    "price": 31.42,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15735,7 +13987,6 @@ window.PRODUCTS = [
   {
     "id": 1749,
     "name": "Дуру мило 2в1 100г Фіолетова орхідея 1*48",
-    "price": 31.42,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15744,7 +13995,6 @@ window.PRODUCTS = [
   {
     "id": 1750,
     "name": "Дуру мило 2в1 100г Цвітіння вишні 1*48",
-    "price": 31.42,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15753,7 +14003,6 @@ window.PRODUCTS = [
   {
     "id": 1751,
     "name": "Дуру мило 2в1 100г Червона троянда 1*48",
-    "price": 31.42,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15762,7 +14011,6 @@ window.PRODUCTS = [
   {
     "id": 1752,
     "name": "Дуру Мило Господарське 120г (2шт) Універсал 1*42",
-    "price": 49.13,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15771,7 +14019,6 @@ window.PRODUCTS = [
   {
     "id": 1753,
     "name": "Дуру Мило Господарське 120г (4шт) Відбілююче 1*21",
-    "price": 93.85,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15780,7 +14027,6 @@ window.PRODUCTS = [
   {
     "id": 1754,
     "name": "Дуру Мило Господарське 120г (4шт) Універсал 1*21",
-    "price": 93.85,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15789,7 +14035,6 @@ window.PRODUCTS = [
   {
     "id": 1755,
     "name": "Дуру Мило Господарське 120г для видалення плям 1*48",
-    "price": 29.5,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15798,7 +14043,6 @@ window.PRODUCTS = [
   {
     "id": 1756,
     "name": "Дуру Мило Господарське 120г Універсал 1*48",
-    "price": 26.76,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15807,7 +14051,6 @@ window.PRODUCTS = [
   {
     "id": 1757,
     "name": "Дуру рідке мило 300мл авокадо 1*12",
-    "price": 49.56,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15816,7 +14059,6 @@ window.PRODUCTS = [
   {
     "id": 1758,
     "name": "Дуру рідке мило 300мл цветіння вишні 1*12",
-    "price": 49.56,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15825,7 +14067,6 @@ window.PRODUCTS = [
   {
     "id": 1759,
     "name": "З. паста Колгейт 125мл Потрійна дія 1*12*48",
-    "price": 74.84,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15834,7 +14075,6 @@ window.PRODUCTS = [
   {
     "id": 1760,
     "name": "З. паста Колгейт 150мл Макс. захист від карієсу 1*12",
-    "price": 81.41,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15843,7 +14083,6 @@ window.PRODUCTS = [
   {
     "id": 1761,
     "name": "З. паста Колгейт 150мл Потрійна дія 1*12*48",
-    "price": 92.51,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15852,7 +14091,6 @@ window.PRODUCTS = [
   {
     "id": 1762,
     "name": "З. паста Колгейт 150мл Цілющі трави 1*12*48",
-    "price": 91.65,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15861,7 +14099,6 @@ window.PRODUCTS = [
   {
     "id": 1763,
     "name": "З. паста Колгейт 75мл Відбілююча 1*12",
-    "price": 67.36,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15870,7 +14107,6 @@ window.PRODUCTS = [
   {
     "id": 1764,
     "name": "З. паста Колгейт 75мл Макс Вайт Крістал+з.щ. RecyClean",
-    "price": 93.65,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15879,7 +14115,6 @@ window.PRODUCTS = [
   {
     "id": 1765,
     "name": "З. паста Колгейт 75мл Макс клін мін. скраб",
-    "price": 84.62,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15888,7 +14123,6 @@ window.PRODUCTS = [
   {
     "id": 1766,
     "name": "З. паста Колгейт 75мл Макс Фреш Освіж. кристали+з.щ. RecyClean",
-    "price": 93.65,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15897,7 +14131,6 @@ window.PRODUCTS = [
   {
     "id": 1767,
     "name": "З. паста Колгейт 75мл Максимальний захист від карієсу 1*12",
-    "price": 50.79,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15906,7 +14139,6 @@ window.PRODUCTS = [
   {
     "id": 1768,
     "name": "З. паста Колгейт 75мл Потрійна дія 1*12",
-    "price": 61.81,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15915,7 +14147,6 @@ window.PRODUCTS = [
   {
     "id": 1769,
     "name": "З. паста Колгейт 75мл Прополіс 1*12",
-    "price": 56.39,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15924,7 +14155,6 @@ window.PRODUCTS = [
   {
     "id": 1770,
     "name": "З. паста Колгейт 75мл Цілющі трави 1*12",
-    "price": 48.07,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15933,7 +14163,6 @@ window.PRODUCTS = [
   {
     "id": 1771,
     "name": "З. паста Колгейт Візібл вайт+з. щітка Зіг заг Д. вугілля",
-    "price": 94.28,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15942,7 +14171,6 @@ window.PRODUCTS = [
   {
     "id": 1772,
     "name": "З.п. Саніно 100мл Відбілююча Pure white 1*12*48",
-    "price": 45.24,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15951,7 +14179,6 @@ window.PRODUCTS = [
   {
     "id": 1773,
     "name": "З.п. Саніно 100мл комплексний догляд 1*12*48",
-    "price": 42.56,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15960,7 +14187,6 @@ window.PRODUCTS = [
   {
     "id": 1774,
     "name": "З.п. Саніно 75мл Відбілююча Pure white 1*12",
-    "price": 38.17,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15969,7 +14195,6 @@ window.PRODUCTS = [
   {
     "id": 1775,
     "name": "З.п. Саніно 75мл Комплексний догляд 1*12",
-    "price": 38.17,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15978,7 +14203,6 @@ window.PRODUCTS = [
   {
     "id": 1776,
     "name": "З.п. Саніно 75мл Сенситив 1*12",
-    "price": 38.17,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15987,7 +14211,6 @@ window.PRODUCTS = [
   {
     "id": 1777,
     "name": "Зубна щітка Колгейт Експерт чистоти 1+1 середня",
-    "price": 55.58,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -15996,7 +14219,6 @@ window.PRODUCTS = [
   {
     "id": 1778,
     "name": "Зубна щітка Колгейт Експерт чистоти середня",
-    "price": 43.45,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16005,7 +14227,6 @@ window.PRODUCTS = [
   {
     "id": 1779,
     "name": "Зубна щітка Колгейт Зіг заг Деревне вугілля 2+1 безкоштовно",
-    "price": 115.98,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16014,7 +14235,6 @@ window.PRODUCTS = [
   {
     "id": 1780,
     "name": "Зубна щітка Колгейт Зіг заг Деревне вугілля м'яка",
-    "price": 53.33,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16023,7 +14243,6 @@ window.PRODUCTS = [
   {
     "id": 1781,
     "name": "Зубна щітка Колгейт Класика здоров'я 1*48",
-    "price": 31.24,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16032,7 +14251,6 @@ window.PRODUCTS = [
   {
     "id": 1782,
     "name": "Зубна щітка Колгейт Оптік вайт 360",
-    "price": 106.66,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16041,7 +14259,6 @@ window.PRODUCTS = [
   {
     "id": 1783,
     "name": "Зубна щітка Колгейт Прем'єр чистоти середня",
-    "price": 39.35,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16050,7 +14267,6 @@ window.PRODUCTS = [
   {
     "id": 1784,
     "name": "Карапуз Гель 1,5л для прання дитячої білизни Сенсітів 1*8",
-    "price": 123.48,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16059,7 +14275,6 @@ window.PRODUCTS = [
   {
     "id": 1785,
     "name": "Карапуз Засіб для миття дитячого посуду 500мл ромашка 1*16",
-    "price": 41.44,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16068,7 +14283,6 @@ window.PRODUCTS = [
   {
     "id": 1786,
     "name": "Карапуз Крем-мило дитяче рідке 400г персик-банан 1*12",
-    "price": 43.48,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16077,7 +14291,6 @@ window.PRODUCTS = [
   {
     "id": 1787,
     "name": "Карапуз Крем-мило дитяче рідке 400г фітокомплекс 1*12",
-    "price": 58.34,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16086,7 +14299,6 @@ window.PRODUCTS = [
   {
     "id": 1788,
     "name": "Карапуз Олійка дитяча 190мл ромашка",
-    "price": 74.99,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16095,7 +14307,6 @@ window.PRODUCTS = [
   {
     "id": 1789,
     "name": "Карапуз Порошок для прання 2,4кг для немовлят",
-    "price": 183.73,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16104,7 +14315,6 @@ window.PRODUCTS = [
   {
     "id": 1790,
     "name": "Карапуз Порошок для прання 400г для немовлят",
-    "price": 35.28,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16113,7 +14323,6 @@ window.PRODUCTS = [
   {
     "id": 1791,
     "name": "Карапуз Присипка дитяча 50г 5 трав 1*10",
-    "price": 33.99,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16122,7 +14331,6 @@ window.PRODUCTS = [
   {
     "id": 1792,
     "name": "Карапуз Присипка дитяча 50г сенситив 1*10",
-    "price": 33.99,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16131,7 +14339,6 @@ window.PRODUCTS = [
   {
     "id": 1793,
     "name": "Карапуз Сіль для ванн дитяча 500г шавлія та звіробій",
-    "price": 33.35,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16140,7 +14347,6 @@ window.PRODUCTS = [
   {
     "id": 1794,
     "name": "Карапуз Шампунь дитячий 250мл левеня 1*12",
-    "price": 39.3,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16149,7 +14355,6 @@ window.PRODUCTS = [
   {
     "id": 1795,
     "name": "Карапуз Шампунь дитячий 250мл мавпочка 1*12",
-    "price": 39.3,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16158,7 +14363,6 @@ window.PRODUCTS = [
   {
     "id": 1796,
     "name": "Карапуз Шампунь дитячий 250мл слоненя 1*12",
-    "price": 39.3,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16167,7 +14371,6 @@ window.PRODUCTS = [
   {
     "id": 1797,
     "name": "КАРМА Ганчірка для підлоги 1*30",
-    "price": 20.54,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16176,7 +14379,6 @@ window.PRODUCTS = [
   {
     "id": 1798,
     "name": "КАРМА Гель д/миття посуду 500мл Актив 1*12",
-    "price": 43.47,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16185,7 +14387,6 @@ window.PRODUCTS = [
   {
     "id": 1799,
     "name": "КАРМА Гель д/миття посуду 500мл Грін (Еко) 1*12",
-    "price": 43.47,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16194,7 +14395,6 @@ window.PRODUCTS = [
   {
     "id": 1800,
     "name": "КАРМА Гель д/миття посуду 500мл Лимон 1*12",
-    "price": 43.47,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16203,7 +14403,6 @@ window.PRODUCTS = [
   {
     "id": 1801,
     "name": "КАРМА Гель д/миття посуду 500мл Свіжість 1*12",
-    "price": 43.47,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16212,7 +14411,6 @@ window.PRODUCTS = [
   {
     "id": 1802,
     "name": "КАРМА Гель д/миття посуду 500мл Сода 1*12",
-    "price": 43.47,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16221,7 +14419,6 @@ window.PRODUCTS = [
   {
     "id": 1803,
     "name": "КАРМА Гель д/миття посуду Дой-пак 400мл Лимон 1*10",
-    "price": 23.49,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16230,7 +14427,6 @@ window.PRODUCTS = [
   {
     "id": 1804,
     "name": "КАРМА Гель д/миття посуду Дой-пак 400мл Сода 1*10",
-    "price": 23.49,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16239,7 +14435,6 @@ window.PRODUCTS = [
   {
     "id": 1805,
     "name": "КАРМА Гель д/миття посуду Дой-пак 450мл Актив 1*10",
-    "price": 28.3,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16248,7 +14443,6 @@ window.PRODUCTS = [
   {
     "id": 1806,
     "name": "КАРМА Засіб д/чищення труб 60г з гарячою водою",
-    "price": 26.35,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16257,7 +14451,6 @@ window.PRODUCTS = [
   {
     "id": 1807,
     "name": "КАРМА Засіб д/чищення труб 60г з холодною водою",
-    "price": 26.35,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16266,7 +14459,6 @@ window.PRODUCTS = [
   {
     "id": 1808,
     "name": "КАРМА Мило рідке Господарське 3л",
-    "price": 127.09,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16275,7 +14467,6 @@ window.PRODUCTS = [
   {
     "id": 1809,
     "name": "КАРМА порошок для чищення 500г Лимон 1*20",
-    "price": 54.68,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16284,7 +14475,6 @@ window.PRODUCTS = [
   {
     "id": 1810,
     "name": "Максі пауер Засіб д/миття посуду 1л Бабл гам 1*6",
-    "price": 107.67,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16293,7 +14483,6 @@ window.PRODUCTS = [
   {
     "id": 1811,
     "name": "Максі пауер Засіб д/миття посуду 1л Банан 1*6",
-    "price": 107.67,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16302,7 +14491,6 @@ window.PRODUCTS = [
   {
     "id": 1812,
     "name": "Максі пауер Засіб д/миття посуду 1л Кавун 1*6",
-    "price": 107.67,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16311,7 +14499,6 @@ window.PRODUCTS = [
   {
     "id": 1813,
     "name": "Максі пауер Засіб д/миття посуду 1л Лимон 1*6",
-    "price": 107.67,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16320,7 +14507,6 @@ window.PRODUCTS = [
   {
     "id": 1814,
     "name": "Максі пауер Засіб д/миття посуду 1л Манго 1*6",
-    "price": 107.67,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16329,7 +14515,6 @@ window.PRODUCTS = [
   {
     "id": 1815,
     "name": "Максі пауер Засіб д/миття посуду 1л Мигдаль 1*6",
-    "price": 107.67,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16338,7 +14523,6 @@ window.PRODUCTS = [
   {
     "id": 1816,
     "name": "Максі пауер Засіб д/миття посуду 1л Платинум 1*6",
-    "price": 107.67,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16347,7 +14531,6 @@ window.PRODUCTS = [
   {
     "id": 1817,
     "name": "Максі пауер Засіб д/миття посуду 1л Суниця 1*6",
-    "price": 107.67,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16356,7 +14539,6 @@ window.PRODUCTS = [
   {
     "id": 1818,
     "name": "Мило Дуру 1+1 80г (5шт) зелений чай",
-    "price": 83.51,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16365,7 +14547,6 @@ window.PRODUCTS = [
   {
     "id": 1819,
     "name": "Мило Дуру 1+1 80г (5шт) мор. мінерали",
-    "price": 83.51,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16374,7 +14555,6 @@ window.PRODUCTS = [
   {
     "id": 1820,
     "name": "Мило Дуру 1+1 Екопак Грейпфрут 80г (4шт) 1*24",
-    "price": 96.15,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16383,7 +14563,6 @@ window.PRODUCTS = [
   {
     "id": 1821,
     "name": "Мило Дуру 1+1 Екопак З. чай 80г (4шт) 1*24",
-    "price": 78.29,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16392,7 +14571,6 @@ window.PRODUCTS = [
   {
     "id": 1822,
     "name": "Мило Дуру 1+1 Екопак Морські мінерали 80г (4шт) 1*24",
-    "price": 96.15,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16401,7 +14579,6 @@ window.PRODUCTS = [
   {
     "id": 1823,
     "name": "Мило Дуру Сенсейшнс 80г Весняний настрій",
-    "price": 22.23,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16410,7 +14587,6 @@ window.PRODUCTS = [
   {
     "id": 1824,
     "name": "Мило Дуру Сенсейшнс 80г веч. аромат",
-    "price": 20.01,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16419,7 +14595,6 @@ window.PRODUCTS = [
   {
     "id": 1825,
     "name": "Мило Дуру Сенсейшнс 80г літній бриз",
-    "price": 22.23,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16428,7 +14603,6 @@ window.PRODUCTS = [
   {
     "id": 1826,
     "name": "Мило Дуру Сенсейшнс 80г Розкіш шовку",
-    "price": 22.23,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16437,7 +14611,6 @@ window.PRODUCTS = [
   {
     "id": 1827,
     "name": "Мило Дуру Софт Екопак календула 80г (4шт) 1*24",
-    "price": 66.32,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16446,7 +14619,6 @@ window.PRODUCTS = [
   {
     "id": 1828,
     "name": "Мило Дуру Стакан 1+1 100г (4шт) Орхідея зі звол. кремом",
-    "price": 84.45,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16455,7 +14627,6 @@ window.PRODUCTS = [
   {
     "id": 1829,
     "name": "Мило Дуру Стакан Фреш Сенс. (4шт) 150г Квіткова хмара",
-    "price": 133.24,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16464,7 +14635,6 @@ window.PRODUCTS = [
   {
     "id": 1830,
     "name": "Мило Дуру Стакан Фреш Сенс. (4шт) 150г Океанський бриз",
-    "price": 133.24,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16473,7 +14643,6 @@ window.PRODUCTS = [
   {
     "id": 1831,
     "name": "Мило Дуру Стакан Фреш Сенс. (4шт) Квіткова хмара 100г",
-    "price": 94.23,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16482,7 +14651,6 @@ window.PRODUCTS = [
   {
     "id": 1832,
     "name": "Мило Дуру Стакан Фреш Сенс. (4шт) Океанський бриз 100г",
-    "price": 97.01,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16491,7 +14659,6 @@ window.PRODUCTS = [
   {
     "id": 1833,
     "name": "Мило Дуру Фреш Сенсейшнс Квіткова хмара 150г",
-    "price": 46.88,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16500,7 +14667,6 @@ window.PRODUCTS = [
   {
     "id": 1834,
     "name": "Мило Дуру Фреш Сенсейшнс Океанський бриз 150г",
-    "price": 46.88,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16509,7 +14675,6 @@ window.PRODUCTS = [
   {
     "id": 1835,
     "name": "Міс Хелен Кисневий відбілювач 900г Німеччина 1*24",
-    "price": 127.6,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16518,7 +14683,6 @@ window.PRODUCTS = [
   {
     "id": 1836,
     "name": "Міс Хелен Кисневий плямовивідник для кольорових речей 900г Німеччина 1*27",
-    "price": 121.63,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16527,7 +14691,6 @@ window.PRODUCTS = [
   {
     "id": 1837,
     "name": "Окей Кисневий 1,5кг порошок 1*8",
-    "price": 140.54,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16536,7 +14699,6 @@ window.PRODUCTS = [
   {
     "id": 1838,
     "name": "Окей Кисневий 1кг відбілювач 100% дой-пак 1*10",
-    "price": 140.38,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16545,7 +14707,6 @@ window.PRODUCTS = [
   {
     "id": 1839,
     "name": "Окей Кисневий 400г порошок автомат універсал 1*10",
-    "price": 36.74,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16554,7 +14715,6 @@ window.PRODUCTS = [
   {
     "id": 1840,
     "name": "Окей Кисневий 400г порошок для ручного прання універсал 1*10",
-    "price": 34.84,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16563,7 +14723,6 @@ window.PRODUCTS = [
   {
     "id": 1841,
     "name": "Окей Кисневий 400г порошок дой-пак 1*25",
-    "price": 47.07,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16572,7 +14731,6 @@ window.PRODUCTS = [
   {
     "id": 1842,
     "name": "Окей Кисневий 450г плямовивідник дой-пак 1*20",
-    "price": 81.14,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16581,7 +14739,6 @@ window.PRODUCTS = [
   {
     "id": 1843,
     "name": "Окей Кисневий 500г відбілювач 100% дой-пак 1*20",
-    "price": 81.14,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16590,7 +14747,6 @@ window.PRODUCTS = [
   {
     "id": 1844,
     "name": "Окей Кисневий 80г відбілювач 100% Соше 1*30",
-    "price": 18.93,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16599,7 +14755,6 @@ window.PRODUCTS = [
   {
     "id": 1845,
     "name": "Окей Кисневий 80г плямовивідник саше 1*30",
-    "price": 18.93,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16608,7 +14763,6 @@ window.PRODUCTS = [
   {
     "id": 1846,
     "name": "Окей Плямовивідник Колор суперензим 200г 1*40",
-    "price": 32.57,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16617,7 +14771,6 @@ window.PRODUCTS = [
   {
     "id": 1847,
     "name": "Палмолів шампунь 350мл 2в1 Персик 1*12",
-    "price": 79.04,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16626,7 +14779,6 @@ window.PRODUCTS = [
   {
     "id": 1848,
     "name": "Палмолів шампунь 350мл 2в1 Проти лупи Дика м'ята 1*12",
-    "price": 79.04,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16635,7 +14787,6 @@ window.PRODUCTS = [
   {
     "id": 1849,
     "name": "Палмолів шампунь 350мл Блиск алое вера 1*12",
-    "price": 79.04,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16644,7 +14795,6 @@ window.PRODUCTS = [
   {
     "id": 1850,
     "name": "Перфекс Серветки вологі д/очищ. поверхонь 100шт 22*22 Білий оцет/харч. сода 1*12",
-    "price": 129.42,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16653,7 +14803,6 @@ window.PRODUCTS = [
   {
     "id": 1851,
     "name": "Прокладки гіг. Лібресс Класік протекшион лонг 8шт 1*20",
-    "price": 35.04,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16662,7 +14811,6 @@ window.PRODUCTS = [
   {
     "id": 1852,
     "name": "Прокладки гіг. Лібресс Класік протекшион регуляр 18шт 1*10",
-    "price": 73.99,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16671,7 +14819,6 @@ window.PRODUCTS = [
   {
     "id": 1853,
     "name": "Прокладки гіг. Лібресс Класік протекшион регуляр 9шт 1*20",
-    "price": 39.69,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16680,7 +14827,6 @@ window.PRODUCTS = [
   {
     "id": 1854,
     "name": "Прокладки гіг. Лібресс Ультра Гуд Найт Екстра 8шт 1*20",
-    "price": 50.95,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16689,7 +14835,6 @@ window.PRODUCTS = [
   {
     "id": 1855,
     "name": "Прокладки гіг. Лібресс Ультра Гуд найт софт 8шт 1*20",
-    "price": 50.48,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16698,7 +14843,6 @@ window.PRODUCTS = [
   {
     "id": 1856,
     "name": "Прокладки гіг. Лібресс ультра Нормал 10шт 1*20",
-    "price": 51.1,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16707,7 +14851,6 @@ window.PRODUCTS = [
   {
     "id": 1857,
     "name": "Прокладки гіг. Лібресс ультра Нормал 20шт 1*12",
-    "price": 88.41,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16716,7 +14859,6 @@ window.PRODUCTS = [
   {
     "id": 1858,
     "name": "Прокладки гіг. Лібресс Ультра Супер Софт 8шт 1*20",
-    "price": 46.6,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16725,7 +14867,6 @@ window.PRODUCTS = [
   {
     "id": 1859,
     "name": "Прокладки щоденні Лібрес Дейлі фреш Нормал 32шт 1*24",
-    "price": 58.2,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16734,7 +14875,6 @@ window.PRODUCTS = [
   {
     "id": 1860,
     "name": "Прокладки щоденні Лібрес Класік 50шт 1*24",
-    "price": 58.97,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16743,7 +14883,6 @@ window.PRODUCTS = [
   {
     "id": 1861,
     "name": "Прокладки щоденні Лібрес Натурал кеар Нормал 20шт 1*21",
-    "price": 39.08,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16752,7 +14891,6 @@ window.PRODUCTS = [
   {
     "id": 1862,
     "name": "Профі-клін Засіб для миття скла 500мл Грін",
-    "price": 34.56,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16761,7 +14899,6 @@ window.PRODUCTS = [
   {
     "id": 1863,
     "name": "Профі-клін Засіб для миття скла 500мл Море",
-    "price": 34.56,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16770,7 +14907,6 @@ window.PRODUCTS = [
   {
     "id": 1864,
     "name": "Профі-клін Засіб для чищення труб 60г з гарячою водою",
-    "price": 11.17,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16779,7 +14915,6 @@ window.PRODUCTS = [
   {
     "id": 1865,
     "name": "Профі-клін Засіб для чищення труб 60г з холодною водою",
-    "price": 11.17,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16788,7 +14923,6 @@ window.PRODUCTS = [
   {
     "id": 1866,
     "name": "Профі-клін рідке мило 460мл Кавун 1*10",
-    "price": 25.32,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16797,7 +14931,6 @@ window.PRODUCTS = [
   {
     "id": 1867,
     "name": "Профі-клін рідке мило 460мл Лимон 1*10",
-    "price": 25.32,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16806,7 +14939,6 @@ window.PRODUCTS = [
   {
     "id": 1868,
     "name": "Профі-клін рідке мило 460мл Яблуко 1*10",
-    "price": 25.32,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16815,7 +14947,6 @@ window.PRODUCTS = [
   {
     "id": 1869,
     "name": "Рідина WC Сигнум асорті",
-    "price": 62.32,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16824,7 +14955,6 @@ window.PRODUCTS = [
   {
     "id": 1870,
     "name": "Темс Капсули для посудомийної машини (12шт) 4в1 1*10",
-    "price": 148.05,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16833,7 +14963,6 @@ window.PRODUCTS = [
   {
     "id": 1871,
     "name": "Факс екопак Мило 70г (5шт) Авокадо та крем 1*24",
-    "price": 59.33,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16842,7 +14971,6 @@ window.PRODUCTS = [
   {
     "id": 1872,
     "name": "Факс екопак Мило 70г (5шт) Мигдальне молочко 1*24",
-    "price": 59.33,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16851,7 +14979,6 @@ window.PRODUCTS = [
   {
     "id": 1873,
     "name": "Факс екопак Мило 70г (5шт) Полуниця та крем 1*24",
-    "price": 59.33,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16860,7 +14987,6 @@ window.PRODUCTS = [
   {
     "id": 1874,
     "name": "Факс екопак Мило 70г (5шт) Яблуко і олія авокадо 1*24",
-    "price": 53.47,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16869,7 +14995,6 @@ window.PRODUCTS = [
   {
     "id": 1875,
     "name": "Факс мило туал.100г хеппі хоум квіти лимона 1*72",
-    "price": 19.38,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16878,7 +15003,6 @@ window.PRODUCTS = [
   {
     "id": 1876,
     "name": "Факс мило туал.100г хеппі хоум Молочне 1*72",
-    "price": 19.38,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16887,7 +15011,6 @@ window.PRODUCTS = [
   {
     "id": 1877,
     "name": "Факс мило туал.100г хеппі хоум Рожеві квіти 1*72",
-    "price": 19.38,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16896,7 +15019,6 @@ window.PRODUCTS = [
   {
     "id": 1878,
     "name": "Факс мило туал.100г хеппі хоум Свіжий догляд 1*72",
-    "price": 19.38,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16905,7 +15027,6 @@ window.PRODUCTS = [
   {
     "id": 1879,
     "name": "ФанЄндГоу Крем для рук 75мл Бабл гам",
-    "price": 46.66,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16914,7 +15035,6 @@ window.PRODUCTS = [
   {
     "id": 1880,
     "name": "ФанЄндГоу Крем для рук 75мл Банан",
-    "price": 46.66,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16923,7 +15043,6 @@ window.PRODUCTS = [
   {
     "id": 1881,
     "name": "ФанЄндГоу Крем для рук 75мл Мигдаль",
-    "price": 46.66,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16932,7 +15051,6 @@ window.PRODUCTS = [
   {
     "id": 1882,
     "name": "ФанЄндГоу Пінка-мус для рук 300мл Бабл гам",
-    "price": 45.5,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16941,7 +15059,6 @@ window.PRODUCTS = [
   {
     "id": 1883,
     "name": "ФанЄндГоу Пінка-мус для рук 300мл Банан",
-    "price": 45.5,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16950,7 +15067,6 @@ window.PRODUCTS = [
   {
     "id": 1884,
     "name": "ФанЄндГоу Пінка-мус для рук 300мл Мандарин",
-    "price": 45.5,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16959,7 +15075,6 @@ window.PRODUCTS = [
   {
     "id": 1885,
     "name": "ФанЄндГоу Пінка-мус для рук 300мл Мигдаль",
-    "price": 45.5,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16968,7 +15083,6 @@ window.PRODUCTS = [
   {
     "id": 1886,
     "name": "ФанЄндГоу Рідке мило для рук 300мл Бабл гам 1*21",
-    "price": 34.66,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16977,7 +15091,6 @@ window.PRODUCTS = [
   {
     "id": 1887,
     "name": "ФанЄндГоу Рідке мило для рук 300мл Банан 1*21",
-    "price": 34.66,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16986,7 +15099,6 @@ window.PRODUCTS = [
   {
     "id": 1888,
     "name": "ФанЄндГоу Рідке мило для рук 300мл Мандарин 1*21",
-    "price": 34.66,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -16995,7 +15107,6 @@ window.PRODUCTS = [
   {
     "id": 1889,
     "name": "ФанЄндГоу Рідке мило для рук 300мл Мигдаль 1*21",
-    "price": 34.66,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -17004,7 +15115,6 @@ window.PRODUCTS = [
   {
     "id": 1890,
     "name": "Чисто засіб д/миття посуду 500мл Лимон 1*24",
-    "price": 40.47,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -17013,7 +15123,6 @@ window.PRODUCTS = [
   {
     "id": 1891,
     "name": "Чисто фрутіно рідке мило 460мл Лемонграс 1*10",
-    "price": 45.36,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -17022,7 +15131,6 @@ window.PRODUCTS = [
   {
     "id": 1892,
     "name": "Чисто фрутіно рідке мило 460мл Манго 1*10",
-    "price": 45.36,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -17031,7 +15139,6 @@ window.PRODUCTS = [
   {
     "id": 1893,
     "name": "Чисто фрутіно рідке мило ДОЙ-ПАК 450мл Манго 1*10",
-    "price": 32.18,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -17040,7 +15147,6 @@ window.PRODUCTS = [
   {
     "id": 1894,
     "name": "Чисто фрутіно рідке мило ДОЙ-ПАК 450мл Полуниця 1*10",
-    "price": 32.16,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -17049,7 +15155,6 @@ window.PRODUCTS = [
   {
     "id": 1895,
     "name": "Шампунь- кондиціонер Еколан 1л Рубі 1*12",
-    "price": 52.0,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Арко/Дуру",
@@ -17058,7 +15163,6 @@ window.PRODUCTS = [
   {
     "id": 1896,
     "name": "Вухастик Гель для миття посуду 500мл алое ромашка 1*5*20",
-    "price": 50.71,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17067,7 +15171,6 @@ window.PRODUCTS = [
   {
     "id": 1897,
     "name": "Вухастик Гель для прання дитячої білизни 750мл",
-    "price": 97.96,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17076,7 +15179,6 @@ window.PRODUCTS = [
   {
     "id": 1898,
     "name": "Вухастик Засіб відбілюючий 500г 1*20",
-    "price": 52.8,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17085,7 +15187,6 @@ window.PRODUCTS = [
   {
     "id": 1899,
     "name": "Вухастик Засіб плямовивідний 500г 1*20",
-    "price": 55.08,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17094,7 +15195,6 @@ window.PRODUCTS = [
   {
     "id": 1900,
     "name": "Вухастик крем-мило рідке 300г Алое 1*24",
-    "price": 46.07,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17103,7 +15203,6 @@ window.PRODUCTS = [
   {
     "id": 1901,
     "name": "Вухастик крем-мило рідке 300г без віддушок і барвників 1*24",
-    "price": 46.07,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17112,7 +15211,6 @@ window.PRODUCTS = [
   {
     "id": 1902,
     "name": "Вухастик ополіскувач для дитячої білизни 750мл алоє вера 1*11",
-    "price": 70.95,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17121,7 +15219,6 @@ window.PRODUCTS = [
   {
     "id": 1903,
     "name": "Вухастик Пр. порошок 2,4кг 1*6",
-    "price": 241.73,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17130,7 +15227,6 @@ window.PRODUCTS = [
   {
     "id": 1904,
     "name": "Вухастик Пр. порошок 4,5кг",
-    "price": 346.08,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17139,7 +15235,6 @@ window.PRODUCTS = [
   {
     "id": 1905,
     "name": "Вухастик Пр. порошок 400г 1*22",
-    "price": 43.29,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17148,7 +15243,6 @@ window.PRODUCTS = [
   {
     "id": 1906,
     "name": "Вухастик Пр. порошок 6кг",
-    "price": 499.28,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17157,7 +15251,6 @@ window.PRODUCTS = [
   {
     "id": 1907,
     "name": "Вухастик Пр. порошок 800г 1*16",
-    "price": 78.46,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17166,7 +15259,6 @@ window.PRODUCTS = [
   {
     "id": 1908,
     "name": "Вухастик Пр. порошок 9кг",
-    "price": 577.45,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17175,7 +15267,6 @@ window.PRODUCTS = [
   {
     "id": 1909,
     "name": "Вухастик Шампунь дитячий віт. облепіха 200мл 1*36",
-    "price": 50.95,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17184,7 +15275,6 @@ window.PRODUCTS = [
   {
     "id": 1910,
     "name": "Вухастик Шампунь дитячий Ромашка 200мл 1*36",
-    "price": 50.95,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17193,7 +15283,6 @@ window.PRODUCTS = [
   {
     "id": 1911,
     "name": "Лотос Порошок для ручного прання 350г 1*22",
-    "price": 26.4,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17202,7 +15291,6 @@ window.PRODUCTS = [
   {
     "id": 1912,
     "name": "Макс Пр. порошок автомат 350г Весняна св-ть 1*22",
-    "price": 24.98,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17211,7 +15299,6 @@ window.PRODUCTS = [
   {
     "id": 1913,
     "name": "Макс Пр. порошок Практік 350г Яблуко 1*22",
-    "price": 24.98,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17220,7 +15307,6 @@ window.PRODUCTS = [
   {
     "id": 1914,
     "name": "Макс Пр. порошок універсал 350г Лимон 1*22",
-    "price": 24.98,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17229,7 +15315,6 @@ window.PRODUCTS = [
   {
     "id": 1915,
     "name": "НЖ зубна паста 50мл з фтором",
-    "price": 6.6,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17238,7 +15323,6 @@ window.PRODUCTS = [
   {
     "id": 1916,
     "name": "Новакс Госп. мило 72% для делікатного прання 125г 1*60",
-    "price": 11.0,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17247,7 +15331,6 @@ window.PRODUCTS = [
   {
     "id": 1917,
     "name": "Про Кеар мило туал. тверде 5*70г Квітковий мікс 1*25",
-    "price": 22.0,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17256,7 +15339,6 @@ window.PRODUCTS = [
   {
     "id": 1918,
     "name": "Сарма Гель чист. 750мл Антиіржа 1*18",
-    "price": 51.3,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17265,7 +15347,6 @@ window.PRODUCTS = [
   {
     "id": 1919,
     "name": "Сарма Гель чист. 750мл д/сантехніки Антибактеріальний 1*18",
-    "price": 51.3,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17274,7 +15355,6 @@ window.PRODUCTS = [
   {
     "id": 1920,
     "name": "Сарма Гель чист. 750мл д/сантехніки Лимон 1*18",
-    "price": 51.3,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17283,7 +15363,6 @@ window.PRODUCTS = [
   {
     "id": 1921,
     "name": "Сарма Гель чист. 750мл д/сантехніки Свіжість 1*18",
-    "price": 51.3,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17292,7 +15371,6 @@ window.PRODUCTS = [
   {
     "id": 1922,
     "name": "Сарма Засіб для миття акрилових ван 500мл з тригером 1*16",
-    "price": 55.39,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17301,7 +15379,6 @@ window.PRODUCTS = [
   {
     "id": 1923,
     "name": "Сарма Засіб чист. універсал. рідкий 500мл Антиіржа 1*18",
-    "price": 46.68,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17310,7 +15387,6 @@ window.PRODUCTS = [
   {
     "id": 1924,
     "name": "Сарма Засіб чист. універсал. рідкий 500мл від бактерій і грибка 1*18",
-    "price": 41.91,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17319,7 +15395,6 @@ window.PRODUCTS = [
   {
     "id": 1925,
     "name": "Сарма Засіб чист. універсальний рідкий 500мл антібакт. ефект 1*18",
-    "price": 41.91,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17328,7 +15403,6 @@ window.PRODUCTS = [
   {
     "id": 1926,
     "name": "Сарма Змотка Засіб чист. 750мл д/сантехніки+засіб Свіжість чист. 750мл для сантехніки",
-    "price": 95.19,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17337,7 +15411,6 @@ window.PRODUCTS = [
   {
     "id": 1927,
     "name": "Сарма Пр. порошок Актив  400г Гірська св-ть 1*22 Акційна ціна",
-    "price": 31.9,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17346,7 +15419,6 @@ window.PRODUCTS = [
   {
     "id": 1928,
     "name": "Сарма Пр. порошок Актив  400г Фреш 1*22 Акційна ціна",
-    "price": 31.9,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17355,7 +15427,6 @@ window.PRODUCTS = [
   {
     "id": 1929,
     "name": "Сарма Пр. порошок Актив  800г Гор. свіжість 1*18",
-    "price": 69.29,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17364,7 +15435,6 @@ window.PRODUCTS = [
   {
     "id": 1930,
     "name": "Сармікс Актив Пр. порошок д/всіх типів прання 300г Арома 1*22",
-    "price": 33.54,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17373,7 +15443,6 @@ window.PRODUCTS = [
   {
     "id": 1931,
     "name": "Сармікс Актив Пр. порошок д/всіх типів прання 300г Вайт 1*22",
-    "price": 33.54,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17382,7 +15451,6 @@ window.PRODUCTS = [
   {
     "id": 1932,
     "name": "Сармікс Актив Пр. порошок д/всіх типів прання 300г Колор 1*22",
-    "price": 33.54,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17391,7 +15459,6 @@ window.PRODUCTS = [
   {
     "id": 1933,
     "name": "Сармікс Актив Пр. порошок д/всіх типів прання 300г Універсал 1*22",
-    "price": 33.54,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17400,7 +15467,6 @@ window.PRODUCTS = [
   {
     "id": 1934,
     "name": "Сармікс Гель д/миття посуду 450мл Актив ДОЙ-ПАК 1*12",
-    "price": 38.82,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17409,7 +15475,6 @@ window.PRODUCTS = [
   {
     "id": 1935,
     "name": "Сармікс Гель д/миття посуду 450мл Лимон ДОЙ-ПАК 1*12",
-    "price": 38.82,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17418,7 +15483,6 @@ window.PRODUCTS = [
   {
     "id": 1936,
     "name": "Сармікс Гель д/миття посуду 450мл Сода ДОЙ-ПАК 1*12",
-    "price": 38.82,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17427,7 +15491,6 @@ window.PRODUCTS = [
   {
     "id": 1937,
     "name": "Сармікс Гель д/миття посуду 500мл Актив 1*20",
-    "price": 53.61,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17436,7 +15499,6 @@ window.PRODUCTS = [
   {
     "id": 1938,
     "name": "Сармікс Гель д/миття посуду 500мл Зелений чай 1*20",
-    "price": 53.61,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17445,7 +15507,6 @@ window.PRODUCTS = [
   {
     "id": 1939,
     "name": "Сармікс Гель д/миття посуду 500мл Лимон 1*20",
-    "price": 53.61,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17454,7 +15515,6 @@ window.PRODUCTS = [
   {
     "id": 1940,
     "name": "Сармікс Гель д/миття посуду 500мл Магнолія 1*20",
-    "price": 53.61,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17463,7 +15523,6 @@ window.PRODUCTS = [
   {
     "id": 1941,
     "name": "Сармікс Гель д/миття посуду 500мл Оригінал 1*20",
-    "price": 53.61,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17472,7 +15531,6 @@ window.PRODUCTS = [
   {
     "id": 1942,
     "name": "Сармікс Гель д/миття посуду 500мл Свіжість 1*20",
-    "price": 53.61,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17481,7 +15539,6 @@ window.PRODUCTS = [
   {
     "id": 1943,
     "name": "Сармікс Гель д/миття посуду 500мл Сода 1*20",
-    "price": 53.61,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17490,7 +15547,6 @@ window.PRODUCTS = [
   {
     "id": 1944,
     "name": "Сармікс Гель д/миття посуду 500мл Яблуко 1*20",
-    "price": 53.61,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17499,7 +15555,6 @@ window.PRODUCTS = [
   {
     "id": 1945,
     "name": "Сармікс Гель д/миття посуду 900мл Актів 1*12",
-    "price": 80.71,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17508,7 +15563,6 @@ window.PRODUCTS = [
   {
     "id": 1946,
     "name": "Сармікс Гель д/миття посуду 900мл Лимон 1*12",
-    "price": 80.71,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17517,7 +15571,6 @@ window.PRODUCTS = [
   {
     "id": 1947,
     "name": "Сармікс Гель д/миття посуду 900мл Сода 1*12",
-    "price": 80.71,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17526,7 +15579,6 @@ window.PRODUCTS = [
   {
     "id": 1948,
     "name": "Сармікс Засіб для видалення жиру з кух. поверхонь 500мл з тригером 1*16",
-    "price": 74.61,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17535,7 +15587,6 @@ window.PRODUCTS = [
   {
     "id": 1949,
     "name": "Сармікс Засіб для чищ. духовки та мікроволновки 500мл з тригером 1*16",
-    "price": 74.61,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17544,7 +15595,6 @@ window.PRODUCTS = [
   {
     "id": 1950,
     "name": "Сармікс Засіб чист для ванної 500мл з тригером 1*16",
-    "price": 70.61,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17553,7 +15603,6 @@ window.PRODUCTS = [
   {
     "id": 1951,
     "name": "Сармікс Кондиціонер д/білизни 900мл Вельветовий букет 1*12",
-    "price": 119.99,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17562,7 +15611,6 @@ window.PRODUCTS = [
   {
     "id": 1952,
     "name": "Сармікс Кондиціонер д/білизни 900мл Коттон 1*12",
-    "price": 119.99,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17571,7 +15619,6 @@ window.PRODUCTS = [
   {
     "id": 1953,
     "name": "Сармікс Кондиціонер д/білизни 900мл Кремова хмара 1*12",
-    "price": 119.99,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17580,7 +15627,6 @@ window.PRODUCTS = [
   {
     "id": 1954,
     "name": "Сармікс Пр. порошок Актив 2,1кг Арома 1*6",
-    "price": 193.34,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17589,7 +15635,6 @@ window.PRODUCTS = [
   {
     "id": 1955,
     "name": "Сармікс Пр. порошок Актив 2,1кг Колор 1*6",
-    "price": 193.34,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17598,7 +15643,6 @@ window.PRODUCTS = [
   {
     "id": 1956,
     "name": "Сармікс Пр. порошок Актив 2,1кг Універсал 1*6",
-    "price": 193.34,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17607,7 +15651,6 @@ window.PRODUCTS = [
   {
     "id": 1957,
     "name": "Сармікс Пр. порошок Актив 4кг Універсал",
-    "price": 330.0,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17616,7 +15659,6 @@ window.PRODUCTS = [
   {
     "id": 1958,
     "name": "Сармікс Пр. порошок Актив 6кг Гор. свіжість",
-    "price": 534.8,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17625,7 +15667,6 @@ window.PRODUCTS = [
   {
     "id": 1959,
     "name": "Сармікс Пр. порошок Актив 8кг Гор. свіжість",
-    "price": 618.16,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17634,7 +15675,6 @@ window.PRODUCTS = [
   {
     "id": 1960,
     "name": "Сармікс Пр. порошок д/ручного прання 300г Делікат 1*22",
-    "price": 32.64,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17643,7 +15683,6 @@ window.PRODUCTS = [
   {
     "id": 1961,
     "name": "Уш. нянь Підгузки №3 Міді (4-9кг) 56шт",
-    "price": 237.11,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17652,7 +15691,6 @@ window.PRODUCTS = [
   {
     "id": 1962,
     "name": "Фріск Засіб для миття посуду Яблуко 500мл",
-    "price": 22.0,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "ВПХ",
@@ -17661,7 +15699,6 @@ window.PRODUCTS = [
   {
     "id": 1963,
     "name": "Bojena Рідке крем-мило ароматизоване 500мл ДОЗАТОР Жасмін-обліпиха",
-    "price": 38.16,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17670,7 +15707,6 @@ window.PRODUCTS = [
   {
     "id": 1964,
     "name": "Bojena Рідке крем-мило ароматизоване 500мл ДОЗАТОР Лайм-бузок",
-    "price": 38.16,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17679,7 +15715,6 @@ window.PRODUCTS = [
   {
     "id": 1965,
     "name": "Bojena Рідке крем-мило ароматизоване 500мл ДОЗАТОР Лотос-інжир",
-    "price": 38.16,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17688,7 +15723,6 @@ window.PRODUCTS = [
   {
     "id": 1966,
     "name": "Гель для прання Active wash Color 4кг",
-    "price": 167.26,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17697,7 +15731,6 @@ window.PRODUCTS = [
   {
     "id": 1967,
     "name": "Гель для прання Active wash Universal 4кг",
-    "price": 167.26,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17706,7 +15739,6 @@ window.PRODUCTS = [
   {
     "id": 1968,
     "name": "Гель для прання Active wash Universal 5.75кг",
-    "price": 215.17,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17715,7 +15747,6 @@ window.PRODUCTS = [
   {
     "id": 1969,
     "name": "Донат Активний кисневий відбілювач 1кг ДОЙ-ПАК 1*14",
-    "price": 126.39,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17724,7 +15755,6 @@ window.PRODUCTS = [
   {
     "id": 1970,
     "name": "Донат Антижир Спрей д/знежирення 1кг Дбайлива сила 1*12",
-    "price": 116.38,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17733,7 +15763,6 @@ window.PRODUCTS = [
   {
     "id": 1971,
     "name": "Донат Антиналіт Спрей д/сантехніки Засіб д/видалення нальоту та іржі 1кг 1*12",
-    "price": 111.75,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17742,7 +15771,6 @@ window.PRODUCTS = [
   {
     "id": 1972,
     "name": "Донат Бальзам д/миття посуду 1л ДОЗАТОР Фісташкова олія 1*12",
-    "price": 85.59,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17751,7 +15779,6 @@ window.PRODUCTS = [
   {
     "id": 1973,
     "name": "Донат Бальзам д/миття посуду 1л ДОЗАТОР Харчова сода+біла глина 1*12",
-    "price": 85.59,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17760,7 +15787,6 @@ window.PRODUCTS = [
   {
     "id": 1974,
     "name": "Донат Бальзам д/миття посуду 1л ДОЙ-ПАК Фісташкова олія 1*14",
-    "price": 57.67,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17769,7 +15795,6 @@ window.PRODUCTS = [
   {
     "id": 1975,
     "name": "Донат Бальзам д/миття посуду 1л ДОЙ-ПАК Харчова сода+біла глина 1*14",
-    "price": 57.67,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17778,7 +15803,6 @@ window.PRODUCTS = [
   {
     "id": 1976,
     "name": "Донат Бальзам д/миття посуду 5л Фісташкова олія",
-    "price": 229.74,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17787,7 +15811,6 @@ window.PRODUCTS = [
   {
     "id": 1977,
     "name": "Донат Бальзам д/миття посуду 5л Харчова сода+біла глина",
-    "price": 229.74,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17796,7 +15819,6 @@ window.PRODUCTS = [
   {
     "id": 1978,
     "name": "Донат Гель д/миття посуду 1л ДОЗАТОР Сицилійський лимон 1*12",
-    "price": 85.59,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17805,7 +15827,6 @@ window.PRODUCTS = [
   {
     "id": 1979,
     "name": "Донат Гель д/миття посуду 1л ДОЗАТОР Харчова сода 1*12",
-    "price": 85.59,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17814,7 +15835,6 @@ window.PRODUCTS = [
   {
     "id": 1980,
     "name": "Донат Гель д/миття посуду 1л ДОЙ-ПАК Сицилійський лимон 1*14",
-    "price": 57.67,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17823,7 +15843,6 @@ window.PRODUCTS = [
   {
     "id": 1981,
     "name": "Донат Гель д/миття посуду 1л ДОЙ-ПАК Харчова сода 1*14",
-    "price": 57.67,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17832,7 +15851,6 @@ window.PRODUCTS = [
   {
     "id": 1982,
     "name": "Донат Гель д/миття посуду 5л Сицилійський лимон",
-    "price": 229.74,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17841,7 +15859,6 @@ window.PRODUCTS = [
   {
     "id": 1983,
     "name": "Донат Гель д/миття посуду 5л Харчова сода",
-    "price": 229.74,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17850,7 +15867,6 @@ window.PRODUCTS = [
   {
     "id": 1984,
     "name": "Донат Гель д/унітазів 750мл на осн. соляної кислоти Blue argentum 1*14",
-    "price": 84.0,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17859,7 +15875,6 @@ window.PRODUCTS = [
   {
     "id": 1985,
     "name": "Донат Гель д/унітазів 750мл на осн. соляної кислоти Rust Cleaner 1*14",
-    "price": 84.0,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17868,7 +15883,6 @@ window.PRODUCTS = [
   {
     "id": 1986,
     "name": "Донат Засіб д/акрилових ванн Спрей д/видалення вапна та іржі 1кг 1*12",
-    "price": 101.51,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17877,7 +15891,6 @@ window.PRODUCTS = [
   {
     "id": 1987,
     "name": "Донат Засіб д/миття підлоги 1100мл Цитрусова свіжість 1*6",
-    "price": 90.23,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17886,7 +15899,6 @@ window.PRODUCTS = [
   {
     "id": 1988,
     "name": "Донат Рідке крем-мило 1л ДОЙ-ПАК Лохина 1*14",
-    "price": 54.16,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17895,7 +15907,6 @@ window.PRODUCTS = [
   {
     "id": 1989,
     "name": "Донат Рідке крем-мило 1л ДОЙ-ПАК Обліпиха 1*14",
-    "price": 82.31,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17904,7 +15915,6 @@ window.PRODUCTS = [
   {
     "id": 1990,
     "name": "Донат Рідке крем-мило 1л ДОЙ-ПАК Ромашка 1*14",
-    "price": 54.16,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17913,7 +15923,6 @@ window.PRODUCTS = [
   {
     "id": 1991,
     "name": "Донат Рідке крем-мило 5л Лохина",
-    "price": 354.68,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17922,7 +15931,6 @@ window.PRODUCTS = [
   {
     "id": 1992,
     "name": "Донат Рідке крем-мило 5л Обліпиха",
-    "price": 354.68,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17931,7 +15939,6 @@ window.PRODUCTS = [
   {
     "id": 1993,
     "name": "Донат Рідке крем-мило 5л Ромашка",
-    "price": 354.68,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17940,7 +15947,6 @@ window.PRODUCTS = [
   {
     "id": 1994,
     "name": "ДонатЗасіб д/миття скла та дзеркал 500мл 1*14",
-    "price": 48.88,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17949,7 +15955,6 @@ window.PRODUCTS = [
   {
     "id": 1995,
     "name": "ТАК Засіб д/миття скла та дзеркал 500мл 1*25",
-    "price": 30.48,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17958,7 +15963,6 @@ window.PRODUCTS = [
   {
     "id": 1996,
     "name": "ТАК Рідке господарське мило 1л",
-    "price": 34.96,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17967,7 +15971,6 @@ window.PRODUCTS = [
   {
     "id": 1997,
     "name": "ТАК Рідке господарське мило 5л",
-    "price": 120.54,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Донат",
@@ -17976,7 +15979,6 @@ window.PRODUCTS = [
   {
     "id": 1998,
     "name": "ТАК ТМ Шампунь д/волосся 1л Алое 1*10",
-    "price": 46.55,
     "category": "Химия",
     "type": "ТАК",
     "manufacturer": "Шампунь д/волосся 1л Алое 1*10",
@@ -17985,7 +15987,6 @@ window.PRODUCTS = [
   {
     "id": 1999,
     "name": "ТАК ТМ Шампунь д/волосся 1л Гранат+вітамін В5 1*10",
-    "price": 46.55,
     "category": "Химия",
     "type": "ТАК",
     "manufacturer": "Шампунь д/волосся 1л Гранат+вітамін В5 1*10",
@@ -17994,7 +15995,6 @@ window.PRODUCTS = [
   {
     "id": 2000,
     "name": "ТАК ТМ Шампунь д/волосся 1л Мед та листя чаю 1*10",
-    "price": 46.55,
     "category": "Химия",
     "type": "ТАК",
     "manufacturer": "Шампунь д/волосся 1л Мед та листя чаю 1*10",
@@ -18003,7 +16003,6 @@ window.PRODUCTS = [
   {
     "id": 2001,
     "name": "ТАК ТМ Шампунь д/волосся 500мл Гранат+вітамін В5 1*25",
-    "price": 27.52,
     "category": "Химия",
     "type": "ТАК",
     "manufacturer": "Шампунь д/волосся 500мл Гранат+вітамін В5 1*25",
@@ -18012,7 +16011,6 @@ window.PRODUCTS = [
   {
     "id": 2002,
     "name": "Блендамед Зубна паста 75мл 3D вайт Довіршеність вугілля 1*24",
-    "price": 116.29,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18021,7 +16019,6 @@ window.PRODUCTS = [
   {
     "id": 2003,
     "name": "Блендамед Зубна паста 75мл 3D вайт Класична св-ть 1*24",
-    "price": 76.63,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18030,7 +16027,6 @@ window.PRODUCTS = [
   {
     "id": 2004,
     "name": "Блендамед Зубна паста 75мл Антикарієс Ніжне відбілювання 1*24",
-    "price": 43.15,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18039,7 +16035,6 @@ window.PRODUCTS = [
   {
     "id": 2005,
     "name": "Блендамед Зубна паста 75мл Антикарієс Оріджинал 1*24",
-    "price": 43.15,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18048,7 +16043,6 @@ window.PRODUCTS = [
   {
     "id": 2006,
     "name": "Блендамед Зубна паста 75мл Антикарієс Сімейний захист 1*24",
-    "price": 43.15,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18057,7 +16051,6 @@ window.PRODUCTS = [
   {
     "id": 2007,
     "name": "Гала Порошок для прання автомат 1,5кг Фр. аромат",
-    "price": 179.78,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18066,7 +16059,6 @@ window.PRODUCTS = [
   {
     "id": 2008,
     "name": "Гала Порошок для прання автомат 1,8кг Франц. аромат 1*10",
-    "price": 261.83,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18075,7 +16067,6 @@ window.PRODUCTS = [
   {
     "id": 2009,
     "name": "Гала Порошок для прання автомат 3,6кг Морська св-ть 1*4",
-    "price": 428.05,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18084,7 +16075,6 @@ window.PRODUCTS = [
   {
     "id": 2010,
     "name": "Гала Порошок для прання автомат 3,6кг Франц. аромат 1*4",
-    "price": 428.05,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18093,7 +16083,6 @@ window.PRODUCTS = [
   {
     "id": 2011,
     "name": "Гала Порошок для прання автомат 300г Франц. аромат 1*24",
-    "price": 37.77,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18102,7 +16091,6 @@ window.PRODUCTS = [
   {
     "id": 2012,
     "name": "Гала Порошок для прання автомат 3кг",
-    "price": 367.57,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18111,7 +16099,6 @@ window.PRODUCTS = [
   {
     "id": 2013,
     "name": "Гала Порошок для прання Автомат 405г Франц. аромат 1*24",
-    "price": 56.68,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18120,7 +16107,6 @@ window.PRODUCTS = [
   {
     "id": 2014,
     "name": "Гала Порошок для прання автомат 7,1кг Морська св-ть",
-    "price": 678.61,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18129,7 +16115,6 @@ window.PRODUCTS = [
   {
     "id": 2015,
     "name": "Гала Порошок для прання автомат 900г",
-    "price": 122.1,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18138,7 +16123,6 @@ window.PRODUCTS = [
   {
     "id": 2016,
     "name": "Гала Порошок для Ручного прання 300г Колор Мор. св-ть 1*24",
-    "price": 33.11,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18147,7 +16131,6 @@ window.PRODUCTS = [
   {
     "id": 2017,
     "name": "Гала Порошок для Ручного прання 405г Франц. аромат 1*24",
-    "price": 51.51,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18156,7 +16139,6 @@ window.PRODUCTS = [
   {
     "id": 2018,
     "name": "Дез аерозоль 150мл Олд Спайс Вайтвотер 1*6",
-    "price": 114.13,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18165,7 +16147,6 @@ window.PRODUCTS = [
   {
     "id": 2019,
     "name": "Дез аерозоль 150мл Олд Спайс Вулфсорн 1*6",
-    "price": 114.13,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18174,7 +16155,6 @@ window.PRODUCTS = [
   {
     "id": 2020,
     "name": "Дез Тв Олд Спайс Берглав 1*6",
-    "price": 125.52,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18183,7 +16163,6 @@ window.PRODUCTS = [
   {
     "id": 2021,
     "name": "Дез Тв Олд Спайс Вулфторн 1*6",
-    "price": 125.55,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18192,7 +16171,6 @@ window.PRODUCTS = [
   {
     "id": 2022,
     "name": "Дез Тв Олд Спайс Епік ледженд 1*6",
-    "price": 125.52,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18201,7 +16179,6 @@ window.PRODUCTS = [
   {
     "id": 2023,
     "name": "Дез Тв Олд Спайс Кептан 1*6",
-    "price": 125.52,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18210,7 +16187,6 @@ window.PRODUCTS = [
   {
     "id": 2024,
     "name": "Дез Тв Олд Спайс Найтвотер 1*6",
-    "price": 125.52,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18219,7 +16195,6 @@ window.PRODUCTS = [
   {
     "id": 2025,
     "name": "Дез Тв Олд Спайс Тайгеркло 1*6",
-    "price": 125.52,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18228,7 +16203,6 @@ window.PRODUCTS = [
   {
     "id": 2026,
     "name": "Жилет Гель для гоління 200мл Охолоджуючий 1*6",
-    "price": 171.14,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18237,7 +16211,6 @@ window.PRODUCTS = [
   {
     "id": 2027,
     "name": "Жилет Гель для гоління 200мл Очищуючий 1*6",
-    "price": 171.14,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18246,7 +16219,6 @@ window.PRODUCTS = [
   {
     "id": 2028,
     "name": "Кондиціонер Ленор 675мл Концентрат Вишневий цвіт 1*10",
-    "price": 125.93,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18255,7 +16227,6 @@ window.PRODUCTS = [
   {
     "id": 2029,
     "name": "Кондиціонер Ленор 675мл Концентрат Лотос та Діамантовий інжир 1*10",
-    "price": 125.93,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18264,7 +16235,6 @@ window.PRODUCTS = [
   {
     "id": 2030,
     "name": "Кондиціонер Ленор 675мл Концентрат Орхідея 1*10",
-    "price": 125.93,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18273,7 +16243,6 @@ window.PRODUCTS = [
   {
     "id": 2031,
     "name": "Кондиціонер Ленор 700мл Концентрат Золотий бурштин 1*12",
-    "price": 125.88,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18282,7 +16251,6 @@ window.PRODUCTS = [
   {
     "id": 2032,
     "name": "Кондиціонер Ленор 798мл Пробудження весни 1*12",
-    "price": 125.93,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18291,7 +16259,6 @@ window.PRODUCTS = [
   {
     "id": 2033,
     "name": "Кондиціонер Ленор 798мл Чутлива шкіра 1*12",
-    "price": 125.88,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18300,7 +16267,6 @@ window.PRODUCTS = [
   {
     "id": 2034,
     "name": "Мило рідке Сейфгард 225мл Алое 1*12",
-    "price": 69.32,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18309,7 +16275,6 @@ window.PRODUCTS = [
   {
     "id": 2035,
     "name": "Мило рідке Сейфгард 225мл Лимон 1*12",
-    "price": 73.19,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18318,7 +16283,6 @@ window.PRODUCTS = [
   {
     "id": 2036,
     "name": "Мило рідке Сейфгард 225мл Яскраво біле 1*12",
-    "price": 69.32,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18327,7 +16291,6 @@ window.PRODUCTS = [
   {
     "id": 2037,
     "name": "Мило рідке Сейфгард 390мл Алое 1*10",
-    "price": 107.12,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18336,7 +16299,6 @@ window.PRODUCTS = [
   {
     "id": 2038,
     "name": "Мило рідке Сейфгард 450мл Класичне біле",
-    "price": 134.26,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18345,7 +16307,6 @@ window.PRODUCTS = [
   {
     "id": 2039,
     "name": "Мило Сейфгард 100г Алое 1*72",
-    "price": 35.62,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18354,7 +16315,6 @@ window.PRODUCTS = [
   {
     "id": 2040,
     "name": "Мило Сейфгард 100г Класичне біле 1*72",
-    "price": 35.62,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18363,7 +16323,6 @@ window.PRODUCTS = [
   {
     "id": 2041,
     "name": "Мило Сейфгард 100г Лимон 1*72",
-    "price": 35.62,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18372,7 +16331,6 @@ window.PRODUCTS = [
   {
     "id": 2042,
     "name": "Містер Пропер 1л Лимон 1*12",
-    "price": 153.8,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18381,7 +16339,6 @@ window.PRODUCTS = [
   {
     "id": 2043,
     "name": "Олд Спайс Гель для душу 2в1 400мл Кептан 1*6",
-    "price": 153.96,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18390,7 +16347,6 @@ window.PRODUCTS = [
   {
     "id": 2044,
     "name": "Олд Спайс Гель для душу+шамп 2в1 400мл Рокстар 1*6",
-    "price": 156.21,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18399,7 +16355,6 @@ window.PRODUCTS = [
   {
     "id": 2045,
     "name": "Памперс Сліп енд плей 6-10кг (58шт)",
-    "price": 110.0,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18408,7 +16363,6 @@ window.PRODUCTS = [
   {
     "id": 2046,
     "name": "Порошок д/прання Аріель 2,1кг Гірське джерело 1*6",
-    "price": 341.3,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18417,7 +16371,6 @@ window.PRODUCTS = [
   {
     "id": 2047,
     "name": "Порошок д/прання Аріель 3,4кг Колор 1*4",
-    "price": 530.93,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18426,7 +16379,6 @@ window.PRODUCTS = [
   {
     "id": 2048,
     "name": "Порошок д/прання Аріель 7,1кг Колор",
-    "price": 935.19,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18435,7 +16387,6 @@ window.PRODUCTS = [
   {
     "id": 2049,
     "name": "Порошок д/прання Аріель автомат 405г Колор 1*24",
-    "price": 82.79,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18444,7 +16395,6 @@ window.PRODUCTS = [
   {
     "id": 2050,
     "name": "Порошок д/прання Тайд 2,1кг колор 1*6",
-    "price": 307.82,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18453,7 +16403,6 @@ window.PRODUCTS = [
   {
     "id": 2051,
     "name": "Порошок д/прання Тайд 5кг Колор 1*3",
-    "price": 673.84,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18462,7 +16411,6 @@ window.PRODUCTS = [
   {
     "id": 2052,
     "name": "Порошок д/прання Тайд 7,1кг Колор",
-    "price": 884.87,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18471,7 +16419,6 @@ window.PRODUCTS = [
   {
     "id": 2053,
     "name": "Порошок д/прання Тайд 900г автомат",
-    "price": 147.53,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18480,7 +16427,6 @@ window.PRODUCTS = [
   {
     "id": 2054,
     "name": "Порошок д/прання Тайд автомат 405г Колор 1*24",
-    "price": 77.1,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18489,7 +16435,6 @@ window.PRODUCTS = [
   {
     "id": 2055,
     "name": "Порошок для ручного прання Тайд 405г Альп. св. 1*24",
-    "price": 67.09,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18498,7 +16443,6 @@ window.PRODUCTS = [
   {
     "id": 2056,
     "name": "Пр. Діскріт щод. 20шт Део вотер лілі мультиформ 1*18",
-    "price": 51.22,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18507,7 +16451,6 @@ window.PRODUCTS = [
   {
     "id": 2057,
     "name": "Пр. Діскріт щод. 60шт Део вотер лілі мультиформ 1*8",
-    "price": 130.82,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18516,7 +16459,6 @@ window.PRODUCTS = [
   {
     "id": 2058,
     "name": "Пр. Натурелла Класік (4к) Нормал Дуо 18шт 1*10",
-    "price": 83.61,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18525,7 +16467,6 @@ window.PRODUCTS = [
   {
     "id": 2059,
     "name": "Пр. Натурелла Класік (4к) Нормал Ромашка 10*24",
-    "price": 51.11,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18534,7 +16475,6 @@ window.PRODUCTS = [
   {
     "id": 2060,
     "name": "Пр. Натурелла Класік (5к) Максі ромашка 8*18",
-    "price": 51.11,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18543,7 +16483,6 @@ window.PRODUCTS = [
   {
     "id": 2061,
     "name": "Пр. Натурелла Класік (6к) Найт ромашка 7*18",
-    "price": 51.11,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18552,7 +16491,6 @@ window.PRODUCTS = [
   {
     "id": 2062,
     "name": "Пр. Натурелла Ультра (4 к) Лайт Ромашка 40шт",
-    "price": 187.21,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18561,7 +16499,6 @@ window.PRODUCTS = [
   {
     "id": 2063,
     "name": "Пр. Натурелла Ультра (4к) Нормал (18шт) 1*12",
-    "price": 104.24,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18570,7 +16507,6 @@ window.PRODUCTS = [
   {
     "id": 2064,
     "name": "Пр. Натурелла Ультра (4к) Нормал Аром. 10*24",
-    "price": 52.42,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18579,7 +16515,6 @@ window.PRODUCTS = [
   {
     "id": 2065,
     "name": "Пр. Натурелла Ультра Макси 8*24",
-    "price": 55.99,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18588,7 +16523,6 @@ window.PRODUCTS = [
   {
     "id": 2066,
     "name": "Пр. Натурелла Ультра Найт Аром. 7*24",
-    "price": 52.42,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18597,7 +16531,6 @@ window.PRODUCTS = [
   {
     "id": 2067,
     "name": "Пр. Натурелла Ультра Нормал (20шт) 1*12",
-    "price": 103.91,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18606,7 +16539,6 @@ window.PRODUCTS = [
   {
     "id": 2068,
     "name": "Пр. Натурелла щод.  Лайт 20*18",
-    "price": 59.08,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18615,7 +16547,6 @@ window.PRODUCTS = [
   {
     "id": 2069,
     "name": "Пр. Натурелла щод. Камомайл нормал 20*18",
-    "price": 59.08,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18624,7 +16555,6 @@ window.PRODUCTS = [
   {
     "id": 2070,
     "name": "Пр. Натурелла щод. Лайт Календула трио 52шт 1*8",
-    "price": 118.9,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18633,7 +16563,6 @@ window.PRODUCTS = [
   {
     "id": 2071,
     "name": "Пр. Натурелла щод. Лайт Ромашка тріо 52шт 1*8",
-    "price": 118.9,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18642,7 +16571,6 @@ window.PRODUCTS = [
   {
     "id": 2072,
     "name": "Пр. Натурелла щод. Нормал трио 52шт 1*8",
-    "price": 118.9,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18651,7 +16579,6 @@ window.PRODUCTS = [
   {
     "id": 2073,
     "name": "Пр.Олвейс Классік Ніч 6шт 1*18",
-    "price": 52.49,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18660,7 +16587,6 @@ window.PRODUCTS = [
   {
     "id": 2074,
     "name": "Пр.Олвейс Классік Ніч 8шт 1*18",
-    "price": 53.49,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18669,7 +16595,6 @@ window.PRODUCTS = [
   {
     "id": 2075,
     "name": "Пр.Олвейс Классік Нормал 10шт 1*16",
-    "price": 52.49,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18678,7 +16603,6 @@ window.PRODUCTS = [
   {
     "id": 2076,
     "name": "Пр.Олвейс Классік Супер 9шт 1*16",
-    "price": 52.49,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18687,7 +16611,6 @@ window.PRODUCTS = [
   {
     "id": 2077,
     "name": "Пр.Олвейс Ультра Аром (3к) лайт 10*16",
-    "price": 63.05,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18696,7 +16619,6 @@ window.PRODUCTS = [
   {
     "id": 2078,
     "name": "Пр.Олвейс Ультра Аром (3к) лайт Дуо 20шт 1*16",
-    "price": 115.32,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18705,7 +16627,6 @@ window.PRODUCTS = [
   {
     "id": 2079,
     "name": "Пр.Олвейс Ультра Аром (4к) нормал 10*20",
-    "price": 63.05,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18714,7 +16635,6 @@ window.PRODUCTS = [
   {
     "id": 2080,
     "name": "Пр.Олвейс Ультра Аром (5к) День Супер 8*24",
-    "price": 63.05,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18723,7 +16643,6 @@ window.PRODUCTS = [
   {
     "id": 2081,
     "name": "Пр.Олвейс Ультра Аром (6к) День та ніч 7*20",
-    "price": 63.05,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18732,7 +16651,6 @@ window.PRODUCTS = [
   {
     "id": 2082,
     "name": "Пр.Олвейс Ультра Аром (6к) День та ніч ДУО 14шт*10",
-    "price": 115.07,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18741,7 +16659,6 @@ window.PRODUCTS = [
   {
     "id": 2083,
     "name": "Пр.Олвейс Ультра Аром (7к) Безпечна ніч 6*24",
-    "price": 63.05,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18750,7 +16667,6 @@ window.PRODUCTS = [
   {
     "id": 2084,
     "name": "Пр.Олвейс Ультра Аром (7к) Безпечна ніч Дуо 12шт 1*12",
-    "price": 115.32,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18759,7 +16675,6 @@ window.PRODUCTS = [
   {
     "id": 2085,
     "name": "Пр.Олвейс Ультра Аром (7к) день Супер Екстра 14шт 1*10",
-    "price": 115.32,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18768,7 +16683,6 @@ window.PRODUCTS = [
   {
     "id": 2086,
     "name": "Пр.Олвейс Ультра Аром (7к) день Супер Екстра 7*24",
-    "price": 63.05,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18777,7 +16691,6 @@ window.PRODUCTS = [
   {
     "id": 2087,
     "name": "Пр.Олвейс Ультра Аром нормал  40шт",
-    "price": 208.04,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18786,7 +16699,6 @@ window.PRODUCTS = [
   {
     "id": 2088,
     "name": "Пр.Олвейс Ультра Аром нормал (4) 20шт 1*10",
-    "price": 116.83,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18795,7 +16707,6 @@ window.PRODUCTS = [
   {
     "id": 2089,
     "name": "Прокладки Котекс ультра нічні 7*16",
-    "price": 67.22,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18804,7 +16715,6 @@ window.PRODUCTS = [
   {
     "id": 2090,
     "name": "Прокладки Котекс ультра софт нормал педс 10*16",
-    "price": 67.22,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18813,7 +16723,6 @@ window.PRODUCTS = [
   {
     "id": 2091,
     "name": "Прокладки Котекс ультра софт супер 8*16",
-    "price": 67.22,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18822,7 +16731,6 @@ window.PRODUCTS = [
   {
     "id": 2092,
     "name": "Савекс Капсули д/прання 2в1 Колор (28шт)",
-    "price": 330.47,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18831,7 +16739,6 @@ window.PRODUCTS = [
   {
     "id": 2093,
     "name": "Савекс Капсули д/прання 2в1 Фреш (28шт)",
-    "price": 330.47,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18840,7 +16747,6 @@ window.PRODUCTS = [
   {
     "id": 2094,
     "name": "Савекс Порошок 300г авт. Парфюм лоск 2в1 для білих та кольорових 1*22",
-    "price": 39.88,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18849,7 +16755,6 @@ window.PRODUCTS = [
   {
     "id": 2095,
     "name": "Савекс Порошок 300г авт. Парфюм лоск 2в1 колор 1*22",
-    "price": 39.88,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18858,7 +16763,6 @@ window.PRODUCTS = [
   {
     "id": 2096,
     "name": "Савекс Порошок 300г ручка Парфюм лоск 2в1 для білих та кольорових 1*22",
-    "price": 39.71,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18867,7 +16771,6 @@ window.PRODUCTS = [
   {
     "id": 2097,
     "name": "Савекс Порошок 400г авт. Парфюм лоск 2в1 орхідея 1*22",
-    "price": 49.53,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18876,7 +16779,6 @@ window.PRODUCTS = [
   {
     "id": 2098,
     "name": "Савекс Порошок 400г авт. Парфюм лоск 2в1 фреш 1*22",
-    "price": 49.53,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18885,7 +16787,6 @@ window.PRODUCTS = [
   {
     "id": 2099,
     "name": "Савекс Порошок 400г ручка Парфюм лоск 2в1 фреш 1*22",
-    "price": 38.57,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18894,7 +16795,6 @@ window.PRODUCTS = [
   {
     "id": 2100,
     "name": "Станок Blue3 Сімпл планшет 1*24",
-    "price": 29.06,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18903,7 +16803,6 @@ window.PRODUCTS = [
   {
     "id": 2101,
     "name": "Станок SV2 Сімплі венус (4шт) 1*7",
-    "price": 91.21,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18912,7 +16811,6 @@ window.PRODUCTS = [
   {
     "id": 2102,
     "name": "Станок SV3 Сімплі венус (12шт)",
-    "price": 376.93,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18921,7 +16819,6 @@ window.PRODUCTS = [
   {
     "id": 2103,
     "name": "Станок SV3 Сімплі венус (4шт) 1*6",
-    "price": 159.39,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18930,7 +16827,6 @@ window.PRODUCTS = [
   {
     "id": 2104,
     "name": "Станок Жилет Blue2 Макс (4шт) 1*20",
-    "price": 119.94,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18939,7 +16835,6 @@ window.PRODUCTS = [
   {
     "id": 2105,
     "name": "Станок Жилет Blue2 Макс (8шт) 1*20",
-    "price": 197.24,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18948,7 +16843,6 @@ window.PRODUCTS = [
   {
     "id": 2106,
     "name": "Станок Жилет BLUE3 (8шт) 1*12",
-    "price": 282.55,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18957,7 +16851,6 @@ window.PRODUCTS = [
   {
     "id": 2107,
     "name": "Станок Жилет Blue3 Комфорт (12шт)",
-    "price": 406.41,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18966,7 +16859,6 @@ window.PRODUCTS = [
   {
     "id": 2108,
     "name": "Станок Жилет BLUE3 Слалом Комфорт (5шт) 1*20",
-    "price": 157.72,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18975,7 +16867,6 @@ window.PRODUCTS = [
   {
     "id": 2109,
     "name": "Станок Жилет BLUE3 Слалом Комфорт (8шт) 1*20",
-    "price": 229.88,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18984,7 +16875,6 @@ window.PRODUCTS = [
   {
     "id": 2110,
     "name": "Станок Жилет Fusion ProGlade змінні касети 12шт",
-    "price": 2552.54,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -18993,7 +16883,6 @@ window.PRODUCTS = [
   {
     "id": 2111,
     "name": "Станок Жилет G2 (10шт) 1*24",
-    "price": 146.01,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19002,7 +16891,6 @@ window.PRODUCTS = [
   {
     "id": 2112,
     "name": "Станок Жилет G2 (5шт) 1*24",
-    "price": 66.79,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19011,7 +16899,6 @@ window.PRODUCTS = [
   {
     "id": 2113,
     "name": "Тампакс тампони з аплікатором звичайні Дуо 18шт",
-    "price": 101.89,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19020,7 +16907,6 @@ window.PRODUCTS = [
   {
     "id": 2114,
     "name": "Тампакс тампони Супер Дуо 18шт",
-    "price": 101.89,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19029,7 +16915,6 @@ window.PRODUCTS = [
   {
     "id": 2115,
     "name": "Фейрі засіб мийний 0,9л Лимон 1*12",
-    "price": 144.93,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19038,7 +16923,6 @@ window.PRODUCTS = [
   {
     "id": 2116,
     "name": "Фейрі засіб мийний 0,9л Яблуко 1*12",
-    "price": 144.93,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19047,7 +16931,6 @@ window.PRODUCTS = [
   {
     "id": 2117,
     "name": "Фейрі засіб мийний 1,5л Лимон (Оригінал)",
-    "price": 155.54,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19056,7 +16939,6 @@ window.PRODUCTS = [
   {
     "id": 2118,
     "name": "Фейрі засіб мийний 450мл Гранат 1*21",
-    "price": 84.06,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19065,7 +16947,6 @@ window.PRODUCTS = [
   {
     "id": 2119,
     "name": "Фейрі засіб мийний 450мл Лимон 1*21",
-    "price": 84.06,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19074,7 +16955,6 @@ window.PRODUCTS = [
   {
     "id": 2120,
     "name": "Фейрі засіб мийний 450мл М'ята 1*21",
-    "price": 84.06,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19083,7 +16963,6 @@ window.PRODUCTS = [
   {
     "id": 2121,
     "name": "Фейрі засіб мийний 450мл Пюр енд клін 1*21",
-    "price": 84.06,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19092,7 +16971,6 @@ window.PRODUCTS = [
   {
     "id": 2122,
     "name": "Фейрі засіб мийний 450мл Яблуко 1*21",
-    "price": 84.06,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19101,7 +16979,6 @@ window.PRODUCTS = [
   {
     "id": 2123,
     "name": "Ш-нь Пантин 250мл Аква Лайт 1*6",
-    "price": 122.83,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19110,7 +16987,6 @@ window.PRODUCTS = [
   {
     "id": 2124,
     "name": "Ш-нь Пантин 250мл Інтенсивне відновлення 1*6",
-    "price": 116.81,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19119,7 +16995,6 @@ window.PRODUCTS = [
   {
     "id": 2125,
     "name": "Ш-нь Пантин 400мл Аква Лайт 1*6",
-    "price": 147.6,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19128,7 +17003,6 @@ window.PRODUCTS = [
   {
     "id": 2126,
     "name": "Ш-нь Пантин 400мл Густе та міцне 1*6",
-    "price": 147.6,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19137,7 +17011,6 @@ window.PRODUCTS = [
   {
     "id": 2127,
     "name": "Ш-нь Пантин 400мл Додатковий об'єм 1*6",
-    "price": 147.6,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19146,7 +17019,6 @@ window.PRODUCTS = [
   {
     "id": 2128,
     "name": "Ш-нь Пантин 400мл Інтенсивне відновлення 1*6",
-    "price": 147.6,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19155,7 +17027,6 @@ window.PRODUCTS = [
   {
     "id": 2129,
     "name": "Ш-нь Хед&Шолдерс 250мл Гладеньке і шовковисте 1*6",
-    "price": 144.3,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19164,7 +17035,6 @@ window.PRODUCTS = [
   {
     "id": 2130,
     "name": "Ш-нь Хед&Шолдерс 250мл Глибоке зволоження 1*6",
-    "price": 144.3,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19173,7 +17043,6 @@ window.PRODUCTS = [
   {
     "id": 2131,
     "name": "Ш-нь Хед&Шолдерс 250мл Основний догляд 1*6",
-    "price": 144.3,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19182,7 +17051,6 @@ window.PRODUCTS = [
   {
     "id": 2132,
     "name": "Ш-нь Хед&Шолдерс 250мл Свіжість ментолу 1*6",
-    "price": 144.3,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19191,7 +17059,6 @@ window.PRODUCTS = [
   {
     "id": 2133,
     "name": "Ш-нь Хед&Шолдерс 250мл Яблуко 1*6",
-    "price": 144.3,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19200,7 +17067,6 @@ window.PRODUCTS = [
   {
     "id": 2134,
     "name": "Ш-нь Хед&Шолдерс 400мл Глибоке зволоження 1*6",
-    "price": 202.9,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19209,7 +17075,6 @@ window.PRODUCTS = [
   {
     "id": 2135,
     "name": "Ш-нь Хед&Шолдерс 400мл Основний догляд 1*6",
-    "price": 180.73,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19218,7 +17083,6 @@ window.PRODUCTS = [
   {
     "id": 2136,
     "name": "Ш-нь Хед&Шолдерс 400мл Свіжість ментолу 1*6",
-    "price": 202.9,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19227,7 +17091,6 @@ window.PRODUCTS = [
   {
     "id": 2137,
     "name": "Ш-нь Хед&Шолдерс 400мл Цитрусова с-ть 1*6",
-    "price": 202.9,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19236,7 +17099,6 @@ window.PRODUCTS = [
   {
     "id": 2138,
     "name": "Ш-нь Хед&Шолдерс 400мл Яблучна св-ть  1*6",
-    "price": 180.73,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19245,7 +17107,6 @@ window.PRODUCTS = [
   {
     "id": 2139,
     "name": "Ш-нь Хед&Шолдерс 540мл Основний догляд 1*6",
-    "price": 218.74,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19254,7 +17115,6 @@ window.PRODUCTS = [
   {
     "id": 2140,
     "name": "Ш-нь Хед&Шолдерс Олд Спайс 400мл Аромат Океана 1*6",
-    "price": 202.9,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19263,7 +17123,6 @@ window.PRODUCTS = [
   {
     "id": 2141,
     "name": "Ш-нь Хед&Шолдерс Олд Спайс 400мл Кептан 1*6",
-    "price": 202.9,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер",
@@ -19272,7 +17131,6 @@ window.PRODUCTS = [
   {
     "id": 2142,
     "name": "Аріель капсули 3в1 (100шт*18,2г) Колор",
-    "price": 1168.9,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19281,7 +17139,6 @@ window.PRODUCTS = [
   {
     "id": 2143,
     "name": "Аріель капсули 3в1 (12шт) Блек",
-    "price": 149.58,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19290,7 +17147,6 @@ window.PRODUCTS = [
   {
     "id": 2144,
     "name": "Аріель капсули 3в1 (18шт) Оригінал 1*3",
-    "price": 235.6,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19299,7 +17155,6 @@ window.PRODUCTS = [
   {
     "id": 2145,
     "name": "Аріель капсули 3в1 (50шт) Гірська св-ть 1*2",
-    "price": 623.27,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19308,7 +17163,6 @@ window.PRODUCTS = [
   {
     "id": 2146,
     "name": "Аріель капсули 3в1 (50шт) Колор 1*2",
-    "price": 594.87,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19317,7 +17171,6 @@ window.PRODUCTS = [
   {
     "id": 2147,
     "name": "Аріель капсули 3в1 (60шт) Колор 1*2",
-    "price": 747.92,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19326,7 +17179,6 @@ window.PRODUCTS = [
   {
     "id": 2148,
     "name": "Аріель капсули 3в1 (63шт) Колор",
-    "price": 785.32,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19335,7 +17187,6 @@ window.PRODUCTS = [
   {
     "id": 2149,
     "name": "Аріель капсули 3в1 (70шт*18,2г) Колор 1*2",
-    "price": 905.65,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19344,7 +17195,6 @@ window.PRODUCTS = [
   {
     "id": 2150,
     "name": "Аріель капсули 3в1 (70шт*19,1г) Гірське джерело 1*2",
-    "price": 905.65,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19353,7 +17203,6 @@ window.PRODUCTS = [
   {
     "id": 2151,
     "name": "Аріель капсули 3в1 (72шт) Гірська свіжість 1*2",
-    "price": 864.86,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19362,7 +17211,6 @@ window.PRODUCTS = [
   {
     "id": 2152,
     "name": "Аріель капсули 3в1 (72шт) Колор 1*2",
-    "price": 864.86,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19371,7 +17219,6 @@ window.PRODUCTS = [
   {
     "id": 2153,
     "name": "Аріель капсули 4в1 (30шт) Ленор (картон)",
-    "price": 373.97,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19380,7 +17227,6 @@ window.PRODUCTS = [
   {
     "id": 2154,
     "name": "Гель для прання Аріель 6л Колор",
-    "price": 226.64,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19389,7 +17235,6 @@ window.PRODUCTS = [
   {
     "id": 2155,
     "name": "Гель для прання Аріель 6л Ленор",
-    "price": 226.64,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19398,7 +17243,6 @@ window.PRODUCTS = [
   {
     "id": 2156,
     "name": "Гель для прання Аріель 6л Преміум",
-    "price": 226.64,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19407,7 +17251,6 @@ window.PRODUCTS = [
   {
     "id": 2157,
     "name": "Гель для прання Аріель 6л Універсал Ленор",
-    "price": 226.64,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19416,7 +17259,6 @@ window.PRODUCTS = [
   {
     "id": 2158,
     "name": "Гель для прання Кактус 1л Акційна ціна",
-    "price": 55.0,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19425,7 +17267,6 @@ window.PRODUCTS = [
   {
     "id": 2159,
     "name": "Гель для прання Персіл 6л Колор",
-    "price": 226.64,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19434,7 +17275,6 @@ window.PRODUCTS = [
   {
     "id": 2160,
     "name": "Гель для прання Персіл 6л Преміум Сілан",
-    "price": 226.64,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19443,7 +17283,6 @@ window.PRODUCTS = [
   {
     "id": 2161,
     "name": "Гель для прання Персіл 6л Універсал",
-    "price": 226.64,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19452,7 +17291,6 @@ window.PRODUCTS = [
   {
     "id": 2162,
     "name": "Гель для прання Тайд 5,77л Колор",
-    "price": 226.64,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19461,7 +17299,6 @@ window.PRODUCTS = [
   {
     "id": 2163,
     "name": "Гель для прання ТМ Флов універс.3л*6",
-    "price": 106.18,
     "category": "Химия",
     "type": "Гель",
     "manufacturer": "Флов універс.3л*6",
@@ -19470,7 +17307,6 @@ window.PRODUCTS = [
   {
     "id": 2164,
     "name": "Гель для прання ТМ Флов універс.6л*6",
-    "price": 175.4,
     "category": "Химия",
     "type": "Гель",
     "manufacturer": "Флов універс.6л*6",
@@ -19479,7 +17315,6 @@ window.PRODUCTS = [
   {
     "id": 2165,
     "name": "Дада гель 1л для прання дитячого одягу 1*12",
-    "price": 79.2,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19488,7 +17323,6 @@ window.PRODUCTS = [
   {
     "id": 2166,
     "name": "Дада Порошок 2,4кг для прання дитячого одягу",
-    "price": 178.05,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19497,7 +17331,6 @@ window.PRODUCTS = [
   {
     "id": 2167,
     "name": "Дада Порошок 400г для прання дитячого одягу 1*22",
-    "price": 37.08,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19506,7 +17339,6 @@ window.PRODUCTS = [
   {
     "id": 2168,
     "name": "Дада Трусики №3 34шт",
-    "price": 416.37,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19515,7 +17347,6 @@ window.PRODUCTS = [
   {
     "id": 2169,
     "name": "Дада Трусики №4 32шт",
-    "price": 416.37,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19524,7 +17355,6 @@ window.PRODUCTS = [
   {
     "id": 2170,
     "name": "Дада Трусики №5 (12-17кг) 30шт",
-    "price": 416.37,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19533,7 +17363,6 @@ window.PRODUCTS = [
   {
     "id": 2171,
     "name": "Дада Трусики №6 (15+кг) 28шт",
-    "price": 416.37,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19542,7 +17371,6 @@ window.PRODUCTS = [
   {
     "id": 2172,
     "name": "Капсули для прання ТМ Флов універс.3в1 (14шт) *16",
-    "price": 119.16,
     "category": "Химия",
     "type": "Капсули",
     "manufacturer": "Флов універс.3в1 (14шт) *16",
@@ -19551,7 +17379,6 @@ window.PRODUCTS = [
   {
     "id": 2173,
     "name": "Капсули для прання ТМ Флов універс.3в1 (32шт) *18",
-    "price": 239.42,
     "category": "Химия",
     "type": "Капсули",
     "manufacturer": "Флов універс.3в1 (32шт) *18",
@@ -19560,7 +17387,6 @@ window.PRODUCTS = [
   {
     "id": 2174,
     "name": "Капсули для прання ТМ Флов універс.4в1 (14шт) *16",
-    "price": 124.43,
     "category": "Химия",
     "type": "Капсули",
     "manufacturer": "Флов універс.4в1 (14шт) *16",
@@ -19569,7 +17395,6 @@ window.PRODUCTS = [
   {
     "id": 2175,
     "name": "Капсули для прання ТМ Флов універс.4в1 (30шт) *18",
-    "price": 247.32,
     "category": "Химия",
     "type": "Капсули",
     "manufacturer": "Флов універс.4в1 (30шт) *18",
@@ -19578,7 +17403,6 @@ window.PRODUCTS = [
   {
     "id": 2176,
     "name": "Лоск капсули 3в1 Колор (15шт)",
-    "price": 139.99,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19587,7 +17411,6 @@ window.PRODUCTS = [
   {
     "id": 2177,
     "name": "Лоск капсули 3в1 Колор (36шт) Малазійська квітка",
-    "price": 377.96,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19596,7 +17419,6 @@ window.PRODUCTS = [
   {
     "id": 2178,
     "name": "Лоск капсули 3в1 Колор дуо (40шт)",
-    "price": 373.09,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19605,7 +17427,6 @@ window.PRODUCTS = [
   {
     "id": 2179,
     "name": "Персіл капсули для прання 3в1 (100шт) Колор",
-    "price": 1219.15,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19614,7 +17435,6 @@ window.PRODUCTS = [
   {
     "id": 2180,
     "name": "Персіл капсули для прання 3в1 (100шт) Універсал",
-    "price": 1109.38,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19623,7 +17443,6 @@ window.PRODUCTS = [
   {
     "id": 2181,
     "name": "Персіл капсули для прання 3в1 (68шт) Колор",
-    "price": 792.31,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19632,7 +17451,6 @@ window.PRODUCTS = [
   {
     "id": 2182,
     "name": "Персіл капсули для прання 3в1 (68шт) Універсал",
-    "price": 792.31,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19641,7 +17459,6 @@ window.PRODUCTS = [
   {
     "id": 2183,
     "name": "Підгузки Дада №3 (4-9кг) 50шт",
-    "price": 400.52,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19650,7 +17467,6 @@ window.PRODUCTS = [
   {
     "id": 2184,
     "name": "Підгузки Дада №4 (7-18кг) 46шт",
-    "price": 400.52,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19659,7 +17475,6 @@ window.PRODUCTS = [
   {
     "id": 2185,
     "name": "Підгузки Дада №5 (15-25кг) 39шт",
-    "price": 400.52,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19668,7 +17483,6 @@ window.PRODUCTS = [
   {
     "id": 2186,
     "name": "Підгузки Дада №6 (16кг) 38шт",
-    "price": 400.52,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19677,7 +17491,6 @@ window.PRODUCTS = [
   {
     "id": 2187,
     "name": "Подолянка Засіб для нержавійки 0,5л 1*12",
-    "price": 27.5,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19686,7 +17499,6 @@ window.PRODUCTS = [
   {
     "id": 2188,
     "name": "Подолянка пральний порошок автомат 400г 1*40",
-    "price": 19.8,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19695,7 +17507,6 @@ window.PRODUCTS = [
   {
     "id": 2189,
     "name": "Подолянка пральний порошок Дитячий 400г 1*22",
-    "price": 19.8,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19704,7 +17515,6 @@ window.PRODUCTS = [
   {
     "id": 2190,
     "name": "Порошок для прання 10,5кг Аріель Відро Преміум",
-    "price": 459.95,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19713,7 +17523,6 @@ window.PRODUCTS = [
   {
     "id": 2191,
     "name": "Порошок для прання 10,5кг Персіл  Відро універсал",
-    "price": 459.95,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19722,7 +17531,6 @@ window.PRODUCTS = [
   {
     "id": 2192,
     "name": "Порошок для прання 10,5кг Тайд Відро",
-    "price": 459.95,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19731,7 +17539,6 @@ window.PRODUCTS = [
   {
     "id": 2193,
     "name": "Порошок для прання 3кг Аріель Відро колор",
-    "price": 159.71,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19740,7 +17547,6 @@ window.PRODUCTS = [
   {
     "id": 2194,
     "name": "Порошок для прання 3кг Аріель Відро колор+ленор",
-    "price": 159.71,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19749,7 +17555,6 @@ window.PRODUCTS = [
   {
     "id": 2195,
     "name": "Порошок для прання 3кг Персіл Відро універсал",
-    "price": 159.71,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19758,7 +17563,6 @@ window.PRODUCTS = [
   {
     "id": 2196,
     "name": "Порошок для прання 3кг Тайд Відро",
-    "price": 159.71,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19767,7 +17571,6 @@ window.PRODUCTS = [
   {
     "id": 2197,
     "name": "Порошок для прання 5кг Аріель Відро Колор",
-    "price": 242.76,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19776,7 +17579,6 @@ window.PRODUCTS = [
   {
     "id": 2198,
     "name": "Порошок для прання 5кг Аріель Відро Ленор",
-    "price": 242.76,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19785,7 +17587,6 @@ window.PRODUCTS = [
   {
     "id": 2199,
     "name": "Порошок для прання 5кг Персіл Відро універсал",
-    "price": 242.76,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19794,7 +17595,6 @@ window.PRODUCTS = [
   {
     "id": 2200,
     "name": "Порошок для прання 5кг Тайд Відро",
-    "price": 242.76,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Проктер Германия",
@@ -19803,7 +17603,6 @@ window.PRODUCTS = [
   {
     "id": 2201,
     "name": "Айфреш Освіжувач повітря 300мл Вишня 1*24",
-    "price": 50.0,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -19812,7 +17611,6 @@ window.PRODUCTS = [
   {
     "id": 2202,
     "name": "Айфреш Освіжувач повітря 300мл Літні мрії 1*24",
-    "price": 50.0,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -19821,7 +17619,6 @@ window.PRODUCTS = [
   {
     "id": 2203,
     "name": "Айфреш Освіжувач повітря 300мл Свіжість білизни 1*24",
-    "price": 50.0,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -19830,7 +17627,6 @@ window.PRODUCTS = [
   {
     "id": 2204,
     "name": "Айфреш Освіжувач повітря 300мл Фруктовий 1*24",
-    "price": 50.0,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -19839,7 +17635,6 @@ window.PRODUCTS = [
   {
     "id": 2205,
     "name": "Айфреш Освіжувач повітря 300мл Яблуневий сад 1*24",
-    "price": 50.0,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -19848,7 +17643,6 @@ window.PRODUCTS = [
   {
     "id": 2206,
     "name": "Акс антиперспирант 50г олівець африка",
-    "price": 97.86,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -19857,7 +17651,6 @@ window.PRODUCTS = [
   {
     "id": 2207,
     "name": "Акс антиперспирант 50г олівець дарк темптейшн",
-    "price": 97.86,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -19866,7 +17659,6 @@ window.PRODUCTS = [
   {
     "id": 2208,
     "name": "Акс Гель д/душу 250мл Айс чіл",
-    "price": 102.22,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -19875,7 +17667,6 @@ window.PRODUCTS = [
   {
     "id": 2209,
     "name": "Акс Гель д/душу 250мл Аполло",
-    "price": 102.22,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -19884,7 +17675,6 @@ window.PRODUCTS = [
   {
     "id": 2210,
     "name": "Акс Гель д/душу 250мл Блек",
-    "price": 102.22,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -19893,7 +17683,6 @@ window.PRODUCTS = [
   {
     "id": 2211,
     "name": "Акс Гель д/душу 250мл Дарк темптейшн",
-    "price": 102.22,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -19902,7 +17691,6 @@ window.PRODUCTS = [
   {
     "id": 2212,
     "name": "Акс Гель д/душу 250мл Темтейшн",
-    "price": 102.22,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -19911,7 +17699,6 @@ window.PRODUCTS = [
   {
     "id": 2213,
     "name": "Акс Гель д/душу 400мл Айс чіл",
-    "price": 138.01,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -19920,7 +17707,6 @@ window.PRODUCTS = [
   {
     "id": 2214,
     "name": "Акс Гель д/душу 400мл Аполло",
-    "price": 138.01,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -19929,7 +17715,6 @@ window.PRODUCTS = [
   {
     "id": 2215,
     "name": "Акс Гель д/душу 400мл Дарк темптейшн",
-    "price": 138.01,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -19938,7 +17723,6 @@ window.PRODUCTS = [
   {
     "id": 2216,
     "name": "Акс Дезодорант аерозоль 150мл Аполло",
-    "price": 116.49,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -19947,7 +17731,6 @@ window.PRODUCTS = [
   {
     "id": 2217,
     "name": "Акс Дезодорант аерозоль 150мл Блек найт",
-    "price": 116.49,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -19956,7 +17739,6 @@ window.PRODUCTS = [
   {
     "id": 2218,
     "name": "Акс Дезодорант аерозоль 150мл Дарк темптейшн",
-    "price": 116.49,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -19965,7 +17747,6 @@ window.PRODUCTS = [
   {
     "id": 2219,
     "name": "Антиперспірант Рексона 50мл (жіночий) кульковий алоє вера",
-    "price": 73.04,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -19974,7 +17755,6 @@ window.PRODUCTS = [
   {
     "id": 2220,
     "name": "Антиперспірант Рексона 50мл (жіночий) кульковий біоритм",
-    "price": 73.04,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -19983,7 +17763,6 @@ window.PRODUCTS = [
   {
     "id": 2221,
     "name": "Антиперспірант Рексона 50мл (жіночий) кульковий енергія та свіжість",
-    "price": 73.04,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -19992,7 +17771,6 @@ window.PRODUCTS = [
   {
     "id": 2222,
     "name": "Антиперспірант Рексона 50мл (жіночий) кульковий легкість бавовни",
-    "price": 73.04,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20001,7 +17779,6 @@ window.PRODUCTS = [
   {
     "id": 2223,
     "name": "Антиперспірант Рексона 50мл (жіночий) кульковий невид на чор і білому",
-    "price": 73.04,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20010,7 +17787,6 @@ window.PRODUCTS = [
   {
     "id": 2224,
     "name": "Антиперспірант Рексона 50мл (жіночий) кульковий прозорий кристал",
-    "price": 73.04,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20019,7 +17795,6 @@ window.PRODUCTS = [
   {
     "id": 2225,
     "name": "Антиперспірант Рексона 50мл (жіночий) кульковий св-ть душу",
-    "price": 73.04,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20028,7 +17803,6 @@ window.PRODUCTS = [
   {
     "id": 2226,
     "name": "Антиперспірант Рексона 50мл (жіночий) кульковий яскравий букет",
-    "price": 73.04,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20037,7 +17811,6 @@ window.PRODUCTS = [
   {
     "id": 2227,
     "name": "Антиперспірант Рексона 50мл Мен кульковий кобальт",
-    "price": 91.85,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20046,7 +17819,6 @@ window.PRODUCTS = [
   {
     "id": 2228,
     "name": "Антиперспірант Рексона 50мл Мен кульковий невидимий на чорному і білому",
-    "price": 91.85,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20055,7 +17827,6 @@ window.PRODUCTS = [
   {
     "id": 2229,
     "name": "Антиперспірант Рексона 50мл Мен кульковий спорт захист",
-    "price": 91.85,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20064,7 +17835,6 @@ window.PRODUCTS = [
   {
     "id": 2230,
     "name": "Антиперспірант Рексона 50мл олівець алоє вера",
-    "price": 108.02,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20073,7 +17843,6 @@ window.PRODUCTS = [
   {
     "id": 2231,
     "name": "Антиперспірант Рексона 50мл олівець діамант",
-    "price": 108.02,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20082,7 +17851,6 @@ window.PRODUCTS = [
   {
     "id": 2232,
     "name": "Антиперспірант Рексона 50мл олівець невидимий на чор і білому",
-    "price": 108.02,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20091,7 +17859,6 @@ window.PRODUCTS = [
   {
     "id": 2233,
     "name": "Антиперспірант Рексона 50мл олівець прозорий кристал",
-    "price": 108.02,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20100,7 +17867,6 @@ window.PRODUCTS = [
   {
     "id": 2234,
     "name": "Антиперспірант Рексона 50мл олівець яскравий букет",
-    "price": 108.02,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20109,7 +17875,6 @@ window.PRODUCTS = [
   {
     "id": 2235,
     "name": "Антиперспірант Рексона Мен 50мл олівець квант сухості",
-    "price": 115.29,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20118,7 +17883,6 @@ window.PRODUCTS = [
   {
     "id": 2236,
     "name": "Антиперспірант Рексона Мен 50мл олівець кобальт",
-    "price": 115.29,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20127,7 +17891,6 @@ window.PRODUCTS = [
   {
     "id": 2237,
     "name": "Антиперспірант Рексона Мен 50мл олівець невидима свіжість",
-    "price": 115.29,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20136,7 +17899,6 @@ window.PRODUCTS = [
   {
     "id": 2238,
     "name": "Антипреспірант Рексона 150мл Алоє вера",
-    "price": 113.55,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20145,7 +17907,6 @@ window.PRODUCTS = [
   {
     "id": 2239,
     "name": "Антипреспірант Рексона 150мл Антибакт. свіжість",
-    "price": 113.55,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20154,7 +17915,6 @@ window.PRODUCTS = [
   {
     "id": 2240,
     "name": "Антипреспірант Рексона 150мл Білі квіти",
-    "price": 113.55,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20163,7 +17923,6 @@ window.PRODUCTS = [
   {
     "id": 2241,
     "name": "Антипреспірант Рексона 150мл Легкість бавовни",
-    "price": 113.55,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20172,7 +17931,6 @@ window.PRODUCTS = [
   {
     "id": 2242,
     "name": "Антипреспірант Рексона 150мл Невидимий на чорному і білому",
-    "price": 116.29,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20181,7 +17939,6 @@ window.PRODUCTS = [
   {
     "id": 2243,
     "name": "Антипреспірант Рексона 150мл Прозорий кристал",
-    "price": 113.55,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20190,7 +17947,6 @@ window.PRODUCTS = [
   {
     "id": 2244,
     "name": "Антипреспірант Рексона 150мл Яскравий букет",
-    "price": 113.55,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20199,7 +17955,6 @@ window.PRODUCTS = [
   {
     "id": 2245,
     "name": "Антипреспірант Рексона-Мен 150мл Кобальт 72 години",
-    "price": 136.39,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20208,7 +17963,6 @@ window.PRODUCTS = [
   {
     "id": 2246,
     "name": "Антипреспірант Рексона-Мен 150мл Невидимий на чорному і білому",
-    "price": 136.39,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20217,7 +17971,6 @@ window.PRODUCTS = [
   {
     "id": 2247,
     "name": "Антипреспірант Рексона-Мен 150мл Прозорий лід",
-    "price": 136.39,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20226,7 +17979,6 @@ window.PRODUCTS = [
   {
     "id": 2248,
     "name": "Антипреспірант Рексона-Мен 150мл Свіжість ментолу",
-    "price": 136.39,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20235,7 +17987,6 @@ window.PRODUCTS = [
   {
     "id": 2249,
     "name": "Антипреспірант Рексона-Мен 150мл Тренування",
-    "price": 116.29,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20244,7 +17995,6 @@ window.PRODUCTS = [
   {
     "id": 2250,
     "name": "Бік 3 леза Станок для гоління сенситів 1шт планшет 1*24",
-    "price": 39.74,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20253,7 +18003,6 @@ window.PRODUCTS = [
   {
     "id": 2251,
     "name": "Бік Леді Станок для гоління Pure 3 рож. 4шт 1*20",
-    "price": 122.12,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20262,7 +18011,6 @@ window.PRODUCTS = [
   {
     "id": 2252,
     "name": "Бік Леза для станка карта (5шт) 1*20",
-    "price": 28.02,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20271,7 +18019,6 @@ window.PRODUCTS = [
   {
     "id": 2253,
     "name": "Бік Метал Станок для гоління 10шт 1*20",
-    "price": 153.78,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20280,7 +18027,6 @@ window.PRODUCTS = [
   {
     "id": 2254,
     "name": "Бік Метал Станок для гоління 1шт Планшет 1*36",
-    "price": 19.55,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20289,7 +18035,6 @@ window.PRODUCTS = [
   {
     "id": 2255,
     "name": "Бік Метал Станок для гоління 5+1шт 1*30",
-    "price": 84.96,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20298,7 +18043,6 @@ window.PRODUCTS = [
   {
     "id": 2256,
     "name": "Бік Метал Станок для гоління 5шт 1*30",
-    "price": 77.55,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20307,7 +18051,6 @@ window.PRODUCTS = [
   {
     "id": 2257,
     "name": "Бреф Блок для унітаза 3*50г кольорова вода квіткова свіжість 1*9",
-    "price": 222.59,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20316,7 +18059,6 @@ window.PRODUCTS = [
   {
     "id": 2258,
     "name": "Бреф Блок для унітаза 3*50г Сила актив Лимон 1*9",
-    "price": 206.46,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20325,7 +18067,6 @@ window.PRODUCTS = [
   {
     "id": 2259,
     "name": "Бреф Блок для унітаза 3*50г Сила актив Океан 1*9",
-    "price": 206.46,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20334,7 +18075,6 @@ window.PRODUCTS = [
   {
     "id": 2260,
     "name": "Бреф Блок для унітаза 50г блакитна вода свіжі квіти 1*10",
-    "price": 92.99,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20343,7 +18083,6 @@ window.PRODUCTS = [
   {
     "id": 2261,
     "name": "Бреф Блок для унітаза 50г Сила актив Лимон 1*10",
-    "price": 87.71,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20352,7 +18091,6 @@ window.PRODUCTS = [
   {
     "id": 2262,
     "name": "Гель для прання Полар Шайн 2в1 з кондиціонером 5л",
-    "price": 188.43,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20361,7 +18099,6 @@ window.PRODUCTS = [
   {
     "id": 2263,
     "name": "Гель для прання Полар Шайн Колор 5л",
-    "price": 188.43,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20370,7 +18107,6 @@ window.PRODUCTS = [
   {
     "id": 2264,
     "name": "Гель для прання Полар Шайн Марсель 5л",
-    "price": 188.43,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20379,7 +18115,6 @@ window.PRODUCTS = [
   {
     "id": 2265,
     "name": "Гель для прання Полар Шайн Універсал 5л",
-    "price": 188.43,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20388,7 +18123,6 @@ window.PRODUCTS = [
   {
     "id": 2266,
     "name": "Дав Антиперспірант 150мл Дотик свіжості",
-    "price": 141.96,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20397,7 +18131,6 @@ window.PRODUCTS = [
   {
     "id": 2267,
     "name": "Дав Антиперспірант 150мл ніжність пудри",
-    "price": 141.96,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20406,7 +18139,6 @@ window.PRODUCTS = [
   {
     "id": 2268,
     "name": "Дав Антиперспірант 50мл (чол) кульковий невидима сухість 72 години",
-    "price": 63.29,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20415,7 +18147,6 @@ window.PRODUCTS = [
   {
     "id": 2269,
     "name": "Дав Антиперспірант 50мл кульковий гранат",
-    "price": 87.11,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20424,7 +18155,6 @@ window.PRODUCTS = [
   {
     "id": 2270,
     "name": "Дав Антиперспірант 50мл кульковий груша алое",
-    "price": 87.11,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20433,7 +18163,6 @@ window.PRODUCTS = [
   {
     "id": 2271,
     "name": "Дав Антиперспірант 50мл кульковий кокос 72 години",
-    "price": 87.11,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20442,7 +18171,6 @@ window.PRODUCTS = [
   {
     "id": 2272,
     "name": "Дав Антиперспірант Мен 150мл комфорт чистоти",
-    "price": 94.06,
     "category": "Химия",
     "type": "Дав",
     "manufacturer": "ен 150мл комфорт чистоти",
@@ -20451,7 +18179,6 @@ window.PRODUCTS = [
   {
     "id": 2273,
     "name": "Дав Антиперспірант Мен 150мл Невидима сухість",
-    "price": 94.06,
     "category": "Химия",
     "type": "Дав",
     "manufacturer": "ен 150мл Невидима сухість",
@@ -20460,7 +18187,6 @@ window.PRODUCTS = [
   {
     "id": 2274,
     "name": "Дав Антиперспірант Мен 150мл Природна свіжість",
-    "price": 94.06,
     "category": "Химия",
     "type": "Дав",
     "manufacturer": "ен 150мл Природна свіжість",
@@ -20469,7 +18195,6 @@ window.PRODUCTS = [
   {
     "id": 2275,
     "name": "Дав Антиперспірант Мен 150мл тальк",
-    "price": 106.47,
     "category": "Химия",
     "type": "Дав",
     "manufacturer": "ен 150мл тальк",
@@ -20478,7 +18203,6 @@ window.PRODUCTS = [
   {
     "id": 2276,
     "name": "Дав Антиперспірант олівець 40мл яблуко білий чай",
-    "price": 108.05,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20487,7 +18211,6 @@ window.PRODUCTS = [
   {
     "id": 2277,
     "name": "Дав Антиперспірант олівець 50мл (Чол) Екстра свіжість",
-    "price": 83.45,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20496,7 +18219,6 @@ window.PRODUCTS = [
   {
     "id": 2278,
     "name": "Дав Антиперспірант олівець 50мл (Чол) комфорт чистоти",
-    "price": 83.45,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20505,7 +18227,6 @@ window.PRODUCTS = [
   {
     "id": 2279,
     "name": "Дав Антиперспірант олівець 50мл (Чол) прохолодна свіжість",
-    "price": 86.19,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20514,7 +18235,6 @@ window.PRODUCTS = [
   {
     "id": 2280,
     "name": "Дав Антиперспірант олівець 50мл груша та алоє вера",
-    "price": 102.72,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20523,7 +18243,6 @@ window.PRODUCTS = [
   {
     "id": 2281,
     "name": "Дав Антиперспірант олівець 50мл дотик свіжості",
-    "price": 102.72,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20532,7 +18251,6 @@ window.PRODUCTS = [
   {
     "id": 2282,
     "name": "Дав Антиперспірант олівець 50мл невидимий",
-    "price": 102.72,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20541,7 +18259,6 @@ window.PRODUCTS = [
   {
     "id": 2283,
     "name": "Дав Бальзам ополіскувач 200мл Відновлення",
-    "price": 126.47,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20550,7 +18267,6 @@ window.PRODUCTS = [
   {
     "id": 2284,
     "name": "Дав Бальзам ополіскувач 200мл Живильний догляд",
-    "price": 126.47,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20559,7 +18275,6 @@ window.PRODUCTS = [
   {
     "id": 2285,
     "name": "Дав Бальзам ополіскувач 350мл Розкішний об'єм",
-    "price": 154.12,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20568,7 +18283,6 @@ window.PRODUCTS = [
   {
     "id": 2286,
     "name": "Дав Бальзам ополіскувач 350мл Щоденне зволоження",
-    "price": 172.8,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20577,7 +18291,6 @@ window.PRODUCTS = [
   {
     "id": 2287,
     "name": "Дав Гель д/душу 250мл Живильний догляд",
-    "price": 91.52,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20586,7 +18299,6 @@ window.PRODUCTS = [
   {
     "id": 2288,
     "name": "Дав Гель д/душу 250мл Зволожуючий догляд",
-    "price": 91.52,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20595,7 +18307,6 @@ window.PRODUCTS = [
   {
     "id": 2289,
     "name": "Дав Гель д/душу 250мл Ніжність певонії",
-    "price": 91.52,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20604,7 +18315,6 @@ window.PRODUCTS = [
   {
     "id": 2290,
     "name": "Дав Гель д/душу 250мл Обійми ніжності",
-    "price": 91.52,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20613,7 +18323,6 @@ window.PRODUCTS = [
   {
     "id": 2291,
     "name": "Дав Гель д/душу 250мл Фруктове живлення",
-    "price": 91.52,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20622,7 +18331,6 @@ window.PRODUCTS = [
   {
     "id": 2292,
     "name": "Дав Гель д/душу 450мл Дотик свіжості",
-    "price": 143.56,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20631,7 +18339,6 @@ window.PRODUCTS = [
   {
     "id": 2293,
     "name": "Дав Гель д/душу 450мл Шовковистий оксамит",
-    "price": 156.85,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20640,7 +18347,6 @@ window.PRODUCTS = [
   {
     "id": 2294,
     "name": "Дав Крем для рук 75мл Авокадо 1*6",
-    "price": 64.36,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20649,7 +18355,6 @@ window.PRODUCTS = [
   {
     "id": 2295,
     "name": "Дав Крем для рук 75мл Кокос. олія та мигд. молочко 1*6",
-    "price": 55.79,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20658,7 +18363,6 @@ window.PRODUCTS = [
   {
     "id": 2296,
     "name": "Дав Крем для рук 75мл Основний догляд 1*6",
-    "price": 64.36,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20667,7 +18371,6 @@ window.PRODUCTS = [
   {
     "id": 2297,
     "name": "Дав Крем-мило 135г дотик свіжості",
-    "price": 68.76,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20676,7 +18379,6 @@ window.PRODUCTS = [
   {
     "id": 2298,
     "name": "Дав Крем-мило 135г краса та догляд",
-    "price": 68.76,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20685,7 +18387,6 @@ window.PRODUCTS = [
   {
     "id": 2299,
     "name": "Дав Крем-мило 135г молочко і пелюстки жасміну",
-    "price": 68.76,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20694,7 +18395,6 @@ window.PRODUCTS = [
   {
     "id": 2300,
     "name": "Дав Крем-мило 135г рожева ніжність",
-    "price": 68.76,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20703,7 +18403,6 @@ window.PRODUCTS = [
   {
     "id": 2301,
     "name": "Дав Крем-мило 90г дотик свіжості",
-    "price": 44.86,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20712,7 +18411,6 @@ window.PRODUCTS = [
   {
     "id": 2302,
     "name": "Дав Крем-мило 90г злущування",
-    "price": 44.86,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20721,7 +18419,6 @@ window.PRODUCTS = [
   {
     "id": 2303,
     "name": "Дав Крем-мило 90г інжир і пелюстки апельсина",
-    "price": 40.15,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20730,7 +18427,6 @@ window.PRODUCTS = [
   {
     "id": 2304,
     "name": "Дав Крем-мило 90г краса та догляд",
-    "price": 44.86,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20739,7 +18435,6 @@ window.PRODUCTS = [
   {
     "id": 2305,
     "name": "Дав Крем-мило 90г рожева ніжність",
-    "price": 44.86,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20748,7 +18443,6 @@ window.PRODUCTS = [
   {
     "id": 2306,
     "name": "Дав шампунь 250мл живильний догляд",
-    "price": 111.76,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20757,7 +18451,6 @@ window.PRODUCTS = [
   {
     "id": 2307,
     "name": "Дав шампунь 250мл інтенсивне відновлення",
-    "price": 124.12,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20766,7 +18459,6 @@ window.PRODUCTS = [
   {
     "id": 2308,
     "name": "Дав шампунь 250мл контроль над втратою волосся",
-    "price": 105.67,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20775,7 +18467,6 @@ window.PRODUCTS = [
   {
     "id": 2309,
     "name": "Дав шампунь 400мл відновлення з курагою і кокос. олією",
-    "price": 168.95,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20784,7 +18475,6 @@ window.PRODUCTS = [
   {
     "id": 2310,
     "name": "Дав шампунь 400мл Довжина та сяйво",
-    "price": 168.95,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20793,7 +18483,6 @@ window.PRODUCTS = [
   {
     "id": 2311,
     "name": "Дав шампунь 400мл живильний догляд",
-    "price": 168.95,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20802,7 +18491,6 @@ window.PRODUCTS = [
   {
     "id": 2312,
     "name": "Дав шампунь 400мл Інтенсивне відновлення",
-    "price": 168.95,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20811,7 +18499,6 @@ window.PRODUCTS = [
   {
     "id": 2313,
     "name": "Дав шампунь 400мл Розкішний об'єм",
-    "price": 168.95,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20820,7 +18507,6 @@ window.PRODUCTS = [
   {
     "id": 2314,
     "name": "Дав шампунь 400мл сяючий блиск",
-    "price": 168.95,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20829,7 +18515,6 @@ window.PRODUCTS = [
   {
     "id": 2315,
     "name": "Дав шампунь 400мл Щоденне зволоження",
-    "price": 168.95,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20838,7 +18523,6 @@ window.PRODUCTS = [
   {
     "id": 2316,
     "name": "Доместос 0,5л 24 години Лимон 1*28",
-    "price": 67.3,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20847,7 +18531,6 @@ window.PRODUCTS = [
   {
     "id": 2317,
     "name": "Доместос 0,5л 24 години Свіжість атлантики 1*28",
-    "price": 67.3,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20856,7 +18539,6 @@ window.PRODUCTS = [
   {
     "id": 2318,
     "name": "Доместос 0,5л 24 години Хвойна свіжість 1*28",
-    "price": 67.3,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20865,7 +18547,6 @@ window.PRODUCTS = [
   {
     "id": 2319,
     "name": "Доместос 0,5л для унітаза Ультра білий 1*28",
-    "price": 69.93,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20874,7 +18555,6 @@ window.PRODUCTS = [
   {
     "id": 2320,
     "name": "Доместос 1л 24 години Лимон 1*12",
-    "price": 110.43,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20883,7 +18563,6 @@ window.PRODUCTS = [
   {
     "id": 2321,
     "name": "Доместос 1л 24 години Рожевий шторм 1*12",
-    "price": 104.28,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20892,7 +18571,6 @@ window.PRODUCTS = [
   {
     "id": 2322,
     "name": "Доместос 1л 24 години Свіжість атлантики 1*12",
-    "price": 110.43,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20901,7 +18579,6 @@ window.PRODUCTS = [
   {
     "id": 2323,
     "name": "Доместос 1л 24 години Хвойна свіжість 1*12",
-    "price": 110.43,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20910,7 +18587,6 @@ window.PRODUCTS = [
   {
     "id": 2324,
     "name": "Доместос 1л засіб чист. для унітаза Білосніжний 1*12",
-    "price": 134.39,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20919,7 +18595,6 @@ window.PRODUCTS = [
   {
     "id": 2325,
     "name": "Доместос 1л засіб чист. для унітаза Експерт Сила 1*12",
-    "price": 134.39,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20928,7 +18603,6 @@ window.PRODUCTS = [
   {
     "id": 2326,
     "name": "Доместос 2л 24 години Свіжість атлантики 1*6",
-    "price": 190.74,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20937,7 +18611,6 @@ window.PRODUCTS = [
   {
     "id": 2327,
     "name": "Доместос 700мл Свіжість лайму 1*12",
-    "price": 103.91,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20946,7 +18619,6 @@ window.PRODUCTS = [
   {
     "id": 2328,
     "name": "Доместос 700мл Свіжість океану 1*12",
-    "price": 103.91,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20955,7 +18627,6 @@ window.PRODUCTS = [
   {
     "id": 2329,
     "name": "Доместос 750мл Грін 1*12",
-    "price": 111.07,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20964,7 +18635,6 @@ window.PRODUCTS = [
   {
     "id": 2330,
     "name": "Доместос Спрей- піна для чищ. унітаза та ванни 435мл аркт. свіжість",
-    "price": 121.17,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20973,7 +18643,6 @@ window.PRODUCTS = [
   {
     "id": 2331,
     "name": "Доместос Спрей- піна для чищ. унітаза та ванни 435мл видалення наліту",
-    "price": 120.65,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20982,7 +18651,6 @@ window.PRODUCTS = [
   {
     "id": 2332,
     "name": "Доместос Спрей- піна для чищ. унітаза та ванни 435мл відбіл. та блиск",
-    "price": 120.65,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -20991,7 +18659,6 @@ window.PRODUCTS = [
   {
     "id": 2333,
     "name": "Доместос Спрей- піна для чищ. унітаза та ванни 435мл квіткова свіжість",
-    "price": 121.17,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21000,7 +18667,6 @@ window.PRODUCTS = [
   {
     "id": 2334,
     "name": "Коколіно Кондиціонер д/біл 1,7л Апельсин, жасмин 1*6",
-    "price": 228.66,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21009,7 +18675,6 @@ window.PRODUCTS = [
   {
     "id": 2335,
     "name": "Коколіно Кондиціонер д/біл 1,7л Лілія, троянда, бузок 1*6",
-    "price": 228.66,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21018,7 +18683,6 @@ window.PRODUCTS = [
   {
     "id": 2336,
     "name": "Коколіно Кондиціонер д/біл 1,7л Яблуко, троянда, сандал 1*6",
-    "price": 228.66,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21027,7 +18691,6 @@ window.PRODUCTS = [
   {
     "id": 2337,
     "name": "Крем чист. Сіф 500мл актив лимон 1*16",
-    "price": 79.44,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21036,7 +18699,6 @@ window.PRODUCTS = [
   {
     "id": 2338,
     "name": "Крем чист. Сіф 500мл актив фреш 1*16",
-    "price": 78.57,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21045,7 +18707,6 @@ window.PRODUCTS = [
   {
     "id": 2339,
     "name": "Крем чист. Сіф 500мл зелена св-ть 1*16",
-    "price": 72.3,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21054,7 +18715,6 @@ window.PRODUCTS = [
   {
     "id": 2340,
     "name": "Полар шайн Оксі повер пр. порошок 400г для всіх типів прання 1*20",
-    "price": 30.33,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21063,7 +18723,6 @@ window.PRODUCTS = [
   {
     "id": 2341,
     "name": "Полар шайн пр. порошок 400г автомат універсал 1*20",
-    "price": 31.67,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21072,7 +18731,6 @@ window.PRODUCTS = [
   {
     "id": 2342,
     "name": "Полар шайн пр. порошок 400г ручне прання універсал 1*20",
-    "price": 25.93,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21081,7 +18739,6 @@ window.PRODUCTS = [
   {
     "id": 2343,
     "name": "Прайд Засіб  для чищ. духовки та мхп 500мл з тригером 1*16",
-    "price": 63.44,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21090,7 +18747,6 @@ window.PRODUCTS = [
   {
     "id": 2344,
     "name": "Прайд Засіб для видалення жиру з кух. поверхонь 500мл 1*16",
-    "price": 52.87,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21099,7 +18755,6 @@ window.PRODUCTS = [
   {
     "id": 2345,
     "name": "Прайд Засіб для миття акрилових ван 500мл з тригером 1*16",
-    "price": 63.44,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21108,7 +18763,6 @@ window.PRODUCTS = [
   {
     "id": 2346,
     "name": "Прайд Мило госп. 200г 72% ДСТУ 1*60",
-    "price": 13.9,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21117,7 +18771,6 @@ window.PRODUCTS = [
   {
     "id": 2347,
     "name": "Прайд Пральний порошок 2,4кг автомат 2в1 квіткові мрії",
-    "price": 145.2,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21126,7 +18779,6 @@ window.PRODUCTS = [
   {
     "id": 2348,
     "name": "Прайд Пральний порошок 2,4кг автомат універсал Гірська св-ть",
-    "price": 145.2,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21135,7 +18787,6 @@ window.PRODUCTS = [
   {
     "id": 2349,
     "name": "Прайд пральний порошок 400г автомат колор вес. квіти 1*22",
-    "price": 29.7,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21144,7 +18795,6 @@ window.PRODUCTS = [
   {
     "id": 2350,
     "name": "Прайд Софт кондиціонер/ополіскувач 925мл Аквамаринове небо 1*10",
-    "price": 90.34,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21153,7 +18803,6 @@ window.PRODUCTS = [
   {
     "id": 2351,
     "name": "Прайд Софт кондиціонер/ополіскувач 925мл Золота перлина 1*10",
-    "price": 90.34,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21162,7 +18811,6 @@ window.PRODUCTS = [
   {
     "id": 2352,
     "name": "Прайд Софт кондиціонер/ополіскувач 925мл Лотос 1*10",
-    "price": 90.34,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21171,7 +18819,6 @@ window.PRODUCTS = [
   {
     "id": 2353,
     "name": "Прайд Софт кондиціонер/ополіскувач 925мл Сапфірова орхідея 1*10",
-    "price": 90.34,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21180,7 +18827,6 @@ window.PRODUCTS = [
   {
     "id": 2354,
     "name": "Прайд Ультра для унітаза 1л Гірська св 1*12",
-    "price": 59.49,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21189,7 +18835,6 @@ window.PRODUCTS = [
   {
     "id": 2355,
     "name": "Прайд Ультра для унітаза 1л Океан 1*12",
-    "price": 59.49,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21198,7 +18843,6 @@ window.PRODUCTS = [
   {
     "id": 2356,
     "name": "Саво Засіб універсальний спрей проти плісняви 500мл 1*20",
-    "price": 140.77,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21207,7 +18851,6 @@ window.PRODUCTS = [
   {
     "id": 2357,
     "name": "Саво Спрей для очищення вапняного нальоту для ванної 500мл 1*12",
-    "price": 122.45,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21216,7 +18859,6 @@ window.PRODUCTS = [
   {
     "id": 2358,
     "name": "Саво Спрей для очищення забруднень від жиру д/кухні 500мл 1*12",
-    "price": 122.45,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21225,7 +18867,6 @@ window.PRODUCTS = [
   {
     "id": 2359,
     "name": "Сігнал зубна паста 75мл щоденне відбілювання",
-    "price": 39.89,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21234,7 +18875,6 @@ window.PRODUCTS = [
   {
     "id": 2360,
     "name": "Сілан ополіскувач 880мл небесна свіжість 1*12",
-    "price": 146.96,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21243,7 +18883,6 @@ window.PRODUCTS = [
   {
     "id": 2361,
     "name": "Сіф Засіб чистячий для ванни 500мл 1*12",
-    "price": 94.55,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21252,7 +18891,6 @@ window.PRODUCTS = [
   {
     "id": 2362,
     "name": "Фа (жін) дезодорант 150мл Божественний момент",
-    "price": 119.11,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21261,7 +18899,6 @@ window.PRODUCTS = [
   {
     "id": 2363,
     "name": "Фа (жін) дезодорант 150мл Зелений чай",
-    "price": 119.11,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21270,7 +18907,6 @@ window.PRODUCTS = [
   {
     "id": 2364,
     "name": "Фа (жін) дезодорант 150мл Інвізібл сенсітів",
-    "price": 119.11,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21279,7 +18915,6 @@ window.PRODUCTS = [
   {
     "id": 2365,
     "name": "Фа (жін) дезодорант роликовий апельсин/базилік (скло) 50мл",
-    "price": 76.78,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21288,7 +18923,6 @@ window.PRODUCTS = [
   {
     "id": 2366,
     "name": "Фа (жін) дезодорант роликовий гарденія 50мл",
-    "price": 76.78,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21297,7 +18931,6 @@ window.PRODUCTS = [
   {
     "id": 2367,
     "name": "Фа (жін) дезодорант роликовий зелений чай скло 50мл",
-    "price": 76.78,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21306,7 +18939,6 @@ window.PRODUCTS = [
   {
     "id": 2368,
     "name": "Фа (жін) дезодорант роликовий настрій (скло) 50мл",
-    "price": 76.78,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21315,7 +18947,6 @@ window.PRODUCTS = [
   {
     "id": 2369,
     "name": "Фа (чол) дезодорант аерозоль 150мл екстрім інвізібл",
-    "price": 103.21,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21324,7 +18955,6 @@ window.PRODUCTS = [
   {
     "id": 2370,
     "name": "Фа (чол) дезодорант аерозоль 150мл спорт",
-    "price": 103.21,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21333,7 +18963,6 @@ window.PRODUCTS = [
   {
     "id": 2371,
     "name": "Фа (чол) дезодорант роликовий екстрім інвізібл 50мл",
-    "price": 83.69,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21342,7 +18971,6 @@ window.PRODUCTS = [
   {
     "id": 2372,
     "name": "Фа (чол) дезодорант роликовий спорт (скло) 50мл",
-    "price": 83.69,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21351,7 +18979,6 @@ window.PRODUCTS = [
   {
     "id": 2373,
     "name": "Фа (чол) дезодорант роликовий спорт енерджі буст 50мл",
-    "price": 83.69,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21360,7 +18987,6 @@ window.PRODUCTS = [
   {
     "id": 2374,
     "name": "Фа гель для душу 250мл (жін) рожева пристрасть",
-    "price": 104.52,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21369,7 +18995,6 @@ window.PRODUCTS = [
   {
     "id": 2375,
     "name": "Фа гель для душу 250мл (жін) чорничний йогурт",
-    "price": 104.52,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21378,7 +19003,6 @@ window.PRODUCTS = [
   {
     "id": 2376,
     "name": "Фа гель для душу 250мл (чол) екстра кул",
-    "price": 98.3,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21387,7 +19011,6 @@ window.PRODUCTS = [
   {
     "id": 2377,
     "name": "Фа гель для душу 250мл (чол) енерджи буст",
-    "price": 113.23,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21396,7 +19019,6 @@ window.PRODUCTS = [
   {
     "id": 2378,
     "name": "Фа гель для душу 250мл (чол) спорт",
-    "price": 113.23,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21405,7 +19027,6 @@ window.PRODUCTS = [
   {
     "id": 2379,
     "name": "Хельман Гель для прання 5л Сода ефект біл та колор",
-    "price": 224.17,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21414,7 +19035,6 @@ window.PRODUCTS = [
   {
     "id": 2380,
     "name": "Хельман Гель для прання 5л Ультра клін біл та колор",
-    "price": 224.17,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21423,7 +19043,6 @@ window.PRODUCTS = [
   {
     "id": 2381,
     "name": "Хельман Гель для прання 5л універсал",
-    "price": 224.17,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21432,7 +19051,6 @@ window.PRODUCTS = [
   {
     "id": 2382,
     "name": "Хельман Пр/порошок автомат 9кг для всіх типів прання",
-    "price": 509.48,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21441,7 +19059,6 @@ window.PRODUCTS = [
   {
     "id": 2383,
     "name": "Шампунь проти лупи Клеар 225мл (чол.) Глибоке очищення 1*12",
-    "price": 127.68,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21450,7 +19067,6 @@ window.PRODUCTS = [
   {
     "id": 2384,
     "name": "Шампунь проти лупи Клеар 225мл (чол.) для сух. шкіри голови 1*12",
-    "price": 127.68,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21459,7 +19075,6 @@ window.PRODUCTS = [
   {
     "id": 2385,
     "name": "Шампунь проти лупи Клеар 225мл (чол.) Захист та догляд 1*12",
-    "price": 127.68,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21468,7 +19083,6 @@ window.PRODUCTS = [
   {
     "id": 2386,
     "name": "Шампунь проти лупи Клеар 225мл (чол.) ментол 1*12",
-    "price": 122.19,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21477,7 +19091,6 @@ window.PRODUCTS = [
   {
     "id": 2387,
     "name": "Шампунь проти лупи Клеар 225мл (чол.) свіжість 1*12",
-    "price": 127.68,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21486,7 +19099,6 @@ window.PRODUCTS = [
   {
     "id": 2388,
     "name": "Шампунь проти лупи Клеар Віта Абе 225мл (жіночий) від випадіння волосся",
-    "price": 119.48,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21495,7 +19107,6 @@ window.PRODUCTS = [
   {
     "id": 2389,
     "name": "Шампунь проти лупи Клеар Віта Абе 360мл (жіночий) баланс жирності шкіри голови",
-    "price": 164.13,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21504,7 +19115,6 @@ window.PRODUCTS = [
   {
     "id": 2390,
     "name": "Шампунь проти лупи Клеар Віта Абе 360мл (жіночий) від випадіння волосся",
-    "price": 160.55,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21513,7 +19123,6 @@ window.PRODUCTS = [
   {
     "id": 2391,
     "name": "Шампунь проти лупи Клеар Віта Абе 360мл (жіночий) відновл. пошкод. і фарб. волосся",
-    "price": 160.55,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21522,7 +19131,6 @@ window.PRODUCTS = [
   {
     "id": 2392,
     "name": "Шампунь проти лупи Клеар Віта Абе 360мл (жіночий) Зволожуючий",
-    "price": 164.13,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21531,7 +19139,6 @@ window.PRODUCTS = [
   {
     "id": 2393,
     "name": "Шампунь проти лупи Клеар Віта Абе 360мл (жіночий) інтенсивне зволоження",
-    "price": 164.13,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21540,7 +19147,6 @@ window.PRODUCTS = [
   {
     "id": 2394,
     "name": "Шампунь проти лупи Клеар Віта Абе 360мл (жіночий) Крижана св-ть з ментолом",
-    "price": 164.13,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21549,7 +19155,6 @@ window.PRODUCTS = [
   {
     "id": 2395,
     "name": "Шампунь проти лупи Клеар Віта Абе 360мл (жіночий) На кожен день",
-    "price": 164.13,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21558,7 +19163,6 @@ window.PRODUCTS = [
   {
     "id": 2396,
     "name": "Шампунь проти лупи Клеар Віта Абе 360мл (жіночий) Сила росту",
-    "price": 164.13,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21567,7 +19171,6 @@ window.PRODUCTS = [
   {
     "id": 2397,
     "name": "Шампунь проти лупи Клеар Віта Абе 360мл (чол.) 2в1 глибоке очищення",
-    "price": 171.29,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21576,7 +19179,6 @@ window.PRODUCTS = [
   {
     "id": 2398,
     "name": "Шампунь проти лупи Клеар Віта Абе 360мл (чол.) 2в1 щоденний захист",
-    "price": 179.67,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21585,7 +19187,6 @@ window.PRODUCTS = [
   {
     "id": 2399,
     "name": "Шампунь проти лупи Клеар Віта Абе 360мл (чол.) 3в1 свіжість з ментолом",
-    "price": 171.29,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21594,7 +19195,6 @@ window.PRODUCTS = [
   {
     "id": 2400,
     "name": "Шампунь проти лупи Клеар Віта Абе 360мл (чол) 3в1 акт. вугілля",
-    "price": 179.67,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21603,7 +19203,6 @@ window.PRODUCTS = [
   {
     "id": 2401,
     "name": "Шампунь проти лупи Клеар Віта Абе 360мл (чол) баланс жирності шкіри голови",
-    "price": 171.29,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21612,7 +19211,6 @@ window.PRODUCTS = [
   {
     "id": 2402,
     "name": "Шампунь проти лупи Клеар Віта Абе 360мл (чол) Енергія свіжості",
-    "price": 171.29,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21621,7 +19219,6 @@ window.PRODUCTS = [
   {
     "id": 2403,
     "name": "Шампунь проти лупи Клеар Віта Абе 360мл (чол) Крижана св-ть з ментолом",
-    "price": 171.29,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21630,7 +19227,6 @@ window.PRODUCTS = [
   {
     "id": 2404,
     "name": "Шампунь Шаума 250мл 7 трав для норм. і жирного волосся 1*6",
-    "price": 124.74,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21639,7 +19235,6 @@ window.PRODUCTS = [
   {
     "id": 2405,
     "name": "Шампунь Шаума 250мл для чоловіків з хмелем 1*6",
-    "price": 110.33,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21648,7 +19243,6 @@ window.PRODUCTS = [
   {
     "id": 2406,
     "name": "Шампунь Шаума 400мл для чоловіків 3в1 Глибоке очищення 1*20",
-    "price": 167.42,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21657,7 +19251,6 @@ window.PRODUCTS = [
   {
     "id": 2407,
     "name": "Шампунь Шаума 400мл для чоловіків 3в1 мор. мінерали та алоє вера 1*20",
-    "price": 167.42,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21666,7 +19259,6 @@ window.PRODUCTS = [
   {
     "id": 2408,
     "name": "Шампунь Шаума 400мл для чоловіків з хмелем 1*20",
-    "price": 167.42,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21675,7 +19267,6 @@ window.PRODUCTS = [
   {
     "id": 2409,
     "name": "Шампунь Шаума 400мл для чоловіків проти лупи Сенситів 1*20",
-    "price": 167.42,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21684,7 +19275,6 @@ window.PRODUCTS = [
   {
     "id": 2410,
     "name": "Шампунь Шаума 400мл для чоловіків Спорт 1*20",
-    "price": 167.42,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21693,7 +19283,6 @@ window.PRODUCTS = [
   {
     "id": 2411,
     "name": "Шампунь Шаума 400мл жін. 7 трав для норм. і жирного волосся 1*20",
-    "price": 148.13,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21702,7 +19291,6 @@ window.PRODUCTS = [
   {
     "id": 2412,
     "name": "Шампунь Шаума 400мл жін. відновлення та догляд 1*20",
-    "price": 148.13,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21711,7 +19299,6 @@ window.PRODUCTS = [
   {
     "id": 2413,
     "name": "Шампунь Шаума 400мл жін. колір та блиск 1*20",
-    "price": 148.13,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21720,7 +19307,6 @@ window.PRODUCTS = [
   {
     "id": 2414,
     "name": "Шампунь Шаума 400мл жін. об'єм 1*20",
-    "price": 148.13,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21729,7 +19315,6 @@ window.PRODUCTS = [
   {
     "id": 2415,
     "name": "Шампунь Шаума 400мл жін. свіжість 1*20",
-    "price": 148.13,
     "category": "Химия",
     "type": "Хімія",
     "manufacturer": "Юнілевер",
@@ -21738,7 +19323,6 @@ window.PRODUCTS = [
   {
     "id": 2416,
     "name": "Батарейка \"GP\" Alkaline R 03 мини 1*40*200*1000",
-    "price": 17.58,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Батарейка",
@@ -21747,7 +19331,6 @@ window.PRODUCTS = [
   {
     "id": 2417,
     "name": "Батарейка \"GP\" Alkaline R 06 палец 1*40*200*1000",
-    "price": 17.58,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Батарейка",
@@ -21756,7 +19339,6 @@ window.PRODUCTS = [
   {
     "id": 2418,
     "name": "Батарейка GP R20 1*20",
-    "price": 39.52,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Батарейка",
@@ -21765,7 +19347,6 @@ window.PRODUCTS = [
   {
     "id": 2419,
     "name": "Батарейка Варта Лонглайф золота (Щілочна) R03 1*4*40",
-    "price": 28.0,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Батарейка",
@@ -21774,7 +19355,6 @@ window.PRODUCTS = [
   {
     "id": 2420,
     "name": "Батарейка Варта Лонглайф золота (Щілочна) R06 1*4*40",
-    "price": 28.0,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Батарейка",
@@ -21783,7 +19363,6 @@ window.PRODUCTS = [
   {
     "id": 2421,
     "name": "Батарейка Відекс Алкалайн R 03 Блістер 1*2*60*720",
-    "price": 12.24,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Батарейка",
@@ -21792,7 +19371,6 @@ window.PRODUCTS = [
   {
     "id": 2422,
     "name": "Батарейка Відекс Алкалайн R 06 Блістер 1*4*60*720",
-    "price": 13.1,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Батарейка",
@@ -21801,7 +19379,6 @@ window.PRODUCTS = [
   {
     "id": 2423,
     "name": "Батарейка Відекс крона 1*24",
-    "price": 24.94,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Батарейка",
@@ -21810,7 +19387,6 @@ window.PRODUCTS = [
   {
     "id": 2424,
     "name": "Батарейка Відекс солева R 03 1*4*60*1440",
-    "price": 6.33,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Батарейка",
@@ -21819,7 +19395,6 @@ window.PRODUCTS = [
   {
     "id": 2425,
     "name": "Батарейка Відекс солева R 06 1*4*40*1200",
-    "price": 6.71,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Батарейка",
@@ -21828,7 +19403,6 @@ window.PRODUCTS = [
   {
     "id": 2426,
     "name": "Батарейка Тітаніум R03 1*40*1200",
-    "price": 3.3,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Батарейка",
@@ -21837,7 +19411,6 @@ window.PRODUCTS = [
   {
     "id": 2427,
     "name": "Гірлянда 100 Лед Мультіколір",
-    "price": 66.3,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Батарейка",
@@ -21846,7 +19419,6 @@ window.PRODUCTS = [
   {
     "id": 2428,
     "name": "Дихлофос Дихло БОСС 250мл*24",
-    "price": 56.1,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Від комах та гризунів",
@@ -21855,7 +19427,6 @@ window.PRODUCTS = [
   {
     "id": 2429,
     "name": "Дихлофос Інсектицид 220мл 1*12*48",
-    "price": 56.44,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Від комах та гризунів",
@@ -21864,7 +19435,6 @@ window.PRODUCTS = [
   {
     "id": 2430,
     "name": "Дихлофос Ультра б/запаха 200мл Арнест 1*12*48",
-    "price": 85.0,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Від комах та гризунів",
@@ -21873,7 +19443,6 @@ window.PRODUCTS = [
   {
     "id": 2431,
     "name": "Дихлофос Форос Фантом ефект 200г 1*12*24",
-    "price": 47.66,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Від комах та гризунів",
@@ -21882,7 +19451,6 @@ window.PRODUCTS = [
   {
     "id": 2432,
     "name": "Дихлофос Шторм Кінг  220 мл без запаху 1*48",
-    "price": 52.6,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Від комах та гризунів",
@@ -21891,7 +19459,6 @@ window.PRODUCTS = [
   {
     "id": 2433,
     "name": "Липучка від мишей 1*100",
-    "price": 19.88,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Від комах та гризунів",
@@ -21900,7 +19467,6 @@ window.PRODUCTS = [
   {
     "id": 2434,
     "name": "Липучка від мух 1*100*1000",
-    "price": 4.73,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Від комах та гризунів",
@@ -21909,7 +19475,6 @@ window.PRODUCTS = [
   {
     "id": 2435,
     "name": "Пацюкова смерть велика 200г ОРИГІНАЛ 1*50",
-    "price": 35.99,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Від комах та гризунів",
@@ -21918,7 +19483,6 @@ window.PRODUCTS = [
   {
     "id": 2436,
     "name": "Спрей от комаров Антикомар 100мл 1*50",
-    "price": 19.25,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Від комах та гризунів",
@@ -21927,7 +19491,6 @@ window.PRODUCTS = [
   {
     "id": 2437,
     "name": "Спрей от комаров Зефир 8 часов защиты 1*24",
-    "price": 61.59,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Від комах та гризунів",
@@ -21936,7 +19499,6 @@ window.PRODUCTS = [
   {
     "id": 2438,
     "name": "Рукавички раб. стрейч мікрокрапка 1*12*1200",
-    "price": 6.84,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Перчатки/Шкарпетки",
@@ -21945,7 +19507,6 @@ window.PRODUCTS = [
   {
     "id": 2439,
     "name": "Рукавички раб. ХБ Зірка Китай 1*12*360",
-    "price": 18.89,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Перчатки/Шкарпетки",
@@ -21954,7 +19515,6 @@ window.PRODUCTS = [
   {
     "id": 2440,
     "name": "Рукавички раб. ХБ Зірка Китай 1*12*600",
-    "price": 18.81,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Перчатки/Шкарпетки",
@@ -21963,7 +19523,6 @@ window.PRODUCTS = [
   {
     "id": 2441,
     "name": "Рукавички раб. ХБ помаранч. Китай 1*12*600",
-    "price": 10.65,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Перчатки/Шкарпетки",
@@ -21972,7 +19531,6 @@ window.PRODUCTS = [
   {
     "id": 2442,
     "name": "Рукавички роб. стрейч прорезин. 1*12*960",
-    "price": 9.82,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Перчатки/Шкарпетки",
@@ -21981,7 +19539,6 @@ window.PRODUCTS = [
   {
     "id": 2443,
     "name": "Рукавички Сігма Латексні (L) 1*12",
-    "price": 27.36,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Перчатки/Шкарпетки",
@@ -21990,7 +19547,6 @@ window.PRODUCTS = [
   {
     "id": 2444,
     "name": "Рукавички Сігма Латексні (M) 1*12",
-    "price": 27.36,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Перчатки/Шкарпетки",
@@ -21999,7 +19555,6 @@ window.PRODUCTS = [
   {
     "id": 2445,
     "name": "Рукавички Сігма Латексні (XL) 1*12",
-    "price": 27.36,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Перчатки/Шкарпетки",
@@ -22008,7 +19563,6 @@ window.PRODUCTS = [
   {
     "id": 2446,
     "name": "Шкарпетки жіночі зима Махра 1*12*288",
-    "price": 46.66,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Перчатки/Шкарпетки",
@@ -22017,7 +19571,6 @@ window.PRODUCTS = [
   {
     "id": 2447,
     "name": "Шкарпетки жіночі Осінь 1*12*240",
-    "price": 23.06,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Перчатки/Шкарпетки",
@@ -22026,7 +19579,6 @@ window.PRODUCTS = [
   {
     "id": 2448,
     "name": "Шкарпетки чоловічі зима Махра 1*12*288",
-    "price": 46.66,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Перчатки/Шкарпетки",
@@ -22035,7 +19587,6 @@ window.PRODUCTS = [
   {
     "id": 2449,
     "name": "Шкарпетки чоловічі Осінь 1*12*288",
-    "price": 23.06,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Перчатки/Шкарпетки",
@@ -22044,7 +19595,6 @@ window.PRODUCTS = [
   {
     "id": 2450,
     "name": "Шкарпетки чоловічі Осінь Плотні 1*12*360",
-    "price": 25.33,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Перчатки/Шкарпетки",
@@ -22053,7 +19603,6 @@ window.PRODUCTS = [
   {
     "id": 2451,
     "name": "Автопаста 550г Автомастер 1*12",
-    "price": 38.6,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22062,7 +19611,6 @@ window.PRODUCTS = [
   {
     "id": 2452,
     "name": "Газовий балон для пальників ПРО ЕНЕРДЖИ  220 мл 1*28",
-    "price": 64.93,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22071,7 +19619,6 @@ window.PRODUCTS = [
   {
     "id": 2453,
     "name": "Газовий балон Сігма 227 мл 1*28",
-    "price": 85.43,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22080,7 +19627,6 @@ window.PRODUCTS = [
   {
     "id": 2454,
     "name": "Газовий пальник з п'єзозапалом (під газ. балончик) ASK 920",
-    "price": 75.16,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22089,7 +19635,6 @@ window.PRODUCTS = [
   {
     "id": 2455,
     "name": "Дощовик рибальский на блискавці (60-62)*50",
-    "price": 57.77,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22098,7 +19643,6 @@ window.PRODUCTS = [
   {
     "id": 2456,
     "name": "Ева хоум Освіжувач повітря Бузкова мелодія",
-    "price": 37.13,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22107,7 +19651,6 @@ window.PRODUCTS = [
   {
     "id": 2457,
     "name": "Ева хоум Освіжувач повітря Карпатські трави",
-    "price": 37.13,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22116,7 +19659,6 @@ window.PRODUCTS = [
   {
     "id": 2458,
     "name": "Ева хоум Освіжувач повітря Лісова фіалка",
-    "price": 37.13,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22125,7 +19667,6 @@ window.PRODUCTS = [
   {
     "id": 2459,
     "name": "Ева хоум Освіжувач повітря Мандарин",
-    "price": 37.13,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22134,7 +19675,6 @@ window.PRODUCTS = [
   {
     "id": 2460,
     "name": "Ева хоум Освіжувач повітря Ягідний настрій",
-    "price": 37.13,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22143,7 +19683,6 @@ window.PRODUCTS = [
   {
     "id": 2461,
     "name": "Ізострічка 10м 1*10",
-    "price": 8.69,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22152,7 +19691,6 @@ window.PRODUCTS = [
   {
     "id": 2462,
     "name": "Ізострічка 20м 1*10",
-    "price": 15.81,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22161,7 +19699,6 @@ window.PRODUCTS = [
   {
     "id": 2463,
     "name": "Карти гральні \"Дама\" (10шт) 1*12",
-    "price": 70.92,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22170,7 +19707,6 @@ window.PRODUCTS = [
   {
     "id": 2464,
     "name": "Кип'ятильник мал. 0,5кв 1*180",
-    "price": 29.57,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22179,7 +19715,6 @@ window.PRODUCTS = [
   {
     "id": 2465,
     "name": "Клей \"505\" Китай 1*50",
-    "price": 6.29,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22188,7 +19723,6 @@ window.PRODUCTS = [
   {
     "id": 2466,
     "name": "Крем для взуття \"Storm Kingt\" 1*12*48",
-    "price": 29.78,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22197,7 +19731,6 @@ window.PRODUCTS = [
   {
     "id": 2467,
     "name": "Лампа LED акумуляторна 20 W E27",
-    "price": 165.35,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22206,7 +19739,6 @@ window.PRODUCTS = [
   {
     "id": 2468,
     "name": "Лампадка Пасхальна скло Велика 1*18",
-    "price": 25.74,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22215,7 +19747,6 @@ window.PRODUCTS = [
   {
     "id": 2469,
     "name": "Лампочка LED VARGO A60 10W E27 4000K 220V",
-    "price": 37.93,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22224,7 +19755,6 @@ window.PRODUCTS = [
   {
     "id": 2470,
     "name": "Лампочка LED VARGO A60 12W E27 4000K 220V",
-    "price": 50.3,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22233,7 +19763,6 @@ window.PRODUCTS = [
   {
     "id": 2471,
     "name": "Рідина для зняття лака \"Ноготок\" 100мл Великий 1*25",
-    "price": 57.2,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22242,7 +19771,6 @@ window.PRODUCTS = [
   {
     "id": 2472,
     "name": "Рідина для зняття лака \"Ноготок\" Маленький 1*40",
-    "price": 50.27,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22251,7 +19779,6 @@ window.PRODUCTS = [
   {
     "id": 2473,
     "name": "Свічки столові Чернівці 1*6*150",
-    "price": 10.67,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22260,7 +19787,6 @@ window.PRODUCTS = [
   {
     "id": 2474,
     "name": "Секатор (Червона ручка)",
-    "price": 54.23,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22269,7 +19795,6 @@ window.PRODUCTS = [
   {
     "id": 2475,
     "name": "Секатор Град обвідний 215мм",
-    "price": 155.38,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22278,7 +19803,6 @@ window.PRODUCTS = [
   {
     "id": 2476,
     "name": "Сільвер Губка-блиск для взуття з дозатором 6мл Чорна 1*6",
-    "price": 43.75,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22287,7 +19811,6 @@ window.PRODUCTS = [
   {
     "id": 2477,
     "name": "Сільвер Губка-блиск для взуття Стандарт чорна 1*6",
-    "price": 22.73,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22296,7 +19819,6 @@ window.PRODUCTS = [
   {
     "id": 2478,
     "name": "Сільвер Крем-блиск для взуття 50мл Чорний 1*12*96",
-    "price": 29.13,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22305,7 +19827,6 @@ window.PRODUCTS = [
   {
     "id": 2479,
     "name": "Скотч широкий 100м (ориг. намотка) 1*6*72",
-    "price": 45.76,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22314,7 +19835,6 @@ window.PRODUCTS = [
   {
     "id": 2480,
     "name": "Скотч широкий 10м (ориг. намотка) 1*6*72",
-    "price": 8.34,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22323,7 +19843,6 @@ window.PRODUCTS = [
   {
     "id": 2481,
     "name": "Скотч широкий 25м (ориг. намотка) 1*6*72",
-    "price": 13.34,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22332,7 +19851,6 @@ window.PRODUCTS = [
   {
     "id": 2482,
     "name": "Скотч широкий 300м (ориг. намотка) 1*6*72",
-    "price": 137.27,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Різне",
@@ -22341,7 +19859,6 @@ window.PRODUCTS = [
   {
     "id": 2483,
     "name": "АКЦІЯ Пергамент харч. білий силікон. 50м*30см+Плівка харч. 20м*30см Ассістант",
-    "price": 95.82,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22350,7 +19867,6 @@ window.PRODUCTS = [
   {
     "id": 2484,
     "name": "АКЦІЯ Пергамент харч. білий силікон. 50м*30см+Фольга ал. 10м*30см Ассістант",
-    "price": 110.51,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22359,7 +19875,6 @@ window.PRODUCTS = [
   {
     "id": 2485,
     "name": "Губка кух. Пінк ТМ Нікі 2шт/уп 1*216",
-    "price": 17.58,
     "category": "Хозтовары",
     "type": "Губка",
     "manufacturer": "Нікі 2шт/уп 1*216",
@@ -22368,7 +19883,6 @@ window.PRODUCTS = [
   {
     "id": 2486,
     "name": "Губка кух. Пориста ТМ Нікі 1шт/уп 1*250",
-    "price": 7.41,
     "category": "Хозтовары",
     "type": "Губка",
     "manufacturer": "Нікі 1шт/уп 1*250",
@@ -22377,7 +19891,6 @@ window.PRODUCTS = [
   {
     "id": 2487,
     "name": "Губка кухонна Акційна міді 5шт, 1+1 ТМ Віват 1*30",
-    "price": 23.83,
     "category": "Хозтовары",
     "type": "Губка",
     "manufacturer": "Віват 1*30",
@@ -22386,7 +19899,6 @@ window.PRODUCTS = [
   {
     "id": 2488,
     "name": "Губка кухонна звичайна Ассістант 5+1шт/уп 1*70",
-    "price": 21.49,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22395,7 +19907,6 @@ window.PRODUCTS = [
   {
     "id": 2489,
     "name": "Губка кухонна пориста All inclusive ТМ Нікі 5шт/уп 1*50",
-    "price": 18.66,
     "category": "Хозтовары",
     "type": "Губка",
     "manufacturer": "Нікі 5шт/уп 1*50",
@@ -22404,7 +19915,6 @@ window.PRODUCTS = [
   {
     "id": 2490,
     "name": "Губка кухонна пориста Найс прайс 5шт/уп Нікі 1*50",
-    "price": 26.02,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22413,7 +19923,6 @@ window.PRODUCTS = [
   {
     "id": 2491,
     "name": "Губка кухонна ПУРПУР МАКС  ТМ Ники 5шт/уп 1*50",
-    "price": 30.03,
     "category": "Хозтовары",
     "type": "Губка",
     "manufacturer": "Ники 5шт/уп 1*50",
@@ -22422,7 +19931,6 @@ window.PRODUCTS = [
   {
     "id": 2492,
     "name": "Губка кухонна тришарова міцна Funny Bubbles ТМ Нікі 4+1шт/уп 1*60",
-    "price": 27.14,
     "category": "Хозтовары",
     "type": "Губка",
     "manufacturer": "Нікі 4+1шт/уп 1*60",
@@ -22431,7 +19939,6 @@ window.PRODUCTS = [
   {
     "id": 2493,
     "name": "Губка кухонна Хвиляста Ассістант 4+1шт/уп 1*70",
-    "price": 17.53,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22440,7 +19947,6 @@ window.PRODUCTS = [
   {
     "id": 2494,
     "name": "Губка кухонна хвиляста ТМ Нікі 6шт/уп 1*50",
-    "price": 27.84,
     "category": "Хозтовары",
     "type": "Губка",
     "manufacturer": "Нікі 6шт/уп 1*50",
@@ -22449,7 +19955,6 @@ window.PRODUCTS = [
   {
     "id": 2495,
     "name": "Губка лазнева Бант-Джесіка однокольорова 1*60",
-    "price": 19.89,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22458,7 +19963,6 @@ window.PRODUCTS = [
   {
     "id": 2496,
     "name": "Губка лазнева Бант-Сандра двохкольорова 1*50",
-    "price": 27.71,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22467,7 +19971,6 @@ window.PRODUCTS = [
   {
     "id": 2497,
     "name": "Губка лазнева масажна Блек віолет ТМ Нікі 1*60",
-    "price": 31.6,
     "category": "Хозтовары",
     "type": "Губка",
     "manufacturer": "Нікі 1*60",
@@ -22476,7 +19979,6 @@ window.PRODUCTS = [
   {
     "id": 2498,
     "name": "Губка лазнева масажна Роллін ТМ Нікі 1*70",
-    "price": 19.28,
     "category": "Хозтовары",
     "type": "Губка",
     "manufacturer": "Нікі 1*70",
@@ -22485,7 +19987,6 @@ window.PRODUCTS = [
   {
     "id": 2499,
     "name": "Губка масажна  ТМ Ники 1*70",
-    "price": 27.32,
     "category": "Хозтовары",
     "type": "Губка",
     "manufacturer": "Ники 1*70",
@@ -22494,7 +19995,6 @@ window.PRODUCTS = [
   {
     "id": 2500,
     "name": "Економікс Бальзам для миття посуду 500мл Лайм 1*15",
-    "price": 28.75,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22503,7 +20003,6 @@ window.PRODUCTS = [
   {
     "id": 2501,
     "name": "Економікс Засіб для миття посуду 500мл Лимон 1*15",
-    "price": 21.08,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22512,7 +20011,6 @@ window.PRODUCTS = [
   {
     "id": 2502,
     "name": "Економікс Крем-мило рідке для рук 500мл ранкова св-ть 1*12",
-    "price": 41.97,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22521,7 +20019,6 @@ window.PRODUCTS = [
   {
     "id": 2503,
     "name": "Економікс Крем-мило рідке для рук 500мл фруктове 1*12",
-    "price": 41.97,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22530,7 +20027,6 @@ window.PRODUCTS = [
   {
     "id": 2504,
     "name": "Капсулы гелевые для стирки Wash&Free 4в1 (17шт) 1*6",
-    "price": 162.48,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22539,7 +20035,6 @@ window.PRODUCTS = [
   {
     "id": 2505,
     "name": "Коррекс, контейнер однораз IT-10T 69х131х131 800мл, ТМ ITEX, 1*1200",
-    "price": 4.17,
     "category": "Хозтовары",
     "type": "Коррекс",
     "manufacturer": "ITEX, 1*1200",
@@ -22548,7 +20043,6 @@ window.PRODUCTS = [
   {
     "id": 2506,
     "name": "Коррекс, контейнер однораз ІТ-10Т, 69*131*131,800мл 1*800",
-    "price": 3.38,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22557,7 +20051,6 @@ window.PRODUCTS = [
   {
     "id": 2507,
     "name": "Коррекс, контейнер однораз ІТ-22, 79*131*131,920мл 1*1200",
-    "price": 3.66,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22566,7 +20059,6 @@ window.PRODUCTS = [
   {
     "id": 2508,
     "name": "Коррекс, контейнер однораз ІТ-251, 155*155*78, 1500мл*900",
-    "price": 4.76,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22575,7 +20067,6 @@ window.PRODUCTS = [
   {
     "id": 2509,
     "name": "Коррекс, контейнер однораз ІТ-251, 77*152*155, 1400мл 1*750",
-    "price": 4.58,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22584,7 +20075,6 @@ window.PRODUCTS = [
   {
     "id": 2510,
     "name": "Коррекс, контейнер однораз ІТ-356, 83*130*230, 1900мл 1*500",
-    "price": 7.49,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22593,7 +20083,6 @@ window.PRODUCTS = [
   {
     "id": 2511,
     "name": "Коррекс, контейнер однораз ІТ-359, 227*140*90, 2000 мл 1*600",
-    "price": 6.49,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22602,7 +20091,6 @@ window.PRODUCTS = [
   {
     "id": 2512,
     "name": "Коррекс, контейнер однораз ІТ-359, 82*125*224, 1700мл 1*500",
-    "price": 6.15,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22611,7 +20099,6 @@ window.PRODUCTS = [
   {
     "id": 2513,
     "name": "Коррекс, контейнер однораз ІТ-410, 42*190*190, 2900мл*300",
-    "price": 10.25,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22620,7 +20107,6 @@ window.PRODUCTS = [
   {
     "id": 2514,
     "name": "Коррекс, контейнер однораз ІТ-50, 33*57*24, 50мл 1*100",
-    "price": 1.57,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22629,7 +20115,6 @@ window.PRODUCTS = [
   {
     "id": 2515,
     "name": "Коррекс, контейнер однораз ІТ-9 ПЕТ, 121*124*33, 580мл",
-    "price": 1.53,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22638,7 +20123,6 @@ window.PRODUCTS = [
   {
     "id": 2516,
     "name": "Коррекс,соусник 45мл. з відкидною кришкою 50шт *1000",
-    "price": 69.48,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22647,7 +20131,6 @@ window.PRODUCTS = [
   {
     "id": 2517,
     "name": "Мило госп. Улюблене 200г в інд. упаковці 1*75",
-    "price": 12.76,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22656,7 +20139,6 @@ window.PRODUCTS = [
   {
     "id": 2518,
     "name": "Мочалка  Бант-Jessika однокольорова  ТМ Нікі 1*60",
-    "price": 19.65,
     "category": "Хозтовары",
     "type": "Мочалка",
     "manufacturer": "Нікі 1*60",
@@ -22665,7 +20147,6 @@ window.PRODUCTS = [
   {
     "id": 2519,
     "name": "Мочалка  Бант-Sandra, двухкольорова  ТМ Нікі 1*50",
-    "price": 26.85,
     "category": "Хозтовары",
     "type": "Мочалка",
     "manufacturer": "Нікі 1*50",
@@ -22674,7 +20155,6 @@ window.PRODUCTS = [
   {
     "id": 2520,
     "name": "Набір посуду однор. на 10 персон 10шт/уп 1*40",
-    "price": 61.44,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22683,7 +20163,6 @@ window.PRODUCTS = [
   {
     "id": 2521,
     "name": "Набір посуду однор. на 5 персон Економка 1*5",
-    "price": 31.67,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22692,7 +20171,6 @@ window.PRODUCTS = [
   {
     "id": 2522,
     "name": "Набір посуду однораз. виделка Люкс 10шт 1*50",
-    "price": 13.93,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22701,7 +20179,6 @@ window.PRODUCTS = [
   {
     "id": 2523,
     "name": "Набір посуду однораз. ложка Люкс 10шт 1*50",
-    "price": 14.69,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22710,7 +20187,6 @@ window.PRODUCTS = [
   {
     "id": 2524,
     "name": "Набір посуду Однораз. стакан 175мл паперовий 10шт ТМ Нікі 1*100",
-    "price": 12.75,
     "category": "Хозтовары",
     "type": "Набір",
     "manufacturer": "Нікі 1*100",
@@ -22719,7 +20195,6 @@ window.PRODUCTS = [
   {
     "id": 2525,
     "name": "Набір посуду однораз. стакан 180мл пласт. 10шт ТМ Нікі",
-    "price": 8.94,
     "category": "Хозтовары",
     "type": "Набір",
     "manufacturer": "Нікі",
@@ -22728,7 +20203,6 @@ window.PRODUCTS = [
   {
     "id": 2526,
     "name": "Набір посуду однораз. стакан 440мл пласт. 10шт ТМ Нікі",
-    "price": 23.22,
     "category": "Хозтовары",
     "type": "Набір",
     "manufacturer": "Нікі",
@@ -22737,7 +20211,6 @@ window.PRODUCTS = [
   {
     "id": 2527,
     "name": "Набір посуду однораз. стакан 440мл пласт. 5шт ТМ Нікі",
-    "price": 11.1,
     "category": "Хозтовары",
     "type": "Набір",
     "manufacturer": "Нікі",
@@ -22746,7 +20219,6 @@ window.PRODUCTS = [
   {
     "id": 2528,
     "name": "Набір посуду однораз. стакан 90мл пласт. 10шт ТМ Нікі",
-    "price": 9.72,
     "category": "Хозтовары",
     "type": "Набір",
     "manufacturer": "Нікі",
@@ -22755,7 +20227,6 @@ window.PRODUCTS = [
   {
     "id": 2529,
     "name": "Набір посуду Однораз.тарілка 205мм пласт. 10шт ТМ Нікі 1*50",
-    "price": 30.89,
     "category": "Хозтовары",
     "type": "Набір",
     "manufacturer": "Нікі 1*50",
@@ -22764,7 +20235,6 @@ window.PRODUCTS = [
   {
     "id": 2530,
     "name": "Набор губок для нержавейки ТМ Ники 2шт/уп 1*150",
-    "price": 14.97,
     "category": "Хозтовары",
     "type": "Набор",
     "manufacturer": "Ники 2шт/уп 1*150",
@@ -22773,7 +20243,6 @@ window.PRODUCTS = [
   {
     "id": 2531,
     "name": "Набор губок для тефлонового покрытия ТМ Ники 2шт/уп 1*150",
-    "price": 19.12,
     "category": "Хозтовары",
     "type": "Набор",
     "manufacturer": "Ники 2шт/уп 1*150",
@@ -22782,7 +20251,6 @@ window.PRODUCTS = [
   {
     "id": 2532,
     "name": "Набор губок кухонных пористых Макси Черно-зеленые ТМ Ники 5шт/уп 1*60",
-    "price": 22.15,
     "category": "Хозтовары",
     "type": "Набор",
     "manufacturer": "Ники 5шт/уп 1*60",
@@ -22791,7 +20259,6 @@ window.PRODUCTS = [
   {
     "id": 2533,
     "name": "Набор губок кухонных пористых Макси Черно-оранжевые ТМ Ники 5шт/уп 1*60",
-    "price": 22.15,
     "category": "Хозтовары",
     "type": "Набор",
     "manufacturer": "Ники 5шт/уп 1*60",
@@ -22800,7 +20267,6 @@ window.PRODUCTS = [
   {
     "id": 2534,
     "name": "Набор губок кухонных Профилированных ТМ Ники 4+1шт/уп 1*40",
-    "price": 23.06,
     "category": "Хозтовары",
     "type": "Набор",
     "manufacturer": "Ники 4+1шт/уп 1*40",
@@ -22809,7 +20275,6 @@ window.PRODUCTS = [
   {
     "id": 2535,
     "name": "Набор посуды однор. детский для мальчиков 1*10",
-    "price": 27.59,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22818,7 +20283,6 @@ window.PRODUCTS = [
   {
     "id": 2536,
     "name": "Набор посуды Однораз. тарелка 320мм пласт. 10шт ТМ Ники",
-    "price": 11.7,
     "category": "Хозтовары",
     "type": "Набор",
     "manufacturer": "Ники",
@@ -22827,7 +20291,6 @@ window.PRODUCTS = [
   {
     "id": 2537,
     "name": "Освіжувач повітря ТМ Океанія 300мл Антитабак 1*48",
-    "price": 47.75,
     "category": "Хозтовары",
     "type": "Освіжувач",
     "manufacturer": "Океанія 300мл Антитабак 1*48",
@@ -22836,7 +20299,6 @@ window.PRODUCTS = [
   {
     "id": 2538,
     "name": "Освіжувач повітря ТМ Океанія 300мл Дотик природи 1*48",
-    "price": 47.75,
     "category": "Хозтовары",
     "type": "Освіжувач",
     "manufacturer": "Океанія 300мл Дотик природи 1*48",
@@ -22845,7 +20307,6 @@ window.PRODUCTS = [
   {
     "id": 2539,
     "name": "Освіжувач повітря ТМ Океанія 300мл Тропічний ліс 1*48",
-    "price": 48.5,
     "category": "Хозтовары",
     "type": "Освіжувач",
     "manufacturer": "Океанія 300мл Тропічний ліс 1*48",
@@ -22854,7 +20315,6 @@ window.PRODUCTS = [
   {
     "id": 2540,
     "name": "Освіжувач повітря ТМ Океанія 300мл Цитрусовий 1*48",
-    "price": 47.75,
     "category": "Хозтовары",
     "type": "Освіжувач",
     "manufacturer": "Океанія 300мл Цитрусовий 1*48",
@@ -22863,7 +20323,6 @@ window.PRODUCTS = [
   {
     "id": 2541,
     "name": "Освіжувач повітря ТМ Океанія 300мл Ягідні мрії 1*48",
-    "price": 47.75,
     "category": "Хозтовары",
     "type": "Освіжувач",
     "manufacturer": "Океанія 300мл Ягідні мрії 1*48",
@@ -22872,7 +20331,6 @@ window.PRODUCTS = [
   {
     "id": 2542,
     "name": "Освіжувач повітря ТМ Сиа Бриз 300мл Океания 1*48",
-    "price": 48.5,
     "category": "Хозтовары",
     "type": "Освіжувач",
     "manufacturer": "Сиа Бриз 300мл Океания 1*48",
@@ -22881,7 +20339,6 @@ window.PRODUCTS = [
   {
     "id": 2543,
     "name": "Пакети для сміття  Супер Люкс 120л 10шт 1*30",
-    "price": 31.03,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22890,7 +20347,6 @@ window.PRODUCTS = [
   {
     "id": 2544,
     "name": "Пакети для сміття  Супер Люкс 160л 10шт 1*20",
-    "price": 50.44,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22899,7 +20355,6 @@ window.PRODUCTS = [
   {
     "id": 2545,
     "name": "Пакети для сміття  Супер Люкс 240л 10шт 1*20",
-    "price": 90.45,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22908,7 +20363,6 @@ window.PRODUCTS = [
   {
     "id": 2546,
     "name": "Пакети для сміття  Супер Люкс 240л 5шт 1*20",
-    "price": 48.5,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22917,7 +20371,6 @@ window.PRODUCTS = [
   {
     "id": 2547,
     "name": "Пакети для сміття  Супер Люкс 35л 15шт 1*50",
-    "price": 15.91,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22926,7 +20379,6 @@ window.PRODUCTS = [
   {
     "id": 2548,
     "name": "Пакети для сміття  Супер Люкс 60л 10шт 1*50",
-    "price": 15.93,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22935,7 +20387,6 @@ window.PRODUCTS = [
   {
     "id": 2549,
     "name": "Пакети для сміття 120л 10шт Нікі 1*30",
-    "price": 27.2,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22944,7 +20395,6 @@ window.PRODUCTS = [
   {
     "id": 2550,
     "name": "Пакети для сміття 240л 10шт Супер Люкс 1*20",
-    "price": 71.87,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22953,7 +20403,6 @@ window.PRODUCTS = [
   {
     "id": 2551,
     "name": "Пакети для сміття 35л 15шт Нікі 1*50",
-    "price": 11.78,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22962,7 +20411,6 @@ window.PRODUCTS = [
   {
     "id": 2552,
     "name": "Пакети для сміття 35л 30шт Нікі 1*50",
-    "price": 12.65,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22971,7 +20419,6 @@ window.PRODUCTS = [
   {
     "id": 2553,
     "name": "Пакети для сміття 60л 10шт Нікі 1*50",
-    "price": 13.2,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22980,7 +20427,6 @@ window.PRODUCTS = [
   {
     "id": 2554,
     "name": "Пакети для сміття з ручками Эко френдлі 35л 30шт ТМ Помічниця 1*50",
-    "price": 33.23,
     "category": "Хозтовары",
     "type": "Пакети",
     "manufacturer": "Помічниця 1*50",
@@ -22989,7 +20435,6 @@ window.PRODUCTS = [
   {
     "id": 2555,
     "name": "Пакети для сміття Топ Пак 35л (50шт) 1*50",
-    "price": 23.84,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -22998,7 +20443,6 @@ window.PRODUCTS = [
   {
     "id": 2556,
     "name": "Пакеты для мусора с затяжками 35л 15шт Ники 1*50",
-    "price": 18.82,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23007,7 +20451,6 @@ window.PRODUCTS = [
   {
     "id": 2557,
     "name": "Пергамент білий жиростійкий 50м 42см Ассістант 1*32",
-    "price": 119.33,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23016,7 +20459,6 @@ window.PRODUCTS = [
   {
     "id": 2558,
     "name": "Пергамент білий сіліконізований 150м 42см Ассістант 1*12",
-    "price": 305.78,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23025,7 +20467,6 @@ window.PRODUCTS = [
   {
     "id": 2559,
     "name": "Пергамент білий сіліконізований 50м 30см Ассістант 1*48",
-    "price": 105.42,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23034,7 +20475,6 @@ window.PRODUCTS = [
   {
     "id": 2560,
     "name": "Пергамент білий сіліконізований 50м 42см Ассістант 1*30",
-    "price": 127.94,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23043,7 +20483,6 @@ window.PRODUCTS = [
   {
     "id": 2561,
     "name": "Пергамент білий сіліконізований 5м Нікі 1*70",
-    "price": 37.03,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23052,7 +20491,6 @@ window.PRODUCTS = [
   {
     "id": 2562,
     "name": "Пергамент білий сіліконізований 6м 30см Ассістант 1*126",
-    "price": 23.47,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23061,7 +20499,6 @@ window.PRODUCTS = [
   {
     "id": 2563,
     "name": "Пергамент для випічки коричневий  6м Ассістант 1*117",
-    "price": 22.95,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23070,7 +20507,6 @@ window.PRODUCTS = [
   {
     "id": 2564,
     "name": "Плівка харчова 100м 30см Ассістант 1*54",
-    "price": 80.19,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23079,7 +20515,6 @@ window.PRODUCTS = [
   {
     "id": 2565,
     "name": "Плівка харчова 20м 30см Ассістант/Маестро",
-    "price": 23.17,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23088,7 +20523,6 @@ window.PRODUCTS = [
   {
     "id": 2566,
     "name": "Плівка харчова 20м Нікі 1*70",
-    "price": 15.11,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23097,7 +20531,6 @@ window.PRODUCTS = [
   {
     "id": 2567,
     "name": "Плівка харчова 300м 30см Ассістант 1*48",
-    "price": 96.55,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23106,7 +20539,6 @@ window.PRODUCTS = [
   {
     "id": 2568,
     "name": "Плівка харчова 500м 30см Ассістант 1*35",
-    "price": 155.51,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23115,7 +20547,6 @@ window.PRODUCTS = [
   {
     "id": 2569,
     "name": "Рони Бальзам для миття посуду дой-пак 450мл Алое  1*14",
-    "price": 26.93,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23124,7 +20555,6 @@ window.PRODUCTS = [
   {
     "id": 2570,
     "name": "Рони Бальзам для миття посуду дой-пак 450мл Гранат  1*14",
-    "price": 26.93,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23133,7 +20563,6 @@ window.PRODUCTS = [
   {
     "id": 2571,
     "name": "Рони Бальзам для миття посуду дой-пак 450мл Імбир та лайм  1*14",
-    "price": 26.93,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23142,7 +20571,6 @@ window.PRODUCTS = [
   {
     "id": 2572,
     "name": "Рони Гель для унітаза та кахельних поверхонь 1л Квітковий 1*16",
-    "price": 103.19,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23151,7 +20579,6 @@ window.PRODUCTS = [
   {
     "id": 2573,
     "name": "Рони Гель для унітаза та кахельних поверхонь 1л Морський бриз 1*16",
-    "price": 103.19,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23160,7 +20587,6 @@ window.PRODUCTS = [
   {
     "id": 2574,
     "name": "Рони для чищення кухні та індукц. плит розп. 500мл 1*19",
-    "price": 88.89,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23169,7 +20595,6 @@ window.PRODUCTS = [
   {
     "id": 2575,
     "name": "Рони Засіб для миття підлоги 1л Гірська св-ть 1*12",
-    "price": 90.56,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23178,7 +20603,6 @@ window.PRODUCTS = [
   {
     "id": 2576,
     "name": "Рони Засіб для миття підлоги 1л Морська св-ть 1*12",
-    "price": 80.97,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23187,7 +20611,6 @@ window.PRODUCTS = [
   {
     "id": 2577,
     "name": "Рони Засіб для миття посуду AIR 1л Лимон  1*8",
-    "price": 57.75,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23196,7 +20619,6 @@ window.PRODUCTS = [
   {
     "id": 2578,
     "name": "Рони Засіб для миття посуду AIR 1л Яблуко  1*8",
-    "price": 57.75,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23205,7 +20627,6 @@ window.PRODUCTS = [
   {
     "id": 2579,
     "name": "Рони Засіб для миття посуду AIR 500мл Яблуко 1*12",
-    "price": 31.91,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23214,7 +20635,6 @@ window.PRODUCTS = [
   {
     "id": 2580,
     "name": "Рони Крем-мило рідке 450мл дой-пак Алое і йогурт 1*14",
-    "price": 30.37,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23223,7 +20643,6 @@ window.PRODUCTS = [
   {
     "id": 2581,
     "name": "Рони Крем-мило рідке 450мл дой-пак Молоко і ваніль 1*14",
-    "price": 30.37,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23232,7 +20651,6 @@ window.PRODUCTS = [
   {
     "id": 2582,
     "name": "Рони Крем-мило рідке 450мл дой-пак Тропічні мрії 1*14",
-    "price": 30.37,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23241,7 +20659,6 @@ window.PRODUCTS = [
   {
     "id": 2583,
     "name": "Рони Рідина д/чищ. ванної кімнати та душ. кабін 500мл 1*19",
-    "price": 88.06,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23250,7 +20667,6 @@ window.PRODUCTS = [
   {
     "id": 2584,
     "name": "Рукав для запікання 10м 30см в коробці Biscuit 1*77",
-    "price": 28.74,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23259,7 +20675,6 @@ window.PRODUCTS = [
   {
     "id": 2585,
     "name": "Рукав для запікання 10м 30см в коробці Ассістант 1*77",
-    "price": 31.88,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23268,7 +20683,6 @@ window.PRODUCTS = [
   {
     "id": 2586,
     "name": "Рукав для запікання 10м 40см Ассістант 1*150",
-    "price": 36.7,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23277,7 +20691,6 @@ window.PRODUCTS = [
   {
     "id": 2587,
     "name": "Рукав для запікання 3м 30см в коробці Biscuit 1*77",
-    "price": 15.17,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23286,7 +20699,6 @@ window.PRODUCTS = [
   {
     "id": 2588,
     "name": "Рукав для запікання 3м 30см в коробці Ассістант 1*77",
-    "price": 18.07,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23295,7 +20707,6 @@ window.PRODUCTS = [
   {
     "id": 2589,
     "name": "Рукав для запікання 3м Нікі 1*70",
-    "price": 19.76,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23304,7 +20715,6 @@ window.PRODUCTS = [
   {
     "id": 2590,
     "name": "Рукавички резинові госп. (L) ТМ Меркатор 1*50",
-    "price": 36.25,
     "category": "Хозтовары",
     "type": "Рукавички",
     "manufacturer": "Меркатор 1*50",
@@ -23313,7 +20723,6 @@ window.PRODUCTS = [
   {
     "id": 2591,
     "name": "Рукавички резинові госп. (XL) ТМ Нікі 1*300",
-    "price": 20.02,
     "category": "Хозтовары",
     "type": "Рукавички",
     "manufacturer": "Нікі 1*300",
@@ -23322,7 +20731,6 @@ window.PRODUCTS = [
   {
     "id": 2592,
     "name": "Рукавички резинові госп. (М) ТМ Нікі 1*300",
-    "price": 20.02,
     "category": "Хозтовары",
     "type": "Рукавички",
     "manufacturer": "Нікі 1*300",
@@ -23331,7 +20739,6 @@ window.PRODUCTS = [
   {
     "id": 2593,
     "name": "Рушник паперовий білий 2-шаровий (2шт) ТМ Алінт 1*12",
-    "price": 50.0,
     "category": "Хозтовары",
     "type": "Рушник",
     "manufacturer": "Алінт 1*12",
@@ -23340,7 +20747,6 @@ window.PRODUCTS = [
   {
     "id": 2594,
     "name": "Рушник паперовий білий Plus 2-шаровий (1шт) ТМ Алінт 1*6",
-    "price": 79.44,
     "category": "Хозтовары",
     "type": "Рушник",
     "manufacturer": "Алінт 1*6",
@@ -23349,7 +20755,6 @@ window.PRODUCTS = [
   {
     "id": 2595,
     "name": "Салфетка столовая 24*24 белая (100шт) Кролик 1*30",
-    "price": 9.45,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23358,7 +20763,6 @@ window.PRODUCTS = [
   {
     "id": 2596,
     "name": "Серветка барна 1-шар (300шт) 1*10",
-    "price": 39.62,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23367,7 +20771,6 @@ window.PRODUCTS = [
   {
     "id": 2597,
     "name": "Серветка барна 1-шар (300шт) Люкс Кролик про 1*12",
-    "price": 37.97,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23376,7 +20779,6 @@ window.PRODUCTS = [
   {
     "id": 2598,
     "name": "Серветка вологопоглинаюча Стандарт ТМ Нікі 3шт/уп 1*50",
-    "price": 34.49,
     "category": "Хозтовары",
     "type": "Серветка",
     "manufacturer": "Нікі 3шт/уп 1*50",
@@ -23385,7 +20787,6 @@ window.PRODUCTS = [
   {
     "id": 2599,
     "name": "Серветка для прибирання підлоги ТМ Нікі 1*64",
-    "price": 20.83,
     "category": "Хозтовары",
     "type": "Серветка",
     "manufacturer": "Нікі 1*64",
@@ -23394,7 +20795,6 @@ window.PRODUCTS = [
   {
     "id": 2600,
     "name": "Серветка для прибирання універсальна LUX ТМ Нікі 10шт/уп 1*60",
-    "price": 62.39,
     "category": "Хозтовары",
     "type": "Серветка",
     "manufacturer": "Нікі 10шт/уп 1*60",
@@ -23403,7 +20803,6 @@ window.PRODUCTS = [
   {
     "id": 2601,
     "name": "Серветка для прибирання універсальна Стандарт ТМ Нікі 10шт/уп 1*50",
-    "price": 63.95,
     "category": "Хозтовары",
     "type": "Серветка",
     "manufacturer": "Нікі 10шт/уп 1*50",
@@ -23412,7 +20811,6 @@ window.PRODUCTS = [
   {
     "id": 2602,
     "name": "Серветка для прибирання універсальна Стандарт ТМ Нікі 16+4шт 1*30",
-    "price": 119.44,
     "category": "Хозтовары",
     "type": "Серветка",
     "manufacturer": "Нікі 16+4шт 1*30",
@@ -23421,7 +20819,6 @@ window.PRODUCTS = [
   {
     "id": 2603,
     "name": "Серветка для прибирання універсальна Стандарт ТМ Нікі 3шт/уп 1*100",
-    "price": 23.51,
     "category": "Хозтовары",
     "type": "Серветка",
     "manufacturer": "Нікі 3шт/уп 1*100",
@@ -23430,7 +20827,6 @@ window.PRODUCTS = [
   {
     "id": 2604,
     "name": "Серветка мікрофіброва для скла ТМ Нікі 1*100",
-    "price": 28.48,
     "category": "Хозтовары",
     "type": "Серветка",
     "manufacturer": "Нікі 1*100",
@@ -23439,7 +20835,6 @@ window.PRODUCTS = [
   {
     "id": 2605,
     "name": "Серветка мікрофіброва універсальна ТМ Нікі 1*300",
-    "price": 28.67,
     "category": "Хозтовары",
     "type": "Серветка",
     "manufacturer": "Нікі 1*300",
@@ -23448,7 +20843,6 @@ window.PRODUCTS = [
   {
     "id": 2606,
     "name": "Серветка паперова ТМ Сілкен 33*33 2-шарова Новорічний символ мікс (12шт) 1*16",
-    "price": 20.69,
     "category": "Хозтовары",
     "type": "Серветка",
     "manufacturer": "Сілкен 33*33 2-шарова Новорічний символ мікс (12шт) 1*16",
@@ -23457,7 +20851,6 @@ window.PRODUCTS = [
   {
     "id": 2607,
     "name": "Серветка паперова ТМ Сілкен 33*33 2-шарова Новорічні смаколики (12шт) 1*16",
-    "price": 20.69,
     "category": "Хозтовары",
     "type": "Серветка",
     "manufacturer": "Сілкен 33*33 2-шарова Новорічні смаколики (12шт) 1*16",
@@ -23466,7 +20859,6 @@ window.PRODUCTS = [
   {
     "id": 2608,
     "name": "Серветка паперова ТМ Сілкен 33*33 2-шарова Олень та ялиночка (12шт) 1*16",
-    "price": 20.69,
     "category": "Хозтовары",
     "type": "Серветка",
     "manufacturer": "Сілкен 33*33 2-шарова Олень та ялиночка (12шт) 1*16",
@@ -23475,7 +20867,6 @@ window.PRODUCTS = [
   {
     "id": 2609,
     "name": "Серветка паперова ТМ Сілкен 33*33 2-шарова Подаруночки (12шт) 1*16",
-    "price": 20.69,
     "category": "Хозтовары",
     "type": "Серветка",
     "manufacturer": "Сілкен 33*33 2-шарова Подаруночки (12шт) 1*16",
@@ -23484,7 +20875,6 @@ window.PRODUCTS = [
   {
     "id": 2610,
     "name": "Серветка паперова ТМ Сілкен 33*33 2-шарова Різдвяна композиція (12шт) 1*16",
-    "price": 20.69,
     "category": "Хозтовары",
     "type": "Серветка",
     "manufacturer": "Сілкен 33*33 2-шарова Різдвяна композиція (12шт) 1*16",
@@ -23493,7 +20883,6 @@ window.PRODUCTS = [
   {
     "id": 2611,
     "name": "Серветка паперова ТМ Сілкен 33*33 2-шарова Сніговики зі сніжками (12шт) 1*16",
-    "price": 20.69,
     "category": "Хозтовары",
     "type": "Серветка",
     "manufacturer": "Сілкен 33*33 2-шарова Сніговики зі сніжками (12шт) 1*16",
@@ -23502,7 +20891,6 @@ window.PRODUCTS = [
   {
     "id": 2612,
     "name": "Серветка столова 23*22 біла 40шт Лорена 1*10",
-    "price": 7.1,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23511,7 +20899,6 @@ window.PRODUCTS = [
   {
     "id": 2613,
     "name": "Серветка универсальна Standart ТМ Нікі 3шт/уп 1*150",
-    "price": 20.55,
     "category": "Хозтовары",
     "type": "Серветка",
     "manufacturer": "Нікі 3шт/уп 1*150",
@@ -23520,7 +20907,6 @@ window.PRODUCTS = [
   {
     "id": 2614,
     "name": "Скребки кух. пластикові Лонг лайф ТМ Нікі 2шт/уп 1*200",
-    "price": 20.68,
     "category": "Хозтовары",
     "type": "Скребки",
     "manufacturer": "Нікі 2шт/уп 1*200",
@@ -23529,7 +20915,6 @@ window.PRODUCTS = [
   {
     "id": 2615,
     "name": "Скребки фіброві Рейнбов 6шт/уп Нікі 1*216",
-    "price": 25.96,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23538,7 +20923,6 @@ window.PRODUCTS = [
   {
     "id": 2616,
     "name": "Скребок кухонний металевий Вельвет (2шт) ТМ Нікі 1*150",
-    "price": 19.28,
     "category": "Хозтовары",
     "type": "Скребок",
     "manufacturer": "Нікі 1*150",
@@ -23547,7 +20931,6 @@ window.PRODUCTS = [
   {
     "id": 2617,
     "name": "Скребок кухонний металевий Вельвет (3шт) ТМ Нікі 1*100",
-    "price": 27.02,
     "category": "Хозтовары",
     "type": "Скребок",
     "manufacturer": "Нікі 1*100",
@@ -23556,7 +20939,6 @@ window.PRODUCTS = [
   {
     "id": 2618,
     "name": "Скребок кухонний металевий на картоні ТМ Нікі 1*240",
-    "price": 10.42,
     "category": "Хозтовары",
     "type": "Скребок",
     "manufacturer": "Нікі 1*240",
@@ -23565,7 +20947,6 @@ window.PRODUCTS = [
   {
     "id": 2619,
     "name": "Скребок кухонний металевий ТМ Нікі 1шт/уп",
-    "price": 7.57,
     "category": "Хозтовары",
     "type": "Скребок",
     "manufacturer": "Нікі 1шт/уп",
@@ -23574,7 +20955,6 @@ window.PRODUCTS = [
   {
     "id": 2620,
     "name": "Скребок кухонний на планшеті металевий ВЕЛЬВЕТ МАКС  1шт/уп",
-    "price": 11.68,
     "category": "Хозтовары",
     "type": "Скребок",
     "manufacturer": "АКС  1шт/уп",
@@ -23583,7 +20963,6 @@ window.PRODUCTS = [
   {
     "id": 2621,
     "name": "Скребок металевий ТМ Окей",
-    "price": 7.38,
     "category": "Хозтовары",
     "type": "Скребок",
     "manufacturer": "Окей",
@@ -23592,7 +20971,6 @@ window.PRODUCTS = [
   {
     "id": 2622,
     "name": "Трубочка алкогольна кольорова 12,5см (500шт)",
-    "price": 51.11,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23601,7 +20979,6 @@ window.PRODUCTS = [
   {
     "id": 2623,
     "name": "Трубочка Артистик цветная 26,5см (100 шт)",
-    "price": 48.99,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23610,7 +20987,6 @@ window.PRODUCTS = [
   {
     "id": 2624,
     "name": "Трубочка Артистик черная 26,5см (100 шт)",
-    "price": 48.99,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23619,7 +20995,6 @@ window.PRODUCTS = [
   {
     "id": 2625,
     "name": "Трубочка Коктельна кольорова 20,5см (200шт) 1*60",
-    "price": 41.69,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23628,7 +21003,6 @@ window.PRODUCTS = [
   {
     "id": 2626,
     "name": "Трубочка Коктельна кольорова 21см (20шт) 1*200",
-    "price": 12.58,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23637,7 +21011,6 @@ window.PRODUCTS = [
   {
     "id": 2627,
     "name": "Трубочка Фреш кольорова 21см d 6,8мм (500шт)",
-    "price": 146.37,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23646,7 +21019,6 @@ window.PRODUCTS = [
   {
     "id": 2628,
     "name": "Трубочка Фреш прозора 21см (15шт)",
-    "price": 12.57,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23655,7 +21027,6 @@ window.PRODUCTS = [
   {
     "id": 2629,
     "name": "Трубочка Фреш цветная с лопаткой 20см (100шт)",
-    "price": 47.92,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23664,7 +21035,6 @@ window.PRODUCTS = [
   {
     "id": 2630,
     "name": "Трубочка Фреш чёрная 21см (500шт)",
-    "price": 83.33,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23673,7 +21043,6 @@ window.PRODUCTS = [
   {
     "id": 2631,
     "name": "Туалетная бумага Биг Гейм Кролик 1*9",
-    "price": 6.78,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23682,7 +21051,6 @@ window.PRODUCTS = [
   {
     "id": 2632,
     "name": "Туалетная бумага Кролик PRO Медиум+ Гильза 1*9",
-    "price": 9.24,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23691,7 +21059,6 @@ window.PRODUCTS = [
   {
     "id": 2633,
     "name": "Туалетная бумага Куб с гильзой Кролик 1*8",
-    "price": 2.88,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23700,7 +21067,6 @@ window.PRODUCTS = [
   {
     "id": 2634,
     "name": "Туалетний папір білий тришаровий Бузок (4шт) ТМ Алінт 1*16",
-    "price": 50.56,
     "category": "Хозтовары",
     "type": "Туалетний",
     "manufacturer": "Алінт 1*16",
@@ -23709,7 +21075,6 @@ window.PRODUCTS = [
   {
     "id": 2635,
     "name": "Туалетний папір білий тришаровий Велвет тач (4шт) ТМ Алінт 1*16",
-    "price": 50.56,
     "category": "Хозтовары",
     "type": "Туалетний",
     "manufacturer": "Алінт 1*16",
@@ -23718,7 +21083,6 @@ window.PRODUCTS = [
   {
     "id": 2636,
     "name": "Туалетний папір білий тришаровий Персик (4шт) ТМ Алінт 1*16",
-    "price": 50.56,
     "category": "Хозтовары",
     "type": "Туалетний",
     "manufacturer": "Алінт 1*16",
@@ -23727,7 +21091,6 @@ window.PRODUCTS = [
   {
     "id": 2637,
     "name": "Туалетний папір Кролик- Згущенка 1*10",
-    "price": 10.22,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23736,7 +21099,6 @@ window.PRODUCTS = [
   {
     "id": 2638,
     "name": "Фольга алюм. 10м 30см Ассістант 1*135",
-    "price": 29.9,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23745,7 +21107,6 @@ window.PRODUCTS = [
   {
     "id": 2639,
     "name": "Фольга алюм. 10м 30см+Плівка харчова для продуктів 20м*30см Нікі1*135",
-    "price": 68.19,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23754,7 +21115,6 @@ window.PRODUCTS = [
   {
     "id": 2640,
     "name": "Фольга алюм. 10м 45см Ассістант 1*49",
-    "price": 54.05,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23763,7 +21123,6 @@ window.PRODUCTS = [
   {
     "id": 2641,
     "name": "Фольга алюм. 150м 30см Ассістант 1*54",
-    "price": 163.27,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23772,7 +21131,6 @@ window.PRODUCTS = [
   {
     "id": 2642,
     "name": "Фольга алюм. 150м 45см Ассістант 1*42",
-    "price": 235.74,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23781,7 +21139,6 @@ window.PRODUCTS = [
   {
     "id": 2643,
     "name": "Фольга алюм. 50м 30см Ассістант 1*70",
-    "price": 78.36,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хаусхолд",
@@ -23790,7 +21147,6 @@ window.PRODUCTS = [
   {
     "id": 2644,
     "name": "Білизна ДоДому 0,9л 1*12",
-    "price": 23.87,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -23799,7 +21155,6 @@ window.PRODUCTS = [
   {
     "id": 2645,
     "name": "Вінтаж Ватні палички 100шт поліетилен 1*50",
-    "price": 22.01,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -23808,7 +21163,6 @@ window.PRODUCTS = [
   {
     "id": 2646,
     "name": "Вінтаж Ватні палички 200шт поліетилен 1*50",
-    "price": 40.51,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -23817,7 +21171,6 @@ window.PRODUCTS = [
   {
     "id": 2647,
     "name": "Вінтаж Диски ватні 150шт 1*30",
-    "price": 60.04,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -23826,7 +21179,6 @@ window.PRODUCTS = [
   {
     "id": 2648,
     "name": "Вушні палички дерево (100шт) 1*20",
-    "price": 8.67,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -23835,7 +21187,6 @@ window.PRODUCTS = [
   {
     "id": 2649,
     "name": "Вушні палички дерево (80шт) 1*24",
-    "price": 5.81,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -23844,7 +21195,6 @@ window.PRODUCTS = [
   {
     "id": 2650,
     "name": "Губка кух. (5шт) Піна Супер чойз 1*80",
-    "price": 19.27,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -23853,7 +21203,6 @@ window.PRODUCTS = [
   {
     "id": 2651,
     "name": "Губка кух. (5шт) Піна ТОП ПАК 1*80",
-    "price": 27.64,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -23862,7 +21211,6 @@ window.PRODUCTS = [
   {
     "id": 2652,
     "name": "Зубочистка (12 шт)",
-    "price": 7.63,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -23871,7 +21219,6 @@ window.PRODUCTS = [
   {
     "id": 2653,
     "name": "Їжак для посуду (3в1) 30г",
-    "price": 14.39,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -23880,7 +21227,6 @@ window.PRODUCTS = [
   {
     "id": 2654,
     "name": "Мийка скребок метал. на планшеті Кузя",
-    "price": 15.26,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -23889,7 +21235,6 @@ window.PRODUCTS = [
   {
     "id": 2655,
     "name": "Мило госп. Запоріжжя 72% 150г 1*128",
-    "price": 18.35,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -23898,7 +21243,6 @@ window.PRODUCTS = [
   {
     "id": 2656,
     "name": "Мило госп. Запоріжжя 72% 200г 1*48",
-    "price": 24.2,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -23907,7 +21251,6 @@ window.PRODUCTS = [
   {
     "id": 2657,
     "name": "Мило госп. Запоріжжя 72% 300г 1*64",
-    "price": 38.61,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -23916,7 +21259,6 @@ window.PRODUCTS = [
   {
     "id": 2658,
     "name": "Мішки д/сміття ТОР 120л/10шт 1*30",
-    "price": 61.88,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -23925,7 +21267,6 @@ window.PRODUCTS = [
   {
     "id": 2659,
     "name": "Мішки д/сміття ТОР 160л/10шт 1*25",
-    "price": 92.72,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -23934,7 +21275,6 @@ window.PRODUCTS = [
   {
     "id": 2660,
     "name": "Мішки д/сміття ТОР 35л/15шт 1*50",
-    "price": 29.38,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -23943,7 +21283,6 @@ window.PRODUCTS = [
   {
     "id": 2661,
     "name": "Мішки д/сміття ТОР 60л/10шт 1*50",
-    "price": 30.9,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -23952,7 +21291,6 @@ window.PRODUCTS = [
   {
     "id": 2662,
     "name": "Мочалка мет. на аркуші Маестро/Перфетто 1*126",
-    "price": 14.67,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -23961,7 +21299,6 @@ window.PRODUCTS = [
   {
     "id": 2663,
     "name": "Пакет для сміття 35л Кузя 15шт з Зав'язками",
-    "price": 33.33,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -23970,7 +21307,6 @@ window.PRODUCTS = [
   {
     "id": 2664,
     "name": "Пергамент 29/50м Білий Сілікон Топ Пак 1*16",
-    "price": 167.75,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -23979,7 +21315,6 @@ window.PRODUCTS = [
   {
     "id": 2665,
     "name": "Пергамент Супер чойс силікон білий 29см/6м 1*70",
-    "price": 17.99,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -23988,7 +21323,6 @@ window.PRODUCTS = [
   {
     "id": 2666,
     "name": "Пергамент Супер чойс силікон коричневий 29см/6м ГОСТ 1*60",
-    "price": 18.65,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -23997,7 +21331,6 @@ window.PRODUCTS = [
   {
     "id": 2667,
     "name": "Прищіпка \"Крокодил\" (20 шт)",
-    "price": 46.15,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -24006,7 +21339,6 @@ window.PRODUCTS = [
   {
     "id": 2668,
     "name": "Терморукав 3м/29см БОХ (ЭКО) 1*60",
-    "price": 12.86,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -24015,7 +21347,6 @@ window.PRODUCTS = [
   {
     "id": 2669,
     "name": "Терморукав 3м/40см БОХ (ЭКО) 1*36",
-    "price": 16.72,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -24024,7 +21355,6 @@ window.PRODUCTS = [
   {
     "id": 2670,
     "name": "Фольга аллюм. Еко 29см/10м 1*80",
-    "price": 17.99,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -24033,7 +21363,6 @@ window.PRODUCTS = [
   {
     "id": 2671,
     "name": "Фольга аллюм. Еко 29см/20м 1*70",
-    "price": 28.28,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -24042,7 +21371,6 @@ window.PRODUCTS = [
   {
     "id": 2672,
     "name": "Фольга аллюм. Супер чойз 28см/50м 1*25",
-    "price": 114.4,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
@@ -24051,7 +21379,6 @@ window.PRODUCTS = [
   {
     "id": 2673,
     "name": "Фольга Професійна аллюм. 29см/20м 30мкм Топ Пак 1*25",
-    "price": 213.18,
     "category": "Хозтовары",
     "type": "Хозтовары",
     "manufacturer": "Хозяйка",
