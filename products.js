@@ -4910,7 +4910,7 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Консерви рибні",
     "manufacturer": "Аквамарін",
-    "image": ""
+    "image": "https://img.auchan.ua/rx/q_90,ofmt_webp,w_460,h_460/auchan.ua/media/catalog/product/e/f/efc91ad28a6f3c7343e88832a20aa61a2d86b96d4fad282b7fa56a407e1500c9.jpeg"
   },
   {
     "id": 615,
