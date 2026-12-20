@@ -1,0 +1,56 @@
+name: Product image agent
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "How many products to inspect (0 = ALL products)"
+        required: false
+        default: "0"
+      retry:
+        description: "Retry products where no photo was found before (true/false)"
+        required: false
+        default: "false"
+  schedule:
+    - cron: "23 4 * * 1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: product-image-agent
+  cancel-in-progress: false
+
+jobs:
+  find-product-images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip && pip install -r scripts/requirements-images.txt
+      - name: Find product images
+        run: |
+          ARGS="--limit ${{ github.event.inputs.limit || '100' }}"
+          if [ "${{ github.event.inputs.retry }}" = "true" ]; then ARGS="$ARGS --retry"; fi
+          python scripts/product_image_agent.py $ARGS
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add products.js image-review.json assets/products
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Add product images and source metadata"
+            git pull --rebase origin "${{ github.ref_name }}" || true
+            git push
+          fi
