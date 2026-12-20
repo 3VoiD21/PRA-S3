@@ -130,3 +130,21 @@ def write_review(items):
     queue=[{"id":p.get("id"),"name":p.get("name"),"manufacturer":p.get("manufacturer",""),"category":p.get("category"),"type":p.get("type"),"reason":p.get("imageReviewReason","missing_manufacturer"),"status":"needs_manual_review"} for p in items if p.get("imageStatus")=="needs_manual_review" or (not p.get("manufacturer") and not p.get("image"))]
     data={"generatedAt":time.strftime("%Y-%m-%dT%H:%M:%SZ",time.gmtime()),"summary":{"totalProducts":len(items),"reviewCount":len(queue),"withImages":sum(bool(p.get("image")) for p in items),"officialImages":sum(p.get("imageSourceType")=="official" for p in items),"unofficialImages":sum(p.get("imageSourceType")=="unofficial" for p in items)},"items":queue}
     REVIEW.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+def main():
+    ap=argparse.ArgumentParser(); ap.add_argument("--limit",type=int,default=0,help="0 = все товары"); ap.add_argument("--retry",action="store_true",help="повторить товары, где фото уже не нашлось"); args=ap.parse_args()
+    items=load_products(); domains=json.loads(DOMAINS.read_text(encoding="utf-8")) if DOMAINS.exists() else {}
+    todo=[p for p in items if not p.get("image") and p.get("manufacturer") and (args.retry or p.get("imageStatus")!="needs_manual_review")]
+    if args.limit>0: todo=todo[:args.limit]
+    counts={}
+    for n,p in enumerate(todo,1):
+        print(f'[{n}/{len(todo)}] {p.get("id")}: {p.get("name")}',flush=True)
+        result=process(p,domains); counts[result]=counts.get(result,0)+1; time.sleep(1)
+        if n%25==0:
+            save_products(items); write_review(items); print("checkpoint saved:",json.dumps(counts,ensure_ascii=False),flush=True)
+    for p in items:
+        if not p.get("manufacturer") and not p.get("image"):
+            p["imageStatus"]="needs_manual_review"; p["imageReviewReason"]="missing_manufacturer"
+    save_products(items); write_review(items)
+    print("Summary:",json.dumps(counts,ensure_ascii=False))
+
+if __name__=="__main__": main()
