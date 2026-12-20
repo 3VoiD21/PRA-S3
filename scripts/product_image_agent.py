@@ -43,9 +43,14 @@ def discover_pages(p,domains):
     brand=str(p.get("manufacturer") or "").strip()
     if not brand: return []
     q=f'{brand} {p.get("name","")} {p.get("type","")} product'
-    try: results=list(DDGS().text(q,max_results=10,safesearch="moderate"))
-    except Exception as e:
-        print(f"Search error for {p.get('id')}: {e}",file=sys.stderr); return []
+    results=[]
+    for attempt in (1,2):
+        try: results=list(DDGS().text(q,max_results=10,safesearch="moderate")); break
+        except Exception as e:
+            msg=str(e)
+            if attempt==1 and ("limit" in msg.lower() or "202" in msg or "429" in msg):
+                print(f"Search limit for {p.get('id')}, pause 30s",file=sys.stderr); time.sleep(30); continue
+            print(f"Search error for {p.get('id')}: {e}",file=sys.stderr); return []
     official_pages=[]; shops=[]
     wanted=words(p.get("name",""))|words(p.get("type",""))
     for r in results:
@@ -94,7 +99,9 @@ def get_image(url):
             chunks.append(c)
         data=b"".join(chunks); im=Image.open(io.BytesIO(data)); im.verify()
         im=Image.open(io.BytesIO(data)).convert("RGB")
-        return im if im.width>=220 and im.height>=220 else None
+        if im.width<220 or im.height<220: return None
+        im.thumbnail((900,900))
+        return im
     except Exception: return None
 
 def process(p,domains):
@@ -123,19 +130,3 @@ def write_review(items):
     queue=[{"id":p.get("id"),"name":p.get("name"),"manufacturer":p.get("manufacturer",""),"category":p.get("category"),"type":p.get("type"),"reason":p.get("imageReviewReason","missing_manufacturer"),"status":"needs_manual_review"} for p in items if p.get("imageStatus")=="needs_manual_review" or (not p.get("manufacturer") and not p.get("image"))]
     data={"generatedAt":time.strftime("%Y-%m-%dT%H:%M:%SZ",time.gmtime()),"summary":{"totalProducts":len(items),"reviewCount":len(queue),"withImages":sum(bool(p.get("image")) for p in items),"officialImages":sum(p.get("imageSourceType")=="official" for p in items),"unofficialImages":sum(p.get("imageSourceType")=="unofficial" for p in items)},"items":queue}
     REVIEW.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-
-def main():
-    ap=argparse.ArgumentParser(); ap.add_argument("--limit",type=int,default=50); args=ap.parse_args()
-    items=load_products(); domains=json.loads(DOMAINS.read_text(encoding="utf-8")) if DOMAINS.exists() else {}
-    todo=[p for p in items if not p.get("image") and p.get("manufacturer")][:max(1,min(args.limit,250))]
-    counts={}
-    for n,p in enumerate(todo,1):
-        print(f'[{n}/{len(todo)}] {p.get("id")}: {p.get("name")}')
-        result=process(p,domains); counts[result]=counts.get(result,0)+1; time.sleep(1)
-    for p in items:
-        if not p.get("manufacturer") and not p.get("image"):
-            p["imageStatus"]="needs_manual_review"; p["imageReviewReason"]="missing_manufacturer"
-    save_products(items); write_review(items)
-    print("Summary:",json.dumps(counts,ensure_ascii=False))
-
-if __name__=="__main__": main()
