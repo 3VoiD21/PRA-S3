@@ -6,9 +6,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
-    "image": "",
-    "imageStatus": "needs_manual_review",
-    "imageReviewReason": "no_verified_product_image_found"
+    "image": "assets/products/1-boroshno-tm-amina-50kg-amina.webp",
+    "imageStatus": "found",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1842740835-muka-amina-50kg.html",
+    "imageSourceImageUrl": "https://images.prom.ua/4510184764_w700_h500_muka-amina-50kg.jpg",
+    "imageSourceDomain": "prom.ua"
   },
   {
     "id": 2,
@@ -26,9 +29,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
-    "image": "",
-    "imageStatus": "needs_manual_review",
-    "imageReviewReason": "no_verified_product_image_found"
+    "image": "assets/products/3-boroshno-v-g-tm-amina-25kg.webp",
+    "imageStatus": "found",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1842756015-muka-amina-25kg.html",
+    "imageSourceImageUrl": "https://images.prom.ua/4510840480_w700_h500_muka-amina-25kg.jpg",
+    "imageSourceDomain": "prom.ua"
   },
   {
     "id": 4,
@@ -49,9 +55,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
-    "image": "",
-    "imageStatus": "needs_manual_review",
-    "imageReviewReason": "no_verified_product_image_found"
+    "image": "assets/products/5-boroshno-v-g-tm-amina-2kg-1-8.webp",
+    "imageStatus": "found",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://obzhora.ua/product/boroshno-amina-2kh-pshenychne-vh",
+    "imageSourceImageUrl": "https://obzhora.ua/storage/media/cache/products/import/1969623/3ea9237a-2bfc-4945-9f82-7f749ba06d87.webp",
+    "imageSourceDomain": "obzhora.ua"
   },
   {
     "id": 6,
@@ -213,9 +222,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": "",
-    "imageStatus": "needs_manual_review",
-    "imageReviewReason": "no_verified_product_image_found"
+    "image": "assets/products/19-makaroni-tm-amina-1kg-rizhki-krupni-1-10.webp",
+    "imageStatus": "found",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.facebook.com/people/Аміна-виробник-борошна/61557631336810/",
+    "imageSourceImageUrl": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-1/434279374_1850935495422805_5107220526214062886_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1442&ctp=s960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=N6XxOJd8jREQ7kNvwH5YiQc&_nc_oc=AdrJcOEJ77PpInfrQvHMDSU2hBzQtxO0h9bfeih4LadKccTg2nkq4aZCIzWbY5bXVTk&_nc_zt=24&_nc_ht=scontent-dfw5-1.xx&_nc_gid=ivxad0ScHF6xcE2wJ2wiDQ&_nc_ss=7b30f&oh=00_AQV94KRRDJSRD2KUCnJTNl6yf9KraCbrZPYtnaHDV5iPxQ&oe=6B2E1837",
+    "imageSourceDomain": "www.facebook.com"
   },
   {
     "id": 20,
@@ -223,9 +235,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": "",
-    "imageStatus": "needs_manual_review",
-    "imageReviewReason": "no_verified_product_image_found"
+    "image": "assets/products/20-makaroni-tm-amina-1kg-rizhki-krucheni-1-10.webp",
+    "imageStatus": "found",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.facebook.com/people/Аміна-виробник-борошна/61557631336810/",
+    "imageSourceImageUrl": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-1/434279374_1850935495422805_5107220526214062886_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1442&ctp=s960x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3ab345&_nc_ohc=N6XxOJd8jREQ7kNvwH5YiQc&_nc_oc=AdrJcOEJ77PpInfrQvHMDSU2hBzQtxO0h9bfeih4LadKccTg2nkq4aZCIzWbY5bXVTk&_nc_zt=24&_nc_ht=scontent-dfw5-1.xx&_nc_gid=rApETCIBx5EveiJZ9yaNhw&_nc_ss=7b30f&oh=00_AQVwOMAHV3j_QWljbP2gMg0bIO35v9dfIzaIu_P_fS4amA&oe=6B2E1837",
+    "imageSourceDomain": "www.facebook.com"
   },
   {
     "id": 21,
@@ -233,9 +248,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": "",
-    "imageStatus": "needs_manual_review",
-    "imageReviewReason": "no_verified_product_image_found"
+    "image": "assets/products/21-makaroni-tm-amina-1kg-rizhki-malen-ki-1-10.webp",
+    "imageStatus": "found",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1836563803-makarony-amina-assortimente.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6710939183_w700_h500_makarony-amina-v.jpg",
+    "imageSourceDomain": "prom.ua"
   },
   {
     "id": 22,
@@ -256,9 +274,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": "",
-    "imageStatus": "needs_manual_review",
-    "imageReviewReason": "no_verified_product_image_found"
+    "image": "assets/products/23-makaroni-tm-amina-1kg-spiral-ki-1-10.webp",
+    "imageStatus": "found",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/p1766589229-makarony-1kg-amina.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6710939183_w700_h500_makarony-1kg-amina.jpg",
+    "imageSourceDomain": "prom.ua"
   },
   {
     "id": 24,
@@ -266,9 +287,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": "",
-    "imageStatus": "needs_manual_review",
-    "imageReviewReason": "no_verified_product_image_found"
+    "image": "assets/products/24-makaroni-tm-amina-1kg-khvil-ka-1-10.webp",
+    "imageStatus": "found",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/p1760465564-muka-amina-1kg.html",
+    "imageSourceImageUrl": "https://images.prom.ua/4240349679_w700_h500_muka-amina-1kg.jpg",
+    "imageSourceDomain": "prom.ua"
   },
   {
     "id": 25,
@@ -338,9 +362,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": "",
-    "imageStatus": "needs_manual_review",
-    "imageReviewReason": "no_verified_product_image_found"
+    "image": "assets/products/30-makaroni-tm-amina-3kg-rizhok-kruchenii.webp",
+    "imageStatus": "found",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1836563803-makarony-amina-assortimente.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6710939183_w700_h500_makarony-amina-v.jpg",
+    "imageSourceDomain": "prom.ua"
   },
   {
     "id": 31,
@@ -436,9 +463,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": "",
-    "imageStatus": "needs_manual_review",
-    "imageReviewReason": "no_verified_product_image_found"
+    "image": "assets/products/38-makaroni-tm-amina-5kg-pero.webp",
+    "imageStatus": "found",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1760544111-muka-amina-5kg.html",
+    "imageSourceImageUrl": "https://images.prom.ua/4240711450_w700_h500_muka-amina-5kg.jpg",
+    "imageSourceDomain": "prom.ua"
   },
   {
     "id": 39,
@@ -534,9 +564,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": "",
-    "imageStatus": "needs_manual_review",
-    "imageReviewReason": "no_verified_product_image_found"
+    "image": "assets/products/46-makaroni-tm-amina-5kg-spiral-ki.webp",
+    "imageStatus": "found",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1836563803-makarony-amina-assortimente.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6710939183_w700_h500_makarony-amina-v.jpg",
+    "imageSourceDomain": "prom.ua"
   },
   {
     "id": 47,
@@ -564,9 +597,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Mars",
-    "image": "",
-    "imageStatus": "needs_manual_review",
-    "imageReviewReason": "no_verified_product_image_found"
+    "image": "assets/products/49-batonchik-mars-1-1-maks-70g-1-24.webp",
+    "imageStatus": "found",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ru.wikipedia.org/wiki/Mars_(батончик)",
+    "imageSourceImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2023_Baton_Mars_%282%29.jpg/1280px-2023_Baton_Mars_%282%29.jpg?utm_source=ru.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "imageSourceDomain": "ru.wikipedia.org"
   },
   {
     "id": 50,
@@ -587,7 +623,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Snickers",
-    "image": ""
+    "image": "assets/products/51-batonchik-snikers-50g-1-40.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://www.snickers.ua/portfolio/SnickersStandard",
+    "imageSourceImageUrl": "https://www.snickers.ua/sites/g/files/fnmzdf996/files/2022-09/snk-standard.png",
+    "imageSourceDomain": "www.snickers.ua",
+    "imageStatus": "found"
   },
   {
     "id": 52,
@@ -595,7 +636,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Snickers",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 53,
@@ -603,7 +646,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Twix",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 54,
@@ -611,7 +656,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Twix",
-    "image": ""
+    "image": "assets/products/54-batonchik-tviks-mol-50g-1-32-160.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://www.twix.com/ua/products/twix",
+    "imageSourceImageUrl": "https://www.twix.com/ua/sites/g/files/fnmzdf1026/files/2022-09/item-7%20%281%29.png",
+    "imageSourceDomain": "www.twix.com",
+    "imageStatus": "found"
   },
   {
     "id": 55,
@@ -619,7 +669,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Bounty",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 56,
@@ -627,7 +679,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Bounty",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 57,
@@ -635,7 +689,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Мілкі Вей",
-    "image": ""
+    "image": "assets/products/57-batonchik-milki-vei-sufle-21-5gr-60.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/batonchik-milky-way-shokoladnyy-s-molochnym-sufle-21-5-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/127119",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 58,
@@ -643,7 +702,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/58-batonchik-roshen-double-peanuts-39g-mol-shok-z-a.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/ru/product/batoncik-39-g-rosen-double-peanuts-molocnij-sokolad-z-arahisom-mup",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/113361/catalog_product_main_113361.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 59,
@@ -651,7 +715,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/59-batonchik-roshen-38g-z-arakhisovoiu-nachinkoiu-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://romus.ua/produkti-harchuvannja/cukor-vershki-solodoschi/batonchyk-shokoladnyii-roshen-z-arahisovoyu-nachynkoyu-38-g-632259.html",
+    "imageSourceImageUrl": "https://romus.ua/image/cache/catalog/products/632259_1-500x500.jpg",
+    "imageSourceDomain": "romus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 60,
@@ -659,7 +728,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/60-batonchik-roshen-38g-karamel-1-30-180.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.russiantable.com/ru/products/chocolate-bar-with-caramel-filling-roshen-40g-1-41-oz",
+    "imageSourceImageUrl": "http://www.russiantable.com/cdn/shop/files/russian-food-07.jpg?v=1708546481",
+    "imageSourceDomain": "www.russiantable.com",
+    "imageStatus": "found"
   },
   {
     "id": 61,
@@ -667,7 +741,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 62,
@@ -675,7 +751,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 63,
@@ -683,7 +761,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/63-batonchik-roshen-38g-shokolad-roshen-1-30-180.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tabletki.ua/uk/Roshen-Батон/1071859/",
+    "imageSourceImageUrl": "https://root.cdntbl.com/img/goods/d6aa5d72-3cc8-11ee-bae1-000c293d1d23/1/img_0.webp?v=AAAAAApysQo",
+    "imageSourceDomain": "tabletki.ua",
+    "imageStatus": "found"
   },
   {
     "id": 64,
@@ -741,7 +824,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Sprite",
-    "image": ""
+    "image": "assets/products/69-sprait-0-33l-z-b-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.an-2.com.ua/uk/product/napii-gazovanii-sprite-sprait-zb-033l/",
+    "imageSourceImageUrl": "https://files.getorder.biz/product/433112/image/882/1200/630/433112.webp?v=2026121413",
+    "imageSourceDomain": "www.an-2.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 70,
@@ -749,7 +837,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Sprite",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 71,
@@ -757,7 +847,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Sprite",
-    "image": ""
+    "image": "assets/products/71-sprait-0-75l-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://milkdiller.ua/soki-ta-napoji/gazovani-napoji/napij-gazovanij-sprajt-0-75-pet-12sht-v-up-",
+    "imageSourceImageUrl": "https://milkdiller.ua/image/catalog/1c/catalogimages/Sprite075.png",
+    "imageSourceDomain": "milkdiller.ua",
+    "imageStatus": "found"
   },
   {
     "id": 72,
@@ -765,7 +860,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Sprite",
-    "image": ""
+    "image": "assets/products/72-sprait-1-75l-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://okwine.ua/ua/product/napij-sprite-pet-175l",
+    "imageSourceImageUrl": "https://okwine.ua/files/product/6491b4bb01c7779ef223813e/napij-sprite-pet-175l_9.jpg",
+    "imageSourceDomain": "okwine.ua",
+    "imageStatus": "found"
   },
   {
     "id": 73,
@@ -773,7 +873,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Fanta",
-    "image": ""
+    "image": "assets/products/73-fanta-oranzh-0-33l-z-b-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://okwine.ua/ua/product/fanta-fanta-apelsin-zh-b-0-33l",
+    "imageSourceImageUrl": "https://okwine.ua/files/product/61b345336ebb0c2d53db5bdf/fanta-fanta-apelsin-zh-b-0-33l_8.jpg",
+    "imageSourceDomain": "okwine.ua",
+    "imageStatus": "found"
   },
   {
     "id": 74,
@@ -781,7 +886,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Fanta",
-    "image": ""
+    "image": "assets/products/74-fanta-oranzh-0-5l-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://milkdiller.ua/soki-ta-napoji/gazovani-napoji/napij-fanta-oranzh-0-5l-pet-12-sht-v-up",
+    "imageSourceImageUrl": "https://milkdiller.ua/image/catalog/1c/catalogimages/fantaorang.png",
+    "imageSourceDomain": "milkdiller.ua",
+    "imageStatus": "found"
   },
   {
     "id": 75,
@@ -789,7 +899,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Fanta",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 76,
@@ -797,7 +909,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Fanta",
-    "image": ""
+    "image": "assets/products/76-fanta-oranzh-1-25l-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/uk/products/napii-fanta-1250ml--05449000323811/",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/67d2b9483e684808a0dfb94e38bef9b6/1712733767-s350x350.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 77,
@@ -805,7 +922,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Fanta",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 78,
@@ -813,7 +932,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Швепс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 79,
@@ -821,7 +942,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Швепс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 80,
@@ -829,7 +952,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Швепс",
-    "image": ""
+    "image": "assets/products/80-voda-shveps-0-330-ml-zh-b-mokhito-sil-nogaz-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.pureshop.bg/produkt/napitki/bezalkoholni-napitki/швепс-мохито-0-330-л/",
+    "imageSourceImageUrl": "https://www.pureshop.bg/wp-content/uploads/2026/07/meta-banner-png.png",
+    "imageSourceDomain": "www.pureshop.bg",
+    "imageStatus": "found"
   },
   {
     "id": 81,
@@ -837,7 +965,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Швепс",
-    "image": ""
+    "image": "assets/products/81-voda-shveps-0-330ml-zh-b-limon-sil-nogaz-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/shveps-limon",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-mpic/4887676/img_id4502451122207611599.jpeg/orig",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 82,
@@ -845,7 +978,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Швепс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 83,

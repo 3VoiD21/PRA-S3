@@ -1,43 +1,16 @@
 {
-  "generatedAt": "2026-12-20T20:09:01Z",
+  "generatedAt": "2026-12-20T21:11:56Z",
   "summary": {
     "totalProducts": 2673,
     "reviewCount": 765,
-    "withImages": 28,
-    "officialImages": 0,
-    "unofficialImages": 27
+    "withImages": 55,
+    "officialImages": 2,
+    "unofficialImages": 52
   },
   "items": [
     {
-      "id": 1,
-      "name": "Борошно  ТМ \"Аміна\" 50кг Аміна",
-      "manufacturer": "Аміна",
-      "category": "Бакалея",
-      "type": "Борошно",
-      "reason": "no_verified_product_image_found",
-      "status": "needs_manual_review"
-    },
-    {
       "id": 2,
       "name": "Борошно в/г ТМ \"Аміна\"  10кг",
-      "manufacturer": "Аміна",
-      "category": "Бакалея",
-      "type": "Борошно",
-      "reason": "no_verified_product_image_found",
-      "status": "needs_manual_review"
-    },
-    {
-      "id": 3,
-      "name": "Борошно в/г ТМ \"Аміна\"  25кг",
-      "manufacturer": "Аміна",
-      "category": "Бакалея",
-      "type": "Борошно",
-      "reason": "no_verified_product_image_found",
-      "status": "needs_manual_review"
-    },
-    {
-      "id": 5,
-      "name": "Борошно в/г ТМ \"Аміна\" 2кг 1*8",
       "manufacturer": "Аміна",
       "category": "Бакалея",
       "type": "Борошно",
@@ -90,62 +63,8 @@
       "status": "needs_manual_review"
     },
     {
-      "id": 19,
-      "name": "Макарони ТМ \"Аміна\" 1кг Ріжки крупні 1*10",
-      "manufacturer": "Аміна",
-      "category": "Бакалея",
-      "type": "Макарони",
-      "reason": "no_verified_product_image_found",
-      "status": "needs_manual_review"
-    },
-    {
-      "id": 20,
-      "name": "Макарони ТМ \"Аміна\" 1кг Ріжки кручені 1*10",
-      "manufacturer": "Аміна",
-      "category": "Бакалея",
-      "type": "Макарони",
-      "reason": "no_verified_product_image_found",
-      "status": "needs_manual_review"
-    },
-    {
-      "id": 21,
-      "name": "Макарони ТМ \"Аміна\" 1кг Ріжки маленькі 1*10",
-      "manufacturer": "Аміна",
-      "category": "Бакалея",
-      "type": "Макарони",
-      "reason": "no_verified_product_image_found",
-      "status": "needs_manual_review"
-    },
-    {
-      "id": 23,
-      "name": "Макарони ТМ \"Аміна\" 1кг Спіральки 1*10",
-      "manufacturer": "Аміна",
-      "category": "Бакалея",
-      "type": "Макарони",
-      "reason": "no_verified_product_image_found",
-      "status": "needs_manual_review"
-    },
-    {
-      "id": 24,
-      "name": "Макарони ТМ \"Аміна\" 1кг Хвилька 1*10",
-      "manufacturer": "Аміна",
-      "category": "Бакалея",
-      "type": "Макарони",
-      "reason": "no_verified_product_image_found",
-      "status": "needs_manual_review"
-    },
-    {
       "id": 29,
       "name": "Макарони ТМ \"Аміна\" 3кг Ріжок великий",
-      "manufacturer": "Аміна",
-      "category": "Бакалея",
-      "type": "Макарони",
-      "reason": "no_verified_product_image_found",
-      "status": "needs_manual_review"
-    },
-    {
-      "id": 30,
-      "name": "Макарони ТМ \"Аміна\" 3кг Ріжок кручений",
       "manufacturer": "Аміна",
       "category": "Бакалея",
       "type": "Макарони",
@@ -162,26 +81,8 @@
       "status": "needs_manual_review"
     },
     {
-      "id": 38,
-      "name": "Макарони ТМ \"Аміна\" 5кг Перо",
-      "manufacturer": "Аміна",
-      "category": "Бакалея",
-      "type": "Макарони",
-      "reason": "no_verified_product_image_found",
-      "status": "needs_manual_review"
-    },
-    {
       "id": 39,
       "name": "Макарони ТМ \"Аміна\" 5кг Ракушка",
-      "manufacturer": "Аміна",
-      "category": "Бакалея",
-      "type": "Макарони",
-      "reason": "no_verified_product_image_found",
-      "status": "needs_manual_review"
-    },
-    {
-      "id": 46,
-      "name": "Макарони ТМ \"Аміна\" 5кг Спіральки",
       "manufacturer": "Аміна",
       "category": "Бакалея",
       "type": "Макарони",
@@ -207,11 +108,56 @@
       "status": "needs_manual_review"
     },
     {
-      "id": 49,
-      "name": "Батончик \"Марс\" 1+1 МАКС 70г 1*24",
-      "manufacturer": "Mars",
+      "id": 52,
+      "name": "Батончик \"Супер снікерс\" 1+1+1 112,5г 1*20",
+      "manufacturer": "Snickers",
       "category": "Сладости",
       "type": "Батончики",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 53,
+      "name": "Батончик \"Твікс\" Кінг Сайз 75г 1*30*120",
+      "manufacturer": "Twix",
+      "category": "Сладости",
+      "type": "Батончики",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 55,
+      "name": "Батончик Баунті мол. 57г 1*24*288",
+      "manufacturer": "Bounty",
+      "category": "Сладости",
+      "type": "Батончики",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 56,
+      "name": "Батончик Баунті ТРІО 85г 1*21*126",
+      "manufacturer": "Bounty",
+      "category": "Сладости",
+      "type": "Батончики",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 61,
+      "name": "Батончик Рошен 38г Крем-Брюле 1*30*180",
+      "manufacturer": "Рошен",
+      "category": "Сладости",
+      "type": "Батончики",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 62,
+      "name": "Батончик Рошен 38г мол-шок з кокосом та мигдалем 1*30*180",
+      "manufacturer": "Рошен",
+      "category": "Сладости",
+      "type": "Шоколад",
       "reason": "no_verified_product_image_found",
       "status": "needs_manual_review"
     },
@@ -258,6 +204,60 @@
       "category": "Сладости",
       "type": "Цукерки та льодяники",
       "reason": "missing_manufacturer",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 70,
+      "name": "Спрайт 0,5л 1*12",
+      "manufacturer": "Sprite",
+      "category": "Напитки",
+      "type": "Газовані напої",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 75,
+      "name": "Фанта-Оранж 0,75л 1*12",
+      "manufacturer": "Fanta",
+      "category": "Напитки",
+      "type": "Газовані напої",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 77,
+      "name": "Фанта-Оранж 1,75л 1*6",
+      "manufacturer": "Fanta",
+      "category": "Напитки",
+      "type": "Газовані напої",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 78,
+      "name": "Вода Швепс 0,300 мл Ж/Б ГРАНАТ сильногаз. 1*12",
+      "manufacturer": "Швепс",
+      "category": "Напитки",
+      "type": "Газовані напої",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 79,
+      "name": "Вода Швепс 0,330 мл Ж/Б мандарин  сильногаз. 1*12",
+      "manufacturer": "Швепс",
+      "category": "Напитки",
+      "type": "Газовані напої",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 82,
+      "name": "Вода Швепс 0,330мл Ж/Б Тонік сильногаз. 1*12",
+      "manufacturer": "Швепс",
+      "category": "Напитки",
+      "type": "Газовані напої",
+      "reason": "no_verified_product_image_found",
       "status": "needs_manual_review"
     },
     {
