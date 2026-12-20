@@ -1,15 +1,224 @@
 {
-  "generatedAt": "2026-12-20T19:40:36.511Z",
+  "generatedAt": "2026-12-20T20:09:01Z",
   "summary": {
     "totalProducts": 2673,
-    "productsWithoutManufacturer": 742,
-    "productsWithoutImage": 2672,
-    "note": "Товары без производителя вынесены на ручную проверку; агент не угадывает бренд."
+    "reviewCount": 765,
+    "withImages": 28,
+    "officialImages": 0,
+    "unofficialImages": 27
   },
   "items": [
     {
+      "id": 1,
+      "name": "Борошно  ТМ \"Аміна\" 50кг Аміна",
+      "manufacturer": "Аміна",
+      "category": "Бакалея",
+      "type": "Борошно",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 2,
+      "name": "Борошно в/г ТМ \"Аміна\"  10кг",
+      "manufacturer": "Аміна",
+      "category": "Бакалея",
+      "type": "Борошно",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 3,
+      "name": "Борошно в/г ТМ \"Аміна\"  25кг",
+      "manufacturer": "Аміна",
+      "category": "Бакалея",
+      "type": "Борошно",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 5,
+      "name": "Борошно в/г ТМ \"Аміна\" 2кг 1*8",
+      "manufacturer": "Аміна",
+      "category": "Бакалея",
+      "type": "Борошно",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 7,
+      "name": "Борошно в/г ТМ \"Аміна\" 5кг 1*4",
+      "manufacturer": "Аміна",
+      "category": "Бакалея",
+      "type": "Борошно",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 12,
+      "name": "Манна крупа фас. Аміна 1кг 1*12",
+      "manufacturer": "Аміна",
+      "category": "Бакалея",
+      "type": "Крупи",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 13,
+      "name": "Макарони ТМ \"Аміна\" 1кг Асорті 1*10",
+      "manufacturer": "Аміна",
+      "category": "Бакалея",
+      "type": "Макарони",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 14,
+      "name": "Макарони ТМ \"Аміна\" 1кг Вермішель 1*10",
+      "manufacturer": "Аміна",
+      "category": "Бакалея",
+      "type": "Макарони",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 18,
+      "name": "Макарони ТМ \"Аміна\" 1кг Ріжки 1*10",
+      "manufacturer": "Аміна",
+      "category": "Бакалея",
+      "type": "Макарони",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 19,
+      "name": "Макарони ТМ \"Аміна\" 1кг Ріжки крупні 1*10",
+      "manufacturer": "Аміна",
+      "category": "Бакалея",
+      "type": "Макарони",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 20,
+      "name": "Макарони ТМ \"Аміна\" 1кг Ріжки кручені 1*10",
+      "manufacturer": "Аміна",
+      "category": "Бакалея",
+      "type": "Макарони",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 21,
+      "name": "Макарони ТМ \"Аміна\" 1кг Ріжки маленькі 1*10",
+      "manufacturer": "Аміна",
+      "category": "Бакалея",
+      "type": "Макарони",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 23,
+      "name": "Макарони ТМ \"Аміна\" 1кг Спіральки 1*10",
+      "manufacturer": "Аміна",
+      "category": "Бакалея",
+      "type": "Макарони",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 24,
+      "name": "Макарони ТМ \"Аміна\" 1кг Хвилька 1*10",
+      "manufacturer": "Аміна",
+      "category": "Бакалея",
+      "type": "Макарони",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 29,
+      "name": "Макарони ТМ \"Аміна\" 3кг Ріжок великий",
+      "manufacturer": "Аміна",
+      "category": "Бакалея",
+      "type": "Макарони",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 30,
+      "name": "Макарони ТМ \"Аміна\" 3кг Ріжок кручений",
+      "manufacturer": "Аміна",
+      "category": "Бакалея",
+      "type": "Макарони",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 36,
+      "name": "Макарони ТМ \"Аміна\" 5кг Вермішель коротка",
+      "manufacturer": "Аміна",
+      "category": "Бакалея",
+      "type": "Макарони",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 38,
+      "name": "Макарони ТМ \"Аміна\" 5кг Перо",
+      "manufacturer": "Аміна",
+      "category": "Бакалея",
+      "type": "Макарони",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 39,
+      "name": "Макарони ТМ \"Аміна\" 5кг Ракушка",
+      "manufacturer": "Аміна",
+      "category": "Бакалея",
+      "type": "Макарони",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 46,
+      "name": "Макарони ТМ \"Аміна\" 5кг Спіральки",
+      "manufacturer": "Аміна",
+      "category": "Бакалея",
+      "type": "Макарони",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 47,
+      "name": "Макарони ТМ \"Аміна\" 5кг Хвилька",
+      "manufacturer": "Аміна",
+      "category": "Бакалея",
+      "type": "Макарони",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 48,
+      "name": "Батон Рошен Ігристий Трюфель 41г *180",
+      "manufacturer": "Рошен",
+      "category": "Сладости",
+      "type": "Батончики",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
+      "id": 49,
+      "name": "Батончик \"Марс\" 1+1 МАКС 70г 1*24",
+      "manufacturer": "Mars",
+      "category": "Сладости",
+      "type": "Батончики",
+      "reason": "no_verified_product_image_found",
+      "status": "needs_manual_review"
+    },
+    {
       "id": 64,
       "name": "Драже М&Мs 36г з рис. кульками у мол. шоколаді 1*24",
+      "manufacturer": "",
       "category": "Сладости",
       "type": "Цукерки та льодяники",
       "reason": "missing_manufacturer",
@@ -18,6 +227,7 @@
     {
       "id": 65,
       "name": "Драже М&Мs 45г арахіс та мол. шок. (жовтий) 1*36",
+      "manufacturer": "",
       "category": "Сладости",
       "type": "Шоколад",
       "reason": "missing_manufacturer",
@@ -26,6 +236,7 @@
     {
       "id": 66,
       "name": "Драже М&Мs 45г шоколад 1*24",
+      "manufacturer": "",
       "category": "Сладости",
       "type": "Цукерки та льодяники",
       "reason": "missing_manufacturer",
@@ -34,6 +245,7 @@
     {
       "id": 67,
       "name": "Драже М&Мs 82г арахіс та мол. шок. (жовтий) 1*16",
+      "manufacturer": "",
       "category": "Сладости",
       "type": "Шоколад",
       "reason": "missing_manufacturer",
@@ -42,6 +254,7 @@
     {
       "id": 68,
       "name": "Драже М&Мs 82г шоколад 1*16",
+      "manufacturer": "",
       "category": "Сладости",
       "type": "Цукерки та льодяники",
       "reason": "missing_manufacturer",
@@ -50,6 +263,7 @@
     {
       "id": 87,
       "name": "Вода-чай Fuzetea 0,5л Лесная ягода/гибискус 1*12",
+      "manufacturer": "",
       "category": "Напитки",
       "type": "Холодний чай",
       "reason": "missing_manufacturer",
@@ -58,6 +272,7 @@
     {
       "id": 88,
       "name": "Вода-чай Fuzetea 0,5л Лимон 1*12",
+      "manufacturer": "",
       "category": "Напитки",
       "type": "Холодний чай",
       "reason": "missing_manufacturer",
@@ -66,6 +281,7 @@
     {
       "id": 89,
       "name": "Вода-чай Fuzetea 0,5л Персик 1*12",
+      "manufacturer": "",
       "category": "Напитки",
       "type": "Холодний чай",
       "reason": "missing_manufacturer",
@@ -74,6 +290,7 @@
     {
       "id": 90,
       "name": "Вода-чай Fuzetea 0,5л Полуниця Диня  1*12",
+      "manufacturer": "",
       "category": "Напитки",
       "type": "Холодний чай",
       "reason": "missing_manufacturer",
@@ -82,6 +299,7 @@
     {
       "id": 91,
       "name": "Вода-чай Fuzetea 1л Лимон 1*6",
+      "manufacturer": "",
       "category": "Напитки",
       "type": "Холодний чай",
       "reason": "missing_manufacturer",
@@ -90,6 +308,7 @@
     {
       "id": 92,
       "name": "Вода-чай Fuzetea 1л Манго/ромашка 1*6",
+      "manufacturer": "",
       "category": "Напитки",
       "type": "Холодний чай",
       "reason": "missing_manufacturer",
@@ -98,6 +317,7 @@
     {
       "id": 93,
       "name": "Вода-чай Fuzetea 1л Персик/роза 1*6",
+      "manufacturer": "",
       "category": "Напитки",
       "type": "Холодний чай",
       "reason": "missing_manufacturer",
@@ -106,6 +326,7 @@
     {
       "id": 115,
       "name": "Напій енергетичний Нон-стоп 0,25л 1*24",
+      "manufacturer": "",
       "category": "Напитки",
       "type": "Енергетичні напої",
       "reason": "missing_manufacturer",
@@ -114,6 +335,7 @@
     {
       "id": 116,
       "name": "Напій енергетичний Нон-стоп 0.5 л 1*24",
+      "manufacturer": "",
       "category": "Напитки",
       "type": "Енергетичні напої",
       "reason": "missing_manufacturer",
@@ -122,6 +344,7 @@
     {
       "id": 117,
       "name": "Напій енергетичний Нон-стоп 0.750 л 1*24",
+      "manufacturer": "",
       "category": "Напитки",
       "type": "Енергетичні напої",
       "reason": "missing_manufacturer",
@@ -130,6 +353,7 @@
     {
       "id": 118,
       "name": "Напій енергетичний Піт буль 0,5л 1*12",
+      "manufacturer": "",
       "category": "Напитки",
       "type": "Енергетичні напої",
       "reason": "missing_manufacturer",
@@ -138,6 +362,7 @@
     {
       "id": 119,
       "name": "Напій енергетичний Піт буль 1л 1*12",
+      "manufacturer": "",
       "category": "Напитки",
       "type": "Енергетичні напої",
       "reason": "missing_manufacturer",
@@ -146,6 +371,7 @@
     {
       "id": 120,
       "name": "Напій Моджо Мята Лайм ж/б 0,330 1*24",
+      "manufacturer": "",
       "category": "Напитки",
       "type": "Енергетичні напої",
       "reason": "missing_manufacturer",
@@ -154,6 +380,7 @@
     {
       "id": 158,
       "name": "Поляна Квасова 1,5л *6",
+      "manufacturer": "",
       "category": "Напитки",
       "type": "Квас",
       "reason": "missing_manufacturer",
@@ -162,6 +389,7 @@
     {
       "id": 159,
       "name": "Свалява 1,5л*6",
+      "manufacturer": "",
       "category": "Напитки",
       "type": "Вода",
       "reason": "missing_manufacturer",
@@ -170,6 +398,7 @@
     {
       "id": 187,
       "name": "Умань Лимонад 0,5л СКЛО 1*12",
+      "manufacturer": "",
       "category": "Напитки",
       "type": "Газовані напої",
       "reason": "missing_manufacturer",
@@ -178,6 +407,7 @@
     {
       "id": 188,
       "name": "Умань Лимонад 1,5л 1*6",
+      "manufacturer": "",
       "category": "Напитки",
       "type": "Газовані напої",
       "reason": "missing_manufacturer",
@@ -186,6 +416,7 @@
     {
       "id": 189,
       "name": "Кава зіп Армада 100г",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -194,6 +425,7 @@
     {
       "id": 190,
       "name": "Кава зіп Армада 50г",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -202,6 +434,7 @@
     {
       "id": 191,
       "name": "Кава зіп Армада 50г АКЦІЯ",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -210,6 +443,7 @@
     {
       "id": 192,
       "name": "Кава Зіп пакет 100г Вишня",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -218,6 +452,7 @@
     {
       "id": 193,
       "name": "Кава Зіп пакет 100г Ірландський віскі",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -226,6 +461,7 @@
     {
       "id": 194,
       "name": "Кава Зіп пакет 100г Карамель",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -234,6 +470,7 @@
     {
       "id": 195,
       "name": "Кава Зіп пакет 100г Лікер",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -242,6 +479,7 @@
     {
       "id": 196,
       "name": "Кава Зіп пакет 100г Лісовий горіх",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -250,6 +488,7 @@
     {
       "id": 197,
       "name": "Кава Зіп пакет 100г Ром",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -258,6 +497,7 @@
     {
       "id": 198,
       "name": "Кава Зіп пакет 100г Тірамісу",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -266,6 +506,7 @@
     {
       "id": 199,
       "name": "Кава Зіп пакет 100г Шоколад",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -274,6 +515,7 @@
     {
       "id": 200,
       "name": "Кава пл. банка Терра Росса 130г",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -282,6 +524,7 @@
     {
       "id": 201,
       "name": "Кава сублімована вагова 0,5кг (КАСІК)",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -290,6 +533,7 @@
     {
       "id": 213,
       "name": "Джамока зерно Оро (золоте) 1кг 1*12",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -298,6 +542,7 @@
     {
       "id": 214,
       "name": "Джамока зерно Россо (червоне) 1кг 1*12",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -306,6 +551,7 @@
     {
       "id": 233,
       "name": "Кава Чорна карта Арабіка  зерно 1кг  1*6",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -314,6 +560,7 @@
     {
       "id": 234,
       "name": "Гарячий шоколад (10шт) Лафеста 1*6",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -322,6 +569,7 @@
     {
       "id": 235,
       "name": "Какао Несквік Акція 140+140г 1*8",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Цикорій і какао",
       "reason": "missing_manufacturer",
@@ -330,6 +578,7 @@
     {
       "id": 236,
       "name": "Капучино Лафеста Вершковий (10шт) 1*8",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -338,6 +587,7 @@
     {
       "id": 280,
       "name": "Кава розч. LeCafe Gold ск/б 190г *6",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -346,6 +596,7 @@
     {
       "id": 281,
       "name": "Кава розч. Чорна Карта Бразілія ск/б 190г *6",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -354,6 +605,7 @@
     {
       "id": 282,
       "name": "Кава розч. Чорна Карта Інтенз ск/б 190г *6",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -362,6 +614,7 @@
     {
       "id": 293,
       "name": "Цикорій розч. Еліт 100г женьшень та ехінацея 1*12",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Цикорій і какао",
       "reason": "missing_manufacturer",
@@ -370,6 +623,7 @@
     {
       "id": 294,
       "name": "Цикорій розч. Еліт 100г з чорницею та брусницею 1*12",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Цикорій і какао",
       "reason": "missing_manufacturer",
@@ -378,6 +632,7 @@
     {
       "id": 295,
       "name": "Цикорій розч. Еліт 100г шипшина і обліпиха 1*12",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Цикорій і какао",
       "reason": "missing_manufacturer",
@@ -386,6 +641,7 @@
     {
       "id": 296,
       "name": "Цикорій розчинний Еліт пакет 100г 1*12",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Цикорій і какао",
       "reason": "missing_manufacturer",
@@ -394,6 +650,7 @@
     {
       "id": 297,
       "name": "Чорна карта Голд  50г 1*36",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -402,6 +659,7 @@
     {
       "id": 298,
       "name": "Чорна карта Голд 100г 1*24",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -410,6 +668,7 @@
     {
       "id": 299,
       "name": "Чорна карта Голд 120г 1*20",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -418,6 +677,7 @@
     {
       "id": 300,
       "name": "Чорна карта Голд 200г 1*6",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -426,6 +686,7 @@
     {
       "id": 301,
       "name": "Чорна карта Голд 250г 1*10",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -434,6 +695,7 @@
     {
       "id": 302,
       "name": "Чорна карта Голд 285г 1*10",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -442,6 +704,7 @@
     {
       "id": 303,
       "name": "Чорна карта Голд 400г 1*10",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -450,6 +713,7 @@
     {
       "id": 304,
       "name": "Чорна карта Голд 500г 1*14",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -458,6 +722,7 @@
     {
       "id": 305,
       "name": "Чорна карта Голд 60г 1*10",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -466,6 +731,7 @@
     {
       "id": 306,
       "name": "Чорная карта Кава мелена Арабіка 230г 1*12",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -474,6 +740,7 @@
     {
       "id": 307,
       "name": "Чорная карта Кава мелена Для Турки 230г 1*12",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -482,6 +749,7 @@
     {
       "id": 308,
       "name": "Чорная карта Кава мелена Для Чашки 230г 1*12",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -490,6 +758,7 @@
     {
       "id": 309,
       "name": "Чорная карта Кава мелена Еспрессо 225г 1*12",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Кава",
       "reason": "missing_manufacturer",
@@ -498,6 +767,7 @@
     {
       "id": 334,
       "name": "Батік 100г К/К ВОР 1*40",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -506,6 +776,7 @@
     {
       "id": 335,
       "name": "Батік 100г К/К СТС 1*30",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -514,6 +785,7 @@
     {
       "id": 336,
       "name": "Батік 100г м/у СТС 1*40",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -522,6 +794,7 @@
     {
       "id": 337,
       "name": "Батік 250г СТС м/у 1*18",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -530,6 +803,7 @@
     {
       "id": 376,
       "name": "Сан Гарденс 25пак Голден Цейлон",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -538,6 +812,7 @@
     {
       "id": 377,
       "name": "Сан Гарденс 90г Бергамот",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -546,6 +821,7 @@
     {
       "id": 378,
       "name": "Тянь-Шань 80г Зелений Ананас 1*36",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -554,6 +830,7 @@
     {
       "id": 379,
       "name": "Тянь-Шань 80г Зелений Лимон-Лайм 1*36",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -562,6 +839,7 @@
     {
       "id": 380,
       "name": "Тянь-Шань 80г Зелений Лісова ягода 1*36",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -570,6 +848,7 @@
     {
       "id": 381,
       "name": "Тянь-Шань 80г Зелений Полуниця 1*36",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -578,6 +857,7 @@
     {
       "id": 382,
       "name": "Тянь-Шань 80г Зелений Саусеп 1*36",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -586,6 +866,7 @@
     {
       "id": 383,
       "name": "Тянь-Шань 80г Зелений Тропічні фрукти 1*36",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -594,6 +875,7 @@
     {
       "id": 384,
       "name": "Тянь-Шань пирам. 20п Зелений Ананас 1*18",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -602,6 +884,7 @@
     {
       "id": 385,
       "name": "Тянь-Шань пирам. 20п Зелений Лимон 1*18",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -610,6 +893,7 @@
     {
       "id": 386,
       "name": "Тянь-Шань пирам. 20п Зелений Лісова пісня 1*18",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -618,6 +902,7 @@
     {
       "id": 387,
       "name": "Тянь-Шань пирам. 20п Зелений Малина 1*18",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -626,6 +911,7 @@
     {
       "id": 388,
       "name": "Тянь-Шань пирам. 20п Зелений Саусеп 1*18",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -634,6 +920,7 @@
     {
       "id": 389,
       "name": "Тянь-Шань пирам. 20п Зелений Тропік Мікс 1*18",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -642,6 +929,7 @@
     {
       "id": 390,
       "name": "Тянь-Шань пирам. 20п чорний Лимон-Лайм 1*18",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -650,6 +938,7 @@
     {
       "id": 391,
       "name": "Тянь-Шань пирам. 20п чорний Лісова ягода 1*18",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -658,6 +947,7 @@
     {
       "id": 392,
       "name": "Тянь-Шань пирам. 20п чорний Малина 1*18",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -666,6 +956,7 @@
     {
       "id": 393,
       "name": "Тянь-Шань пирам. 20п чорний Манго 1*18",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -674,6 +965,7 @@
     {
       "id": 394,
       "name": "Тянь-Шань пирам. 20п чорний Тропік 1*18",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -682,6 +974,7 @@
     {
       "id": 395,
       "name": "Тянь-Шань пирам. 25п Зелений 1*18",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -690,6 +983,7 @@
     {
       "id": 396,
       "name": "Тянь-Шань пирам. 25п Зелений Жасмин 1*18",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -698,6 +992,7 @@
     {
       "id": 402,
       "name": "Міцний 500г м/у Чорний Байх.Лист 1*18",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -706,6 +1001,7 @@
     {
       "id": 435,
       "name": "Гита 85г СТС 1*30",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -714,6 +1010,7 @@
     {
       "id": 442,
       "name": "Канді  25пак 1*24",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -722,6 +1019,7 @@
     {
       "id": 443,
       "name": "Канді 100пак 1*6",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -730,6 +1028,7 @@
     {
       "id": 444,
       "name": "Канді 180г Медіум 1*16",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -738,6 +1037,7 @@
     {
       "id": 445,
       "name": "Канді 45г 1*30",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -746,6 +1046,7 @@
     {
       "id": 446,
       "name": "Канді 85г 1*30",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -754,6 +1055,7 @@
     {
       "id": 496,
       "name": "Міцний 100пак Цейлон 1*6",
+      "manufacturer": "",
       "category": "Чай и кофе",
       "type": "Чай",
       "reason": "missing_manufacturer",
@@ -762,6 +1064,7 @@
     {
       "id": 541,
       "name": "Квасоля Щедрий Пан  біла 0,460г. СКО  1*8",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -770,6 +1073,7 @@
     {
       "id": 542,
       "name": "Квасоля Щедрий Пан  томат 0460 г. Твіст СКО  1*8",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -778,6 +1082,7 @@
     {
       "id": 543,
       "name": "Ананас \"Лорадо\" 580г шматочки 1*24",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -786,6 +1091,7 @@
     {
       "id": 544,
       "name": "Ананас Валміс/Ананасофф кільцями в сиропі з/б 580мл 1*24",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -794,6 +1100,7 @@
     {
       "id": 545,
       "name": "Ананас Торедо 565г кільця 1*24",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -802,6 +1109,7 @@
     {
       "id": 546,
       "name": "Ананас Тропикана ж/б 580г шматочки 1*24",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -810,6 +1118,7 @@
     {
       "id": 547,
       "name": "Ананас Тропік Лайф  580г шматочки 1*24",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -818,6 +1127,7 @@
     {
       "id": 548,
       "name": "Ананас Тропікана 580мл Кільця 1*24",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -826,6 +1136,7 @@
     {
       "id": 563,
       "name": "Бім-Бом Яловичина ГОСТ 0,47л СКО 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Паштет і тушонка",
       "reason": "missing_manufacturer",
@@ -834,6 +1145,7 @@
     {
       "id": 564,
       "name": "Гірчиця 100г Порада 1*8",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Соуси та кетчупи",
       "reason": "missing_manufacturer",
@@ -842,6 +1154,7 @@
     {
       "id": 565,
       "name": "Гірчиця Віницька с/б 125г Твіст 1*20",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Соуси та кетчупи",
       "reason": "missing_manufacturer",
@@ -850,6 +1163,7 @@
     {
       "id": 566,
       "name": "Гірчиця Вінниця Французька в зернах с/б 190г ТВІСТ 1*20",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Соуси та кетчупи",
       "reason": "missing_manufacturer",
@@ -858,6 +1172,7 @@
     {
       "id": 567,
       "name": "Гірчиця Дербі 100г *8",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Соуси та кетчупи",
       "reason": "missing_manufacturer",
@@ -866,6 +1181,7 @@
     {
       "id": 568,
       "name": "Горошек Бабусин продукт з/б 420г ключ 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -874,6 +1190,7 @@
     {
       "id": 569,
       "name": "Горошок зелений Щедрий нива  460г с/б Твіст 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -882,6 +1199,7 @@
     {
       "id": 570,
       "name": "Гриби Бім-Бом Печериці мариновані 0,500 мл",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -890,6 +1208,7 @@
     {
       "id": 571,
       "name": "Гриби Гливи (Вешанка) мариновані 500мл с/б 1*6",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -898,6 +1217,7 @@
     {
       "id": 572,
       "name": "Гриби Долина Бажань Грибне асорті 580мг 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -906,6 +1226,7 @@
     {
       "id": 573,
       "name": "Гриби Долина Бажань Грузді натуральні цілі 580мл 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -914,6 +1235,7 @@
     {
       "id": 574,
       "name": "Гриби Долина Бажань Маслюки мариновані 580мг 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -922,6 +1244,7 @@
     {
       "id": 575,
       "name": "Гриби Долина Бажань Опеньки 314мл 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -930,6 +1253,7 @@
     {
       "id": 576,
       "name": "Гриби Долина Бажань Опеньки 580мл 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -938,6 +1262,7 @@
     {
       "id": 577,
       "name": "Гриби Печериці Гурман цілі 0,460 мл СКО 1*8",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -946,6 +1271,7 @@
     {
       "id": 578,
       "name": "Гриби Чемпіон Печериці мариновані 580мл 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -954,6 +1280,7 @@
     {
       "id": 582,
       "name": "Ікра Горбуші Калинка 120г.1*45",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Риба консервована",
       "reason": "missing_manufacturer",
@@ -962,6 +1289,7 @@
     {
       "id": 583,
       "name": "Квасоля Дем'янович в томаті 540г с/б 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Риба консервована",
       "reason": "missing_manufacturer",
@@ -970,6 +1298,7 @@
     {
       "id": 584,
       "name": "Квасоля Демьянич в білому соусі 540г с/б 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Соуси та кетчупи",
       "reason": "missing_manufacturer",
@@ -978,6 +1307,7 @@
     {
       "id": 585,
       "name": "Квасоля Екоол біла 500г Твіст 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -986,6 +1316,7 @@
     {
       "id": 586,
       "name": "Кукурудза Грин Экол 425г ж/б Ключ 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -994,6 +1325,7 @@
     {
       "id": 587,
       "name": "Кукурудза Червоний мак  425г з/б КЛЮЧ 1*24",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -1002,6 +1334,7 @@
     {
       "id": 588,
       "name": "Маслини Куполіва Б/К 300г/314мл 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -1010,6 +1343,7 @@
     {
       "id": 589,
       "name": "Маслини Куполіва Б/К 350г/370мл 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -1018,6 +1352,7 @@
     {
       "id": 590,
       "name": "Маслини Куполіва З/К 300г/314мл 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -1026,6 +1361,7 @@
     {
       "id": 591,
       "name": "Маслини Куполіва З/К 350г/370мл 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -1034,6 +1370,7 @@
     {
       "id": 592,
       "name": "Маслини Олів ленд 300мл Без кісточки 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -1042,6 +1379,7 @@
     {
       "id": 593,
       "name": "Маслини Олів ленд 425мл Без кісточки 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -1050,6 +1388,7 @@
     {
       "id": 594,
       "name": "Масліни Валенсія Краун Б/К 280мл.*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -1058,6 +1397,7 @@
     {
       "id": 595,
       "name": "Масліни Валенсія Краун З/К  280мл.*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -1066,6 +1406,7 @@
     {
       "id": 596,
       "name": "Масліни Маестро де Оліва б/к 420г 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -1074,6 +1415,7 @@
     {
       "id": 597,
       "name": "Масліни Маестро де Оліва з/к 420г 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -1082,6 +1424,7 @@
     {
       "id": 598,
       "name": "Огірки \"Єкол\" 720мл 1*8",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -1090,6 +1433,7 @@
     {
       "id": 599,
       "name": "Оливки Олив ленд 300мл Б/К 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -1098,6 +1442,7 @@
     {
       "id": 600,
       "name": "Оливки Сеньорита 280мл з лимоном 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -1106,6 +1451,7 @@
     {
       "id": 601,
       "name": "Олівки Куполіва б/к 350/370мл 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -1114,6 +1460,7 @@
     {
       "id": 602,
       "name": "Олівки Куполіва з/к 314мл 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -1122,6 +1469,7 @@
     {
       "id": 603,
       "name": "Олівки Куполіва з/к 370мл 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Овочеві та фруктові консерви",
       "reason": "missing_manufacturer",
@@ -1130,6 +1478,7 @@
     {
       "id": 604,
       "name": "Паштет Лапетіт з курячою печінкою 1*24",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Паштет і тушонка",
       "reason": "missing_manufacturer",
@@ -1138,6 +1487,7 @@
     {
       "id": 605,
       "name": "Паштет Лапетіт печеночний говяжий  1*24",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Паштет і тушонка",
       "reason": "missing_manufacturer",
@@ -1146,6 +1496,7 @@
     {
       "id": 606,
       "name": "Паштет Лапетіт со слівочним маслом 1*24",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Паштет і тушонка",
       "reason": "missing_manufacturer",
@@ -1154,6 +1505,7 @@
     {
       "id": 607,
       "name": "Паштет ОПК печеночний говяжий 240г 1*24",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Паштет і тушонка",
       "reason": "missing_manufacturer",
@@ -1162,6 +1514,7 @@
     {
       "id": 608,
       "name": "Томатна паста\" Щедрий Пан\" 450г 1*8",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Соуси та кетчупи",
       "reason": "missing_manufacturer",
@@ -1170,6 +1523,7 @@
     {
       "id": 609,
       "name": "Тушенка Бім-Бом Курка у власному соусі 0,5л СКО ГОСТ 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Соуси та кетчупи",
       "reason": "missing_manufacturer",
@@ -1178,6 +1532,7 @@
     {
       "id": 610,
       "name": "Тушенка Бім-Бом Свинина Гост 500г с/б СКО 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Паштет і тушонка",
       "reason": "missing_manufacturer",
@@ -1186,6 +1541,7 @@
     {
       "id": 611,
       "name": "Тушенка Свіжина Селянська  500г (Тернопільский Комбінат) с/б 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Паштет і тушонка",
       "reason": "missing_manufacturer",
@@ -1194,6 +1550,7 @@
     {
       "id": 612,
       "name": "Хрін Вінниця ТВІСТ з буряком 125г 1*20",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Соуси та кетчупи",
       "reason": "missing_manufacturer",
@@ -1202,6 +1559,7 @@
     {
       "id": 669,
       "name": "Корм для котів ThankQ 10кг Курка",
+      "manufacturer": "",
       "category": "Корма",
       "type": "Корм для котів",
       "reason": "missing_manufacturer",
@@ -1210,6 +1568,7 @@
     {
       "id": 670,
       "name": "Корм для котів ThankQ 10кг Риба",
+      "manufacturer": "",
       "category": "Корма",
       "type": "Корм для котів",
       "reason": "missing_manufacturer",
@@ -1218,6 +1577,7 @@
     {
       "id": 671,
       "name": "Корм для котів Голден кет 10кг Курка",
+      "manufacturer": "",
       "category": "Корма",
       "type": "Корм для котів",
       "reason": "missing_manufacturer",
@@ -1226,6 +1586,7 @@
     {
       "id": 672,
       "name": "Корм для котів Голден кет 10кг Риба",
+      "manufacturer": "",
       "category": "Корма",
       "type": "Корм для котів",
       "reason": "missing_manufacturer",
@@ -1234,6 +1595,7 @@
     {
       "id": 673,
       "name": "Корм для котів Голден кет 10кг Яловичина",
+      "manufacturer": "",
       "category": "Корма",
       "type": "Корм для котів",
       "reason": "missing_manufacturer",
@@ -1242,6 +1604,7 @@
     {
       "id": 674,
       "name": "Корм для котів Голден кет 20кг Курка",
+      "manufacturer": "",
       "category": "Корма",
       "type": "Корм для котів",
       "reason": "missing_manufacturer",
@@ -1250,6 +1613,7 @@
     {
       "id": 675,
       "name": "Корм для котів Голден кет 20кг Яловичина",
+      "manufacturer": "",
       "category": "Корма",
       "type": "Корм для котів",
       "reason": "missing_manufacturer",
@@ -1258,6 +1622,7 @@
     {
       "id": 676,
       "name": "Корм для собак Good Friend 10кг Курка",
+      "manufacturer": "",
       "category": "Корма",
       "type": "Корм для собак",
       "reason": "missing_manufacturer",
@@ -1266,6 +1631,7 @@
     {
       "id": 677,
       "name": "Корм для собак Good Friend 10кг Яловичина",
+      "manufacturer": "",
       "category": "Корма",
       "type": "Корм для собак",
       "reason": "missing_manufacturer",
@@ -1274,6 +1640,7 @@
     {
       "id": 678,
       "name": "Корм для собак Good Friend 20кг Курка",
+      "manufacturer": "",
       "category": "Корма",
       "type": "Корм для собак",
       "reason": "missing_manufacturer",
@@ -1282,6 +1649,7 @@
     {
       "id": 679,
       "name": "Корм для собак Good Friend 20кг Яловичина",
+      "manufacturer": "",
       "category": "Корма",
       "type": "Корм для собак",
       "reason": "missing_manufacturer",
@@ -1290,6 +1658,7 @@
     {
       "id": 680,
       "name": "Корм для собак ThankQ 10кг ADVANCED Яловичина",
+      "manufacturer": "",
       "category": "Корма",
       "type": "Корм для собак",
       "reason": "missing_manufacturer",
@@ -1298,6 +1667,7 @@
     {
       "id": 681,
       "name": "Корм для собак ThankQ 10кг Стандарт Курка",
+      "manufacturer": "",
       "category": "Корма",
       "type": "Корм для собак",
       "reason": "missing_manufacturer",
@@ -1306,6 +1676,7 @@
     {
       "id": 682,
       "name": "Корм для собак ThankQ 10кг Стандарт Шинка",
+      "manufacturer": "",
       "category": "Корма",
       "type": "Корм для собак",
       "reason": "missing_manufacturer",
@@ -1314,6 +1685,7 @@
     {
       "id": 683,
       "name": "Корм для собак ThankQ 10кг Стандарт Ягня",
+      "manufacturer": "",
       "category": "Корма",
       "type": "Корм для собак",
       "reason": "missing_manufacturer",
@@ -1322,6 +1694,7 @@
     {
       "id": 684,
       "name": "Корм для собак ThankQ 10кг Стандарт Яловичина",
+      "manufacturer": "",
       "category": "Корма",
       "type": "Корм для собак",
       "reason": "missing_manufacturer",
@@ -1330,6 +1703,7 @@
     {
       "id": 685,
       "name": "Корм для собак ThankQ 20кг Стандарт Шинка",
+      "manufacturer": "",
       "category": "Корма",
       "type": "Корм для собак",
       "reason": "missing_manufacturer",
@@ -1338,6 +1712,7 @@
     {
       "id": 686,
       "name": "Корм для собак ThankQ 20кг Стандарт Яловичина",
+      "manufacturer": "",
       "category": "Корма",
       "type": "Корм для собак",
       "reason": "missing_manufacturer",
@@ -1346,6 +1721,7 @@
     {
       "id": 687,
       "name": "Корм для собак Голден дог 10кг Курка",
+      "manufacturer": "",
       "category": "Корма",
       "type": "Корм для собак",
       "reason": "missing_manufacturer",
@@ -1354,6 +1730,7 @@
     {
       "id": 709,
       "name": "Біле меню пауч для котів 100г Яловичина 1*24",
+      "manufacturer": "",
       "category": "Корма",
       "type": "Корм для котів",
       "reason": "missing_manufacturer",
@@ -1362,6 +1739,7 @@
     {
       "id": 710,
       "name": "Ізі кук 10кг Корм для котів м'ясне асорті",
+      "manufacturer": "",
       "category": "Корма",
       "type": "Корм для котів",
       "reason": "missing_manufacturer",
@@ -1370,6 +1748,7 @@
     {
       "id": 711,
       "name": "Ізі кук 10кг Корм для собак м'ясне асорті",
+      "manufacturer": "",
       "category": "Корма",
       "type": "Корм для собак",
       "reason": "missing_manufacturer",
@@ -1378,6 +1757,7 @@
     {
       "id": 759,
       "name": "Корм Пан Пес \"ПАУЧ\" Міні Адулт з яловичиною в соусі 100г 1*24 Акційна ціна",
+      "manufacturer": "",
       "category": "Корма",
       "type": "Корм для собак",
       "reason": "missing_manufacturer",
@@ -1386,6 +1766,7 @@
     {
       "id": 760,
       "name": "Корм Пан Пес \"ПАУЧ\" Юніор з куркою в соусі 100г 1*24 Акційна ціна",
+      "manufacturer": "",
       "category": "Корма",
       "type": "Корм для собак",
       "reason": "missing_manufacturer",
@@ -1394,6 +1775,7 @@
     {
       "id": 866,
       "name": "Олія \"Повний літр\" раф. 1л 1*15",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Олія",
       "reason": "missing_manufacturer",
@@ -1402,6 +1784,7 @@
     {
       "id": 867,
       "name": "Олія \"Повний літр\" раф. 2л 1*6",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Олія",
       "reason": "missing_manufacturer",
@@ -1410,6 +1793,7 @@
     {
       "id": 868,
       "name": "Олія \"Повний літр\" раф. 3л 1*2",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Олія",
       "reason": "missing_manufacturer",
@@ -1418,6 +1802,7 @@
     {
       "id": 869,
       "name": "Олія \"Повний літр\" раф. 5л 1*2",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Олія",
       "reason": "missing_manufacturer",
@@ -1426,6 +1811,7 @@
     {
       "id": 870,
       "name": "Олія ЛЮБАВА раф. 10л *2",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Олія",
       "reason": "missing_manufacturer",
@@ -1434,6 +1820,7 @@
     {
       "id": 871,
       "name": "Олія Оливкова Маестро карсіа 250мл 1*12",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Олія",
       "reason": "missing_manufacturer",
@@ -1442,6 +1829,7 @@
     {
       "id": 872,
       "name": "Олія Оливкова Маестро карсіа 500мл 1*12",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Олія",
       "reason": "missing_manufacturer",
@@ -1450,6 +1838,7 @@
     {
       "id": 873,
       "name": "Олія сон. раф Золота Таврія 1л (Картон) 1*15",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Олія",
       "reason": "missing_manufacturer",
@@ -1458,6 +1847,7 @@
     {
       "id": 874,
       "name": "Олія сон. раф Радема 3л 1*4",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Олія",
       "reason": "missing_manufacturer",
@@ -1466,6 +1856,7 @@
     {
       "id": 875,
       "name": "Оцет 1л яблучний ПЕТ 1*8",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Оцет",
       "reason": "missing_manufacturer",
@@ -1474,6 +1865,7 @@
     {
       "id": 876,
       "name": "Оцет 9% 1л Капелька  1*8",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Оцет",
       "reason": "missing_manufacturer",
@@ -1482,6 +1874,7 @@
     {
       "id": 877,
       "name": "Оцет 9% 1л Смачний світ 1*12",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Оцет",
       "reason": "missing_manufacturer",
@@ -1490,6 +1883,7 @@
     {
       "id": 878,
       "name": "Оцет Кухня яблучний 6% 500мл 1*15",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Оцет",
       "reason": "missing_manufacturer",
@@ -1498,6 +1892,7 @@
     {
       "id": 894,
       "name": "ДЕКО Глазур зі смаком Ванілі біла 75г. 1*70",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Для випічки",
       "reason": "missing_manufacturer",
@@ -1506,6 +1901,7 @@
     {
       "id": 895,
       "name": "Деко Набір барвників для яєць 5 кольорів 15г *20",
+      "manufacturer": "",
       "category": "Прочее",
       "type": "Прикраси та декор до Великодня",
       "reason": "missing_manufacturer",
@@ -1514,6 +1910,7 @@
     {
       "id": 977,
       "name": "Канді Нат м\"яка карамель з арахісом (крас) 1кг 1*8",
+      "manufacturer": "",
       "category": "Снеки",
       "type": "Горіхи та насіння",
       "reason": "missing_manufacturer",
@@ -1522,6 +1919,7 @@
     {
       "id": 1073,
       "name": "Кондитерская глазурь \"Капля\" белая 1кг",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Для випічки",
       "reason": "missing_manufacturer",
@@ -1530,6 +1928,7 @@
     {
       "id": 1074,
       "name": "Кондитерская глазурь белая  3 кг",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Для випічки",
       "reason": "missing_manufacturer",
@@ -1538,6 +1937,7 @@
     {
       "id": 1075,
       "name": "Кондитерская глазурь черно-белая  3 кг",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Для випічки",
       "reason": "missing_manufacturer",
@@ -1546,6 +1946,7 @@
     {
       "id": 1076,
       "name": "Крекер Рыбки (Забава) 4кг",
+      "manufacturer": "",
       "category": "Снеки",
       "type": "Сухарики та грінки",
       "reason": "missing_manufacturer",
@@ -1554,6 +1955,7 @@
     {
       "id": 1077,
       "name": "Крекер Фигурки (Забава) 4кг",
+      "manufacturer": "",
       "category": "Снеки",
       "type": "Сухарики та грінки",
       "reason": "missing_manufacturer",
@@ -1562,6 +1964,7 @@
     {
       "id": 1078,
       "name": "Соломка солёная (Хлебный дом) 3кг",
+      "manufacturer": "",
       "category": "Снеки",
       "type": "Сухарики та грінки",
       "reason": "missing_manufacturer",
@@ -1570,6 +1973,7 @@
     {
       "id": 1079,
       "name": "Яйцо шокол. деш. Щенячий патруль 1*24*144",
+      "manufacturer": "",
       "category": "Сладости",
       "type": "Цукерки та льодяники",
       "reason": "missing_manufacturer",
@@ -1578,6 +1982,7 @@
     {
       "id": 1290,
       "name": "Дріжджі Львівські 100г 1*30",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Для випічки",
       "reason": "missing_manufacturer",
@@ -1586,6 +1991,7 @@
     {
       "id": 1291,
       "name": "Дріжджі Львівські МАЛ. 12г 1*60",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Для випічки",
       "reason": "missing_manufacturer",
@@ -1594,6 +2000,7 @@
     {
       "id": 1292,
       "name": "Згущене молоко 8,5% (ПМКК) 1кг 1*10 Акційна ціна",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Згущене молоко",
       "reason": "missing_manufacturer",
@@ -1602,6 +2009,7 @@
     {
       "id": 1293,
       "name": "Згущене молоко 8,5% (ПМКК) 290г д/п 1*20",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Згущене молоко",
       "reason": "missing_manufacturer",
@@ -1610,6 +2018,7 @@
     {
       "id": 1294,
       "name": "Згущене молоко 8,5% (ПМКК) 440г д/п 1*20",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Згущене молоко",
       "reason": "missing_manufacturer",
@@ -1618,6 +2027,7 @@
     {
       "id": 1295,
       "name": "Згущене молоко 8,5% (ПМКК) 7,8кг Пляшка 1*2",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Згущене молоко",
       "reason": "missing_manufacturer",
@@ -1626,6 +2036,7 @@
     {
       "id": 1296,
       "name": "Згущене молоко 8,5% (ПМКК) 900г Пет Пляшка 1*9",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Згущене молоко",
       "reason": "missing_manufacturer",
@@ -1634,6 +2045,7 @@
     {
       "id": 1297,
       "name": "Згущене молоко 8,5% (ПМКК) з/б 15*370г",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Згущене молоко",
       "reason": "missing_manufacturer",
@@ -1642,6 +2054,7 @@
     {
       "id": 1298,
       "name": "Згущене молоко 8,5% (ПМКК) Іриска Хлопчик 500г с/б 1*12",
+      "manufacturer": "",
       "category": "Консервы и сгущёнка",
       "type": "Згущене молоко",
       "reason": "missing_manufacturer",
@@ -1650,6 +2063,7 @@
     {
       "id": 1304,
       "name": "Макова начинка прямоугольна прозора 470г 1*12",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Для випічки",
       "reason": "missing_manufacturer",
@@ -1658,6 +2072,7 @@
     {
       "id": 1305,
       "name": "Начинка макова СУДОЧОК \"Сластена\" 500г 1*12",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Для випічки",
       "reason": "missing_manufacturer",
@@ -1666,6 +2081,7 @@
     {
       "id": 1306,
       "name": "Пластівці вівсяні Haferfiocken Extra 0.5кг 1*20",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Крупи",
       "reason": "missing_manufacturer",
@@ -1674,6 +2090,7 @@
     {
       "id": 1307,
       "name": "Пластівці вівсяні Геркулес Екстра 700г 1*12",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Крупи",
       "reason": "missing_manufacturer",
@@ -1682,6 +2099,7 @@
     {
       "id": 1308,
       "name": "Приправа Перчик Гранульована Куряча 150г",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Спеції та приправи",
       "reason": "missing_manufacturer",
@@ -1690,6 +2108,7 @@
     {
       "id": 1309,
       "name": "Сіль  1кг 1*10",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Цукор та сіль",
       "reason": "missing_manufacturer",
@@ -1698,6 +2117,7 @@
     {
       "id": 1310,
       "name": "Сіль 1кг 1*20",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Цукор та сіль",
       "reason": "missing_manufacturer",
@@ -1706,6 +2126,7 @@
     {
       "id": 1311,
       "name": "Соус соєвий Роял тайгер 200гр",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Соуси та кетчупи",
       "reason": "missing_manufacturer",
@@ -1714,6 +2135,7 @@
     {
       "id": 1312,
       "name": "Соус соєвий Роял Тігер 0,500 мл 1*12",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Соуси та кетчупи",
       "reason": "missing_manufacturer",
@@ -1722,6 +2144,7 @@
     {
       "id": 1313,
       "name": "Соус соєвий Роял Тігер 1л. 1*6",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Соуси та кетчупи",
       "reason": "missing_manufacturer",
@@ -1730,6 +2153,7 @@
     {
       "id": 1314,
       "name": "Суп гороховий \"Тетя Соня\" традиція 180г 1*24",
+      "manufacturer": "",
       "category": "Бакалея",
       "type": "Крупи",
       "reason": "missing_manufacturer",
@@ -1738,6 +2162,7 @@
     {
       "id": 1329,
       "name": "Арахіс смажений солоний Цілий В/Г 1кг 1*10",
+      "manufacturer": "",
       "category": "Снеки",
       "type": "Горіхи та насіння",
       "reason": "missing_manufacturer",
@@ -1746,6 +2171,7 @@
     {
       "id": 1330,
       "name": "Фісташка Преміум Америка 1кг 1*15",
+      "manufacturer": "",
       "category": "Снеки",
       "type": "Горіхи та насіння",
       "reason": "missing_manufacturer",
@@ -1754,6 +2180,7 @@
     {
       "id": 1331,
       "name": "Кришка купольна з отвором Преміум 95 (300-500мл 14-20oz) 100шт/уп 1*10",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -1762,6 +2189,7 @@
     {
       "id": 1332,
       "name": "Кришка на стакан 175мл (50шт/уп) ST-69 Біла 1*80",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -1770,6 +2198,7 @@
     {
       "id": 1333,
       "name": "Кришка на стакан 250мл (50шт/уп) ST-75 Біла 1*70",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -1778,6 +2207,7 @@
     {
       "id": 1334,
       "name": "Кришка на стакан 340мл (50шт/уп) ST-80 Помаранчева 1*40",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -1786,6 +2216,7 @@
     {
       "id": 1335,
       "name": "Кришка на стакан 500мл (50шт/уп) ST-90 Біла 1*40",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -1794,6 +2225,7 @@
     {
       "id": 1336,
       "name": "Мішалка Стандарт 14см (береза) 140*5*1,3мм (800шт/уп) 1*40",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Трубочки та мішалки",
       "reason": "missing_manufacturer",
@@ -1802,6 +2234,7 @@
     {
       "id": 1337,
       "name": "Пакет паперовий Куточок для гамбургера 160*160 (100шт/уп)",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -1810,6 +2243,7 @@
     {
       "id": 1338,
       "name": "Стакан купольний Преміум 300мл 50шт/уп 14oz (кришка 95) 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -1818,6 +2252,7 @@
     {
       "id": 1339,
       "name": "Стакан купольний Преміум 400мл 50шт/уп 16oz (кришка 95) 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -1826,6 +2261,7 @@
     {
       "id": 1340,
       "name": "Стакан купольний Преміум 500мл 50шт/уп 20oz (кришка 95) 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -1834,6 +2270,7 @@
     {
       "id": 1341,
       "name": "Стакан паперовий 110мл \"Jast Drink\" 60*45*60 185г/м2 (50шт/уп) 1*40",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -1842,6 +2279,7 @@
     {
       "id": 1342,
       "name": "Стакан паперовий 175мл  69*45*80 195г/м2 (50шт/уп) 1*40",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -1850,6 +2288,7 @@
     {
       "id": 1343,
       "name": "Стакан паперовий 175мл \"Jast Drink\" 69*45*80 195г/м2 (50шт/уп) 1*40",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -1858,6 +2297,7 @@
     {
       "id": 1344,
       "name": "Стакан паперовий 250мл \"Jast Drink\" 75*53*90 245г/м2 (50шт/уп) 1*40",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -1866,6 +2306,7 @@
     {
       "id": 1345,
       "name": "Стакан паперовий 340мл \"Coffee first\" 80*51*117 275г/м2 (50шт/уп) 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -1874,6 +2315,7 @@
     {
       "id": 1346,
       "name": "Стакан паперовий 340мл \"Jast Drink\" 80*51*117 275г/м2 (50шт/уп) 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -1882,6 +2324,7 @@
     {
       "id": 1347,
       "name": "Стакан паперовий 500мл \"Jast Drink\" 90*60*1357 295г/м2 (50шт/уп) 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -1890,6 +2333,7 @@
     {
       "id": 1348,
       "name": "Термочохол гофра на стакан великий 340-500мл 1*25*1000",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -1898,6 +2342,7 @@
     {
       "id": 1349,
       "name": "Термочохол гофра на стакан малий 210-340мл 1*25*1000",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -1906,6 +2351,7 @@
     {
       "id": 1350,
       "name": "Тримач для 2-х стаканів Натуральний 1*10",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -1914,6 +2360,7 @@
     {
       "id": 1351,
       "name": "Тримач для 2-х стаканів Стандарт 1*10*260",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -1922,6 +2369,7 @@
     {
       "id": 1352,
       "name": "Тримач для 2-х стаканів темний 1*50*600",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -1930,6 +2378,7 @@
     {
       "id": 1353,
       "name": "Тримач для 4-х стаканів Стандарт 1*10*110",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -1938,6 +2387,7 @@
     {
       "id": 1354,
       "name": "Трубочка гофра в інд. уп. пластик 21см d=5 (200шт/уп) мікс 1*25",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Трубочки та мішалки",
       "reason": "missing_manufacturer",
@@ -1946,6 +2396,7 @@
     {
       "id": 1355,
       "name": "Трубочка гофра в інд. уп. пластик 21см d=5 (200шт/уп) чорна 1*25",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Трубочки та мішалки",
       "reason": "missing_manufacturer",
@@ -1954,6 +2405,7 @@
     {
       "id": 1356,
       "name": "Трубочка для напоїв РР в інд пак. чорна (200шт)",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Трубочки та мішалки",
       "reason": "missing_manufacturer",
@@ -1962,6 +2414,7 @@
     {
       "id": 1357,
       "name": "Трубочка для напоїв Фреш 7,1мм в інд. уп. Папір (200шт/уп) асорті 1*28",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Трубочки та мішалки",
       "reason": "missing_manufacturer",
@@ -1970,6 +2423,7 @@
     {
       "id": 1358,
       "name": "Трубочка однор. харчова гофра чорна (1000шт/уп) 1*12",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Трубочки та мішалки",
       "reason": "missing_manufacturer",
@@ -1978,6 +2432,7 @@
     {
       "id": 1359,
       "name": "Трубочка Фреш мікс 21см (500шт/уп) 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Трубочки та мішалки",
       "reason": "missing_manufacturer",
@@ -1986,6 +2441,7 @@
     {
       "id": 1360,
       "name": "Фільтр пакет під чай середній в карт. коробці (100шт/уп) 1*100",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -1994,6 +2450,7 @@
     {
       "id": 1379,
       "name": "Концентрат напою Чай Апельсин-Імбир-Кориця Йонаго 50г 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Концентрати для напоїв",
       "reason": "missing_manufacturer",
@@ -2002,6 +2459,7 @@
     {
       "id": 1380,
       "name": "Концентрат напою Чай Журвлина-Лайм  Йонаго 50г 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Концентрати для напоїв",
       "reason": "missing_manufacturer",
@@ -2010,6 +2468,7 @@
     {
       "id": 1381,
       "name": "Концентрат напою Чай Імбир-Лимон-Мед  Йонаго 50г 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Концентрати для напоїв",
       "reason": "missing_manufacturer",
@@ -2018,6 +2477,7 @@
     {
       "id": 1382,
       "name": "Концентрат напою Чай Малина-Обліпиха Йонаго 50г 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Концентрати для напоїв",
       "reason": "missing_manufacturer",
@@ -2026,6 +2486,7 @@
     {
       "id": 1383,
       "name": "Концентрат напою Чай Манго-маракуйя Йонаго 50г 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Концентрати для напоїв",
       "reason": "missing_manufacturer",
@@ -2034,6 +2495,7 @@
     {
       "id": 1384,
       "name": "Концентрат напою Чай Обліпиха-Імбир Йонаго 50г 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Концентрати для напоїв",
       "reason": "missing_manufacturer",
@@ -2042,6 +2504,7 @@
     {
       "id": 1385,
       "name": "Концентрат напою Чай Полуниця-Маракуйя-М'ята Йонаго 50г 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Концентрати для напоїв",
       "reason": "missing_manufacturer",
@@ -2050,6 +2513,7 @@
     {
       "id": 1386,
       "name": "Концентрат напою Чай Чорна смородина-Базилік  Йонаго 50г 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Концентрати для напоїв",
       "reason": "missing_manufacturer",
@@ -2058,6 +2522,7 @@
     {
       "id": 1450,
       "name": "Крекер ТУК 100г Сир 1*24",
+      "manufacturer": "",
       "category": "Снеки",
       "type": "Сухарики та грінки",
       "reason": "missing_manufacturer",
@@ -2066,6 +2531,7 @@
     {
       "id": 1451,
       "name": "Крекер ТУК 100г Сіль 1*24",
+      "manufacturer": "",
       "category": "Снеки",
       "type": "Сухарики та грінки",
       "reason": "missing_manufacturer",
@@ -2074,6 +2540,7 @@
     {
       "id": 1464,
       "name": "Ш-д \"Шогеттен\" 100г Черный (Dark)1*15",
+      "manufacturer": "",
       "category": "Сладости",
       "type": "Інші солодощі",
       "reason": "missing_manufacturer",
@@ -2082,6 +2549,7 @@
     {
       "id": 1465,
       "name": "Шок. Мілленіум 85г білий пористий 1*28",
+      "manufacturer": "",
       "category": "Сладости",
       "type": "Шоколад",
       "reason": "missing_manufacturer",
@@ -2090,6 +2558,7 @@
     {
       "id": 1466,
       "name": "Шок. Мілленіум 85г молочний пористий 1*28",
+      "manufacturer": "",
       "category": "Сладости",
       "type": "Шоколад",
       "reason": "missing_manufacturer",
@@ -2098,6 +2567,7 @@
     {
       "id": 1467,
       "name": "Шок. Мілленіум 85г чорний пористий 1*28",
+      "manufacturer": "",
       "category": "Сладости",
       "type": "Шоколад",
       "reason": "missing_manufacturer",
@@ -2106,6 +2576,7 @@
     {
       "id": 1468,
       "name": "Шок. Мілленіум Бабл кар. бисквіт білий порістий 85г 1*25",
+      "manufacturer": "",
       "category": "Сладости",
       "type": "Шоколад",
       "reason": "missing_manufacturer",
@@ -2114,6 +2585,7 @@
     {
       "id": 1469,
       "name": "Шок. Мілленіум Бабл Хазелнат молочний порістий 85г 1*25",
+      "manufacturer": "",
       "category": "Сладости",
       "type": "Шоколад",
       "reason": "missing_manufacturer",
@@ -2122,6 +2594,7 @@
     {
       "id": 1470,
       "name": "Шок. Мілленіум ГОЛД 100г Білий з горіхом 1*25",
+      "manufacturer": "",
       "category": "Снеки",
       "type": "Горіхи та насіння",
       "reason": "missing_manufacturer",
@@ -2130,6 +2603,7 @@
     {
       "id": 1471,
       "name": "Шок. Мілленіум ГОЛД 100г Молочний з цілим  Горіхом 1*25",
+      "manufacturer": "",
       "category": "Снеки",
       "type": "Горіхи та насіння",
       "reason": "missing_manufacturer",
@@ -2138,6 +2612,7 @@
     {
       "id": 1472,
       "name": "Шок. Мілленіум ГОЛД 100г Молочний з цілим  Мігдалем та курагою 1*25",
+      "manufacturer": "",
       "category": "Сладости",
       "type": "Шоколад",
       "reason": "missing_manufacturer",
@@ -2146,6 +2621,7 @@
     {
       "id": 1473,
       "name": "Шок. Мілленіум ГОЛД 100г Молочний з цілим  Мігдалем та родзинками 1*25",
+      "manufacturer": "",
       "category": "Сладости",
       "type": "Шоколад",
       "reason": "missing_manufacturer",
@@ -2154,6 +2630,7 @@
     {
       "id": 1474,
       "name": "Шок. Мілленіум ГОЛД 100г Молочний Мигдаль 1*25",
+      "manufacturer": "",
       "category": "Сладости",
       "type": "Шоколад",
       "reason": "missing_manufacturer",
@@ -2162,6 +2639,7 @@
     {
       "id": 1475,
       "name": "Шок. Мілленіум ГОЛД 100г Чорний з цілим горіхом 1*25",
+      "manufacturer": "",
       "category": "Снеки",
       "type": "Горіхи та насіння",
       "reason": "missing_manufacturer",
@@ -2170,6 +2648,7 @@
     {
       "id": 1476,
       "name": "Шок. Мілленіум ГОЛД 100г Чорний з цілим мигдалем 1*25",
+      "manufacturer": "",
       "category": "Сладости",
       "type": "Шоколад",
       "reason": "missing_manufacturer",
@@ -2178,6 +2657,7 @@
     {
       "id": 1500,
       "name": "Альбатрос Серветка 33*33 2-слойна Різдвяна 1*24",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Серветки та хустинки",
       "reason": "missing_manufacturer",
@@ -2186,6 +2666,7 @@
     {
       "id": 1501,
       "name": "Вугілля деревне 2,5 кг",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Вугілля та сірники",
       "reason": "missing_manufacturer",
@@ -2194,6 +2675,7 @@
     {
       "id": 1502,
       "name": "Вугілля деревне 5 кг",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Вугілля та сірники",
       "reason": "missing_manufacturer",
@@ -2202,6 +2684,7 @@
     {
       "id": 1503,
       "name": "ДоДому Рушники паперові 2шар (2р/уп) білі 1*24",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Туалетний папір та рушники",
       "reason": "missing_manufacturer",
@@ -2210,6 +2693,7 @@
     {
       "id": 1512,
       "name": "Обухівська серветка біла 40шт/уп 1-шар 230/240",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Серветки та хустинки",
       "reason": "missing_manufacturer",
@@ -2218,6 +2702,7 @@
     {
       "id": 1513,
       "name": "Обухівський Рушник паперовий 2-шар (2шт) 1*24",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Туалетний папір та рушники",
       "reason": "missing_manufacturer",
@@ -2226,6 +2711,7 @@
     {
       "id": 1514,
       "name": "Обухівський Туалетний папір 2-шар (4шт) 1*24",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Туалетний папір та рушники",
       "reason": "missing_manufacturer",
@@ -2234,6 +2720,7 @@
     {
       "id": 1515,
       "name": "Плівка харчова  50м/29см 12мкм Супер чойс 1*70",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -2242,6 +2729,7 @@
     {
       "id": 1516,
       "name": "Плівка харчова 100 м/29см 12мкм Супер чойс 1*65",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -2250,6 +2738,7 @@
     {
       "id": 1517,
       "name": "Плівка харчова 300 м/29см 12мкм Супер чойс 1*35",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -2258,6 +2747,7 @@
     {
       "id": 1518,
       "name": "Плівка харчова 500 м Енергія 1*25",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -2266,6 +2756,7 @@
     {
       "id": 1519,
       "name": "Рукавички гумові Блек сайз L 50пар 1*40",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -2274,6 +2765,7 @@
     {
       "id": 1520,
       "name": "Рукавички гумові Блек сайз M 50пар 1*40",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -2282,6 +2774,7 @@
     {
       "id": 1521,
       "name": "Рукавички харчові \"ХВГ\" (100шт)",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -2290,6 +2783,7 @@
     {
       "id": 1522,
       "name": "Рушник паперовий Диво арома 2-шаровий (2рулона) 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Туалетний папір та рушники",
       "reason": "missing_manufacturer",
@@ -2298,6 +2792,7 @@
     {
       "id": 1523,
       "name": "Сірники Ровно (Козачок) 1*100",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Вугілля та сірники",
       "reason": "missing_manufacturer",
@@ -2306,6 +2801,7 @@
     {
       "id": 1524,
       "name": "Сірники Червоний мак  1*100",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Вугілля та сірники",
       "reason": "missing_manufacturer",
@@ -2314,6 +2810,7 @@
     {
       "id": 1525,
       "name": "Туалетний папір \"Обухів\" 1*48",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Туалетний папір та рушники",
       "reason": "missing_manufacturer",
@@ -2322,6 +2819,7 @@
     {
       "id": 1526,
       "name": "Туалетний папір \"Обухів\" 1*8",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Туалетний папір та рушники",
       "reason": "missing_manufacturer",
@@ -2330,6 +2828,7 @@
     {
       "id": 1527,
       "name": "Цінник маленький (10шт) Велика намотка",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Цінники та етикетки",
       "reason": "missing_manufacturer",
@@ -2338,6 +2837,7 @@
     {
       "id": 1528,
       "name": "Цінник середній (7шт)",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Цінники та етикетки",
       "reason": "missing_manufacturer",
@@ -2346,6 +2846,7 @@
     {
       "id": 1530,
       "name": "Газ Польша 1*10*100",
+      "manufacturer": "",
       "category": "Прочее",
       "type": "Запальнички, газ, пальники",
       "reason": "missing_manufacturer",
@@ -2354,6 +2855,7 @@
     {
       "id": 1531,
       "name": "З-ка Кремінь в чохлі 1*50*1000",
+      "manufacturer": "",
       "category": "Прочее",
       "type": "Запальнички, газ, пальники",
       "reason": "missing_manufacturer",
@@ -2362,6 +2864,7 @@
     {
       "id": 1532,
       "name": "З-ка Крікет Оригінал 1*25*500",
+      "manufacturer": "",
       "category": "Прочее",
       "type": "Запальнички, газ, пальники",
       "reason": "missing_manufacturer",
@@ -2370,6 +2873,7 @@
     {
       "id": 1533,
       "name": "З-ка п'еза з фон. Фокс 1*50*1000",
+      "manufacturer": "",
       "category": "Прочее",
       "type": "Запальнички, газ, пальники",
       "reason": "missing_manufacturer",
@@ -2378,6 +2882,7 @@
     {
       "id": 1534,
       "name": "З-ка п'єза Фокс з ліхтариком прозора 1*50",
+      "manufacturer": "",
       "category": "Прочее",
       "type": "Запальнички, газ, пальники",
       "reason": "missing_manufacturer",
@@ -2386,6 +2891,7 @@
     {
       "id": 1535,
       "name": "З-ка П'єзо Фокс чорна гума з клапаном 1*50*1000",
+      "manufacturer": "",
       "category": "Прочее",
       "type": "Запальнички, газ, пальники",
       "reason": "missing_manufacturer",
@@ -2394,6 +2900,7 @@
     {
       "id": 1536,
       "name": "З-ка Пьезо ФОКС 189  Чорна гума клапан 1*24",
+      "manufacturer": "",
       "category": "Прочее",
       "type": "Запальнички, газ, пальники",
       "reason": "missing_manufacturer",
@@ -2402,6 +2909,7 @@
     {
       "id": 1537,
       "name": "З-ка Пьезо ФОКС 189 Чорна гума клапан 1*50",
+      "manufacturer": "",
       "category": "Прочее",
       "type": "Запальнички, газ, пальники",
       "reason": "missing_manufacturer",
@@ -2410,6 +2918,7 @@
     {
       "id": 1538,
       "name": "З-ка турбо з ліхтариком Фокс 809 кольорова 1*50*1000",
+      "manufacturer": "",
       "category": "Прочее",
       "type": "Запальнички, газ, пальники",
       "reason": "missing_manufacturer",
@@ -2418,6 +2927,7 @@
     {
       "id": 1539,
       "name": "З-ка турбо з ліхтариком Фокс 809 Чорна 1*25",
+      "manufacturer": "",
       "category": "Прочее",
       "type": "Запальнички, газ, пальники",
       "reason": "missing_manufacturer",
@@ -2426,6 +2936,7 @@
     {
       "id": 1540,
       "name": "З-ка турбо з ліхтариком Фокс чорна 1*12",
+      "manufacturer": "",
       "category": "Прочее",
       "type": "Запальнички, газ, пальники",
       "reason": "missing_manufacturer",
@@ -2434,6 +2945,7 @@
     {
       "id": 1541,
       "name": "З-ка турбо ККК Д916 чорна гума 1*50*1000",
+      "manufacturer": "",
       "category": "Прочее",
       "type": "Запальнички, газ, пальники",
       "reason": "missing_manufacturer",
@@ -2442,6 +2954,7 @@
     {
       "id": 1542,
       "name": "З-ка турбо ЛАОБАН 806 НС кольорова клапан 1*50*1000",
+      "manufacturer": "",
       "category": "Прочее",
       "type": "Запальнички, газ, пальники",
       "reason": "missing_manufacturer",
@@ -2450,6 +2963,7 @@
     {
       "id": 1543,
       "name": "З-ка турбо с фон. Фокс резина 1*25*1000",
+      "manufacturer": "",
       "category": "Прочее",
       "type": "Запальнички, газ, пальники",
       "reason": "missing_manufacturer",
@@ -2458,6 +2972,7 @@
     {
       "id": 1544,
       "name": "З-ка турбо ФОКС 809 кольорова 1*24",
+      "manufacturer": "",
       "category": "Прочее",
       "type": "Запальнички, газ, пальники",
       "reason": "missing_manufacturer",
@@ -2466,6 +2981,7 @@
     {
       "id": 1545,
       "name": "Ліхтарик  BL-513 Zoom micro-YSB",
+      "manufacturer": "",
       "category": "Прочее",
       "type": "Освітлення та свічки",
       "reason": "missing_manufacturer",
@@ -2474,6 +2990,7 @@
     {
       "id": 1546,
       "name": "Ліхтарик  Космос МАГНІТ  3+3 LED №15628",
+      "manufacturer": "",
       "category": "Прочее",
       "type": "Освітлення та свічки",
       "reason": "missing_manufacturer",
@@ -2482,6 +2999,7 @@
     {
       "id": 1547,
       "name": "Ліхтарик 3*R03/1Led B11-LM * 24",
+      "manufacturer": "",
       "category": "Прочее",
       "type": "Освітлення та свічки",
       "reason": "missing_manufacturer",
@@ -2490,6 +3008,7 @@
     {
       "id": 1548,
       "name": "Альбом для мал. 12л на скобі з перфорацією Бріск 1*24",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2498,6 +3017,7 @@
     {
       "id": 1549,
       "name": "Альбом для мал. 16арк на скобі з перфарацією Бріск 1*8",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2506,6 +3026,7 @@
     {
       "id": 1550,
       "name": "Альбом для мал. 30арк на скобі з перфарацією Бріск 1*12",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2514,6 +3035,7 @@
     {
       "id": 1551,
       "name": "Доска для пластилина А5 220*150мм Ирбис",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Фарби, пластилін, творчість",
       "reason": "missing_manufacturer",
@@ -2522,6 +3044,7 @@
     {
       "id": 1552,
       "name": "Картон білий А4 8л Фреш ап",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2530,6 +3053,7 @@
     {
       "id": 1553,
       "name": "Картон кольоровий А4 10л Фреш ап",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2538,6 +3062,7 @@
     {
       "id": 1555,
       "name": "Корректор клапан пиш. вузел, 4983 8мл Шольц",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Фарби, пластилін, творчість",
       "reason": "missing_manufacturer",
@@ -2546,6 +3071,7 @@
     {
       "id": 1556,
       "name": "Маркер перманентний 2,5-4,5мм чорний 400м 223-09 Норма 1*10",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Ручки та олівці",
       "reason": "missing_manufacturer",
@@ -2554,6 +3080,7 @@
     {
       "id": 1557,
       "name": "Маркер перманентний 8576 чорний клиновидний Центропен 1*10",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Ручки та олівці",
       "reason": "missing_manufacturer",
@@ -2562,6 +3089,7 @@
     {
       "id": 1558,
       "name": "Обложка для книг Полимер 200мкм 10-11 класс регулируемая 7шт/уп",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2570,6 +3098,7 @@
     {
       "id": 1559,
       "name": "Обложка для книг Полимер 200мкм 2 класс регулируемая 5шт/уп",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2578,6 +3107,7 @@
     {
       "id": 1560,
       "name": "Обложка для книг Полимер 200мкм 3 класс регулируемая 5шт/уп",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2586,6 +3116,7 @@
     {
       "id": 1561,
       "name": "Обложка для книг Полимер 200мкм 4 класс регулируемая 5шт/уп",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2594,6 +3125,7 @@
     {
       "id": 1562,
       "name": "Обложка для книг Полимер 200мкм 5 класс регулируемая 7шт/уп",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2602,6 +3134,7 @@
     {
       "id": 1563,
       "name": "Обложка для книг Полимер 200мкм 6 класс регулируемая 7шт/уп",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2610,6 +3143,7 @@
     {
       "id": 1564,
       "name": "Обложка для книг Полимер 200мкм 7 класс регулируемая 7шт/уп",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2618,6 +3152,7 @@
     {
       "id": 1565,
       "name": "Обложка для книг Полимер 200мкм 8 класс регулируемая 8шт/уп",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2626,6 +3161,7 @@
     {
       "id": 1566,
       "name": "Обложка для книг Полимер 200мкм 9 класс регулируемая 8шт/уп",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2634,6 +3170,7 @@
     {
       "id": 1567,
       "name": "Олівці кольорові 12 кол. Барвінок",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Ручки та олівці",
       "reason": "missing_manufacturer",
@@ -2642,6 +3179,7 @@
     {
       "id": 1568,
       "name": "Олівці кольорові 6 кол. пластик Барвінок",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Ручки та олівці",
       "reason": "missing_manufacturer",
@@ -2650,6 +3188,7 @@
     {
       "id": 1569,
       "name": "Олівці кольорові трикутні 12 кол. Преміум клас",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Ручки та олівці",
       "reason": "missing_manufacturer",
@@ -2658,6 +3197,7 @@
     {
       "id": 1570,
       "name": "Палитра",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Фарби, пластилін, творчість",
       "reason": "missing_manufacturer",
@@ -2666,6 +3206,7 @@
     {
       "id": 1571,
       "name": "Папір А-4 (500шт)",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2674,6 +3215,7 @@
     {
       "id": 1572,
       "name": "Папір кольоровий А4 8арк 8кол Фреш ап",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2682,6 +3224,7 @@
     {
       "id": 1573,
       "name": "Папір кольоровий двостор. А4 14арк офсет",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2690,6 +3233,7 @@
     {
       "id": 1574,
       "name": "Папка на змейке для ручек",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2698,6 +3242,7 @@
     {
       "id": 1575,
       "name": "Папка на змейке для тетрадей",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2706,6 +3251,7 @@
     {
       "id": 1576,
       "name": "Папка на змейке для труда",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2714,6 +3260,7 @@
     {
       "id": 1577,
       "name": "Пластилін Чисті руки Максі 12кол. 20гр ЕКО Класс",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Фарби, пластилін, творчість",
       "reason": "missing_manufacturer",
@@ -2722,6 +3269,7 @@
     {
       "id": 1578,
       "name": "Пластилін Чисті руки Максі 6кол. 20гр ЕКО Класс",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Фарби, пластилін, творчість",
       "reason": "missing_manufacturer",
@@ -2730,6 +3278,7 @@
     {
       "id": 1579,
       "name": "Пластилін Чисті руки Максі 8кол. 20гр ЕКО Класс",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Фарби, пластилін, творчість",
       "reason": "missing_manufacturer",
@@ -2738,6 +3287,7 @@
     {
       "id": 1581,
       "name": "Ручка 10км синя 1*12*144",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Ручки та олівці",
       "reason": "missing_manufacturer",
@@ -2746,6 +3296,7 @@
     {
       "id": 1582,
       "name": "Ручка 555 синя 1*50*1000",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Ручки та олівці",
       "reason": "missing_manufacturer",
@@ -2754,6 +3305,7 @@
     {
       "id": 1583,
       "name": "Ручка 555 чорна 1*50*1000",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Ручки та олівці",
       "reason": "missing_manufacturer",
@@ -2762,6 +3314,7 @@
     {
       "id": 1584,
       "name": "Ручка №RD_805 1*12",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Ручки та олівці",
       "reason": "missing_manufacturer",
@@ -2770,6 +3323,7 @@
     {
       "id": 1585,
       "name": "Ручка гелева синя 1*12*144",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Ручки та олівці",
       "reason": "missing_manufacturer",
@@ -2778,6 +3332,7 @@
     {
       "id": 1588,
       "name": "Ручка Максрайтер синя (+1 в подарунок) 1*10*100",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Ручки та олівці",
       "reason": "missing_manufacturer",
@@ -2786,6 +3341,7 @@
     {
       "id": 1589,
       "name": "Ручка масляна синя врайт меттер бол 743 1*12",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Ручки та олівці",
       "reason": "missing_manufacturer",
@@ -2794,6 +3350,7 @@
     {
       "id": 1591,
       "name": "Ручка ТL-023 1*20",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Ручки та олівці",
       "reason": "missing_manufacturer",
@@ -2802,6 +3359,7 @@
     {
       "id": 1592,
       "name": "Супер пластилін лекий 12кол 108г зі стеками",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Фарби, пластилін, творчість",
       "reason": "missing_manufacturer",
@@ -2810,6 +3368,7 @@
     {
       "id": 1593,
       "name": "Супер пластилін лекий 24кол 216г зі стеками",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Фарби, пластилін, творчість",
       "reason": "missing_manufacturer",
@@ -2818,6 +3377,7 @@
     {
       "id": 1594,
       "name": "Супер пластилін лекий 36кол 324г зі стеками",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Фарби, пластилін, творчість",
       "reason": "missing_manufacturer",
@@ -2826,6 +3386,7 @@
     {
       "id": 1595,
       "name": "Тетрадь 12л кол клітинка 1*25",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2834,6 +3395,7 @@
     {
       "id": 1596,
       "name": "Тетрадь 12л кол КОСА Лінія 1*25",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2842,6 +3404,7 @@
     {
       "id": 1597,
       "name": "Тетрадь 12л кол Лінія 1*25",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2850,6 +3413,7 @@
     {
       "id": 1598,
       "name": "Тетрадь 12л фон клітинка 1*25",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2858,6 +3422,7 @@
     {
       "id": 1599,
       "name": "Тетрадь 12л фон коса лінія 1*25",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2866,6 +3431,7 @@
     {
       "id": 1600,
       "name": "Тетрадь 12л фон лінія 1*25",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2874,6 +3440,7 @@
     {
       "id": 1601,
       "name": "Тетрадь 18л кол клітинка 1*20",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2882,6 +3449,7 @@
     {
       "id": 1602,
       "name": "Тетрадь 18л кол лінія 1*20",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2890,6 +3458,7 @@
     {
       "id": 1603,
       "name": "Тетрадь 18л фон клітинка 1*25",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2898,6 +3467,7 @@
     {
       "id": 1604,
       "name": "Тетрадь 18л фон лінія 1*25",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2906,6 +3476,7 @@
     {
       "id": 1605,
       "name": "Тетрадь 24л кол клітинка 1*20",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2914,6 +3485,7 @@
     {
       "id": 1606,
       "name": "Тетрадь 24л кол лінія 1*20",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2922,6 +3494,7 @@
     {
       "id": 1607,
       "name": "Тетрадь 24л фон клітинка 1*20",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2930,6 +3503,7 @@
     {
       "id": 1608,
       "name": "Тетрадь 24л фон лінія 1*20",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2938,6 +3512,7 @@
     {
       "id": 1609,
       "name": "Тетрадь 36л кол клітинка 1*10",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2946,6 +3521,7 @@
     {
       "id": 1610,
       "name": "Тетрадь 36л кол лінія 1*20",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2954,6 +3530,7 @@
     {
       "id": 1611,
       "name": "Тетрадь 48л кол клітинка 1*15",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2962,6 +3539,7 @@
     {
       "id": 1612,
       "name": "Тетрадь 48л кол лінія 1*15",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2970,6 +3548,7 @@
     {
       "id": 1613,
       "name": "Тетрадь 60л кол клітинка 1*15",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2978,6 +3557,7 @@
     {
       "id": 1614,
       "name": "Тетрадь 60л кол лінія 1*15",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2986,6 +3566,7 @@
     {
       "id": 1615,
       "name": "Тетрадь 96л кол клітинка 1*10",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -2994,6 +3575,7 @@
     {
       "id": 1616,
       "name": "Тетрадь 96л кол лінія 1*10",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Зошити, папір, альбоми",
       "reason": "missing_manufacturer",
@@ -3002,6 +3584,7 @@
     {
       "id": 1617,
       "name": "Фарба акварельна з пензликом 12 кольорів Умка",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Фарби, пластилін, творчість",
       "reason": "missing_manufacturer",
@@ -3010,6 +3593,7 @@
     {
       "id": 1618,
       "name": "Фарба акварельна з пензликом 6 кольорів Умка",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Фарби, пластилін, творчість",
       "reason": "missing_manufacturer",
@@ -3018,6 +3602,7 @@
     {
       "id": 1619,
       "name": "Фарби гуашеві 12 кольорів по 20мл, Пресіум, Класс",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Фарби, пластилін, творчість",
       "reason": "missing_manufacturer",
@@ -3026,6 +3611,7 @@
     {
       "id": 1620,
       "name": "Фарби гуашеві 6 кольорів по 20мл, Пресіум, Класс",
+      "manufacturer": "",
       "category": "Канцтовари",
       "type": "Фарби, пластилін, творчість",
       "reason": "missing_manufacturer",
@@ -3034,6 +3620,7 @@
     {
       "id": 1621,
       "name": "Виделка ПРЕМІУМ 180 мм Прозора PS (100шт) 1*32",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3042,6 +3629,7 @@
     {
       "id": 1622,
       "name": "Виделка харчова (100шт)",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3050,6 +3638,7 @@
     {
       "id": 1623,
       "name": "Ложка ПРЕМІУМ 180 мм Прозора PS (100шт) 1*32",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3058,6 +3647,7 @@
     {
       "id": 1624,
       "name": "Ложка харчова велика (100шт)",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3066,6 +3656,7 @@
     {
       "id": 1625,
       "name": "Ложка харчова маленька (100шт)",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3074,6 +3665,7 @@
     {
       "id": 1626,
       "name": "Мішалка харчова (1000шт) дерево",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Трубочки та мішалки",
       "reason": "missing_manufacturer",
@@ -3082,6 +3674,7 @@
     {
       "id": 1627,
       "name": "Ніж харч. пластиковий білий однор. (90шт) 1*50",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3090,6 +3683,7 @@
     {
       "id": 1628,
       "name": "Стакан 500 мл з міткою СУПЕР (50шт) 1*30",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3098,6 +3692,7 @@
     {
       "id": 1629,
       "name": "Стакан картон харчовий 110мл (50шт)",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3106,6 +3701,7 @@
     {
       "id": 1630,
       "name": "Стакан картон харчовий 175мл (50шт)",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3114,6 +3710,7 @@
     {
       "id": 1631,
       "name": "Стакан картон харчовий 250мл (50шт)",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3122,6 +3719,7 @@
     {
       "id": 1632,
       "name": "Стакан картон харчовий 340мл (50шт) 1*45",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3130,6 +3728,7 @@
     {
       "id": 1633,
       "name": "Стакан однораз.  харч. 100мл рюмка (100шт) 1*48",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3138,6 +3737,7 @@
     {
       "id": 1634,
       "name": "Стакан однораз.  харч. 85мл рюмка (100шт)",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3146,6 +3746,7 @@
     {
       "id": 1635,
       "name": "Стакан однораз. харч. 160мл (100шт) 1*30 Теплодар",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3154,6 +3755,7 @@
     {
       "id": 1636,
       "name": "Стакан однораз. харч. 180мл (100шт) 1*28",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3162,6 +3764,7 @@
     {
       "id": 1637,
       "name": "Стакан однораз. харч. 270мл (50шт) 1*30 Теплодар",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3170,6 +3773,7 @@
     {
       "id": 1638,
       "name": "Стакан однораз. харч. 300мл (100шт) 1*30",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3178,6 +3782,7 @@
     {
       "id": 1639,
       "name": "Стакан однораз. харч. 300мл (50шт) 1*60",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3186,6 +3791,7 @@
     {
       "id": 1640,
       "name": "Стакан однораз. харч. 440мл (50шт) 1*30 Теплодар",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3194,6 +3800,7 @@
     {
       "id": 1641,
       "name": "Стакан однораз. харч. 480мл (50шт) 1*30 АНД",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3202,6 +3809,7 @@
     {
       "id": 1642,
       "name": "Тар-ка Миска 500 мл PS  ЕКОНОМ (100шт) 1*40",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3210,6 +3818,7 @@
     {
       "id": 1643,
       "name": "Тарілка 205 мм 1-секційна PS ЕКОНОМ (100шт) 1*32",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3218,6 +3827,7 @@
     {
       "id": 1644,
       "name": "Тарілка одноразова харч. d205 (100шт)",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3226,6 +3836,7 @@
     {
       "id": 1645,
       "name": "Тарілка одноразова харч. d205 (50шт)",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3234,6 +3845,7 @@
     {
       "id": 1646,
       "name": "Тарілка одноразова харч. PS d165 (100шт) Економ 1*60",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3242,6 +3854,7 @@
     {
       "id": 1647,
       "name": "Тарілка одноразова харч. супова (100шт) 1*40",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3250,6 +3863,7 @@
     {
       "id": 1648,
       "name": "Тарілка ПРЕМІУМ Біла Овальна PР d260 (50шт) 1*22",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3258,6 +3872,7 @@
     {
       "id": 1649,
       "name": "Тарілка ПРЕМІУМ Біла Овальна PР d310 (50шт) 1*10",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3266,6 +3881,7 @@
     {
       "id": 1650,
       "name": "Тарілка ПРЕМІУМ Біла Плоска PД d220 (25шт) 1*24",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3274,6 +3890,7 @@
     {
       "id": 1651,
       "name": "Тарілка ПРЕМІУМ Біла Плоска PР d240 (50шт) 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3282,6 +3899,7 @@
     {
       "id": 1652,
       "name": "Тарілка ПРЕМІУМ Біла Плоска PР d260 (50шт) 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3290,6 +3908,7 @@
     {
       "id": 1653,
       "name": "Тарілка ПРЕМІУМ Чорна PР d176 (50шт) 1*28",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3298,6 +3917,7 @@
     {
       "id": 1654,
       "name": "Тарілка ПРЕМІУМ Чорна Глибока PР 350мл (50шт) 1*24",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -3306,6 +3926,7 @@
     {
       "id": 1655,
       "name": "Пб БМВ №4 Нікапласт (50шт) 1*10",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3314,6 +3935,7 @@
     {
       "id": 1656,
       "name": "Пб БМВ №4 Нікапласт 40*60 51мкм (50шт) 1*10",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3322,6 +3944,7 @@
     {
       "id": 1657,
       "name": "Пб БМВ №5 Нікапласт (50шт) 1*10",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3330,6 +3953,7 @@
     {
       "id": 1658,
       "name": "Пб БМВ №5 Нікапласт ЛЮКС (50шт) 1*5",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3338,6 +3962,7 @@
     {
       "id": 1659,
       "name": "Пб Майка Дякую №4 36*60 51мкм ХВГ (25шт) 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3346,6 +3971,7 @@
     {
       "id": 1660,
       "name": "Пб Майка Дякую Кіт 45*68 35мкм ХВГ (25шт) 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3354,6 +3980,7 @@
     {
       "id": 1661,
       "name": "Пб Полуниця №3,5 Нікапаст сред. ОРАНЖ (100шт) 1*10",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3362,6 +3989,7 @@
     {
       "id": 1662,
       "name": "Пб Полуниця №3,5 Нікапласт 30*55 51мкм (50шт) 1*10",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3370,6 +3998,7 @@
     {
       "id": 1663,
       "name": "Пб Полуниця №3,5 Нікапласт дорога (100шт) 1*10",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3378,6 +4007,7 @@
     {
       "id": 1664,
       "name": "Пб Полуниця ХВГ №3,5 51мкм 30*54 (50шт) Міцна 1*10",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3386,6 +4016,7 @@
     {
       "id": 1665,
       "name": "Майка №0 (250шт) Нікапласт",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3394,6 +4025,7 @@
     {
       "id": 1666,
       "name": "Майка №1 (200шт) 220*380 Нікапласт 1*30",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3402,6 +4034,7 @@
     {
       "id": 1667,
       "name": "Майка №2 (200шт) 240*430 Нікапласт 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3410,6 +4043,7 @@
     {
       "id": 1668,
       "name": "Майка №3 (200шт) 280*480 Нікапласт 1*15 VIP",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3418,6 +4052,7 @@
     {
       "id": 1669,
       "name": "Майка ХВГ №1 22*37 (200шт) 7мкм 1*30",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3426,6 +4061,7 @@
     {
       "id": 1670,
       "name": "Майка ХВГ №2 24*43 (200шт) 9мкм 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3434,6 +4070,7 @@
     {
       "id": 1671,
       "name": "Майка ХВГ №3 28*47 (100шт) 51мкм Міцна 1*10",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3442,6 +4079,7 @@
     {
       "id": 1672,
       "name": "Майка ХВГ №3 28*47 (200шт) 1*15",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3450,6 +4088,7 @@
     {
       "id": 1673,
       "name": "Майка ХВГ №4 36*58 (25шт) 51мкм Міцна 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3458,6 +4097,7 @@
     {
       "id": 1674,
       "name": "Пакет з пластмас. ручкою 36*37 Маленькі 1*10",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3466,6 +4106,7 @@
     {
       "id": 1675,
       "name": "Пакет з пластмас. ручкою 40*40 Великі 1*10",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3474,6 +4115,7 @@
     {
       "id": 1676,
       "name": "Пакет с пластмас. ручкой Супер 1*10",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3482,6 +4124,7 @@
     {
       "id": 1677,
       "name": "Петлева ручка RICH 40*40 1*25*250",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3490,6 +4133,7 @@
     {
       "id": 1678,
       "name": "Петлева ручка RICH 45*43 1*25*250",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3498,6 +4142,7 @@
     {
       "id": 1679,
       "name": "Петлева ручка дор. №3 (25шт) 25*30",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3506,6 +4151,7 @@
     {
       "id": 1680,
       "name": "Петлева ручка дор. №4 (25шт) 38*34",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3514,6 +4160,7 @@
     {
       "id": 1681,
       "name": "Петлева ручка дор. №5 (25шт) 40*45",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3522,6 +4169,7 @@
     {
       "id": 1682,
       "name": "Петлевая ручка дор. №4 (25 шт) Диор",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3530,6 +4178,7 @@
     {
       "id": 1683,
       "name": "Пс Дякую №3 ХВГ 28*47 (100шт) 51мкм Міцна 1*10",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3538,6 +4187,7 @@
     {
       "id": 1684,
       "name": "Пс Дякую №3 ХВГ 28*47 (200шт) 15мкм 1*15",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3546,6 +4196,7 @@
     {
       "id": 1685,
       "name": "Пакет Н. Год фольга 20*35 (100 шт)",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3554,6 +4205,7 @@
     {
       "id": 1686,
       "name": "Фасовка Грінлайн Фаворит 10*22 Жовта 1*30",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3562,6 +4214,7 @@
     {
       "id": 1687,
       "name": "Фасовка Грінлайн Фаворит 14*26 Жовта 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3570,6 +4223,7 @@
     {
       "id": 1688,
       "name": "Фасовка Грінлайн Фаворит 14*32 Жовта 1*20",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3578,6 +4232,7 @@
     {
       "id": 1689,
       "name": "Фасовка Грінлайн Фаворит 18*35 Жовта 1*15",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3586,6 +4241,7 @@
     {
       "id": 1690,
       "name": "Фасовка Еко Грін 10*22 1*",
+      "manufacturer": "",
       "category": "Посуда, пакеты, ХоРеКа",
       "type": "Пакети та майки",
       "reason": "missing_manufacturer",
@@ -3594,6 +4250,7 @@
     {
       "id": 1691,
       "name": "Презерватив Гороскоп 1*24",
+      "manufacturer": "",
       "category": "Прочее",
       "type": "Презервативи",
       "reason": "missing_manufacturer",
@@ -3602,6 +4259,7 @@
     {
       "id": 1692,
       "name": "Презерватив Єротика дешевий 1*24",
+      "manufacturer": "",
       "category": "Прочее",
       "type": "Презервативи",
       "reason": "missing_manufacturer",
@@ -3610,6 +4268,7 @@
     {
       "id": 1693,
       "name": "Носові хустинки 1-шар без аромату (10шт) 1*10",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Серветки та хустинки",
       "reason": "missing_manufacturer",
@@ -3618,6 +4277,7 @@
     {
       "id": 1694,
       "name": "Платок нос бум 10шт",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Серветки та хустинки",
       "reason": "missing_manufacturer",
@@ -3626,6 +4286,7 @@
     {
       "id": 1695,
       "name": "Серветка Антошка (40шт) біла 1*20",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Серветки та хустинки",
       "reason": "missing_manufacturer",
@@ -3634,6 +4295,7 @@
     {
       "id": 1696,
       "name": "Серветка волога  (15шт) Фрешмейкер дитяча 1*200",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Серветки та хустинки",
       "reason": "missing_manufacturer",
@@ -3642,6 +4304,7 @@
     {
       "id": 1697,
       "name": "Серветка волога (15шт) Біолі Антибактеріальна 1*180",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Серветки та хустинки",
       "reason": "missing_manufacturer",
@@ -3650,6 +4313,7 @@
     {
       "id": 1698,
       "name": "Серветка волога (15шт) Біолі Дитяча 0+ 1*180",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Серветки та хустинки",
       "reason": "missing_manufacturer",
@@ -3658,6 +4322,7 @@
     {
       "id": 1699,
       "name": "Серветка волога з клапаном (120шт) Бебі Анжел 1*12",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Серветки та хустинки",
       "reason": "missing_manufacturer",
@@ -3666,6 +4331,7 @@
     {
       "id": 1700,
       "name": "Серветка волога з клапаном (120шт) Біолі дитяча 1*10",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Серветки та хустинки",
       "reason": "missing_manufacturer",
@@ -3674,6 +4340,7 @@
     {
       "id": 1701,
       "name": "Серветка Двошарова Метелик (50шт) 1*10*20",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Серветки та хустинки",
       "reason": "missing_manufacturer",
@@ -3682,6 +4349,7 @@
     {
       "id": 1702,
       "name": "Серветка Лілія (35шт) біла 1*14*70",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Серветки та хустинки",
       "reason": "missing_manufacturer",
@@ -3690,6 +4358,7 @@
     {
       "id": 1703,
       "name": "Серветка Лілія (35шт) кольорова 1*14*70",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Серветки та хустинки",
       "reason": "missing_manufacturer",
@@ -3698,6 +4367,7 @@
     {
       "id": 1704,
       "name": "Серветка Столова біла 1-шар 22*24 (100шт) 1*8",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Серветки та хустинки",
       "reason": "missing_manufacturer",
@@ -3706,6 +4376,7 @@
     {
       "id": 1705,
       "name": "Серветка тришарова з малюнком Марго 1*15",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Серветки та хустинки",
       "reason": "missing_manufacturer",
@@ -3714,6 +4385,7 @@
     {
       "id": 1706,
       "name": "Гель для рук (Антисептик) Д-Пантенол 50мл",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антисептики та креми для рук",
       "reason": "missing_manufacturer",
@@ -3722,6 +4394,7 @@
     {
       "id": 1707,
       "name": "Гель для рук (Антисептик) Д-Пантенол 50мл Орхидея",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антисептики та креми для рук",
       "reason": "missing_manufacturer",
@@ -3730,6 +4403,7 @@
     {
       "id": 1708,
       "name": "Гель для рук (Антисептик) Д-Пантенол 50мл Роза",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антисептики та креми для рук",
       "reason": "missing_manufacturer",
@@ -3738,6 +4412,7 @@
     {
       "id": 1709,
       "name": "Губка кух. Мирабелла 20шт",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Губки та мочалки",
       "reason": "missing_manufacturer",
@@ -3746,6 +4421,7 @@
     {
       "id": 1710,
       "name": "Спрей для рук фито-лосьен (Антисептик) 50мл Алоэ",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антисептики та креми для рук",
       "reason": "missing_manufacturer",
@@ -3754,6 +4430,7 @@
     {
       "id": 1711,
       "name": "Амальгама Крем для рук рідкий 100мл 1*12",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антисептики та креми для рук",
       "reason": "missing_manufacturer",
@@ -3762,6 +4439,7 @@
     {
       "id": 1712,
       "name": "Амальгама Крем для рук рідкий 200мл з дозатором 1*12",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антисептики та креми для рук",
       "reason": "missing_manufacturer",
@@ -3770,6 +4448,7 @@
     {
       "id": 1736,
       "name": "Бі еко 3,7л Гель для прання Універсал",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -3778,6 +4457,7 @@
     {
       "id": 1737,
       "name": "Гель антибакт. для рук Активекс 100мл",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антисептики та креми для рук",
       "reason": "missing_manufacturer",
@@ -3786,6 +4466,7 @@
     {
       "id": 1738,
       "name": "Гель для стирки Пурокс Колор 4,3л ПЭТ",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -3794,6 +4475,7 @@
     {
       "id": 1739,
       "name": "Гель для стирки Пурокс Колор 4,9л",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -3802,6 +4484,7 @@
     {
       "id": 1740,
       "name": "Гель для стирки Пурокс Универсал 5,3л",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -3810,6 +4493,7 @@
     {
       "id": 1741,
       "name": "Дженерал фреш Гель-блок для унітазу 55мл Лісовий",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для чищення та дезінфекції",
       "reason": "missing_manufacturer",
@@ -3818,6 +4502,7 @@
     {
       "id": 1742,
       "name": "Дженерал фреш Диски для унітазів гелеві 36мл Ліс",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для чищення та дезінфекції",
       "reason": "missing_manufacturer",
@@ -3826,6 +4511,7 @@
     {
       "id": 1772,
       "name": "З.п. Саніно 100мл Відбілююча Pure white 1*12*48",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Зубні пасти",
       "reason": "missing_manufacturer",
@@ -3834,6 +4520,7 @@
     {
       "id": 1773,
       "name": "З.п. Саніно 100мл комплексний догляд 1*12*48",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Зубні пасти",
       "reason": "missing_manufacturer",
@@ -3842,6 +4529,7 @@
     {
       "id": 1774,
       "name": "З.п. Саніно 75мл Відбілююча Pure white 1*12",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Зубні пасти",
       "reason": "missing_manufacturer",
@@ -3850,6 +4538,7 @@
     {
       "id": 1775,
       "name": "З.п. Саніно 75мл Комплексний догляд 1*12",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Зубні пасти",
       "reason": "missing_manufacturer",
@@ -3858,6 +4547,7 @@
     {
       "id": 1776,
       "name": "З.п. Саніно 75мл Сенситив 1*12",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Зубні пасти",
       "reason": "missing_manufacturer",
@@ -3866,6 +4556,7 @@
     {
       "id": 1835,
       "name": "Міс Хелен Кисневий відбілювач 900г Німеччина 1*24",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -3874,6 +4565,7 @@
     {
       "id": 1836,
       "name": "Міс Хелен Кисневий плямовивідник для кольорових речей 900г Німеччина 1*27",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -3882,6 +4574,7 @@
     {
       "id": 1850,
       "name": "Перфекс Серветки вологі д/очищ. поверхонь 100шт 22*22 Білий оцет/харч. сода 1*12",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Серветки та хустинки",
       "reason": "missing_manufacturer",
@@ -3890,6 +4583,7 @@
     {
       "id": 1851,
       "name": "Прокладки гіг. Лібресс Класік протекшион лонг 8шт 1*20",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Гігієна (прокладки, підгузки)",
       "reason": "missing_manufacturer",
@@ -3898,6 +4592,7 @@
     {
       "id": 1852,
       "name": "Прокладки гіг. Лібресс Класік протекшион регуляр 18шт 1*10",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Гігієна (прокладки, підгузки)",
       "reason": "missing_manufacturer",
@@ -3906,6 +4601,7 @@
     {
       "id": 1853,
       "name": "Прокладки гіг. Лібресс Класік протекшион регуляр 9шт 1*20",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Гігієна (прокладки, підгузки)",
       "reason": "missing_manufacturer",
@@ -3914,6 +4610,7 @@
     {
       "id": 1854,
       "name": "Прокладки гіг. Лібресс Ультра Гуд Найт Екстра 8шт 1*20",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Гігієна (прокладки, підгузки)",
       "reason": "missing_manufacturer",
@@ -3922,6 +4619,7 @@
     {
       "id": 1855,
       "name": "Прокладки гіг. Лібресс Ультра Гуд найт софт 8шт 1*20",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Гігієна (прокладки, підгузки)",
       "reason": "missing_manufacturer",
@@ -3930,6 +4628,7 @@
     {
       "id": 1856,
       "name": "Прокладки гіг. Лібресс ультра Нормал 10шт 1*20",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Гігієна (прокладки, підгузки)",
       "reason": "missing_manufacturer",
@@ -3938,6 +4637,7 @@
     {
       "id": 1857,
       "name": "Прокладки гіг. Лібресс ультра Нормал 20шт 1*12",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Гігієна (прокладки, підгузки)",
       "reason": "missing_manufacturer",
@@ -3946,6 +4646,7 @@
     {
       "id": 1858,
       "name": "Прокладки гіг. Лібресс Ультра Супер Софт 8шт 1*20",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Гігієна (прокладки, підгузки)",
       "reason": "missing_manufacturer",
@@ -3954,6 +4655,7 @@
     {
       "id": 1859,
       "name": "Прокладки щоденні Лібрес Дейлі фреш Нормал 32шт 1*24",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Гігієна (прокладки, підгузки)",
       "reason": "missing_manufacturer",
@@ -3962,6 +4664,7 @@
     {
       "id": 1860,
       "name": "Прокладки щоденні Лібрес Класік 50шт 1*24",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Гігієна (прокладки, підгузки)",
       "reason": "missing_manufacturer",
@@ -3970,6 +4673,7 @@
     {
       "id": 1861,
       "name": "Прокладки щоденні Лібрес Натурал кеар Нормал 20шт 1*21",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Гігієна (прокладки, підгузки)",
       "reason": "missing_manufacturer",
@@ -3978,6 +4682,7 @@
     {
       "id": 1869,
       "name": "Рідина WC Сигнум асорті",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для чищення та дезінфекції",
       "reason": "missing_manufacturer",
@@ -3986,6 +4691,7 @@
     {
       "id": 1870,
       "name": "Темс Капсули для посудомийної машини (12шт) 4в1 1*10",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -3994,6 +4700,7 @@
     {
       "id": 1879,
       "name": "ФанЄндГоу Крем для рук 75мл Бабл гам",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антисептики та креми для рук",
       "reason": "missing_manufacturer",
@@ -4002,6 +4709,7 @@
     {
       "id": 1880,
       "name": "ФанЄндГоу Крем для рук 75мл Банан",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антисептики та креми для рук",
       "reason": "missing_manufacturer",
@@ -4010,6 +4718,7 @@
     {
       "id": 1881,
       "name": "ФанЄндГоу Крем для рук 75мл Мигдаль",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антисептики та креми для рук",
       "reason": "missing_manufacturer",
@@ -4018,6 +4727,7 @@
     {
       "id": 1882,
       "name": "ФанЄндГоу Пінка-мус для рук 300мл Бабл гам",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антисептики та креми для рук",
       "reason": "missing_manufacturer",
@@ -4026,6 +4736,7 @@
     {
       "id": 1883,
       "name": "ФанЄндГоу Пінка-мус для рук 300мл Банан",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антисептики та креми для рук",
       "reason": "missing_manufacturer",
@@ -4034,6 +4745,7 @@
     {
       "id": 1884,
       "name": "ФанЄндГоу Пінка-мус для рук 300мл Мандарин",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антисептики та креми для рук",
       "reason": "missing_manufacturer",
@@ -4042,6 +4754,7 @@
     {
       "id": 1885,
       "name": "ФанЄндГоу Пінка-мус для рук 300мл Мигдаль",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антисептики та креми для рук",
       "reason": "missing_manufacturer",
@@ -4050,6 +4763,7 @@
     {
       "id": 1886,
       "name": "ФанЄндГоу Рідке мило для рук 300мл Бабл гам 1*21",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Мило та гелі для душу",
       "reason": "missing_manufacturer",
@@ -4058,6 +4772,7 @@
     {
       "id": 1887,
       "name": "ФанЄндГоу Рідке мило для рук 300мл Банан 1*21",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Мило та гелі для душу",
       "reason": "missing_manufacturer",
@@ -4066,6 +4781,7 @@
     {
       "id": 1888,
       "name": "ФанЄндГоу Рідке мило для рук 300мл Мандарин 1*21",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Мило та гелі для душу",
       "reason": "missing_manufacturer",
@@ -4074,6 +4790,7 @@
     {
       "id": 1889,
       "name": "ФанЄндГоу Рідке мило для рук 300мл Мигдаль 1*21",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Мило та гелі для душу",
       "reason": "missing_manufacturer",
@@ -4082,6 +4799,7 @@
     {
       "id": 1895,
       "name": "Шампунь- кондиціонер Еколан 1л Рубі 1*12",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4090,6 +4808,7 @@
     {
       "id": 1911,
       "name": "Лотос Порошок для ручного прання 350г 1*22",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4098,6 +4817,7 @@
     {
       "id": 1912,
       "name": "Макс Пр. порошок автомат 350г Весняна св-ть 1*22",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4106,6 +4826,7 @@
     {
       "id": 1913,
       "name": "Макс Пр. порошок Практік 350г Яблуко 1*22",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4114,6 +4835,7 @@
     {
       "id": 1914,
       "name": "Макс Пр. порошок універсал 350г Лимон 1*22",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4122,6 +4844,7 @@
     {
       "id": 1915,
       "name": "НЖ зубна паста 50мл з фтором",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Зубні пасти",
       "reason": "missing_manufacturer",
@@ -4130,6 +4853,7 @@
     {
       "id": 1916,
       "name": "Новакс Госп. мило 72% для делікатного прання 125г 1*60",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4138,6 +4862,7 @@
     {
       "id": 1917,
       "name": "Про Кеар мило туал. тверде 5*70г Квітковий мікс 1*25",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Мило та гелі для душу",
       "reason": "missing_manufacturer",
@@ -4146,6 +4871,7 @@
     {
       "id": 1918,
       "name": "Сарма Гель чист. 750мл Антиіржа 1*18",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для чищення та дезінфекції",
       "reason": "missing_manufacturer",
@@ -4154,6 +4880,7 @@
     {
       "id": 1919,
       "name": "Сарма Гель чист. 750мл д/сантехніки Антибактеріальний 1*18",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антисептики та креми для рук",
       "reason": "missing_manufacturer",
@@ -4162,6 +4889,7 @@
     {
       "id": 1920,
       "name": "Сарма Гель чист. 750мл д/сантехніки Лимон 1*18",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для чищення та дезінфекції",
       "reason": "missing_manufacturer",
@@ -4170,6 +4898,7 @@
     {
       "id": 1921,
       "name": "Сарма Гель чист. 750мл д/сантехніки Свіжість 1*18",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для чищення та дезінфекції",
       "reason": "missing_manufacturer",
@@ -4178,6 +4907,7 @@
     {
       "id": 1922,
       "name": "Сарма Засіб для миття акрилових ван 500мл з тригером 1*16",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для чищення та дезінфекції",
       "reason": "missing_manufacturer",
@@ -4186,6 +4916,7 @@
     {
       "id": 1923,
       "name": "Сарма Засіб чист. універсал. рідкий 500мл Антиіржа 1*18",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для чищення та дезінфекції",
       "reason": "missing_manufacturer",
@@ -4194,6 +4925,7 @@
     {
       "id": 1924,
       "name": "Сарма Засіб чист. універсал. рідкий 500мл від бактерій і грибка 1*18",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для чищення та дезінфекції",
       "reason": "missing_manufacturer",
@@ -4202,6 +4934,7 @@
     {
       "id": 1925,
       "name": "Сарма Засіб чист. універсальний рідкий 500мл антібакт. ефект 1*18",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для чищення та дезінфекції",
       "reason": "missing_manufacturer",
@@ -4210,6 +4943,7 @@
     {
       "id": 1926,
       "name": "Сарма Змотка Засіб чист. 750мл д/сантехніки+засіб Свіжість чист. 750мл для сантехніки",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для чищення та дезінфекції",
       "reason": "missing_manufacturer",
@@ -4218,6 +4952,7 @@
     {
       "id": 1927,
       "name": "Сарма Пр. порошок Актив  400г Гірська св-ть 1*22 Акційна ціна",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4226,6 +4961,7 @@
     {
       "id": 1928,
       "name": "Сарма Пр. порошок Актив  400г Фреш 1*22 Акційна ціна",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4234,6 +4970,7 @@
     {
       "id": 1929,
       "name": "Сарма Пр. порошок Актив  800г Гор. свіжість 1*18",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4242,6 +4979,7 @@
     {
       "id": 1961,
       "name": "Уш. нянь Підгузки №3 Міді (4-9кг) 56шт",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Гігієна (прокладки, підгузки)",
       "reason": "missing_manufacturer",
@@ -4250,6 +4988,7 @@
     {
       "id": 1962,
       "name": "Фріск Засіб для миття посуду Яблуко 500мл",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для миття посуду",
       "reason": "missing_manufacturer",
@@ -4258,6 +4997,7 @@
     {
       "id": 2018,
       "name": "Дез аерозоль 150мл Олд Спайс Вайтвотер 1*6",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антиперспіранти та дезодоранти",
       "reason": "missing_manufacturer",
@@ -4266,6 +5006,7 @@
     {
       "id": 2019,
       "name": "Дез аерозоль 150мл Олд Спайс Вулфсорн 1*6",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антиперспіранти та дезодоранти",
       "reason": "missing_manufacturer",
@@ -4274,6 +5015,7 @@
     {
       "id": 2020,
       "name": "Дез Тв Олд Спайс Берглав 1*6",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антиперспіранти та дезодоранти",
       "reason": "missing_manufacturer",
@@ -4282,6 +5024,7 @@
     {
       "id": 2021,
       "name": "Дез Тв Олд Спайс Вулфторн 1*6",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антиперспіранти та дезодоранти",
       "reason": "missing_manufacturer",
@@ -4290,6 +5033,7 @@
     {
       "id": 2022,
       "name": "Дез Тв Олд Спайс Епік ледженд 1*6",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антиперспіранти та дезодоранти",
       "reason": "missing_manufacturer",
@@ -4298,6 +5042,7 @@
     {
       "id": 2023,
       "name": "Дез Тв Олд Спайс Кептан 1*6",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антиперспіранти та дезодоранти",
       "reason": "missing_manufacturer",
@@ -4306,6 +5051,7 @@
     {
       "id": 2024,
       "name": "Дез Тв Олд Спайс Найтвотер 1*6",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антиперспіранти та дезодоранти",
       "reason": "missing_manufacturer",
@@ -4314,6 +5060,7 @@
     {
       "id": 2025,
       "name": "Дез Тв Олд Спайс Тайгеркло 1*6",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антиперспіранти та дезодоранти",
       "reason": "missing_manufacturer",
@@ -4322,6 +5069,7 @@
     {
       "id": 2042,
       "name": "Містер Пропер 1л Лимон 1*12",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для чищення та дезінфекції",
       "reason": "missing_manufacturer",
@@ -4330,6 +5078,7 @@
     {
       "id": 2043,
       "name": "Олд Спайс Гель для душу 2в1 400мл Кептан 1*6",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антиперспіранти та дезодоранти",
       "reason": "missing_manufacturer",
@@ -4338,6 +5087,7 @@
     {
       "id": 2044,
       "name": "Олд Спайс Гель для душу+шамп 2в1 400мл Рокстар 1*6",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Антиперспіранти та дезодоранти",
       "reason": "missing_manufacturer",
@@ -4346,6 +5096,7 @@
     {
       "id": 2045,
       "name": "Памперс Сліп енд плей 6-10кг (58шт)",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Хімія (інше)",
       "reason": "missing_manufacturer",
@@ -4354,6 +5105,7 @@
     {
       "id": 2050,
       "name": "Порошок д/прання Тайд 2,1кг колор 1*6",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4362,6 +5114,7 @@
     {
       "id": 2051,
       "name": "Порошок д/прання Тайд 5кг Колор 1*3",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4370,6 +5123,7 @@
     {
       "id": 2052,
       "name": "Порошок д/прання Тайд 7,1кг Колор",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4378,6 +5132,7 @@
     {
       "id": 2053,
       "name": "Порошок д/прання Тайд 900г автомат",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4386,6 +5141,7 @@
     {
       "id": 2054,
       "name": "Порошок д/прання Тайд автомат 405г Колор 1*24",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4394,6 +5150,7 @@
     {
       "id": 2055,
       "name": "Порошок для ручного прання Тайд 405г Альп. св. 1*24",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4402,6 +5159,7 @@
     {
       "id": 2100,
       "name": "Станок Blue3 Сімпл планшет 1*24",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для гоління",
       "reason": "missing_manufacturer",
@@ -4410,6 +5168,7 @@
     {
       "id": 2101,
       "name": "Станок SV2 Сімплі венус (4шт) 1*7",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для гоління",
       "reason": "missing_manufacturer",
@@ -4418,6 +5177,7 @@
     {
       "id": 2102,
       "name": "Станок SV3 Сімплі венус (12шт)",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для гоління",
       "reason": "missing_manufacturer",
@@ -4426,6 +5186,7 @@
     {
       "id": 2103,
       "name": "Станок SV3 Сімплі венус (4шт) 1*6",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для гоління",
       "reason": "missing_manufacturer",
@@ -4434,6 +5195,7 @@
     {
       "id": 2113,
       "name": "Тампакс тампони з аплікатором звичайні Дуо 18шт",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Гігієна (прокладки, підгузки)",
       "reason": "missing_manufacturer",
@@ -4442,6 +5204,7 @@
     {
       "id": 2114,
       "name": "Тампакс тампони Супер Дуо 18шт",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Гігієна (прокладки, підгузки)",
       "reason": "missing_manufacturer",
@@ -4450,6 +5213,7 @@
     {
       "id": 2158,
       "name": "Гель для прання Кактус 1л Акційна ціна",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4458,6 +5222,7 @@
     {
       "id": 2162,
       "name": "Гель для прання Тайд 5,77л Колор",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4466,6 +5231,7 @@
     {
       "id": 2192,
       "name": "Порошок для прання 10,5кг Тайд Відро",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4474,6 +5240,7 @@
     {
       "id": 2196,
       "name": "Порошок для прання 3кг Тайд Відро",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4482,6 +5249,7 @@
     {
       "id": 2200,
       "name": "Порошок для прання 5кг Тайд Відро",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4490,6 +5258,7 @@
     {
       "id": 2262,
       "name": "Гель для прання Полар Шайн 2в1 з кондиціонером 5л",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4498,6 +5267,7 @@
     {
       "id": 2263,
       "name": "Гель для прання Полар Шайн Колор 5л",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4506,6 +5276,7 @@
     {
       "id": 2264,
       "name": "Гель для прання Полар Шайн Марсель 5л",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4514,6 +5285,7 @@
     {
       "id": 2265,
       "name": "Гель для прання Полар Шайн Універсал 5л",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4522,6 +5294,7 @@
     {
       "id": 2337,
       "name": "Крем чист. Сіф 500мл актив лимон 1*16",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для чищення та дезінфекції",
       "reason": "missing_manufacturer",
@@ -4530,6 +5303,7 @@
     {
       "id": 2338,
       "name": "Крем чист. Сіф 500мл актив фреш 1*16",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для чищення та дезінфекції",
       "reason": "missing_manufacturer",
@@ -4538,6 +5312,7 @@
     {
       "id": 2339,
       "name": "Крем чист. Сіф 500мл зелена св-ть 1*16",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для чищення та дезінфекції",
       "reason": "missing_manufacturer",
@@ -4546,6 +5321,7 @@
     {
       "id": 2359,
       "name": "Сігнал зубна паста 75мл щоденне відбілювання",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Зубні пасти",
       "reason": "missing_manufacturer",
@@ -4554,6 +5330,7 @@
     {
       "id": 2360,
       "name": "Сілан ополіскувач 880мл небесна свіжість 1*12",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -4562,6 +5339,7 @@
     {
       "id": 2361,
       "name": "Сіф Засіб чистячий для ванни 500мл 1*12",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Засоби для чищення та дезінфекції",
       "reason": "missing_manufacturer",
@@ -4570,6 +5348,7 @@
     {
       "id": 2383,
       "name": "Шампунь проти лупи Клеар 225мл (чол.) Глибоке очищення 1*12",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Шампуні та засоби для волосся",
       "reason": "missing_manufacturer",
@@ -4578,6 +5357,7 @@
     {
       "id": 2384,
       "name": "Шампунь проти лупи Клеар 225мл (чол.) для сух. шкіри голови 1*12",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Шампуні та засоби для волосся",
       "reason": "missing_manufacturer",
@@ -4586,6 +5366,7 @@
     {
       "id": 2385,
       "name": "Шампунь проти лупи Клеар 225мл (чол.) Захист та догляд 1*12",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Шампуні та засоби для волосся",
       "reason": "missing_manufacturer",
@@ -4594,6 +5375,7 @@
     {
       "id": 2386,
       "name": "Шампунь проти лупи Клеар 225мл (чол.) ментол 1*12",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Шампуні та засоби для волосся",
       "reason": "missing_manufacturer",
@@ -4602,6 +5384,7 @@
     {
       "id": 2387,
       "name": "Шампунь проти лупи Клеар 225мл (чол.) свіжість 1*12",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Шампуні та засоби для волосся",
       "reason": "missing_manufacturer",
@@ -4610,6 +5393,7 @@
     {
       "id": 2388,
       "name": "Шампунь проти лупи Клеар Віта Абе 225мл (жіночий) від випадіння волосся",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Шампуні та засоби для волосся",
       "reason": "missing_manufacturer",
@@ -4618,6 +5402,7 @@
     {
       "id": 2389,
       "name": "Шампунь проти лупи Клеар Віта Абе 360мл (жіночий) баланс жирності шкіри голови",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Шампуні та засоби для волосся",
       "reason": "missing_manufacturer",
@@ -4626,6 +5411,7 @@
     {
       "id": 2390,
       "name": "Шампунь проти лупи Клеар Віта Абе 360мл (жіночий) від випадіння волосся",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Шампуні та засоби для волосся",
       "reason": "missing_manufacturer",
@@ -4634,6 +5420,7 @@
     {
       "id": 2391,
       "name": "Шампунь проти лупи Клеар Віта Абе 360мл (жіночий) відновл. пошкод. і фарб. волосся",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Шампуні та засоби для волосся",
       "reason": "missing_manufacturer",
@@ -4642,6 +5429,7 @@
     {
       "id": 2392,
       "name": "Шампунь проти лупи Клеар Віта Абе 360мл (жіночий) Зволожуючий",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Шампуні та засоби для волосся",
       "reason": "missing_manufacturer",
@@ -4650,6 +5438,7 @@
     {
       "id": 2393,
       "name": "Шампунь проти лупи Клеар Віта Абе 360мл (жіночий) інтенсивне зволоження",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Шампуні та засоби для волосся",
       "reason": "missing_manufacturer",
@@ -4658,6 +5447,7 @@
     {
       "id": 2394,
       "name": "Шампунь проти лупи Клеар Віта Абе 360мл (жіночий) Крижана св-ть з ментолом",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Шампуні та засоби для волосся",
       "reason": "missing_manufacturer",
@@ -4666,6 +5456,7 @@
     {
       "id": 2395,
       "name": "Шампунь проти лупи Клеар Віта Абе 360мл (жіночий) На кожен день",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Шампуні та засоби для волосся",
       "reason": "missing_manufacturer",
@@ -4674,6 +5465,7 @@
     {
       "id": 2396,
       "name": "Шампунь проти лупи Клеар Віта Абе 360мл (жіночий) Сила росту",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Шампуні та засоби для волосся",
       "reason": "missing_manufacturer",
@@ -4682,6 +5474,7 @@
     {
       "id": 2397,
       "name": "Шампунь проти лупи Клеар Віта Абе 360мл (чол.) 2в1 глибоке очищення",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Шампуні та засоби для волосся",
       "reason": "missing_manufacturer",
@@ -4690,6 +5483,7 @@
     {
       "id": 2398,
       "name": "Шампунь проти лупи Клеар Віта Абе 360мл (чол.) 2в1 щоденний захист",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Шампуні та засоби для волосся",
       "reason": "missing_manufacturer",
@@ -4698,6 +5492,7 @@
     {
       "id": 2399,
       "name": "Шампунь проти лупи Клеар Віта Абе 360мл (чол.) 3в1 свіжість з ментолом",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Шампуні та засоби для волосся",
       "reason": "missing_manufacturer",
@@ -4706,6 +5501,7 @@
     {
       "id": 2400,
       "name": "Шампунь проти лупи Клеар Віта Абе 360мл (чол) 3в1 акт. вугілля",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Шампуні та засоби для волосся",
       "reason": "missing_manufacturer",
@@ -4714,6 +5510,7 @@
     {
       "id": 2401,
       "name": "Шампунь проти лупи Клеар Віта Абе 360мл (чол) баланс жирності шкіри голови",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Шампуні та засоби для волосся",
       "reason": "missing_manufacturer",
@@ -4722,6 +5519,7 @@
     {
       "id": 2402,
       "name": "Шампунь проти лупи Клеар Віта Абе 360мл (чол) Енергія свіжості",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Шампуні та засоби для волосся",
       "reason": "missing_manufacturer",
@@ -4730,6 +5528,7 @@
     {
       "id": 2403,
       "name": "Шампунь проти лупи Клеар Віта Абе 360мл (чол) Крижана св-ть з ментолом",
+      "manufacturer": "",
       "category": "Химия",
       "type": "Шампуні та засоби для волосся",
       "reason": "missing_manufacturer",
@@ -4738,6 +5537,7 @@
     {
       "id": 2426,
       "name": "Батарейка Тітаніум R03 1*40*1200",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Батарейки",
       "reason": "missing_manufacturer",
@@ -4746,6 +5546,7 @@
     {
       "id": 2427,
       "name": "Гірлянда 100 Лед Мультіколір",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Освітлення та свічки",
       "reason": "missing_manufacturer",
@@ -4754,6 +5555,7 @@
     {
       "id": 2428,
       "name": "Дихлофос Дихло БОСС 250мл*24",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Від комах та гризунів",
       "reason": "missing_manufacturer",
@@ -4762,6 +5564,7 @@
     {
       "id": 2429,
       "name": "Дихлофос Інсектицид 220мл 1*12*48",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Від комах та гризунів",
       "reason": "missing_manufacturer",
@@ -4770,6 +5573,7 @@
     {
       "id": 2430,
       "name": "Дихлофос Ультра б/запаха 200мл Арнест 1*12*48",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Від комах та гризунів",
       "reason": "missing_manufacturer",
@@ -4778,6 +5582,7 @@
     {
       "id": 2431,
       "name": "Дихлофос Форос Фантом ефект 200г 1*12*24",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Від комах та гризунів",
       "reason": "missing_manufacturer",
@@ -4786,6 +5591,7 @@
     {
       "id": 2432,
       "name": "Дихлофос Шторм Кінг  220 мл без запаху 1*48",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Від комах та гризунів",
       "reason": "missing_manufacturer",
@@ -4794,6 +5600,7 @@
     {
       "id": 2433,
       "name": "Липучка від мишей 1*100",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Від комах та гризунів",
       "reason": "missing_manufacturer",
@@ -4802,6 +5609,7 @@
     {
       "id": 2434,
       "name": "Липучка від мух 1*100*1000",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Від комах та гризунів",
       "reason": "missing_manufacturer",
@@ -4810,6 +5618,7 @@
     {
       "id": 2435,
       "name": "Пацюкова смерть велика 200г ОРИГІНАЛ 1*50",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Від комах та гризунів",
       "reason": "missing_manufacturer",
@@ -4818,6 +5627,7 @@
     {
       "id": 2436,
       "name": "Спрей от комаров Антикомар 100мл 1*50",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Від комах та гризунів",
       "reason": "missing_manufacturer",
@@ -4826,6 +5636,7 @@
     {
       "id": 2437,
       "name": "Спрей от комаров Зефир 8 часов защиты 1*24",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Від комах та гризунів",
       "reason": "missing_manufacturer",
@@ -4834,6 +5645,7 @@
     {
       "id": 2438,
       "name": "Рукавички раб. стрейч мікрокрапка 1*12*1200",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -4842,6 +5654,7 @@
     {
       "id": 2439,
       "name": "Рукавички раб. ХБ Зірка Китай 1*12*360",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -4850,6 +5663,7 @@
     {
       "id": 2440,
       "name": "Рукавички раб. ХБ Зірка Китай 1*12*600",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -4858,6 +5672,7 @@
     {
       "id": 2441,
       "name": "Рукавички раб. ХБ помаранч. Китай 1*12*600",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -4866,6 +5681,7 @@
     {
       "id": 2442,
       "name": "Рукавички роб. стрейч прорезин. 1*12*960",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -4874,6 +5690,7 @@
     {
       "id": 2443,
       "name": "Рукавички Сігма Латексні (L) 1*12",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -4882,6 +5699,7 @@
     {
       "id": 2444,
       "name": "Рукавички Сігма Латексні (M) 1*12",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -4890,6 +5708,7 @@
     {
       "id": 2445,
       "name": "Рукавички Сігма Латексні (XL) 1*12",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -4898,6 +5717,7 @@
     {
       "id": 2446,
       "name": "Шкарпетки жіночі зима Махра 1*12*288",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Шкарпетки",
       "reason": "missing_manufacturer",
@@ -4906,6 +5726,7 @@
     {
       "id": 2447,
       "name": "Шкарпетки жіночі Осінь 1*12*240",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Шкарпетки",
       "reason": "missing_manufacturer",
@@ -4914,6 +5735,7 @@
     {
       "id": 2448,
       "name": "Шкарпетки чоловічі зима Махра 1*12*288",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Шкарпетки",
       "reason": "missing_manufacturer",
@@ -4922,6 +5744,7 @@
     {
       "id": 2449,
       "name": "Шкарпетки чоловічі Осінь 1*12*288",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Шкарпетки",
       "reason": "missing_manufacturer",
@@ -4930,6 +5753,7 @@
     {
       "id": 2450,
       "name": "Шкарпетки чоловічі Осінь Плотні 1*12*360",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Шкарпетки",
       "reason": "missing_manufacturer",
@@ -4938,6 +5762,7 @@
     {
       "id": 2451,
       "name": "Автопаста 550г Автомастер 1*12",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Інші господарські товари",
       "reason": "missing_manufacturer",
@@ -4946,6 +5771,7 @@
     {
       "id": 2452,
       "name": "Газовий балон для пальників ПРО ЕНЕРДЖИ  220 мл 1*28",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Запальнички, газ, пальники",
       "reason": "missing_manufacturer",
@@ -4954,6 +5780,7 @@
     {
       "id": 2453,
       "name": "Газовий балон Сігма 227 мл 1*28",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Запальнички, газ, пальники",
       "reason": "missing_manufacturer",
@@ -4962,6 +5789,7 @@
     {
       "id": 2454,
       "name": "Газовий пальник з п'єзозапалом (під газ. балончик) ASK 920",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Запальнички, газ, пальники",
       "reason": "missing_manufacturer",
@@ -4970,6 +5798,7 @@
     {
       "id": 2455,
       "name": "Дощовик рибальский на блискавці (60-62)*50",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Інші господарські товари",
       "reason": "missing_manufacturer",
@@ -4978,6 +5807,7 @@
     {
       "id": 2461,
       "name": "Ізострічка 10м 1*10",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -4986,6 +5816,7 @@
     {
       "id": 2462,
       "name": "Ізострічка 20м 1*10",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -4994,6 +5825,7 @@
     {
       "id": 2463,
       "name": "Карти гральні \"Дама\" (10шт) 1*12",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Інші господарські товари",
       "reason": "missing_manufacturer",
@@ -5002,6 +5834,7 @@
     {
       "id": 2464,
       "name": "Кип'ятильник мал. 0,5кв 1*180",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Запальнички, газ, пальники",
       "reason": "missing_manufacturer",
@@ -5010,6 +5843,7 @@
     {
       "id": 2465,
       "name": "Клей \"505\" Китай 1*50",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Інші господарські товари",
       "reason": "missing_manufacturer",
@@ -5018,6 +5852,7 @@
     {
       "id": 2466,
       "name": "Крем для взуття \"Storm Kingt\" 1*12*48",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Інші господарські товари",
       "reason": "missing_manufacturer",
@@ -5026,6 +5861,7 @@
     {
       "id": 2467,
       "name": "Лампа LED акумуляторна 20 W E27",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Освітлення та свічки",
       "reason": "missing_manufacturer",
@@ -5034,6 +5870,7 @@
     {
       "id": 2468,
       "name": "Лампадка Пасхальна скло Велика 1*18",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Освітлення та свічки",
       "reason": "missing_manufacturer",
@@ -5042,6 +5879,7 @@
     {
       "id": 2469,
       "name": "Лампочка LED VARGO A60 10W E27 4000K 220V",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Освітлення та свічки",
       "reason": "missing_manufacturer",
@@ -5050,6 +5888,7 @@
     {
       "id": 2470,
       "name": "Лампочка LED VARGO A60 12W E27 4000K 220V",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Освітлення та свічки",
       "reason": "missing_manufacturer",
@@ -5058,6 +5897,7 @@
     {
       "id": 2471,
       "name": "Рідина для зняття лака \"Ноготок\" 100мл Великий 1*25",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Інші господарські товари",
       "reason": "missing_manufacturer",
@@ -5066,6 +5906,7 @@
     {
       "id": 2472,
       "name": "Рідина для зняття лака \"Ноготок\" Маленький 1*40",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Інші господарські товари",
       "reason": "missing_manufacturer",
@@ -5074,6 +5915,7 @@
     {
       "id": 2473,
       "name": "Свічки столові Чернівці 1*6*150",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Освітлення та свічки",
       "reason": "missing_manufacturer",
@@ -5082,6 +5924,7 @@
     {
       "id": 2474,
       "name": "Секатор (Червона ручка)",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Інші господарські товари",
       "reason": "missing_manufacturer",
@@ -5090,6 +5933,7 @@
     {
       "id": 2475,
       "name": "Секатор Град обвідний 215мм",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Інші господарські товари",
       "reason": "missing_manufacturer",
@@ -5098,6 +5942,7 @@
     {
       "id": 2479,
       "name": "Скотч широкий 100м (ориг. намотка) 1*6*72",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5106,6 +5951,7 @@
     {
       "id": 2480,
       "name": "Скотч широкий 10м (ориг. намотка) 1*6*72",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5114,6 +5960,7 @@
     {
       "id": 2481,
       "name": "Скотч широкий 25м (ориг. намотка) 1*6*72",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5122,6 +5969,7 @@
     {
       "id": 2482,
       "name": "Скотч широкий 300м (ориг. намотка) 1*6*72",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5130,6 +5978,7 @@
     {
       "id": 2483,
       "name": "АКЦІЯ Пергамент харч. білий силікон. 50м*30см+Плівка харч. 20м*30см Ассістант",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5138,6 +5987,7 @@
     {
       "id": 2484,
       "name": "АКЦІЯ Пергамент харч. білий силікон. 50м*30см+Фольга ал. 10м*30см Ассістант",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5146,6 +5996,7 @@
     {
       "id": 2488,
       "name": "Губка кухонна звичайна Ассістант 5+1шт/уп 1*70",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Губки та мочалки",
       "reason": "missing_manufacturer",
@@ -5154,6 +6005,7 @@
     {
       "id": 2493,
       "name": "Губка кухонна Хвиляста Ассістант 4+1шт/уп 1*70",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Губки та мочалки",
       "reason": "missing_manufacturer",
@@ -5162,6 +6014,7 @@
     {
       "id": 2495,
       "name": "Губка лазнева Бант-Джесіка однокольорова 1*60",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Губки та мочалки",
       "reason": "missing_manufacturer",
@@ -5170,6 +6023,7 @@
     {
       "id": 2496,
       "name": "Губка лазнева Бант-Сандра двохкольорова 1*50",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Губки та мочалки",
       "reason": "missing_manufacturer",
@@ -5178,6 +6032,7 @@
     {
       "id": 2500,
       "name": "Економікс Бальзам для миття посуду 500мл Лайм 1*15",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Засоби для миття посуду",
       "reason": "missing_manufacturer",
@@ -5186,6 +6041,7 @@
     {
       "id": 2501,
       "name": "Економікс Засіб для миття посуду 500мл Лимон 1*15",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Засоби для миття посуду",
       "reason": "missing_manufacturer",
@@ -5194,6 +6050,7 @@
     {
       "id": 2502,
       "name": "Економікс Крем-мило рідке для рук 500мл ранкова св-ть 1*12",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Антисептики та креми для рук",
       "reason": "missing_manufacturer",
@@ -5202,6 +6059,7 @@
     {
       "id": 2503,
       "name": "Економікс Крем-мило рідке для рук 500мл фруктове 1*12",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Антисептики та креми для рук",
       "reason": "missing_manufacturer",
@@ -5210,6 +6068,7 @@
     {
       "id": 2504,
       "name": "Капсулы гелевые для стирки Wash&Free 4в1 (17шт) 1*6",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Засоби для прання",
       "reason": "missing_manufacturer",
@@ -5218,6 +6077,7 @@
     {
       "id": 2506,
       "name": "Коррекс, контейнер однораз ІТ-10Т, 69*131*131,800мл 1*800",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -5226,6 +6086,7 @@
     {
       "id": 2507,
       "name": "Коррекс, контейнер однораз ІТ-22, 79*131*131,920мл 1*1200",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -5234,6 +6095,7 @@
     {
       "id": 2508,
       "name": "Коррекс, контейнер однораз ІТ-251, 155*155*78, 1500мл*900",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -5242,6 +6104,7 @@
     {
       "id": 2509,
       "name": "Коррекс, контейнер однораз ІТ-251, 77*152*155, 1400мл 1*750",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -5250,6 +6113,7 @@
     {
       "id": 2510,
       "name": "Коррекс, контейнер однораз ІТ-356, 83*130*230, 1900мл 1*500",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -5258,6 +6122,7 @@
     {
       "id": 2511,
       "name": "Коррекс, контейнер однораз ІТ-359, 227*140*90, 2000 мл 1*600",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -5266,6 +6131,7 @@
     {
       "id": 2512,
       "name": "Коррекс, контейнер однораз ІТ-359, 82*125*224, 1700мл 1*500",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -5274,6 +6140,7 @@
     {
       "id": 2513,
       "name": "Коррекс, контейнер однораз ІТ-410, 42*190*190, 2900мл*300",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -5282,6 +6149,7 @@
     {
       "id": 2514,
       "name": "Коррекс, контейнер однораз ІТ-50, 33*57*24, 50мл 1*100",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -5290,6 +6158,7 @@
     {
       "id": 2515,
       "name": "Коррекс, контейнер однораз ІТ-9 ПЕТ, 121*124*33, 580мл",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -5298,6 +6167,7 @@
     {
       "id": 2516,
       "name": "Коррекс,соусник 45мл. з відкидною кришкою 50шт *1000",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -5306,6 +6176,7 @@
     {
       "id": 2517,
       "name": "Мило госп. Улюблене 200г в інд. упаковці 1*75",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Мило та гелі для душу",
       "reason": "missing_manufacturer",
@@ -5314,6 +6185,7 @@
     {
       "id": 2520,
       "name": "Набір посуду однор. на 10 персон 10шт/уп 1*40",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -5322,6 +6194,7 @@
     {
       "id": 2521,
       "name": "Набір посуду однор. на 5 персон Економка 1*5",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -5330,6 +6203,7 @@
     {
       "id": 2522,
       "name": "Набір посуду однораз. виделка Люкс 10шт 1*50",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -5338,6 +6212,7 @@
     {
       "id": 2523,
       "name": "Набір посуду однораз. ложка Люкс 10шт 1*50",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -5346,6 +6221,7 @@
     {
       "id": 2535,
       "name": "Набор посуды однор. детский для мальчиков 1*10",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Одноразовий посуд та контейнери",
       "reason": "missing_manufacturer",
@@ -5354,6 +6230,7 @@
     {
       "id": 2543,
       "name": "Пакети для сміття  Супер Люкс 120л 10шт 1*30",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Пакети для сміття",
       "reason": "missing_manufacturer",
@@ -5362,6 +6239,7 @@
     {
       "id": 2544,
       "name": "Пакети для сміття  Супер Люкс 160л 10шт 1*20",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Пакети для сміття",
       "reason": "missing_manufacturer",
@@ -5370,6 +6248,7 @@
     {
       "id": 2545,
       "name": "Пакети для сміття  Супер Люкс 240л 10шт 1*20",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Пакети для сміття",
       "reason": "missing_manufacturer",
@@ -5378,6 +6257,7 @@
     {
       "id": 2546,
       "name": "Пакети для сміття  Супер Люкс 240л 5шт 1*20",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Пакети для сміття",
       "reason": "missing_manufacturer",
@@ -5386,6 +6266,7 @@
     {
       "id": 2547,
       "name": "Пакети для сміття  Супер Люкс 35л 15шт 1*50",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Пакети для сміття",
       "reason": "missing_manufacturer",
@@ -5394,6 +6275,7 @@
     {
       "id": 2548,
       "name": "Пакети для сміття  Супер Люкс 60л 10шт 1*50",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Пакети для сміття",
       "reason": "missing_manufacturer",
@@ -5402,6 +6284,7 @@
     {
       "id": 2550,
       "name": "Пакети для сміття 240л 10шт Супер Люкс 1*20",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Пакети для сміття",
       "reason": "missing_manufacturer",
@@ -5410,6 +6293,7 @@
     {
       "id": 2555,
       "name": "Пакети для сміття Топ Пак 35л (50шт) 1*50",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Пакети для сміття",
       "reason": "missing_manufacturer",
@@ -5418,6 +6302,7 @@
     {
       "id": 2557,
       "name": "Пергамент білий жиростійкий 50м 42см Ассістант 1*32",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5426,6 +6311,7 @@
     {
       "id": 2558,
       "name": "Пергамент білий сіліконізований 150м 42см Ассістант 1*12",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5434,6 +6320,7 @@
     {
       "id": 2559,
       "name": "Пергамент білий сіліконізований 50м 30см Ассістант 1*48",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5442,6 +6329,7 @@
     {
       "id": 2560,
       "name": "Пергамент білий сіліконізований 50м 42см Ассістант 1*30",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5450,6 +6338,7 @@
     {
       "id": 2562,
       "name": "Пергамент білий сіліконізований 6м 30см Ассістант 1*126",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5458,6 +6347,7 @@
     {
       "id": 2563,
       "name": "Пергамент для випічки коричневий  6м Ассістант 1*117",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5466,6 +6356,7 @@
     {
       "id": 2564,
       "name": "Плівка харчова 100м 30см Ассістант 1*54",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5474,6 +6365,7 @@
     {
       "id": 2565,
       "name": "Плівка харчова 20м 30см Ассістант/Маестро",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5482,6 +6374,7 @@
     {
       "id": 2567,
       "name": "Плівка харчова 300м 30см Ассістант 1*48",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5490,6 +6383,7 @@
     {
       "id": 2568,
       "name": "Плівка харчова 500м 30см Ассістант 1*35",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5498,6 +6392,7 @@
     {
       "id": 2584,
       "name": "Рукав для запікання 10м 30см в коробці Biscuit 1*77",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5506,6 +6401,7 @@
     {
       "id": 2585,
       "name": "Рукав для запікання 10м 30см в коробці Ассістант 1*77",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5514,6 +6410,7 @@
     {
       "id": 2586,
       "name": "Рукав для запікання 10м 40см Ассістант 1*150",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5522,6 +6419,7 @@
     {
       "id": 2587,
       "name": "Рукав для запікання 3м 30см в коробці Biscuit 1*77",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5530,6 +6428,7 @@
     {
       "id": 2588,
       "name": "Рукав для запікання 3м 30см в коробці Ассістант 1*77",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5538,6 +6437,7 @@
     {
       "id": 2595,
       "name": "Салфетка столовая 24*24 белая (100шт) Кролик 1*30",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Серветки та хустинки",
       "reason": "missing_manufacturer",
@@ -5546,6 +6446,7 @@
     {
       "id": 2596,
       "name": "Серветка барна 1-шар (300шт) 1*10",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Серветки та хустинки",
       "reason": "missing_manufacturer",
@@ -5554,6 +6455,7 @@
     {
       "id": 2597,
       "name": "Серветка барна 1-шар (300шт) Люкс Кролик про 1*12",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Серветки та хустинки",
       "reason": "missing_manufacturer",
@@ -5562,6 +6464,7 @@
     {
       "id": 2612,
       "name": "Серветка столова 23*22 біла 40шт Лорена 1*10",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Серветки та хустинки",
       "reason": "missing_manufacturer",
@@ -5570,6 +6473,7 @@
     {
       "id": 2620,
       "name": "Скребок кухонний на планшеті металевий ВЕЛЬВЕТ МАКС  1шт/уп",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Губки та мочалки",
       "reason": "missing_manufacturer",
@@ -5578,6 +6482,7 @@
     {
       "id": 2621,
       "name": "Скребок металевий ТМ Окей",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Губки та мочалки",
       "reason": "missing_manufacturer",
@@ -5586,6 +6491,7 @@
     {
       "id": 2622,
       "name": "Трубочка алкогольна кольорова 12,5см (500шт)",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Трубочки та мішалки",
       "reason": "missing_manufacturer",
@@ -5594,6 +6500,7 @@
     {
       "id": 2623,
       "name": "Трубочка Артистик цветная 26,5см (100 шт)",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Трубочки та мішалки",
       "reason": "missing_manufacturer",
@@ -5602,6 +6509,7 @@
     {
       "id": 2624,
       "name": "Трубочка Артистик черная 26,5см (100 шт)",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Трубочки та мішалки",
       "reason": "missing_manufacturer",
@@ -5610,6 +6518,7 @@
     {
       "id": 2625,
       "name": "Трубочка Коктельна кольорова 20,5см (200шт) 1*60",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Трубочки та мішалки",
       "reason": "missing_manufacturer",
@@ -5618,6 +6527,7 @@
     {
       "id": 2626,
       "name": "Трубочка Коктельна кольорова 21см (20шт) 1*200",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Трубочки та мішалки",
       "reason": "missing_manufacturer",
@@ -5626,6 +6536,7 @@
     {
       "id": 2627,
       "name": "Трубочка Фреш кольорова 21см d 6,8мм (500шт)",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Трубочки та мішалки",
       "reason": "missing_manufacturer",
@@ -5634,6 +6545,7 @@
     {
       "id": 2628,
       "name": "Трубочка Фреш прозора 21см (15шт)",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Трубочки та мішалки",
       "reason": "missing_manufacturer",
@@ -5642,6 +6554,7 @@
     {
       "id": 2629,
       "name": "Трубочка Фреш цветная с лопаткой 20см (100шт)",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Трубочки та мішалки",
       "reason": "missing_manufacturer",
@@ -5650,6 +6563,7 @@
     {
       "id": 2630,
       "name": "Трубочка Фреш чёрная 21см (500шт)",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Трубочки та мішалки",
       "reason": "missing_manufacturer",
@@ -5658,6 +6572,7 @@
     {
       "id": 2631,
       "name": "Туалетная бумага Биг Гейм Кролик 1*9",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Туалетний папір та рушники",
       "reason": "missing_manufacturer",
@@ -5666,6 +6581,7 @@
     {
       "id": 2632,
       "name": "Туалетная бумага Кролик PRO Медиум+ Гильза 1*9",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Туалетний папір та рушники",
       "reason": "missing_manufacturer",
@@ -5674,6 +6590,7 @@
     {
       "id": 2633,
       "name": "Туалетная бумага Куб с гильзой Кролик 1*8",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Туалетний папір та рушники",
       "reason": "missing_manufacturer",
@@ -5682,6 +6599,7 @@
     {
       "id": 2637,
       "name": "Туалетний папір Кролик- Згущенка 1*10",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Туалетний папір та рушники",
       "reason": "missing_manufacturer",
@@ -5690,6 +6608,7 @@
     {
       "id": 2638,
       "name": "Фольга алюм. 10м 30см Ассістант 1*135",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5698,6 +6617,7 @@
     {
       "id": 2640,
       "name": "Фольга алюм. 10м 45см Ассістант 1*49",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5706,6 +6626,7 @@
     {
       "id": 2641,
       "name": "Фольга алюм. 150м 30см Ассістант 1*54",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5714,6 +6635,7 @@
     {
       "id": 2642,
       "name": "Фольга алюм. 150м 45см Ассістант 1*42",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5722,6 +6644,7 @@
     {
       "id": 2643,
       "name": "Фольга алюм. 50м 30см Ассістант 1*70",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5730,6 +6653,7 @@
     {
       "id": 2644,
       "name": "Білизна ДоДому 0,9л 1*12",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Засоби для чищення та дезінфекції",
       "reason": "missing_manufacturer",
@@ -5738,6 +6662,7 @@
     {
       "id": 2648,
       "name": "Вушні палички дерево (100шт) 1*20",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Ватні вироби",
       "reason": "missing_manufacturer",
@@ -5746,6 +6671,7 @@
     {
       "id": 2649,
       "name": "Вушні палички дерево (80шт) 1*24",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Ватні вироби",
       "reason": "missing_manufacturer",
@@ -5754,6 +6680,7 @@
     {
       "id": 2650,
       "name": "Губка кух. (5шт) Піна Супер чойз 1*80",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Губки та мочалки",
       "reason": "missing_manufacturer",
@@ -5762,6 +6689,7 @@
     {
       "id": 2651,
       "name": "Губка кух. (5шт) Піна ТОП ПАК 1*80",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Губки та мочалки",
       "reason": "missing_manufacturer",
@@ -5770,6 +6698,7 @@
     {
       "id": 2652,
       "name": "Зубочистка (12 шт)",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Засоби для чищення та дезінфекції",
       "reason": "missing_manufacturer",
@@ -5778,6 +6707,7 @@
     {
       "id": 2653,
       "name": "Їжак для посуду (3в1) 30г",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Губки та мочалки",
       "reason": "missing_manufacturer",
@@ -5786,6 +6716,7 @@
     {
       "id": 2654,
       "name": "Мийка скребок метал. на планшеті Кузя",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Губки та мочалки",
       "reason": "missing_manufacturer",
@@ -5794,6 +6725,7 @@
     {
       "id": 2655,
       "name": "Мило госп. Запоріжжя 72% 150г 1*128",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Мило та гелі для душу",
       "reason": "missing_manufacturer",
@@ -5802,6 +6734,7 @@
     {
       "id": 2656,
       "name": "Мило госп. Запоріжжя 72% 200г 1*48",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Мило та гелі для душу",
       "reason": "missing_manufacturer",
@@ -5810,6 +6743,7 @@
     {
       "id": 2657,
       "name": "Мило госп. Запоріжжя 72% 300г 1*64",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Мило та гелі для душу",
       "reason": "missing_manufacturer",
@@ -5818,6 +6752,7 @@
     {
       "id": 2658,
       "name": "Мішки д/сміття ТОР 120л/10шт 1*30",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Пакети для сміття",
       "reason": "missing_manufacturer",
@@ -5826,6 +6761,7 @@
     {
       "id": 2659,
       "name": "Мішки д/сміття ТОР 160л/10шт 1*25",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Пакети для сміття",
       "reason": "missing_manufacturer",
@@ -5834,6 +6770,7 @@
     {
       "id": 2660,
       "name": "Мішки д/сміття ТОР 35л/15шт 1*50",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Пакети для сміття",
       "reason": "missing_manufacturer",
@@ -5842,6 +6779,7 @@
     {
       "id": 2661,
       "name": "Мішки д/сміття ТОР 60л/10шт 1*50",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Пакети для сміття",
       "reason": "missing_manufacturer",
@@ -5850,6 +6788,7 @@
     {
       "id": 2662,
       "name": "Мочалка мет. на аркуші Маестро/Перфетто 1*126",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Губки та мочалки",
       "reason": "missing_manufacturer",
@@ -5858,6 +6797,7 @@
     {
       "id": 2663,
       "name": "Пакет для сміття 35л Кузя 15шт з Зав'язками",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Пакети для сміття",
       "reason": "missing_manufacturer",
@@ -5866,6 +6806,7 @@
     {
       "id": 2664,
       "name": "Пергамент 29/50м Білий Сілікон Топ Пак 1*16",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5874,6 +6815,7 @@
     {
       "id": 2665,
       "name": "Пергамент Супер чойс силікон білий 29см/6м 1*70",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5882,6 +6824,7 @@
     {
       "id": 2666,
       "name": "Пергамент Супер чойс силікон коричневий 29см/6м ГОСТ 1*60",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5890,6 +6833,7 @@
     {
       "id": 2667,
       "name": "Прищіпка \"Крокодил\" (20 шт)",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Інші господарські товари",
       "reason": "missing_manufacturer",
@@ -5898,6 +6842,7 @@
     {
       "id": 2668,
       "name": "Терморукав 3м/29см БОХ (ЭКО) 1*60",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5906,6 +6851,7 @@
     {
       "id": 2669,
       "name": "Терморукав 3м/40см БОХ (ЭКО) 1*36",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5914,6 +6860,7 @@
     {
       "id": 2670,
       "name": "Фольга аллюм. Еко 29см/10м 1*80",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5922,6 +6869,7 @@
     {
       "id": 2671,
       "name": "Фольга аллюм. Еко 29см/20м 1*70",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5930,6 +6878,7 @@
     {
       "id": 2672,
       "name": "Фольга аллюм. Супер чойз 28см/50м 1*25",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",
@@ -5938,6 +6887,7 @@
     {
       "id": 2673,
       "name": "Фольга Професійна аллюм. 29см/20м 30мкм Топ Пак 1*25",
+      "manufacturer": "",
       "category": "Хозтовары",
       "type": "Фольга, пергамент, плівка",
       "reason": "missing_manufacturer",

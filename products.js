@@ -1,4 +1,4 @@
-/* Каталог товаров. Редактируйте поля name, category, type, manufacturer, image. */
+/* Каталог товаров. imageSource* — происхождение фотографии. */
 window.PRODUCTS = [
   {
     "id": 1,
@@ -6,7 +6,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2,
@@ -14,7 +16,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 3,
@@ -22,7 +26,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 4,
@@ -30,7 +36,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/4-boroshno-v-g-tm-amina-1kg-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://mida.mk.ua/boroshno-pshenichne-tsilnozernove-amina-mu-1kg",
+    "imageSourceImageUrl": "https://mida.mk.ua/image/catalog/logo_pg.png?v=1",
+    "imageSourceDomain": "mida.mk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 5,
@@ -38,7 +49,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 6,
@@ -46,7 +59,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/6-boroshno-v-g-tm-amina-3kg-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://foodfestival.od.ua/amina/",
+    "imageSourceImageUrl": "https://foodfestival.od.ua/image/catalog/main/food%20festival%20logo%20(3).jpg",
+    "imageSourceDomain": "foodfestival.od.ua",
+    "imageStatus": "found"
   },
   {
     "id": 7,
@@ -54,7 +72,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 8,
@@ -62,7 +82,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/8-boroshno-zhitnie-obdirne-tm-amina-1kg-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://listex.info/uk/product/boroshno-zhitne-fas-1-kg-ua-4820083191961",
+    "imageSourceImageUrl": "https://icf.listex.info/med/d62aa973-07ae-69dc-b696-4edf7b80539b.jpg",
+    "imageSourceDomain": "listex.info",
+    "imageStatus": "found"
   },
   {
     "id": 9,
@@ -70,7 +95,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/9-boroshno-zhitnie-tm-amina-45kg.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1842740835-muka-amina-50kg.html",
+    "imageSourceImageUrl": "https://images.prom.ua/4510184764_w700_h500_muka-amina-50kg.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 10,
@@ -78,7 +108,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/10-boroshno-z-tverdikh-sortiv-klas-premium-tm-amina.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://listex.info/uk/product/boroshno-z-tverdih-sortiv-pshenici-fas-1-kg-ua-4820083191817",
+    "imageSourceImageUrl": "https://icf.listex.info/med/f40f8b7d-41b2-12a1-55e3-488cc6716f60.jpg",
+    "imageSourceDomain": "listex.info",
+    "imageStatus": "found"
   },
   {
     "id": 11,
@@ -86,7 +121,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Борошно",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/11-boroshno-tsel-nozernove-tm-amina-1kg-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://mida.mk.ua/boroshno-pshenichne-tsilnozernove-amina-mu-1kg",
+    "imageSourceImageUrl": "https://mida.mk.ua/image/catalog/logo_pg.png?v=1",
+    "imageSourceDomain": "mida.mk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 12,
@@ -94,7 +134,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 13,
@@ -102,7 +144,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 14,
@@ -110,7 +154,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 15,
@@ -118,7 +164,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/15-makaroni-tm-amina-1kg-lokshina-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1836563803-makarony-amina-assortimente.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6710939183_w700_h500_makarony-amina-v.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 16,
@@ -126,7 +177,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/16-makaroni-tm-amina-1kg-pero-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/p1766589229-makarony-1kg-amina.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6710939183_w700_h500_makarony-1kg-amina.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 17,
@@ -134,7 +190,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/17-makaroni-tm-amina-1kg-rakushka-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/p1766589229-makarony-1kg-amina.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6710939183_w700_h500_makarony-1kg-amina.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 18,
@@ -142,7 +203,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 19,
@@ -150,7 +213,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 20,
@@ -158,7 +223,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 21,
@@ -166,7 +233,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 22,
@@ -174,7 +243,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/22-makaroni-tm-amina-1kg-sl-oza-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/Muka-amina-1kg.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 23,
@@ -182,7 +256,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 24,
@@ -190,7 +266,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 25,
@@ -198,7 +276,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/25-makaroni-tm-amina-3kg-vermishel-korotka.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1836563803-makarony-amina-assortimente.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6710939183_w700_h500_makarony-amina-v.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 26,
@@ -206,7 +289,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/26-makaroni-tm-amina-3kg-lokshina.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1836563803-makarony-amina-assortimente.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6710939183_w700_h500_makarony-amina-v.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 27,
@@ -214,7 +302,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/27-makaroni-tm-amina-3kg-pero.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1836563803-makarony-amina-assortimente.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6710939183_w700_h500_makarony-amina-v.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 28,
@@ -222,7 +315,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/28-makaroni-tm-amina-3kg-rakushka.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1836563803-makarony-amina-assortimente.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6710939183_w700_h500_makarony-amina-v.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 29,
@@ -230,7 +328,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 30,
@@ -238,7 +338,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 31,
@@ -246,7 +348,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/31-makaroni-tm-amina-3kg-rizhok-malen-kii.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1836563803-makarony-amina-assortimente.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6710939183_w700_h500_makarony-amina-v.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 32,
@@ -254,7 +361,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/32-makaroni-tm-amina-3kg-rizhok-riflenii.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1836563803-makarony-amina-assortimente.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6710939183_w700_h500_makarony-amina-v.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 33,
@@ -262,7 +374,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/33-makaroni-tm-amina-3kg-sl-oza.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1836563803-makarony-amina-assortimente.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6710939183_w700_h500_makarony-amina-v.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 34,
@@ -270,7 +387,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/34-makaroni-tm-amina-3kg-spiral.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1836563803-makarony-amina-assortimente.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6710939183_w700_h500_makarony-amina-v.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 35,
@@ -278,7 +400,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/35-makaroni-tm-amina-3kg-khvil-ka.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1836563803-makarony-amina-assortimente.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6710939183_w700_h500_makarony-amina-v.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 36,
@@ -286,7 +413,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 37,
@@ -294,7 +423,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/37-makaroni-tm-amina-5kg-lokshina-korotka.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1836563803-makarony-amina-assortimente.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6710939183_w700_h500_makarony-amina-v.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 38,
@@ -302,7 +436,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 39,
@@ -310,7 +446,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 40,
@@ -318,7 +456,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/40-makaroni-tm-amina-5kg-rizhki.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1760544111-muka-amina-5kg.html",
+    "imageSourceImageUrl": "https://images.prom.ua/4240711450_w700_h500_muka-amina-5kg.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 41,
@@ -326,7 +469,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/41-makaroni-tm-amina-5kg-rizhki-krupni.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1760544111-muka-amina-5kg.html",
+    "imageSourceImageUrl": "https://images.prom.ua/4240711450_w700_h500_muka-amina-5kg.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 42,
@@ -334,7 +482,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/42-makaroni-tm-amina-5kg-rizhki-malen-ki.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1836563803-makarony-amina-assortimente.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6710939183_w700_h500_makarony-amina-v.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 43,
@@ -342,7 +495,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/43-makaroni-tm-amina-5kg-rizhok-kruchenii.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1760544111-muka-amina-5kg.html",
+    "imageSourceImageUrl": "https://images.prom.ua/4240711450_w700_h500_muka-amina-5kg.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 44,
@@ -350,7 +508,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/44-makaroni-tm-amina-5kg-rizhok-riflenii.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1836563803-makarony-amina-assortimente.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6710939183_w700_h500_makarony-amina-v.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 45,
@@ -358,7 +521,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "assets/products/45-makaroni-tm-amina-5kg-sl-oza.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1836563803-makarony-amina-assortimente.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6710939183_w700_h500_makarony-amina-v.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 46,
@@ -366,7 +534,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 47,
@@ -374,7 +544,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Аміна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 48,
@@ -382,7 +554,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 49,
@@ -390,7 +564,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Mars",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 50,
@@ -398,7 +574,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Mars",
-    "image": ""
+    "image": "assets/products/50-batonchik-mars-mol-50g-1-40.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/shokoladnyye-batonchiki-mars",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-mpic/18094630/pic7108aa8eaf57638a399d3458168cb813/orig",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 51,
@@ -510,7 +691,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 65,
@@ -518,7 +701,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 66,
@@ -526,7 +711,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 67,
@@ -534,7 +721,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 68,
@@ -542,7 +731,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 69,
@@ -694,7 +885,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Холодний чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 88,
@@ -702,7 +895,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Холодний чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 89,
@@ -710,7 +905,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Холодний чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 90,
@@ -718,7 +915,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Холодний чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 91,
@@ -726,7 +925,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Холодний чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 92,
@@ -734,7 +935,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Холодний чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 93,
@@ -742,7 +945,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Холодний чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 94,
@@ -918,7 +1123,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Енергетичні напої",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 116,
@@ -926,7 +1133,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Енергетичні напої",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 117,
@@ -934,7 +1143,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Енергетичні напої",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 118,
@@ -942,7 +1153,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Енергетичні напої",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 119,
@@ -950,7 +1163,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Енергетичні напої",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 120,
@@ -958,7 +1173,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Енергетичні напої",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 121,
@@ -1262,7 +1479,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Квас",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 159,
@@ -1270,7 +1489,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Вода",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 160,
@@ -1494,7 +1715,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 188,
@@ -1502,7 +1725,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 189,
@@ -1510,7 +1735,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 190,
@@ -1518,7 +1745,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 191,
@@ -1526,7 +1755,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 192,
@@ -1534,7 +1765,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 193,
@@ -1542,7 +1775,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 194,
@@ -1550,7 +1785,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 195,
@@ -1558,7 +1795,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 196,
@@ -1566,7 +1805,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 197,
@@ -1574,7 +1815,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 198,
@@ -1582,7 +1825,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 199,
@@ -1590,7 +1835,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 200,
@@ -1598,7 +1845,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 201,
@@ -1606,7 +1855,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 202,
@@ -1702,7 +1953,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 214,
@@ -1710,7 +1963,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 215,
@@ -1862,7 +2117,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 234,
@@ -1870,7 +2127,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 235,
@@ -1878,7 +2137,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Цикорій і какао",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 236,
@@ -1886,7 +2147,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 237,
@@ -2238,7 +2501,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 281,
@@ -2246,7 +2511,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 282,
@@ -2254,7 +2521,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 283,
@@ -2342,7 +2611,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Цикорій і какао",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 294,
@@ -2350,7 +2621,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Цикорій і какао",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 295,
@@ -2358,7 +2631,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Цикорій і какао",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 296,
@@ -2366,7 +2641,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Цикорій і какао",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 297,
@@ -2374,7 +2651,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 298,
@@ -2382,7 +2661,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 299,
@@ -2390,7 +2671,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 300,
@@ -2398,7 +2681,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 301,
@@ -2406,7 +2691,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 302,
@@ -2414,7 +2701,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 303,
@@ -2422,7 +2711,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 304,
@@ -2430,7 +2721,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 305,
@@ -2438,7 +2731,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 306,
@@ -2446,7 +2741,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 307,
@@ -2454,7 +2751,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 308,
@@ -2462,7 +2761,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 309,
@@ -2470,7 +2771,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 310,
@@ -2670,7 +2973,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 335,
@@ -2678,7 +2983,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 336,
@@ -2686,7 +2993,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 337,
@@ -2694,7 +3003,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 338,
@@ -3006,7 +3317,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 377,
@@ -3014,7 +3327,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 378,
@@ -3022,7 +3337,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 379,
@@ -3030,7 +3347,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 380,
@@ -3038,7 +3357,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 381,
@@ -3046,7 +3367,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 382,
@@ -3054,7 +3377,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 383,
@@ -3062,7 +3387,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 384,
@@ -3070,7 +3397,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 385,
@@ -3078,7 +3407,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 386,
@@ -3086,7 +3417,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 387,
@@ -3094,7 +3427,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 388,
@@ -3102,7 +3437,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 389,
@@ -3110,7 +3447,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 390,
@@ -3118,7 +3457,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 391,
@@ -3126,7 +3467,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 392,
@@ -3134,7 +3477,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 393,
@@ -3142,7 +3487,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 394,
@@ -3150,7 +3497,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 395,
@@ -3158,7 +3507,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 396,
@@ -3166,7 +3517,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 397,
@@ -3214,7 +3567,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 403,
@@ -3478,7 +3833,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 436,
@@ -3534,7 +3891,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 443,
@@ -3542,7 +3901,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 444,
@@ -3550,7 +3911,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 445,
@@ -3558,7 +3921,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 446,
@@ -3566,7 +3931,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 447,
@@ -3966,7 +4333,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 497,
@@ -4326,7 +4695,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 542,
@@ -4334,7 +4705,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 543,
@@ -4342,7 +4715,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 544,
@@ -4350,7 +4725,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 545,
@@ -4358,7 +4735,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 546,
@@ -4366,7 +4745,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 547,
@@ -4374,7 +4755,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 548,
@@ -4382,7 +4765,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 549,
@@ -4502,7 +4887,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Паштет і тушонка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 564,
@@ -4510,7 +4897,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 565,
@@ -4518,7 +4907,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 566,
@@ -4526,7 +4917,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 567,
@@ -4534,7 +4927,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 568,
@@ -4542,7 +4937,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 569,
@@ -4550,7 +4947,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 570,
@@ -4558,7 +4957,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 571,
@@ -4566,7 +4967,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 572,
@@ -4574,7 +4977,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 573,
@@ -4582,7 +4987,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 574,
@@ -4590,7 +4997,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 575,
@@ -4598,7 +5007,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 576,
@@ -4606,7 +5017,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 577,
@@ -4614,7 +5027,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 578,
@@ -4622,7 +5037,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 579,
@@ -4654,7 +5071,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 583,
@@ -4662,7 +5081,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 584,
@@ -4670,7 +5091,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Соуси та кетчупи",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 585,
@@ -4678,7 +5101,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 586,
@@ -4686,7 +5111,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 587,
@@ -4694,7 +5121,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 588,
@@ -4702,7 +5131,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 589,
@@ -4710,7 +5141,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 590,
@@ -4718,7 +5151,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 591,
@@ -4726,7 +5161,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 592,
@@ -4734,7 +5171,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 593,
@@ -4742,7 +5181,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 594,
@@ -4750,7 +5191,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 595,
@@ -4758,7 +5201,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 596,
@@ -4766,7 +5211,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 597,
@@ -4774,7 +5221,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 598,
@@ -4782,7 +5231,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 599,
@@ -4790,7 +5241,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 600,
@@ -4798,7 +5251,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 601,
@@ -4806,7 +5261,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 602,
@@ -4814,7 +5271,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 603,
@@ -4822,7 +5281,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 604,
@@ -4830,7 +5291,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Паштет і тушонка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 605,
@@ -4838,7 +5301,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Паштет і тушонка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 606,
@@ -4846,7 +5311,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Паштет і тушонка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 607,
@@ -4854,7 +5321,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Паштет і тушонка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 608,
@@ -4862,7 +5331,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 609,
@@ -4870,7 +5341,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Соуси та кетчупи",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 610,
@@ -4878,7 +5351,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Паштет і тушонка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 611,
@@ -4886,7 +5361,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Паштет і тушонка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 612,
@@ -4894,7 +5371,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 613,
@@ -5350,7 +5829,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 670,
@@ -5358,7 +5839,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 671,
@@ -5366,7 +5849,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 672,
@@ -5374,7 +5859,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 673,
@@ -5382,7 +5869,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 674,
@@ -5390,7 +5879,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 675,
@@ -5398,7 +5889,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 676,
@@ -5406,7 +5899,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 677,
@@ -5414,7 +5909,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 678,
@@ -5422,7 +5919,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 679,
@@ -5430,7 +5929,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 680,
@@ -5438,7 +5939,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 681,
@@ -5446,7 +5949,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 682,
@@ -5454,7 +5959,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 683,
@@ -5462,7 +5969,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 684,
@@ -5470,7 +5979,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 685,
@@ -5478,7 +5989,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 686,
@@ -5486,7 +5999,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 687,
@@ -5494,7 +6009,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 688,
@@ -5670,7 +6187,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 710,
@@ -5678,7 +6197,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 711,
@@ -5686,7 +6207,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 712,
@@ -6070,7 +6593,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 760,
@@ -6078,7 +6603,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 761,
@@ -6926,7 +7453,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Олія",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 867,
@@ -6934,7 +7463,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Олія",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 868,
@@ -6942,7 +7473,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Олія",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 869,
@@ -6950,7 +7483,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Олія",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 870,
@@ -6958,7 +7493,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Олія",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 871,
@@ -6966,7 +7503,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Олія",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 872,
@@ -6974,7 +7513,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Олія",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 873,
@@ -6982,7 +7523,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Олія",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 874,
@@ -6990,7 +7533,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Олія",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 875,
@@ -6998,7 +7543,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Оцет",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 876,
@@ -7006,7 +7553,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Оцет",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 877,
@@ -7014,7 +7563,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Оцет",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 878,
@@ -7022,7 +7573,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Оцет",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 879,
@@ -7150,7 +7703,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 895,
@@ -7158,7 +7713,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Прикраси та декор до Великодня",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 896,
@@ -7814,7 +8371,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 978,
@@ -8582,7 +9141,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1074,
@@ -8590,7 +9151,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1075,
@@ -8598,7 +9161,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1076,
@@ -8606,7 +9171,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1077,
@@ -8614,7 +9181,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1078,
@@ -8622,7 +9191,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1079,
@@ -8630,7 +9201,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1080,
@@ -10318,7 +10891,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1291,
@@ -10326,7 +10901,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1292,
@@ -10334,7 +10911,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Згущене молоко",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1293,
@@ -10342,7 +10921,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Згущене молоко",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1294,
@@ -10350,7 +10931,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Згущене молоко",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1295,
@@ -10358,7 +10941,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Згущене молоко",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1296,
@@ -10366,7 +10951,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Згущене молоко",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1297,
@@ -10374,7 +10961,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Згущене молоко",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1298,
@@ -10382,7 +10971,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Згущене молоко",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1299,
@@ -10430,7 +11021,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1305,
@@ -10438,7 +11031,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1306,
@@ -10446,7 +11041,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1307,
@@ -10454,7 +11051,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1308,
@@ -10462,7 +11061,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1309,
@@ -10470,7 +11071,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Цукор та сіль",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1310,
@@ -10478,7 +11081,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Цукор та сіль",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1311,
@@ -10486,7 +11091,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1312,
@@ -10494,7 +11101,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1313,
@@ -10502,7 +11111,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1314,
@@ -10510,7 +11121,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1315,
@@ -10630,7 +11243,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1330,
@@ -10638,7 +11253,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1331,
@@ -10646,7 +11263,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1332,
@@ -10654,7 +11273,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1333,
@@ -10662,7 +11283,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1334,
@@ -10670,7 +11293,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1335,
@@ -10678,7 +11303,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1336,
@@ -10686,7 +11313,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Трубочки та мішалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1337,
@@ -10694,7 +11323,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1338,
@@ -10702,7 +11333,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1339,
@@ -10710,7 +11343,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1340,
@@ -10718,7 +11353,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1341,
@@ -10726,7 +11363,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1342,
@@ -10734,7 +11373,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1343,
@@ -10742,7 +11383,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1344,
@@ -10750,7 +11393,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1345,
@@ -10758,7 +11403,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1346,
@@ -10766,7 +11413,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1347,
@@ -10774,7 +11423,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1348,
@@ -10782,7 +11433,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1349,
@@ -10790,7 +11443,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1350,
@@ -10798,7 +11453,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1351,
@@ -10806,7 +11463,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1352,
@@ -10814,7 +11473,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1353,
@@ -10822,7 +11483,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1354,
@@ -10830,7 +11493,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Трубочки та мішалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1355,
@@ -10838,7 +11503,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Трубочки та мішалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1356,
@@ -10846,7 +11513,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Трубочки та мішалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1357,
@@ -10854,7 +11523,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Трубочки та мішалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1358,
@@ -10862,7 +11533,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Трубочки та мішалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1359,
@@ -10870,7 +11543,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Трубочки та мішалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1360,
@@ -10878,7 +11553,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1361,
@@ -11030,7 +11707,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Концентрати для напоїв",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1380,
@@ -11038,7 +11717,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Концентрати для напоїв",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1381,
@@ -11046,7 +11727,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Концентрати для напоїв",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1382,
@@ -11054,7 +11737,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Концентрати для напоїв",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1383,
@@ -11062,7 +11747,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Концентрати для напоїв",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1384,
@@ -11070,7 +11757,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Концентрати для напоїв",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1385,
@@ -11078,7 +11767,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Концентрати для напоїв",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1386,
@@ -11086,7 +11777,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Концентрати для напоїв",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1387,
@@ -11598,7 +12291,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1451,
@@ -11606,7 +12301,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1452,
@@ -11710,7 +12407,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Інші солодощі",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1465,
@@ -11718,7 +12417,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1466,
@@ -11726,7 +12427,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1467,
@@ -11734,7 +12437,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1468,
@@ -11742,7 +12447,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1469,
@@ -11750,7 +12457,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1470,
@@ -11758,7 +12467,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1471,
@@ -11766,7 +12477,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1472,
@@ -11774,7 +12487,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1473,
@@ -11782,7 +12497,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1474,
@@ -11790,7 +12507,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1475,
@@ -11798,7 +12517,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1476,
@@ -11806,7 +12527,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1477,
@@ -11998,7 +12721,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Серветки та хустинки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1501,
@@ -12006,7 +12731,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Вугілля та сірники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1502,
@@ -12014,7 +12741,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Вугілля та сірники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1503,
@@ -12022,7 +12751,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Туалетний папір та рушники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1504,
@@ -12094,7 +12825,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Серветки та хустинки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1513,
@@ -12102,7 +12835,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Туалетний папір та рушники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1514,
@@ -12110,7 +12845,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Туалетний папір та рушники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1515,
@@ -12118,7 +12855,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1516,
@@ -12126,7 +12865,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1517,
@@ -12134,7 +12875,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1518,
@@ -12142,7 +12885,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1519,
@@ -12150,7 +12895,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1520,
@@ -12158,7 +12905,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1521,
@@ -12166,7 +12915,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1522,
@@ -12174,7 +12925,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Туалетний папір та рушники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1523,
@@ -12182,7 +12935,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Вугілля та сірники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1524,
@@ -12190,7 +12945,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Вугілля та сірники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1525,
@@ -12198,7 +12955,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Туалетний папір та рушники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1526,
@@ -12206,7 +12965,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Туалетний папір та рушники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1527,
@@ -12214,7 +12975,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Цінники та етикетки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1528,
@@ -12222,7 +12985,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Цінники та етикетки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1529,
@@ -12238,7 +13003,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Запальнички, газ, пальники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1531,
@@ -12246,7 +13013,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Запальнички, газ, пальники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1532,
@@ -12254,7 +13023,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Запальнички, газ, пальники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1533,
@@ -12262,7 +13033,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Запальнички, газ, пальники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1534,
@@ -12270,7 +13043,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Запальнички, газ, пальники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1535,
@@ -12278,7 +13053,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Запальнички, газ, пальники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1536,
@@ -12286,7 +13063,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Запальнички, газ, пальники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1537,
@@ -12294,7 +13073,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Запальнички, газ, пальники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1538,
@@ -12302,7 +13083,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Запальнички, газ, пальники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1539,
@@ -12310,7 +13093,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Запальнички, газ, пальники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1540,
@@ -12318,7 +13103,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Запальнички, газ, пальники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1541,
@@ -12326,7 +13113,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Запальнички, газ, пальники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1542,
@@ -12334,7 +13123,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Запальнички, газ, пальники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1543,
@@ -12342,7 +13133,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Запальнички, газ, пальники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1544,
@@ -12350,7 +13143,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Запальнички, газ, пальники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1545,
@@ -12358,7 +13153,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Освітлення та свічки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1546,
@@ -12366,7 +13163,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Освітлення та свічки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1547,
@@ -12374,7 +13173,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Освітлення та свічки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1548,
@@ -12382,7 +13183,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1549,
@@ -12390,7 +13193,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1550,
@@ -12398,7 +13203,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1551,
@@ -12406,7 +13213,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Фарби, пластилін, творчість",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1552,
@@ -12414,7 +13223,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1553,
@@ -12422,7 +13233,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1554,
@@ -12438,7 +13251,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Фарби, пластилін, творчість",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1556,
@@ -12446,7 +13261,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Ручки та олівці",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1557,
@@ -12454,7 +13271,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Ручки та олівці",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1558,
@@ -12462,7 +13281,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1559,
@@ -12470,7 +13291,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1560,
@@ -12478,7 +13301,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1561,
@@ -12486,7 +13311,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1562,
@@ -12494,7 +13321,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1563,
@@ -12502,7 +13331,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1564,
@@ -12510,7 +13341,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1565,
@@ -12518,7 +13351,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1566,
@@ -12526,7 +13361,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1567,
@@ -12534,7 +13371,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Ручки та олівці",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1568,
@@ -12542,7 +13381,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Ручки та олівці",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1569,
@@ -12550,7 +13391,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Ручки та олівці",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1570,
@@ -12558,7 +13401,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Фарби, пластилін, творчість",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1571,
@@ -12566,7 +13411,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1572,
@@ -12574,7 +13421,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1573,
@@ -12582,7 +13431,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1574,
@@ -12590,7 +13441,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1575,
@@ -12598,7 +13451,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1576,
@@ -12606,7 +13461,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1577,
@@ -12614,7 +13471,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Фарби, пластилін, творчість",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1578,
@@ -12622,7 +13481,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Фарби, пластилін, творчість",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1579,
@@ -12630,7 +13491,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Фарби, пластилін, творчість",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1580,
@@ -12646,7 +13509,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Ручки та олівці",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1582,
@@ -12654,7 +13519,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Ручки та олівці",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1583,
@@ -12662,7 +13529,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Ручки та олівці",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1584,
@@ -12670,7 +13539,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Ручки та олівці",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1585,
@@ -12678,7 +13549,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Ручки та олівці",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1586,
@@ -12702,7 +13575,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Ручки та олівці",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1589,
@@ -12710,7 +13585,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Ручки та олівці",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1590,
@@ -12726,7 +13603,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Ручки та олівці",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1592,
@@ -12734,7 +13613,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Фарби, пластилін, творчість",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1593,
@@ -12742,7 +13623,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Фарби, пластилін, творчість",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1594,
@@ -12750,7 +13633,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Фарби, пластилін, творчість",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1595,
@@ -12758,7 +13643,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1596,
@@ -12766,7 +13653,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1597,
@@ -12774,7 +13663,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1598,
@@ -12782,7 +13673,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1599,
@@ -12790,7 +13683,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1600,
@@ -12798,7 +13693,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1601,
@@ -12806,7 +13703,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1602,
@@ -12814,7 +13713,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1603,
@@ -12822,7 +13723,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1604,
@@ -12830,7 +13733,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1605,
@@ -12838,7 +13743,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1606,
@@ -12846,7 +13753,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1607,
@@ -12854,7 +13763,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1608,
@@ -12862,7 +13773,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1609,
@@ -12870,7 +13783,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1610,
@@ -12878,7 +13793,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1611,
@@ -12886,7 +13803,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1612,
@@ -12894,7 +13813,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1613,
@@ -12902,7 +13823,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1614,
@@ -12910,7 +13833,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1615,
@@ -12918,7 +13843,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1616,
@@ -12926,7 +13853,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1617,
@@ -12934,7 +13863,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Фарби, пластилін, творчість",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1618,
@@ -12942,7 +13873,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Фарби, пластилін, творчість",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1619,
@@ -12950,7 +13883,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Фарби, пластилін, творчість",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1620,
@@ -12958,7 +13893,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Фарби, пластилін, творчість",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1621,
@@ -12966,7 +13903,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1622,
@@ -12974,7 +13913,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1623,
@@ -12982,7 +13923,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1624,
@@ -12990,7 +13933,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1625,
@@ -12998,7 +13943,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1626,
@@ -13006,7 +13953,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Трубочки та мішалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1627,
@@ -13014,7 +13963,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1628,
@@ -13022,7 +13973,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1629,
@@ -13030,7 +13983,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1630,
@@ -13038,7 +13993,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1631,
@@ -13046,7 +14003,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1632,
@@ -13054,7 +14013,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1633,
@@ -13062,7 +14023,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1634,
@@ -13070,7 +14033,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1635,
@@ -13078,7 +14043,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1636,
@@ -13086,7 +14053,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1637,
@@ -13094,7 +14063,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1638,
@@ -13102,7 +14073,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1639,
@@ -13110,7 +14083,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1640,
@@ -13118,7 +14093,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1641,
@@ -13126,7 +14103,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1642,
@@ -13134,7 +14113,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1643,
@@ -13142,7 +14123,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1644,
@@ -13150,7 +14133,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1645,
@@ -13158,7 +14143,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1646,
@@ -13166,7 +14153,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1647,
@@ -13174,7 +14163,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1648,
@@ -13182,7 +14173,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1649,
@@ -13190,7 +14183,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1650,
@@ -13198,7 +14193,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1651,
@@ -13206,7 +14203,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1652,
@@ -13214,7 +14213,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1653,
@@ -13222,7 +14223,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1654,
@@ -13230,7 +14233,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1655,
@@ -13238,7 +14243,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1656,
@@ -13246,7 +14253,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1657,
@@ -13254,7 +14263,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1658,
@@ -13262,7 +14273,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1659,
@@ -13270,7 +14283,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1660,
@@ -13278,7 +14293,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1661,
@@ -13286,7 +14303,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1662,
@@ -13294,7 +14313,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1663,
@@ -13302,7 +14323,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1664,
@@ -13310,7 +14333,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1665,
@@ -13318,7 +14343,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1666,
@@ -13326,7 +14353,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1667,
@@ -13334,7 +14363,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1668,
@@ -13342,7 +14373,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1669,
@@ -13350,7 +14383,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1670,
@@ -13358,7 +14393,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1671,
@@ -13366,7 +14403,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1672,
@@ -13374,7 +14413,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1673,
@@ -13382,7 +14423,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1674,
@@ -13390,7 +14433,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1675,
@@ -13398,7 +14443,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1676,
@@ -13406,7 +14453,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1677,
@@ -13414,7 +14463,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1678,
@@ -13422,7 +14473,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1679,
@@ -13430,7 +14483,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1680,
@@ -13438,7 +14493,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1681,
@@ -13446,7 +14503,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1682,
@@ -13454,7 +14513,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1683,
@@ -13462,7 +14523,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1684,
@@ -13470,7 +14533,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1685,
@@ -13478,7 +14543,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1686,
@@ -13486,7 +14553,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1687,
@@ -13494,7 +14563,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1688,
@@ -13502,7 +14573,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1689,
@@ -13510,7 +14583,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1690,
@@ -13518,7 +14593,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Пакети та майки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1691,
@@ -13526,7 +14603,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Презервативи",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1692,
@@ -13534,7 +14613,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Презервативи",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1693,
@@ -13542,7 +14623,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1694,
@@ -13550,7 +14633,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1695,
@@ -13558,7 +14643,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1696,
@@ -13566,7 +14653,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1697,
@@ -13574,7 +14663,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1698,
@@ -13582,7 +14673,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1699,
@@ -13590,7 +14683,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1700,
@@ -13598,7 +14693,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1701,
@@ -13606,7 +14703,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1702,
@@ -13614,7 +14713,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1703,
@@ -13622,7 +14723,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1704,
@@ -13630,7 +14733,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1705,
@@ -13638,7 +14743,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1706,
@@ -13646,7 +14753,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1707,
@@ -13654,7 +14763,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1708,
@@ -13662,7 +14773,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1709,
@@ -13670,7 +14783,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Губки та мочалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1710,
@@ -13678,7 +14793,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1711,
@@ -13686,7 +14803,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1712,
@@ -13694,7 +14813,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1713,
@@ -13886,7 +15007,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1737,
@@ -13894,7 +15017,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1738,
@@ -13902,7 +15027,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1739,
@@ -13910,7 +15037,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1740,
@@ -13918,7 +15047,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1741,
@@ -13926,7 +15057,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1742,
@@ -13934,7 +15067,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1743,
@@ -14174,7 +15309,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1773,
@@ -14182,7 +15319,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1774,
@@ -14190,7 +15329,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1775,
@@ -14198,7 +15339,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1776,
@@ -14206,7 +15349,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1777,
@@ -14678,7 +15823,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1836,
@@ -14686,7 +15833,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1837,
@@ -14798,7 +15947,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Серветки та хустинки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1851,
@@ -14806,7 +15957,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1852,
@@ -14814,7 +15967,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1853,
@@ -14822,7 +15977,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1854,
@@ -14830,7 +15987,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1855,
@@ -14838,7 +15997,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1856,
@@ -14846,7 +16007,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1857,
@@ -14854,7 +16017,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1858,
@@ -14862,7 +16027,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1859,
@@ -14870,7 +16037,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1860,
@@ -14878,7 +16047,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1861,
@@ -14886,7 +16057,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1862,
@@ -14950,7 +16123,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1870,
@@ -14958,7 +16133,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1871,
@@ -15030,7 +16207,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1880,
@@ -15038,7 +16217,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1881,
@@ -15046,7 +16227,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1882,
@@ -15054,7 +16237,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1883,
@@ -15062,7 +16247,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1884,
@@ -15070,7 +16257,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1885,
@@ -15078,7 +16267,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1886,
@@ -15086,7 +16277,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1887,
@@ -15094,7 +16287,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1888,
@@ -15102,7 +16297,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1889,
@@ -15110,7 +16307,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1890,
@@ -15158,7 +16357,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1896,
@@ -15286,7 +16487,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1912,
@@ -15294,7 +16497,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1913,
@@ -15302,7 +16507,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1914,
@@ -15310,7 +16517,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1915,
@@ -15318,7 +16527,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1916,
@@ -15326,7 +16537,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1917,
@@ -15334,7 +16547,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1918,
@@ -15342,7 +16557,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1919,
@@ -15350,7 +16567,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1920,
@@ -15358,7 +16577,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1921,
@@ -15366,7 +16587,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1922,
@@ -15374,7 +16597,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1923,
@@ -15382,7 +16607,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1924,
@@ -15390,7 +16617,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1925,
@@ -15398,7 +16627,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1926,
@@ -15406,7 +16637,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1927,
@@ -15414,7 +16647,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1928,
@@ -15422,7 +16657,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1929,
@@ -15430,7 +16667,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1930,
@@ -15686,7 +16925,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1962,
@@ -15694,7 +16935,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 1963,
@@ -16142,7 +17385,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2019,
@@ -16150,7 +17395,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2020,
@@ -16158,7 +17405,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2021,
@@ -16166,7 +17415,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2022,
@@ -16174,7 +17425,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2023,
@@ -16182,7 +17435,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2024,
@@ -16190,7 +17445,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2025,
@@ -16198,7 +17455,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2026,
@@ -16334,7 +17593,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2043,
@@ -16342,7 +17603,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2044,
@@ -16350,7 +17613,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2045,
@@ -16358,7 +17623,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Хімія (інше)",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2046,
@@ -16398,7 +17665,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2051,
@@ -16406,7 +17675,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2052,
@@ -16414,7 +17685,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2053,
@@ -16422,7 +17695,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2054,
@@ -16430,7 +17705,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2055,
@@ -16438,7 +17715,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2056,
@@ -16798,7 +18077,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2101,
@@ -16806,7 +18087,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2102,
@@ -16814,7 +18097,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2103,
@@ -16822,7 +18107,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2104,
@@ -16902,7 +18189,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2114,
@@ -16910,7 +18199,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2115,
@@ -17262,7 +18553,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2159,
@@ -17294,7 +18587,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2163,
@@ -17534,7 +18829,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2193,
@@ -17566,7 +18863,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2197,
@@ -17598,7 +18897,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2201,
@@ -18094,7 +19395,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2263,
@@ -18102,7 +19405,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2264,
@@ -18110,7 +19415,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2265,
@@ -18118,7 +19425,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2266,
@@ -18694,7 +20003,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2338,
@@ -18702,7 +20013,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2339,
@@ -18710,7 +20023,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2340,
@@ -18870,7 +20185,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2360,
@@ -18878,7 +20195,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2361,
@@ -18886,7 +20205,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2362,
@@ -19062,7 +20383,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2384,
@@ -19070,7 +20393,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2385,
@@ -19078,7 +20403,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2386,
@@ -19086,7 +20413,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2387,
@@ -19094,7 +20423,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2388,
@@ -19102,7 +20433,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2389,
@@ -19110,7 +20443,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2390,
@@ -19118,7 +20453,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2391,
@@ -19126,7 +20463,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2392,
@@ -19134,7 +20473,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2393,
@@ -19142,7 +20483,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2394,
@@ -19150,7 +20493,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2395,
@@ -19158,7 +20503,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2396,
@@ -19166,7 +20513,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2397,
@@ -19174,7 +20523,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2398,
@@ -19182,7 +20533,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2399,
@@ -19190,7 +20543,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2400,
@@ -19198,7 +20553,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2401,
@@ -19206,7 +20563,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2402,
@@ -19214,7 +20573,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2403,
@@ -19222,7 +20583,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2404,
@@ -19406,7 +20769,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Батарейки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2427,
@@ -19414,7 +20779,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Освітлення та свічки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2428,
@@ -19422,7 +20789,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Від комах та гризунів",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2429,
@@ -19430,7 +20799,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Від комах та гризунів",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2430,
@@ -19438,7 +20809,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Від комах та гризунів",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2431,
@@ -19446,7 +20819,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Від комах та гризунів",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2432,
@@ -19454,7 +20829,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Від комах та гризунів",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2433,
@@ -19462,7 +20839,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Від комах та гризунів",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2434,
@@ -19470,7 +20849,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Від комах та гризунів",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2435,
@@ -19478,7 +20859,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Від комах та гризунів",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2436,
@@ -19486,7 +20869,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Від комах та гризунів",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2437,
@@ -19494,7 +20879,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Від комах та гризунів",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2438,
@@ -19502,7 +20889,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2439,
@@ -19510,7 +20899,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2440,
@@ -19518,7 +20909,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2441,
@@ -19526,7 +20919,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2442,
@@ -19534,7 +20929,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2443,
@@ -19542,7 +20939,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2444,
@@ -19550,7 +20949,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2445,
@@ -19558,7 +20959,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2446,
@@ -19566,7 +20969,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Шкарпетки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2447,
@@ -19574,7 +20979,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Шкарпетки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2448,
@@ -19582,7 +20989,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Шкарпетки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2449,
@@ -19590,7 +20999,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Шкарпетки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2450,
@@ -19598,7 +21009,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Шкарпетки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2451,
@@ -19606,7 +21019,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Інші господарські товари",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2452,
@@ -19614,7 +21029,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Запальнички, газ, пальники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2453,
@@ -19622,7 +21039,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Запальнички, газ, пальники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2454,
@@ -19630,7 +21049,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Запальнички, газ, пальники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2455,
@@ -19638,7 +21059,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Інші господарські товари",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2456,
@@ -19686,7 +21109,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2462,
@@ -19694,7 +21119,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2463,
@@ -19702,7 +21129,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Інші господарські товари",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2464,
@@ -19710,7 +21139,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Запальнички, газ, пальники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2465,
@@ -19718,7 +21149,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Інші господарські товари",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2466,
@@ -19726,7 +21159,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Інші господарські товари",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2467,
@@ -19734,7 +21169,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Освітлення та свічки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2468,
@@ -19742,7 +21179,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Освітлення та свічки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2469,
@@ -19750,7 +21189,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Освітлення та свічки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2470,
@@ -19758,7 +21199,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Освітлення та свічки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2471,
@@ -19766,7 +21209,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Інші господарські товари",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2472,
@@ -19774,7 +21219,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Інші господарські товари",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2473,
@@ -19782,7 +21229,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Освітлення та свічки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2474,
@@ -19790,7 +21239,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Інші господарські товари",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2475,
@@ -19798,7 +21249,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Інші господарські товари",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2476,
@@ -19830,7 +21283,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2480,
@@ -19838,7 +21293,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2481,
@@ -19846,7 +21303,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2482,
@@ -19854,7 +21313,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2483,
@@ -19862,7 +21323,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2484,
@@ -19870,7 +21333,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2485,
@@ -19902,7 +21367,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2489,
@@ -19942,7 +21409,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2494,
@@ -19958,7 +21427,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2496,
@@ -19966,7 +21437,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2497,
@@ -19998,7 +21471,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Засоби для миття посуду",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2501,
@@ -20006,7 +21481,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Засоби для миття посуду",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2502,
@@ -20014,7 +21491,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Антисептики та креми для рук",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2503,
@@ -20022,7 +21501,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Антисептики та креми для рук",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2504,
@@ -20030,7 +21511,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Засоби для прання",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2505,
@@ -20046,7 +21529,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2507,
@@ -20054,7 +21539,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2508,
@@ -20062,7 +21549,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2509,
@@ -20070,7 +21559,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2510,
@@ -20078,7 +21569,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2511,
@@ -20086,7 +21579,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2512,
@@ -20094,7 +21589,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2513,
@@ -20102,7 +21599,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2514,
@@ -20110,7 +21609,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2515,
@@ -20118,7 +21619,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2516,
@@ -20126,7 +21629,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2517,
@@ -20134,7 +21639,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Мило та гелі для душу",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2518,
@@ -20158,7 +21665,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2521,
@@ -20166,7 +21675,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2522,
@@ -20174,7 +21685,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2523,
@@ -20182,7 +21695,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2524,
@@ -20278,7 +21793,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2536,
@@ -20342,7 +21859,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Пакети для сміття",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2544,
@@ -20350,7 +21869,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Пакети для сміття",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2545,
@@ -20358,7 +21879,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Пакети для сміття",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2546,
@@ -20366,7 +21889,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Пакети для сміття",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2547,
@@ -20374,7 +21899,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Пакети для сміття",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2548,
@@ -20382,7 +21909,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Пакети для сміття",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2549,
@@ -20398,7 +21927,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Пакети для сміття",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2551,
@@ -20438,7 +21969,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Пакети для сміття",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2556,
@@ -20454,7 +21987,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2558,
@@ -20462,7 +21997,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2559,
@@ -20470,7 +22007,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2560,
@@ -20478,7 +22017,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2561,
@@ -20494,7 +22035,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2563,
@@ -20502,7 +22045,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2564,
@@ -20510,7 +22055,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2565,
@@ -20518,7 +22065,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2566,
@@ -20534,7 +22083,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2568,
@@ -20542,7 +22093,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2569,
@@ -20670,7 +22223,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2585,
@@ -20678,7 +22233,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2586,
@@ -20686,7 +22243,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2587,
@@ -20694,7 +22253,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2588,
@@ -20702,7 +22263,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2589,
@@ -20758,7 +22321,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2596,
@@ -20766,7 +22331,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2597,
@@ -20774,7 +22341,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2598,
@@ -20894,7 +22463,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2613,
@@ -20958,7 +22529,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2621,
@@ -20966,7 +22539,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2622,
@@ -20974,7 +22549,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Трубочки та мішалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2623,
@@ -20982,7 +22559,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Трубочки та мішалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2624,
@@ -20990,7 +22569,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Трубочки та мішалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2625,
@@ -20998,7 +22579,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Трубочки та мішалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2626,
@@ -21006,7 +22589,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Трубочки та мішалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2627,
@@ -21014,7 +22599,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Трубочки та мішалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2628,
@@ -21022,7 +22609,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Трубочки та мішалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2629,
@@ -21030,7 +22619,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Трубочки та мішалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2630,
@@ -21038,7 +22629,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Трубочки та мішалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2631,
@@ -21046,7 +22639,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Туалетний папір та рушники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2632,
@@ -21054,7 +22649,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Туалетний папір та рушники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2633,
@@ -21062,7 +22659,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Туалетний папір та рушники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2634,
@@ -21094,7 +22693,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Туалетний папір та рушники",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2638,
@@ -21102,7 +22703,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2639,
@@ -21118,7 +22721,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2641,
@@ -21126,7 +22731,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2642,
@@ -21134,7 +22741,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2643,
@@ -21142,7 +22751,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2644,
@@ -21150,7 +22761,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2645,
@@ -21182,7 +22795,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Ватні вироби",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2649,
@@ -21190,7 +22805,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Ватні вироби",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2650,
@@ -21198,7 +22815,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2651,
@@ -21206,7 +22825,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2652,
@@ -21214,7 +22835,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2653,
@@ -21222,7 +22845,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2654,
@@ -21230,7 +22855,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2655,
@@ -21238,7 +22865,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Мило та гелі для душу",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2656,
@@ -21246,7 +22875,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Мило та гелі для душу",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2657,
@@ -21254,7 +22885,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Мило та гелі для душу",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2658,
@@ -21262,7 +22895,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Пакети для сміття",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2659,
@@ -21270,7 +22905,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Пакети для сміття",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2660,
@@ -21278,7 +22915,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Пакети для сміття",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2661,
@@ -21286,7 +22925,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Пакети для сміття",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2662,
@@ -21294,7 +22935,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2663,
@@ -21302,7 +22945,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Пакети для сміття",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2664,
@@ -21310,7 +22955,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2665,
@@ -21318,7 +22965,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2666,
@@ -21326,7 +22975,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2667,
@@ -21334,7 +22985,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Інші господарські товари",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2668,
@@ -21342,7 +22995,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2669,
@@ -21350,7 +23005,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2670,
@@ -21358,7 +23015,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2671,
@@ -21366,7 +23025,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2672,
@@ -21374,7 +23035,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   },
   {
     "id": 2673,
@@ -21382,6 +23045,8 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "missing_manufacturer"
   }
 ];
