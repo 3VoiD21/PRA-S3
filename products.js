@@ -988,7 +988,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Швепс",
-    "image": ""
+    "image": "assets/products/83-voda-shveps-1l-granat-sil-nogaz-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/shveps-1-l",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-mpic/4012150/img_id3951123650928390510.jpeg/orig",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 84,
@@ -996,7 +1001,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Швепс",
-    "image": ""
+    "image": "assets/products/84-voda-shveps-1l-limon-sil-nogaz-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/shveps-1-l",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-mpic/4012150/img_id3951123650928390510.jpeg/orig",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 85,
@@ -1004,7 +1014,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Швепс",
-    "image": ""
+    "image": "assets/products/85-voda-shveps-1l-mokhito-sil-nogaz-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/shveps-mokhito",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-marketcms/475644/img-0ec60a9f-2803-4ab0-8408-ed0dd2cbec79.png/optimize",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 86,
@@ -1012,7 +1027,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Швепс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 87,
@@ -1090,7 +1107,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Coca-Cola",
-    "image": ""
+    "image": "assets/products/94-koka-kola-0-33l-z-b-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://okwine.ua/ua/product/coca-cola-zh-b-0-33l",
+    "imageSourceImageUrl": "https://okwine.ua/files/product/61b345346ebb0c2d53db5cf2/coca-cola-zh-b-0-33l_63.jpg",
+    "imageSourceDomain": "okwine.ua",
+    "imageStatus": "found"
   },
   {
     "id": 95,
@@ -1098,7 +1120,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Coca-Cola",
-    "image": ""
+    "image": "assets/products/95-koka-kola-0-5l-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/uk/products/napii-koka-kola-500ml--05449000054678/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/3dd539ff52a147ee8162cc38464f584e/1766413625-s350x350.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 96,
@@ -1106,7 +1133,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Coca-Cola",
-    "image": ""
+    "image": "assets/products/96-koka-kola-0-750l-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/catalog/307-napoi/f/torgova-marka=coca-cola",
+    "imageSourceImageUrl": "https://www.atbmarket.com/images/atb-ogimage.png",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 97,
@@ -1114,7 +1146,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Coca-Cola",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 98,
@@ -1122,7 +1156,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Coca-Cola",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 99,
@@ -1130,7 +1166,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Coca-Cola",
-    "image": ""
+    "image": "assets/products/99-koka-kola-0-250l-sklo-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://okwine.ua/ua/product/coca-cola-0-25",
+    "imageSourceImageUrl": "https://okwine.ua/files/product/61b345366ebb0c2d53db63a5/coca-cola-0-25_09876.jpg",
+    "imageSourceDomain": "okwine.ua",
+    "imageStatus": "found"
   },
   {
     "id": 100,
@@ -1138,7 +1179,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Вода",
     "manufacturer": "Боржомі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 101,
@@ -1146,7 +1189,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Вода",
     "manufacturer": "Боржомі",
-    "image": ""
+    "image": "assets/products/101-borzhomi-pet-1-l-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/voda-1-l-borzhomi",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-mpic/5366650/img_id6765631191140018373.jpeg/orig",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 102,
@@ -1154,7 +1202,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Вода",
     "manufacturer": "Боржомі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 103,
@@ -1162,7 +1212,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Вода",
     "manufacturer": "Боржомі",
-    "image": ""
+    "image": "assets/products/103-borzhomi-sklo-0-5l-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://mywatershop.com.ua/borjomi-0-5-l-sylnogazovana-voda/",
+    "imageSourceImageUrl": "https://mywatershop.com.ua/local/templates/main/images/bs-logo.png",
+    "imageSourceDomain": "mywatershop.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 104,
@@ -1170,7 +1225,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Вода",
     "manufacturer": "Бювет",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 105,
@@ -1178,7 +1235,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Бювет",
-    "image": ""
+    "image": "assets/products/105-voda-biuvet-1-5l-no-3-negazovana-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/uk/products/voda-biuvet-1500ml--04820115400146/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/36400350294149b8bddd025fea3afa6a/1770981262-s350x350.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 106,
@@ -1186,7 +1248,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Бювет",
-    "image": ""
+    "image": "assets/products/106-voda-biuvet-1-5l-no-5-sil-nogazovana-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.rosinkawater.com.ua/product/buvette-№5-15l-byuvet-voda-mineralna-sylnogazovana-pet-upakovka-6sht/",
+    "imageSourceImageUrl": "https://www.rosinkawater.com.ua/wp-content/uploads/2023/05/buvette-№5.png",
+    "imageSourceDomain": "www.rosinkawater.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 107,
@@ -1194,7 +1261,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Вода",
     "manufacturer": "Бювет",
-    "image": ""
+    "image": "assets/products/107-voda-biuvet-1-5l-no-7-dlia-shlunka-sil-nogaz-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/voda-15l-buvette-no7-prirodna-likuvalno-stolova",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/1636/catalog_product_main_1636.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 108,
@@ -1202,7 +1274,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Вода",
     "manufacturer": "Миргородська",
-    "image": ""
+    "image": "assets/products/108-voda-mirgorods-ka-1-5l-gaz-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/voda-gazovana-mirgorodska-1-5l",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/1140/1140/126974",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 109,
@@ -1210,7 +1287,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Вода",
     "manufacturer": "Миргородська",
-    "image": ""
+    "image": "assets/products/109-voda-mirgorods-ka-lagidna-1-5l-sl-gaz-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/voda-mineralna-mirgorodska-slabogazovana-15l",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/69641/catalog_product_main_69641.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 110,
@@ -1218,7 +1300,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Вода",
     "manufacturer": "Моршинська",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 111,
@@ -1226,7 +1310,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Вода",
     "manufacturer": "Моршинська",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 112,
@@ -1234,7 +1320,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Вода",
     "manufacturer": "Моршинська",
-    "image": ""
+    "image": "assets/products/112-voda-morshins-ka-1-5l-sl-gaz-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/voda-mineralna-morsinska-slabogazovana-15l",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/58967/catalog_product_main_58967.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 113,
@@ -1242,7 +1333,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Моршинська",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 114,
@@ -1250,7 +1343,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Моршинська",
-    "image": ""
+    "image": "assets/products/114-voda-morshins-ka-limonad-apel-sin-persik-1-5l-1-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/napij-morshinska-apelsin-persik-bezalkogolnij-sokovij-serednogazovanij-15-l",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/1140/1140/2635373",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 115,
@@ -1318,7 +1416,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Pepsi",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 122,
@@ -1326,7 +1426,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Pepsi",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 123,
@@ -1334,7 +1436,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Pepsi",
-    "image": ""
+    "image": "assets/products/123-pepsi-0-5l-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://milkdiller.ua/soki-ta-napoji/gazovani-napoji/napij-gazovanij-pepsi-kola-tm-pepsi-0-5l-pet-12-sht-v-up",
+    "imageSourceImageUrl": "https://milkdiller.ua/image/catalog/1c/catalogimages/napiypepsapet05l2.png",
+    "imageSourceDomain": "milkdiller.ua",
+    "imageStatus": "found"
   },
   {
     "id": 124,
@@ -1342,7 +1449,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Pepsi",
-    "image": ""
+    "image": "assets/products/124-pepsi-0-750l-pet-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/napij-pepsi-075-l",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/1140/1140/2653980",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 125,
@@ -1350,7 +1462,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Pepsi",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 126,
@@ -1358,7 +1472,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Pepsi",
-    "image": ""
+    "image": "assets/products/126-pepsi-1-250-l-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/uk/products/napii-pepsi-1250ml-ukrayina--04823063129336/",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/54c5bd7d8ce04565aa86b7e4f98780a4/1753258671-s350x350.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 127,
@@ -1366,7 +1485,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Pepsi",
-    "image": ""
+    "image": "assets/products/127-pepsi-1-75l-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://novus.zakaz.ua/uk/products/napii-pepsi-1750ml--04823063126335/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/8e7ff65a3f71467bb4fecf3c7d602c1b/1777352313-s350x350.jpg",
+    "imageSourceDomain": "novus.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 128,
@@ -1374,7 +1498,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Газовані напої",
     "manufacturer": "Pepsi",
-    "image": ""
+    "image": "assets/products/128-pepsi-1l-1-15.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/napij-1-l-pepsi-bezalkogolnij-silnogazovanij",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/90619/catalog_product_main_90619.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 129,
@@ -1382,7 +1511,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 130,
@@ -1390,7 +1521,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "assets/products/130-sadochok-0-2l-mul-tifrukt-1-27.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/nektar-sadochok-multifruktovyy-0-2l.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/6c/64/3632228_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 131,
@@ -1398,7 +1534,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 132,
@@ -1406,7 +1544,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 133,
@@ -1414,7 +1554,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "assets/products/133-sadochok-0-2l-iabluko-1-27.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://globus-online.kg/ru-kg/good/4f3aaea6a16b4e23b18f818f853689b5000100010000",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-grocery-goods-b2b/16425503/156e0288-4e2f-4941-9245-df9c8f0f6d9a/300x300?webp=true",
+    "imageSourceDomain": "globus-online.kg",
+    "imageStatus": "found"
   },
   {
     "id": 134,
@@ -1422,7 +1567,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 135,
@@ -1430,7 +1577,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "assets/products/135-sadochok-0-5l-apel-sin-1-15.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://rodynna-schedrist.com/sik-sadochok-05l-apelsyn-15sht/",
+    "imageSourceImageUrl": "https://rodynna-schedrist.com/content/images/31/800x800l80mc0/86614940949523.jpg",
+    "imageSourceDomain": "rodynna-schedrist.com",
+    "imageStatus": "found"
   },
   {
     "id": 136,
@@ -1438,7 +1590,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 137,
@@ -1446,7 +1600,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 138,
@@ -1454,7 +1610,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "assets/products/138-sadochok-0-5l-persik-1-15.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/catalog/324-soki-nektari/f/torgova-marka=sadocok",
+    "imageSourceImageUrl": "https://www.atbmarket.com/images/atb-ogimage.png",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 139,
@@ -1462,7 +1623,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "assets/products/139-sadochok-0-5l-iabluko-vinograd-bilii-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/nektar-05l-sadocok-abluko-vinograd",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/117479/catalog_product_main_117479.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 140,
@@ -1470,7 +1636,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "assets/products/140-sadochok-1l-ananas-iabluko-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/catalog/324-soki-nektari/f/torgova-marka=sadocok",
+    "imageSourceImageUrl": "https://www.atbmarket.com/images/atb-ogimage.png",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 141,
@@ -1478,7 +1649,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "assets/products/141-sadochok-1l-apel-sin-1-12-aktsiina-tsina.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p2005473422-soki-sadochek.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6695873153_w700_h500_soki-sadochek-1l.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 142,
@@ -1486,7 +1662,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "assets/products/142-sadochok-1l-vinograd-aroniia-vishnia-polunitsia-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/catalog/324-soki-nektari/f/torgova-marka=sadocok",
+    "imageSourceImageUrl": "https://www.atbmarket.com/images/atb-ogimage.png",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 143,
@@ -1494,7 +1675,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "assets/products/143-sadochok-1l-mul-ti-vitamin-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://milkdiller.ua/soki-ta-napoji/soki-ta-nektari/sik-sadochok-multivitaminnij-0-95l-12-sht-v-jasch",
+    "imageSourceImageUrl": "https://milkdiller.ua/image/catalog/1c/catalogimages/siksadochokmultivitamin095l.png",
+    "imageSourceDomain": "milkdiller.ua",
+    "imageStatus": "found"
   },
   {
     "id": 144,
@@ -1502,7 +1688,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 145,
@@ -1510,7 +1698,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "assets/products/145-sadochok-1l-persik-iabluko-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://online.metro-cc.ru/products/sok-sady-pridonya-yabloko-persik-1l-x-12-sht-268517",
+    "imageSourceImageUrl": "https://cdn.metro-cc.ru/ru/ru_pim_124293001003_00.png",
+    "imageSourceDomain": "online.metro-cc.ru",
+    "imageStatus": "found"
   },
   {
     "id": 146,
@@ -1518,7 +1711,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "assets/products/146-sadochok-1l-tomat-z-m-iakottiu-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://auchan.zakaz.ua/uk/categories/juice-auchan/tm=sadochok/",
+    "imageSourceImageUrl": "https://img01.zakaz.global/chains/auchan/opengraph.jpg",
+    "imageSourceDomain": "auchan.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 147,
@@ -1526,7 +1724,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 148,
@@ -1534,7 +1734,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "assets/products/148-sadochok-1l-iabloko-banan-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/catalog/324-soki-nektari/f/torgova-marka=sadocok",
+    "imageSourceImageUrl": "https://www.atbmarket.com/images/atb-ogimage.png",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 149,
@@ -1542,7 +1747,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 150,
@@ -1550,7 +1757,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "assets/products/150-sadochok-1l-iabloko-malina-sunitsia-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/catalog/324-soki-nektari/f/torgova-marka=sadocok",
+    "imageSourceImageUrl": "https://www.atbmarket.com/images/atb-ogimage.png",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 151,
@@ -1558,7 +1770,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "assets/products/151-sadochok-1l-iabluko-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p2005473422-soki-sadochek.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6695873153_w700_h500_soki-sadochek-1l.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 152,
@@ -1566,7 +1783,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "assets/products/152-sadochok-1l-iabluko-vinograd-bilii-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p2005473422-soki-sadochek.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6695873153_w700_h500_soki-sadochek-1l.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 153,
@@ -1574,7 +1796,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Садочок",
-    "image": ""
+    "image": "assets/products/153-sadochok-1l-iabluko-vishnia-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/catalog/324-soki-nektari/f/torgova-marka=sadocok",
+    "imageSourceImageUrl": "https://www.atbmarket.com/images/atb-ogimage.png",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 154,
@@ -1582,7 +1809,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Холодний чай",
     "manufacturer": "Ліптон",
-    "image": ""
+    "image": "assets/products/154-kholodnii-chai-lipton-0-5l-zelenii-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://napitki.ru/catalog/items/lipton_zelenyy_05l12sht_lipton_ice_tea/",
+    "imageSourceImageUrl": "https://napitki.ru/filestorage/mark2/m2_item_files/d211a60bab5eb220cac09beb893edafa.jpg",
+    "imageSourceDomain": "napitki.ru",
+    "imageStatus": "found"
   },
   {
     "id": 155,
@@ -1590,7 +1822,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Холодний чай",
     "manufacturer": "Ліптон",
-    "image": ""
+    "image": "assets/products/155-kholodnii-chai-lipton-0-5l-chornii-limon-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/chaj-lipton-chornij-rumuniya-0-5-l",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/1140/1140/2629861",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 156,
@@ -1598,7 +1835,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Холодний чай",
     "manufacturer": "Ліптон",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 157,
@@ -1606,7 +1845,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Холодний чай",
     "manufacturer": "Ліптон",
-    "image": ""
+    "image": "assets/products/157-kholodnii-chai-lipton-1l-chornii-limon-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://online.metro-cc.ru/products/1l-holodnyy-chay-chernyy-lipton-limon-gaz-pet-83777",
+    "imageSourceImageUrl": "https://cdn.metro-cc.ru/ru/ru_pim_565580001001_01.png",
+    "imageSourceDomain": "online.metro-cc.ru",
+    "imageStatus": "found"
   },
   {
     "id": 158,
@@ -1634,7 +1878,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Наш сік",
-    "image": ""
+    "image": "assets/products/160-nash-sik-0-95-vinogradno-iabluchnii-zelenii-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/nektar-nash-sik-yabluchno-vynohradyi-0-95-l.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/a6/50/3974736_2.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 161,
@@ -1642,7 +1891,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Наш сік",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 162,
@@ -1650,7 +1901,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Наш сік",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 163,
@@ -1658,7 +1911,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Наш сік",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 164,
@@ -1666,7 +1921,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Наш сік",
-    "image": ""
+    "image": "assets/products/164-nash-sik-1-93l-mul-tivitamin-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/sok-nash-sok-multivitamin-1-93-l",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/211584",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 165,
@@ -1674,7 +1934,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Наш сік",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 166,
@@ -1682,7 +1944,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Наш сік",
-    "image": ""
+    "image": "assets/products/166-nash-sik-1-93l-iabluko-vinograd-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/nektar-nash-sik-yabluko-vynohrad-1-93l.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/a6/6a/3974762_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 167,
@@ -1690,7 +1957,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Ранок",
-    "image": ""
+    "image": "assets/products/167-sik-ranok-0-2l-banan-polunitsia-1-27.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1711236568-sok-banan-klubnika.html",
+    "imageSourceImageUrl": "https://images.prom.ua/4069230253_w700_h500_sok-02-l.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 168,
@@ -1698,7 +1970,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Ранок",
-    "image": ""
+    "image": "assets/products/168-sik-ranok-0-2l-vinograd-iabluko-1-27.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://rodynna-schedrist.com/sik-ranok-02l-yabluko-27sht/",
+    "imageSourceImageUrl": "https://rodynna-schedrist.com/content/images/49/850x850l80mc0/75404963238584.jpg",
+    "imageSourceDomain": "rodynna-schedrist.com",
+    "imageStatus": "found"
   },
   {
     "id": 169,
@@ -1706,7 +1983,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Ранок",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 170,
@@ -1714,7 +1993,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Ранок",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 171,
@@ -1722,7 +2003,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Ранок",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 172,
@@ -1730,7 +2013,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Ранок",
-    "image": ""
+    "image": "assets/products/172-sik-ranok-0-2l-persik-1-27.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://torgline.com.ua/ua/p1711236678-sok-02l-persik.html",
+    "imageSourceImageUrl": "https://images.prom.ua/4069230253_w640_h640_sok-02l-persik.jpg",
+    "imageSourceDomain": "torgline.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 173,
@@ -1738,7 +2026,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Ранок",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 174,
@@ -1746,7 +2036,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Ранок",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 175,
@@ -1754,7 +2046,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Ранок",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 176,
@@ -1762,7 +2056,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Ранок",
-    "image": ""
+    "image": "assets/products/176-sik-ranok-1-9-l-mul-tifrukt-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://natole.com.ua/sik-multyfrukt-ranok-19l/",
+    "imageSourceImageUrl": "https://natole.com.ua/content/images/35/959x1280l80mc10/sik-multyfrukt-ranok-19l-66756696356666.jpg",
+    "imageSourceDomain": "natole.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 177,
@@ -1770,7 +2069,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Ранок",
-    "image": ""
+    "image": "assets/products/177-sik-ranok-1-9-l-persik-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://mida.mk.ua/voda-sik-napoi/sik-nektar/sik-dobrij-ranok-persik-z-m-yakottyu-1-9l",
+    "imageSourceImageUrl": "https://mida.mk.ua/image/catalog/logo_pg.png?v=1",
+    "imageSourceDomain": "mida.mk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 178,
@@ -1778,7 +2082,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Ранок",
-    "image": ""
+    "image": "assets/products/178-sik-ranok-1l-apel-sin-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1645642267-sok-multifruktovyj-dobryj.html",
+    "imageSourceImageUrl": "https://images.prom.ua/3874642347_w700_h500_sok-1l-multifruktovyj.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 179,
@@ -1786,7 +2095,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Ранок",
-    "image": ""
+    "image": "assets/products/179-sik-ranok-1l-banan-polunitsia-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://natole.com.ua/sik-banan-polunytsia-ranok-1l/",
+    "imageSourceImageUrl": "https://natole.com.ua/content/images/37/1023x1280l80mc10/sik-banan-polunytsia-ranok-1l-98531399919614.jpg",
+    "imageSourceDomain": "natole.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 180,
@@ -1794,7 +2108,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Ранок",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 181,
@@ -1802,7 +2118,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Ранок",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 182,
@@ -1810,7 +2128,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Ранок",
-    "image": ""
+    "image": "assets/products/182-sik-ranok-1l-mul-tifrukt-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1645642267-sok-multifruktovyj-dobryj.html",
+    "imageSourceImageUrl": "https://images.prom.ua/3874642347_w700_h500_sok-1l-multifruktovyj.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 183,
@@ -1818,7 +2141,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Ранок",
-    "image": ""
+    "image": "assets/products/183-sik-ranok-1l-persik-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1645642268-sik-persikovij-myakottyu.html",
+    "imageSourceImageUrl": "https://images.prom.ua/3874642348_w700_h500_sok-1l-persikovyj.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 184,
@@ -1826,7 +2154,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Ранок",
-    "image": ""
+    "image": "assets/products/184-sik-ranok-1l-tomat-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://torgline.com.ua/ua/p1711236566-sok-tomatnyj-dobrij.html",
+    "imageSourceImageUrl": "https://images.prom.ua/4069228914_w640_h640_sok-tomatnyj-1l.jpg",
+    "imageSourceDomain": "torgline.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 185,
@@ -1834,7 +2167,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Ранок",
-    "image": ""
+    "image": "assets/products/185-sik-ranok-1l-iabluko-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1696208053-sok-yabloko-klubnikadobryj.html",
+    "imageSourceImageUrl": "https://images.prom.ua/4040317386_w700_h500_sok-1l-yabloko-klubnikadobryj.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 186,
@@ -1842,7 +2180,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Ранок",
-    "image": ""
+    "image": "assets/products/186-sik-ranok-1l-iabluko-polunitsia-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1696208053-sok-yabloko-klubnikadobryj.html",
+    "imageSourceImageUrl": "https://images.prom.ua/4040317386_w700_h500_sok-1l-yabloko-klubnikadobryj.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 187,
@@ -2000,7 +2343,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Жокей",
-    "image": ""
+    "image": "assets/products/202-kava-zhokei-100g-espreso-ital-iano-melena-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hotline.ua/ua/dom-kofe/zhokej-espresso-italyano-molotyj-100g/",
+    "imageSourceImageUrl": "https://hotline.ua/public/i/img-265.gif",
+    "imageSourceDomain": "hotline.ua",
+    "imageStatus": "found"
   },
   {
     "id": 203,
@@ -2008,7 +2356,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Жокей",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 204,
@@ -2016,7 +2366,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Жокей",
-    "image": ""
+    "image": "assets/products/204-kava-zhokei-100g-po-skhidnomu-melena-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/kava-natur-melena-po-shidnomu-zhokey-100g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/128615",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 205,
@@ -2024,7 +2379,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Жокей",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 206,
@@ -2032,7 +2389,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Жокей",
-    "image": ""
+    "image": "assets/products/206-kava-zhokei-150g-amaretto-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shopkofe.ru/collection/zhokey-moloti/product/kofe-molotyy-zhokey-amaretto-150-g",
+    "imageSourceImageUrl": "https://cdn.insales-shop.ru/images/products/1/6912/463084288/jokey-amaretto-150g.jpg",
+    "imageSourceDomain": "shopkofe.ru",
+    "imageStatus": "found"
   },
   {
     "id": 207,
@@ -2040,7 +2402,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Жокей",
-    "image": ""
+    "image": "assets/products/207-kava-zhokei-150g-bavars-kii-shokolad-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/kava-melena-bavarskiy-shokolad-zhokey150g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2519933",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 208,
@@ -2048,7 +2415,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Жокей",
-    "image": ""
+    "image": "assets/products/208-kava-zhokei-150g-irlands-ki-vershki-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/kava-natur-mel-irland-vershki-zhokey-150g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2519932",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 209,
@@ -2056,7 +2428,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Жокей",
-    "image": ""
+    "image": "assets/products/209-kava-zhokei-225g-espreso-ital-iano-melena-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://greenfield.com.ua/ua/p1739578000-kofe-molotyj-zhokej.html",
+    "imageSourceImageUrl": "https://images.prom.ua/4174608952_w640_h640_kofe-molotyj-zhokej.jpg",
+    "imageSourceDomain": "greenfield.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 210,
@@ -2064,7 +2441,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Жокей",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 211,
@@ -2072,7 +2451,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Жокей",
-    "image": ""
+    "image": "assets/products/211-kava-zhokei-225g-po-skhidnomu-melena-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.spar.ua/romny/product/248308-kava-zhokey-225g-po-skhidnomu-melena",
+    "imageSourceImageUrl": "https://shop.spar.ua/nk/images/email/2017-12-27-spar-43.jpg",
+    "imageSourceDomain": "shop.spar.ua",
+    "imageStatus": "found"
   },
   {
     "id": 212,
@@ -2080,7 +2464,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Жокей",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 213,
@@ -2108,7 +2494,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Амбассадор",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 216,
@@ -2116,7 +2504,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Амбассадор",
-    "image": ""
+    "image": "assets/products/216-kava-ambassador-zerno-singl-oridzhin-kolumbiia-4.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://1001coffee.com.ua/ua/p3100021590-kofe-zernah-ambassador.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7642656715_w640_h640_kofe-v-zernah.jpg",
+    "imageSourceDomain": "1001coffee.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 217,
@@ -2124,7 +2517,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Амбассадор",
-    "image": ""
+    "image": "assets/products/217-kava-ambassador-zerno-1kg-bliu-leibl-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/uk/products/kava-ambassador-1000g--07612654000034/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/f9fb849303be4bd78070fd8558331cbf/1729517584-s350x350.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 218,
@@ -2132,7 +2530,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Амбассадор",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 219,
@@ -2140,7 +2540,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Амбассадор",
-    "image": ""
+    "image": "assets/products/219-kava-ambassador-zerno-1kg-krema-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/kofe-v-zernah-ambassador-crema-1-kg",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2640629",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 220,
@@ -2148,7 +2553,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Амбассадор",
-    "image": ""
+    "image": "assets/products/220-kava-ambassador-zerno-1kg-mazhestik-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/kava-1-kg-ambassador-majestic-v-zernah",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/86655/catalog_product_main_86655.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 221,
@@ -2156,7 +2566,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Амбассадор",
-    "image": ""
+    "image": "assets/products/221-kava-ambassador-zerno-1kg-nero-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-kava-zernova-ambassador-nero-1-kg-100145-1f0735d5-1f59-68e4-a7db-410a30325f87.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/ea/fb/46/eafb461d-9b33-4ebf-b294-2ecc9bdf351e.png",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 222,
@@ -2164,7 +2579,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Амбассадор",
-    "image": ""
+    "image": "assets/products/222-kava-ambassador-zerno-1kg-premium-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/uk/products/kava-ambassador-1000g--04051146001044/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/bbf53efe3aeb43ddbd041d7e8ed9c1ca/1729517584-s350x350.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 223,
@@ -2172,7 +2592,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Амбассадор",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 224,
@@ -2180,7 +2602,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Лавацца",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 225,
@@ -2188,7 +2612,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Лавацца",
-    "image": ""
+    "image": "assets/products/225-kava-lavatstsa-1kg-zerno-krem-aroma-sinia.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/kofe-v-zernakh-lavazza-crema-aroma-lavatstsa-krema-aroma-1-kg",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-mpic/5252617/pic5fa2ac3e6f28175ad5ecd57aaf8db925/orig",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 226,
@@ -2196,7 +2625,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Лавацца",
-    "image": ""
+    "image": "assets/products/226-kava-lavatstsa-1kg-zerno-krem-gusto-klasik.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://lavazzaofficial.com.ua/shop/lavazza-crema-e-gusto-1kg/",
+    "imageSourceImageUrl": "https://lavazzaofficial.com.ua/Media/shop-5496/_imports/Media/shop-5496/Lavazza Crema E Gusto Classico1.jpg",
+    "imageSourceDomain": "lavazzaofficial.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 227,
@@ -2204,7 +2638,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Лавацца",
-    "image": ""
+    "image": "assets/products/227-kava-lavatstsa-1kg-zerno-oro.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://casakofe.ru/products/kofe-lavazza-qualita-oro-lavatstsa-oro-v-zernakh-1-kg",
+    "imageSourceImageUrl": "https://casakofe.ru/pictures/product/middle/6765_middle.jpg",
+    "imageSourceDomain": "casakofe.ru",
+    "imageStatus": "found"
   },
   {
     "id": 228,
@@ -2212,7 +2651,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Ферарра",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 229,
@@ -2220,7 +2661,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Ферарра",
-    "image": ""
+    "image": "assets/products/229-kava-ferarra-1-kg-bliu-espresso-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/m4246446686956078546-kofe-zernah-ferarra.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7830327728_w700_h500_kofe-v-zernah.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 230,
@@ -2228,7 +2674,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Ферарра",
-    "image": ""
+    "image": "assets/products/230-kava-ferarra-1-kg-krema-irlandiia-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://kavain.com.ua/kava-v-zernakh-ferarra-crema-irlandese-1-kh/",
+    "imageSourceImageUrl": "https://kavain.com.ua/content/images/48/347x630l80mc0/21196847930644.jpg",
+    "imageSourceDomain": "kavain.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 231,
@@ -2236,7 +2687,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Ферарра",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 232,
@@ -2244,7 +2697,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Ферарра",
-    "image": ""
+    "image": "assets/products/232-kava-ferarra-1-kg-polunichnii-shokolad-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://xkava.com.ua/tsukerky-ferrero-rocher-z-tsilnym-lisovym-horikhom-200-h/",
+    "imageSourceImageUrl": "https://xkava.com.ua/content/images/9/319x630l80mc0/17201180417342.jpg",
+    "imageSourceDomain": "xkava.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 233,
@@ -2292,7 +2750,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Маккофе",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 238,
@@ -2300,7 +2760,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Маккофе",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 239,
@@ -2308,7 +2770,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Маккофе",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 240,
@@ -2316,7 +2780,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Маккофе",
-    "image": ""
+    "image": "assets/products/240-makkofe-3v1-kapuchino-di-torino-20-25g-up-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/napij-kavovij-25g-maccoffee-cappuccino-di-torino-z-temnim-sokoladom-rozcinnij-3-v-1",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/113131/catalog_product_main_113131.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 241,
@@ -2324,7 +2793,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Маккофе",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 242,
@@ -2332,7 +2803,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Маккофе",
-    "image": ""
+    "image": "assets/products/242-makkofe-3v1-late-z-arom-karameli-20-22g-up-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://novus.zakaz.ua/uk/products/napii-makkofe-22g--08887290146227/",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/4f88f4f731494009b35b7828959a19ba/1768482083-s350x350.jpg",
+    "imageSourceDomain": "novus.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 243,
@@ -2340,7 +2816,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Маккофе",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 244,
@@ -2348,7 +2826,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Маккофе",
-    "image": ""
+    "image": "assets/products/244-makkofe-3v1-frantsuz-ka-vanil-20sht-1-25-aktsiin.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://coffeeok.com.ua/ua/product/kofe-maccoffee-3-v-1-francuzskaja-vanil-20-sht.html",
+    "imageSourceImageUrl": "https://coffeeok.com.ua/media/catalog/product/cache/3/image/265x/9df78eab33525d08d6e5fb8d27136e95/1/0/1004231-2.jpg",
+    "imageSourceDomain": "coffeeok.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 245,
@@ -2356,7 +2839,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Маккофе",
-    "image": ""
+    "image": "assets/products/245-makkofe-banka-160sht-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ukr-produkt.com/makkava-3-v-1-160-sht/1318/",
+    "imageSourceImageUrl": "https://ukr-produkt.com/content/images/19/458x458l80tl30/16212850651819.jpg",
+    "imageSourceDomain": "ukr-produkt.com",
+    "imageStatus": "found"
   },
   {
     "id": 246,
@@ -2364,7 +2852,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Маккофе",
-    "image": ""
+    "image": "assets/products/246-makkofe-banka-50sht-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1626750566-makkofe-3v1-banka.html",
+    "imageSourceImageUrl": "https://images.prom.ua/3814102177_w700_h500_makkofe-3v1-banka.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 247,
@@ -2372,7 +2865,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Маккофе",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 248,
@@ -2380,7 +2875,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Маккофе",
-    "image": ""
+    "image": "assets/products/248-makkofe-paket-25sht-1-40.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://feofanivska.com.ua/ua/product/maccoffee-3v1-original-rozchinna-kava-25-paketikiv/",
+    "imageSourceImageUrl": "https://feofanivska.com.ua/wp-content/uploads/2022/10/maccoffee-3v1-original-rozchinna-kava-25-paketikiv.jpg",
+    "imageSourceDomain": "feofanivska.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 249,
@@ -2388,7 +2888,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Маккофе",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 250,
@@ -2396,7 +2898,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "assets/products/250-neskafe-3v1-karamel-24sht-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://magnit.ru/product/1000325059-nescafe_kofeynyy_napitok_3v1_karamel_14_5g_240",
+    "imageSourceImageUrl": "https://images-foodtech.magnit.ru/fR2zHoaZin9JILVu7_9JkIW9id0EFnvrRDhAeMWCMX8/rs:fit:1600:1600/plain/s3://img-dostavka/catalog/pim/goods/1000325059/image/158bc1dd5845fc086fce75cb1132cbed.jpeg@webp",
+    "imageSourceDomain": "magnit.ru",
+    "imageStatus": "found"
   },
   {
     "id": 251,
@@ -2404,7 +2911,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 252,
@@ -2412,7 +2921,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 253,
@@ -2420,7 +2931,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "assets/products/253-neskafe-3v1-krem-ul-tra-20sht-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/Neskafe-3v1-ultra.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 254,
@@ -2428,7 +2944,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "assets/products/254-neskafe-3v1-krem-karamel-20sht-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/neskafe-3-v-1-karamel",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-mpic/20441909/pic6ad907de076fdbb25781a32fa0639a18/orig",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 255,
@@ -2436,7 +2957,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 256,
@@ -2444,7 +2967,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 257,
@@ -2452,7 +2977,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "assets/products/257-neskafe-3v1-strong-20sht-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.nescafe.com/ua/kava/nescafe-3v1-xtra-strong",
+    "imageSourceImageUrl": "https://www.nescafe.com/ua/sites/default/files/2024-11/XStrong_stick_CGI_1.png",
+    "imageSourceDomain": "www.nescafe.com",
+    "imageStatus": "found"
   },
   {
     "id": 258,
@@ -2460,7 +2990,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 259,
@@ -2468,7 +3000,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 260,
@@ -2476,7 +3010,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "assets/products/260-neskafe-3v1-turbo-24sht-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://spacecoffee.com.ua/ua/p1182850202-neskafe-kofe-turbo.html",
+    "imageSourceImageUrl": "https://spacecoffee.com.ua/content/images/39/594x630l80mc0/55070024759157.png",
+    "imageSourceDomain": "spacecoffee.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 261,
@@ -2484,7 +3023,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "assets/products/261-neskafe-gold-30g-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-kava-rozcinna-nescafe-gold-30-g-1ef975cc-832c-6e74-9930-57ab91315a65.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/1e/39/9b/1e399b46-ffd8-42ec-8124-7e65bd52ffc5.jpg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 262,
@@ -2492,7 +3036,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "assets/products/262-neskafe-gold-50g-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.nescafe.com/ua/kava/nescafe-gold",
+    "imageSourceImageUrl": "https://www.nescafe.com/ua/sites/default/files/2026-05/Gold_1.png",
+    "imageSourceDomain": "www.nescafe.com",
+    "imageStatus": "found"
   },
   {
     "id": 263,
@@ -2500,7 +3049,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "assets/products/263-neskafe-gold-100g-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.nescafe.com/ua/kava/nescafe-gold",
+    "imageSourceImageUrl": "https://www.nescafe.com/ua/sites/default/files/2026-05/Gold_1.png",
+    "imageSourceDomain": "www.nescafe.com",
+    "imageStatus": "found"
   },
   {
     "id": 264,
@@ -2508,7 +3062,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 265,
@@ -2516,7 +3072,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 266,
@@ -2524,7 +3082,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 267,
@@ -2532,7 +3092,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 268,
@@ -2540,7 +3102,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 269,
@@ -2548,7 +3112,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "assets/products/269-neskafe-klasik-100g-1-8.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tavriav.zakaz.ua/ru/products/kava-neskafe-100g--tavriav02000016880472/",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/07f0bac86056414e99e2501c81b79b73/1769627744-s350x350.jpg",
+    "imageSourceDomain": "tavriav.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 270,
@@ -2556,7 +3125,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "assets/products/270-neskafe-klasik-100g-z-b-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://na-bazar.com.ua/ua/p3257973409-kava-neskafe-klasik.html",
+    "imageSourceImageUrl": "https://na-bazar.com.ua/cloud-cgi/static/vader-static/image/no-image-9b9643a3.png",
+    "imageSourceDomain": "na-bazar.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 271,
@@ -2564,7 +3138,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "assets/products/271-neskafe-klasik-230g-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.nescafe.com/ua/kava/nescafe-klasik",
+    "imageSourceImageUrl": "https://www.nescafe.com/ua/sites/default/files/2026-05/Classic_1.png",
+    "imageSourceDomain": "www.nescafe.com",
+    "imageStatus": "found"
   },
   {
     "id": 272,
@@ -2572,7 +3151,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "assets/products/272-neskafe-klasik-350g-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://na-bazar.com.ua/ua/p1598428310-kava-neskafe-klasik.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6533178190_w640_h640_kava-neskafe-klasik.jpg",
+    "imageSourceDomain": "na-bazar.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 273,
@@ -2580,7 +3164,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 274,
@@ -2588,7 +3174,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 275,
@@ -2596,7 +3184,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 276,
@@ -2604,7 +3194,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "assets/products/276-neskafe-stik-klasik-25sht-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/uk/products/kava-neskafe-2g--04823000915282/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/6a73b9708cda4c9cac72c9084fed2f76/1755169292-s350x350.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 277,
@@ -2612,7 +3207,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Нескафе",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 278,
@@ -2620,7 +3217,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Амбассадор",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 279,
@@ -2628,7 +3227,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Амбассадор",
-    "image": ""
+    "image": "assets/products/279-ambassador-kava-premium-225g-vakuum-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://novus.zakaz.ua/uk/products/kava-ambassador-225g-polshcha--08720254065205/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/a6a3c95f3770458b838242622657ea94/1722925155-s350x350.jpg",
+    "imageSourceDomain": "novus.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 280,
@@ -2666,7 +3270,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Ферарра",
-    "image": ""
+    "image": "assets/products/283-kava-ferarra-250g-arabika-melena-vakuum-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-kava-melena-ferarra-250g-100-arabika-1f118b99-96b3-64b6-babf-c34c1c373ebe.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/b3/b7/5f/b3b75fc5-ea53-4793-8404-29c65c7de342.jpg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 284,
@@ -2674,7 +3283,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Ферарра",
-    "image": ""
+    "image": "assets/products/284-kava-ferarra-250g-espresso-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://auchan.zakaz.ua/uk/products/kava-ferara-250g--04820097818410/",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/92614ea8b3bc4071affb160523c41e29/1749563233-s350x350.jpg",
+    "imageSourceDomain": "auchan.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 285,
@@ -2682,7 +3296,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Ферарра",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 286,
@@ -2690,7 +3306,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Ферарра",
-    "image": ""
+    "image": "assets/products/286-kava-ferarra-250g-kuba-libre-z-romom-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://auchan.zakaz.ua/uk/products/kava-ferara-250g--04820198872410/",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/cff4e840ea9145a9b2e56fb40e2ad2f1/1761230175-s350x350.jpg",
+    "imageSourceDomain": "auchan.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 287,
@@ -2698,7 +3319,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Ферарра",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 288,
@@ -2706,7 +3329,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Ферарра",
-    "image": ""
+    "image": "assets/products/288-kava-ferarra-250g-solona-karamel-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/kava-melena-ferarra-solona-karamel-250-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2659597",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 289,
@@ -2714,7 +3342,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Форт",
-    "image": ""
+    "image": "assets/products/289-fort-elit-60g-m-u-granula-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://spacecoffee.com.ua/ua/p1174266833-elit-fort-kofe.html",
+    "imageSourceImageUrl": "https://spacecoffee.com.ua/content/images/42/700x933l80mc0/96630966146913.jpg",
+    "imageSourceDomain": "spacecoffee.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 290,
@@ -2722,7 +3355,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Форт",
-    "image": ""
+    "image": "assets/products/290-fort-kava-melena-90g-m-up-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.spar.ua/uzhhorod/product/213657-kava-fort-elit-melena-90g",
+    "imageSourceImageUrl": "https://shop.spar.ua/nk/images/email/2017-12-27-spar-43.jpg",
+    "imageSourceDomain": "shop.spar.ua",
+    "imageStatus": "found"
   },
   {
     "id": 291,
@@ -2730,7 +3368,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Форт",
-    "image": ""
+    "image": "assets/products/291-fort-kava-melena-250g-briket-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.stationer.com.ua/en/catalog/prodovolchi-tovary/kava/kava-melena-fort-briket-250h12",
+    "imageSourceImageUrl": "https://stationer.com.ua/themes/personal/share.jpg",
+    "imageSourceDomain": "www.stationer.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 292,
@@ -2738,7 +3381,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Форт",
-    "image": ""
+    "image": "assets/products/292-fort-kava-melena-500g-briket-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.stationer.com.ua/catalog/prodovolchi-tovary/kava/kava-melena-fort-briket-500h12",
+    "imageSourceImageUrl": "https://stationer.com.ua/themes/personal/share.jpg",
+    "imageSourceDomain": "www.stationer.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 293,
@@ -2916,7 +3564,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Якобс",
-    "image": ""
+    "image": "assets/products/310-iakobs-3v1-dinamiks-12-3g-24sht-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://nikohoreca.com.ua/ua/p1821625665-kava-yakobs-dinamiks.html",
+    "imageSourceImageUrl": "https://images.prom.ua/5411224628_w640_h640_kava-yakobs-dinamiks.jpg",
+    "imageSourceDomain": "nikohoreca.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 311,
@@ -2924,7 +3577,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Якобс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 312,
@@ -2932,7 +3587,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Якобс",
-    "image": ""
+    "image": "assets/products/312-iakobs-3v1-kapuchino-12-3g-24sht-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/uk/products/napii-iakobz-12-5g--04820206290601/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/a3ab78c0293f409cad7756315df817d0/1772018287-s350x350.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 313,
@@ -2940,7 +3600,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Якобс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 314,
@@ -2948,7 +3610,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Якобс",
-    "image": ""
+    "image": "assets/products/314-iakobs-3v1-latte-13g-24sht-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/p1679103279-kofe-jacobs-latte.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6985428722_w700_h500_kofe-jacobs-3.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 315,
@@ -2956,7 +3623,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Якобс",
-    "image": ""
+    "image": "assets/products/315-iakobs-3v1-milka-kapuchino-18g-10sht-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/kavovyi-napii-jacobs-milka-kapuchino-3v1-10kh18h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/fc/81/7011457_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 316,
@@ -2964,7 +3636,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Якобс",
-    "image": ""
+    "image": "assets/products/316-iakobs-3v1-mokka-21-9g-10sht-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://novus.zakaz.ua/uk/products/napii-iakobz-22g--08714599106280/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/ea0cdf1cd574444eaea570b693c170cd/1746370304-s350x350.jpg",
+    "imageSourceDomain": "novus.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 317,
@@ -2972,7 +3649,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Якобс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 318,
@@ -2980,7 +3659,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Якобс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 319,
@@ -2988,7 +3669,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Якобс",
-    "image": ""
+    "image": "assets/products/319-iakobs-monarkh-50g-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.spar.ua/slavuta/product/378471-kava-jacobs-monarkh-50g-ekonom-rozchinna",
+    "imageSourceImageUrl": "https://shop.spar.ua/nk/images/email/2017-12-27-spar-43.jpg",
+    "imageSourceDomain": "shop.spar.ua",
+    "imageStatus": "found"
   },
   {
     "id": 320,
@@ -2996,7 +3682,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Якобс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 321,
@@ -3004,7 +3692,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Якобс",
-    "image": ""
+    "image": "assets/products/321-iakobs-monarkh-250g-1-11.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.stmwater.ru/catalog/kofe/yakobs-monarkh-molotyy-1kh250gr/",
+    "imageSourceImageUrl": "https://www.stmwater.ru/upload/resize_cache/iblock/e75/848_1272_webp/e752565147162bd713c20fae71dbd2b8.webp",
+    "imageSourceDomain": "www.stmwater.ru",
+    "imageStatus": "found"
   },
   {
     "id": 322,
@@ -3012,7 +3705,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Якобс",
-    "image": ""
+    "image": "assets/products/322-iakobs-monarkh-400g-1-8.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/yakobs-monarkh-rastvorimiy-400",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-mpic/23192234/pic5f2801aebc962085e24270383c529a05/orig",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 323,
@@ -3020,7 +3718,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Якобс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 324,
@@ -3028,7 +3728,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ахмад",
-    "image": ""
+    "image": "assets/products/324-akhmad-40pak-angl-no-1-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ahmadtea.ua/ua/product/english-tea-1-tb",
+    "imageSourceImageUrl": "https://ahmadtea.ua/img/products/md_091977060fdbbd167ac2d4742847af1e.png",
+    "imageSourceDomain": "ahmadtea.ua",
+    "imageStatus": "found"
   },
   {
     "id": 325,
@@ -3036,7 +3741,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ахмад",
-    "image": ""
+    "image": "assets/products/325-akhmad-zavtrak-25pak-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://arilla.ru/products/akhmad-anglijskij-zavtrak-25-paketikov-ahmad",
+    "imageSourceImageUrl": "https://s3.arilla.ru/media/products/%D0%9D%D0%A4-00000270/uploads/1776946840127-1-495cf5e8245fe.png",
+    "imageSourceDomain": "arilla.ru",
+    "imageStatus": "found"
   },
   {
     "id": 326,
@@ -3044,7 +3754,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ахмад",
-    "image": ""
+    "image": "assets/products/326-akhmad-zavtrak-40-pak-b-ia-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.legend-tea.ru/product/НФ-00003696/",
+    "imageSourceImageUrl": "https://shop.legend-tea.ru/upload/CMax/c38/c38bd4377bc6d95252fbcd7ab1e9a9f9.png",
+    "imageSourceDomain": "shop.legend-tea.ru",
+    "imageStatus": "found"
   },
   {
     "id": 327,
@@ -3052,7 +3767,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ахмад",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 328,
@@ -3060,7 +3777,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ахмад",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 329,
@@ -3068,7 +3787,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ахмад",
-    "image": ""
+    "image": "assets/products/329-akhmad-zelenyi-25pak-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.stmwater.ru/catalog/chay/akhmad-zelenyy-paket-25p-kh-1kor-kh-2-gr/",
+    "imageSourceImageUrl": "https://www.stmwater.ru/upload/resize_cache/iblock/20a/848_1272_webp/20aa92de90b14c5e663e1843834dcaed.webp",
+    "imageSourceDomain": "www.stmwater.ru",
+    "imageStatus": "found"
   },
   {
     "id": 330,
@@ -3076,7 +3800,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ахмад",
-    "image": ""
+    "image": "assets/products/330-akhmad-klassicheskii-100g-1-14.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ahmadtea.ua/ru/product/classic-black-tea",
+    "imageSourceImageUrl": "https://ahmadtea.ua/img/products/md_30020515bb7ad0462fe914cbb9fac5f9.png",
+    "imageSourceDomain": "ahmadtea.ua",
+    "imageStatus": "found"
   },
   {
     "id": 331,
@@ -3084,7 +3813,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ахмад",
-    "image": ""
+    "image": "assets/products/331-akhmad-sedoi-graf-25pak-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://arilla.ru/products/akhmad-sedoj-graf-25-paketikov-ahmad",
+    "imageSourceImageUrl": "https://s3.arilla.ru/media/products/%D0%9D%D0%A4-00000653/uploads/1776946946115-1-2134601ac1d86.png",
+    "imageSourceDomain": "arilla.ru",
+    "imageStatus": "found"
   },
   {
     "id": 332,
@@ -3092,7 +3826,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ахмад",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 333,
@@ -3100,7 +3836,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ахмад",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 334,
@@ -3148,7 +3886,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 339,
@@ -3156,7 +3896,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "assets/products/339-grinfild-100g-g-tseilon-1-14.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.kolbasa.ru/catalog/product/chay_grinfild_golden_tseylon_chernyy_listovoy_100g/",
+    "imageSourceImageUrl": "https://shop.kolbasa.ru/upload/dev2fun.imagecompress/webp/iblock/3a1/vf52r0kl3llmknh5msw0xa2rnyekroc0/aa513dd7-51eb-4a60-94d1-fc40bf504955_74b037d7-9076-11ef-b32d-005056bc3f87.webp",
+    "imageSourceDomain": "shop.kolbasa.ru",
+    "imageStatus": "found"
   },
   {
     "id": 340,
@@ -3164,7 +3909,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "assets/products/340-grinfild-100g-grei-fentezi-1-14.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tavriav.zakaz.ua/uk/products/chai-grinfild-100g--04823096801001/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/32005d9f82204cec8b67f555225722c8/1761230175-s350x350.jpg",
+    "imageSourceDomain": "tavriav.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 341,
@@ -3172,7 +3922,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 342,
@@ -3180,7 +3932,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "assets/products/342-grinfild-100g-kenian-sanraiz-1-14.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.legend-tea.ru/product/НФ-00005152/",
+    "imageSourceImageUrl": "https://shop.legend-tea.ru/upload/CMax/c38/c38bd4377bc6d95252fbcd7ab1e9a9f9.png",
+    "imageSourceDomain": "shop.legend-tea.ru",
+    "imageStatus": "found"
   },
   {
     "id": 343,
@@ -3188,7 +3945,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 344,
@@ -3196,7 +3955,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 345,
@@ -3204,7 +3965,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "assets/products/345-grinfild-100pak-g-tseilon-m-u-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/chay-greenfield-tseylon-100-paketov",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-mpic/21319520/2a0000019f71b94f5392da8746551b3bb43c/orig",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 346,
@@ -3212,7 +3978,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "assets/products/346-grinfild-100pak-grei-fentezi-m-u-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://magnit.ru/product/1000096309-chay_chernyy_greenfield_earl_grey_fantasy_100pak",
+    "imageSourceImageUrl": "https://images-foodtech.magnit.ru/IlE4d0E1Jrwfmkygwx-Yj6pIG6v_IGwEO0MRXni8Zvk/rs:fit:1600:1600/plain/s3://img-dostavka/catalog/uf/db9/db9ec94c360427c0a2c48832b4318087/bc77b765294a6894af2eaeefa86ee06e.jpeg@webp",
+    "imageSourceDomain": "magnit.ru",
+    "imageStatus": "found"
   },
   {
     "id": 347,
@@ -3220,7 +3991,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 348,
@@ -3228,7 +4001,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "assets/products/348-grinfild-100pak-z-melisa-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://sampo.shop/catalog/6598",
+    "imageSourceImageUrl": "https://sampo.shop/img/goods/6598.jpg",
+    "imageSourceDomain": "sampo.shop",
+    "imageStatus": "found"
   },
   {
     "id": 349,
@@ -3236,7 +4014,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "assets/products/349-grinfild-100pak-malina-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/chay-greenfield-malina-100",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-mpic/16447100/2a0000019c982d43c1ba6aee8e2746813166/orig",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 350,
@@ -3244,7 +4027,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 351,
@@ -3252,7 +4037,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "assets/products/351-grinfild-25pak-barberri-garden-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://europa-market.ru/product/chay_grinfild_25_pak15_g_barberi_garden_chernyy-108374",
+    "imageSourceImageUrl": "https://europa-market.ru/files/uploads/image/200911/108374.jpg",
+    "imageSourceDomain": "europa-market.ru",
+    "imageStatus": "found"
   },
   {
     "id": 352,
@@ -3260,7 +4050,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "assets/products/352-grinfild-25pak-vaildberri-roibush-sunitsia-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://spar-online.ru/catalog/chay_kofe_kakao_1/chay_paketirovannyy/8508492/",
+    "imageSourceImageUrl": "https://spar-online.ru/upload/iblock/084/5tspknbj0dgpqpok2ciquu81wu6v9r0w.jpg",
+    "imageSourceDomain": "spar-online.ru",
+    "imageStatus": "found"
   },
   {
     "id": 353,
@@ -3268,7 +4063,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 354,
@@ -3276,7 +4073,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "assets/products/354-grinfild-25pak-grei-fentezi-1-15.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://soctorgcenter.ru/product/488-grinfild-25pak-chay-erl-grey-fentazi",
+    "imageSourceImageUrl": "https://soctorgcenter.ru/product/488-grinfild-25pak-chay-erl-grey-fentazi/opengraph-image-163sfk?1eeb42e3b03665d4",
+    "imageSourceDomain": "soctorgcenter.ru",
+    "imageStatus": "found"
   },
   {
     "id": 355,
@@ -3284,7 +4086,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "assets/products/355-grinfild-25pak-zhasmin-1-15.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://greenfield.com.ua/ua/",
+    "imageSourceImageUrl": "https://images.prom.ua/3838051442_w500_h500_chaj-grinfild-chornij.jpg",
+    "imageSourceDomain": "greenfield.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 356,
@@ -3292,7 +4099,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 357,
@@ -3300,7 +4109,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "assets/products/357-grinfild-25pak-inglish-edishn-1-15.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://sampo.shop/catalog/21249",
+    "imageSourceImageUrl": "https://sampo.shop/img/goods/1729237190_hug3ma.jpg",
+    "imageSourceDomain": "sampo.shop",
+    "imageStatus": "found"
   },
   {
     "id": 358,
@@ -3308,7 +4122,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "assets/products/358-grinfild-25pak-kenian-sanraiz-1-15.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://soctorgcenter.ru/product/36-grinfild-25pak-chay-kenian-sanrayz",
+    "imageSourceImageUrl": "https://soctorgcenter.ru/product/36-grinfild-25pak-chay-kenian-sanrayz/opengraph-image-163sfk?1eeb42e3b03665d4",
+    "imageSourceDomain": "soctorgcenter.ru",
+    "imageStatus": "found"
   },
   {
     "id": 359,
@@ -3316,7 +4135,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 360,
@@ -3324,7 +4145,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 361,
@@ -3332,7 +4155,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 362,
@@ -3340,7 +4165,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 363,
@@ -3348,7 +4175,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 364,
@@ -3356,7 +4185,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "assets/products/364-grinfild-25pak-rich-kamomail-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.legend-tea.ru/product/НФ-00004266/",
+    "imageSourceImageUrl": "https://shop.legend-tea.ru/upload/CMax/c38/c38bd4377bc6d95252fbcd7ab1e9a9f9.png",
+    "imageSourceDomain": "shop.legend-tea.ru",
+    "imageStatus": "found"
   },
   {
     "id": 365,
@@ -3364,7 +4198,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 366,
@@ -3372,7 +4208,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 367,
@@ -3380,7 +4218,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "assets/products/367-grinfild-25pak-tropikal-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.klevermarket.ru/product/гринфилд-25пак10шт-рич-камомайл-чай-пак-т/",
+    "imageSourceImageUrl": "https://shop.klevermarket.ru/wp-content/uploads/2025/12/98019554ff8209c58cdee56971269827.jpg",
+    "imageSourceDomain": "shop.klevermarket.ru",
+    "imageStatus": "found"
   },
   {
     "id": 368,
@@ -3388,7 +4231,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "assets/products/368-grinfild-25pak-festiv-greip-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.legend-tea.ru/product/НФ-00004265/",
+    "imageSourceImageUrl": "https://shop.legend-tea.ru/upload/CMax/c38/c38bd4377bc6d95252fbcd7ab1e9a9f9.png",
+    "imageSourceDomain": "shop.legend-tea.ru",
+    "imageStatus": "found"
   },
   {
     "id": 369,
@@ -3396,7 +4244,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гринфілд",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 370,
@@ -3404,7 +4254,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Алакозай",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 371,
@@ -3412,7 +4264,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Алакозай",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 372,
@@ -3420,7 +4274,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Алакозай",
-    "image": ""
+    "image": "assets/products/372-alakozai-25pak-chornii.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://extrafood.com.ua/product/chaj-alokozay-chornyj-asorti-25-paketiv/",
+    "imageSourceImageUrl": "https://extrafood.com.ua/wp-content/uploads/2022/11/alokozay-25-pak-chaj-fruktovyj-alokozaj-assorti.jpg",
+    "imageSourceDomain": "extrafood.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 373,
@@ -3428,7 +4287,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ліптон",
-    "image": ""
+    "image": "assets/products/373-lipton-25pak-1-32.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/chay-lipton-25-paketov",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-mpic/5366523/2a0000019224f471af1a0d8553de36f46f28/orig",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 374,
@@ -3436,7 +4300,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ліптон",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 375,
@@ -3444,7 +4310,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ліптон",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 376,
@@ -3662,7 +4530,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ловаре",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 398,
@@ -3670,7 +4540,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ловаре",
-    "image": ""
+    "image": "assets/products/398-lovare-chai-kvitkovii-asorti-romashka-32pak-4vid.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1580100816-chaj-lovare-assorti.html",
+    "imageSourceImageUrl": "https://images.prom.ua/3658774871_w700_h500_chaj-lovare-assorti.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 399,
@@ -3678,7 +4553,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ловаре",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 400,
@@ -3686,7 +4563,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ловаре",
-    "image": ""
+    "image": "assets/products/400-lovare-chai-trav-ianii-asorti-imbirnii-32pak-4vi.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://express.auchan.ua/chaj-trav-janij-lovare-assorted-tisanes-imbir-asorti-1-5-g-h-32-sht-4823115405944-1930298/",
+    "imageSourceImageUrl": "https://img.auchan.ua/rx/q_90,ofmt_webp/auchan.ua/media/catalog/product/a/7/a7a95735fa710452deff2ce2e51ee53c.jpeg",
+    "imageSourceDomain": "express.auchan.ua",
+    "imageStatus": "found"
   },
   {
     "id": 401,
@@ -3694,7 +4576,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ловаре",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 402,
@@ -3712,7 +4596,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "assets/products/403-monomakh-keniia-40-5-14.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://via.com.ua/ru/chai-chornyi-monomax-kenya-405-paketykiv",
+    "imageSourceImageUrl": "https://via.com.ua/image/cache/import_files/7f/7f9f06e5-8d1d-11e4-8080-e83935f0b0d90-500x450.jpeg",
+    "imageSourceDomain": "via.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 404,
@@ -3720,7 +4609,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "assets/products/404-monomakh-limon-40-5-14.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://chistoshop.net/chornyi-chai-monomakh-lymon-u-paketykakh-405-sht/",
+    "imageSourceImageUrl": "https://chistoshop.net/content/images/35/600x500l80mc0/chornyi-chai-monomakh-lymon-u-paketykakh-405-sht-30745353365844.png",
+    "imageSourceDomain": "chistoshop.net",
+    "imageStatus": "found"
   },
   {
     "id": 405,
@@ -3728,7 +4622,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 406,
@@ -3736,7 +4632,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "assets/products/406-monomakh-shampain-moment-40-5-14.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://obyava.ua/ru/chay-monomah-champagne-moment-moment-shampanskogo-40-1-5g-chern-zel-14-27933645.html",
+    "imageSourceImageUrl": "https://img01.obyava.ua/classified/0/2793/3645/5gbl5cshsihunqce.jpg",
+    "imageSourceDomain": "obyava.ua",
+    "imageStatus": "found"
   },
   {
     "id": 407,
@@ -3744,7 +4645,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 408,
@@ -3752,7 +4655,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "assets/products/408-monomakh-25pak-wild-berry-1-18.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://xkava.com.ua/ru/chai-chornyi-monomakh-wild-berry-25-paketykiv-15-h/",
+    "imageSourceImageUrl": "https://xkava.com.ua/content/images/20/1350x1350l80mc0/98223318178822.jpg",
+    "imageSourceDomain": "xkava.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 409,
@@ -3760,7 +4668,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "assets/products/409-monomakh-25pak-1001-nich-1-18.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://brayval-coffee.com.ua/ua/chai-chernyi-y-zelenyi-monomakh-1001-noch-25-paketykov-15-h/",
+    "imageSourceImageUrl": "https://brayval-coffee.com.ua/content/images/13/1350x1350l80br0/85551072163902.jpg",
+    "imageSourceDomain": "brayval-coffee.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 410,
@@ -3768,7 +4681,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "assets/products/410-monomakh-25pak-champagne-moment-sunitsia-1-18.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/m-8654942281411724249-chaj-monomah-champagne.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7849343888_w700_h500_chaj-monomah-champagne.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 411,
@@ -3776,7 +4694,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "assets/products/411-monomakh-25pak-earl-grey-1-18.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://extrafood.com.ua/product/chaj-chornyj-monomah-earl-grey-25-paketiv/",
+    "imageSourceImageUrl": "https://extrafood.com.ua/wp-content/uploads/2022/11/4823301024508-2.jpg",
+    "imageSourceDomain": "extrafood.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 412,
@@ -3784,7 +4707,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 413,
@@ -3792,7 +4717,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "assets/products/413-monomakh-25pak-soursop-zelenii-1-18.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.stationer.com.ua/catalog/prodovolchi-tovary/chay/chay-zelenyy-15h25-paket-soursop-monomakh",
+    "imageSourceImageUrl": "https://stationer.com.ua/themes/personal/share.jpg",
+    "imageSourceDomain": "www.stationer.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 414,
@@ -3800,7 +4730,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 415,
@@ -3808,7 +4740,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "assets/products/415-monomakh-25pak-keniia-1-18.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metr.com.ua/shop/catalog/p/chai-monomakh-kenya-25pak-00-00047365",
+    "imageSourceImageUrl": "https://metr.com.ua/1c-images/scraped/5a43a936-69af-11ec-8dd1-1c872c5dbe9b/web_auto_1787367891273_0.jpg",
+    "imageSourceDomain": "metr.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 416,
@@ -3816,7 +4753,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "assets/products/416-monomakh-25pak-limon-1-18.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/Monomah-25-pak.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 417,
@@ -3824,7 +4766,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 418,
@@ -3832,7 +4776,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 419,
@@ -3840,7 +4786,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "assets/products/419-monomakh-25pak-stravberi-zel-z-ar-sunitsi-1-18.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1735321473-chaj-monomah-strawberry.html",
+    "imageSourceImageUrl": "https://images.prom.ua/4161802234_w700_h500_chaj-monomah-strawberry.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 420,
@@ -3848,7 +4799,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "assets/products/420-monomakh-25pak-tropichni-frukti-1-18.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/caj-25-fp-h-15-g-monomah-mon-pleasure-cornij-cejlonskij-dribnij-kup",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/118575/catalog_product_main_118575.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 421,
@@ -3856,7 +4812,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 422,
@@ -3864,7 +4822,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 423,
@@ -3872,7 +4832,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 424,
@@ -3880,7 +4842,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 425,
@@ -3888,7 +4852,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "assets/products/425-monomakh-80g-champagne-moment-sunitsia-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://romus.ua/produkti-harchuvannja/napo-chaii-kava/chaii/chaii-rozsypnyii-monomah-champagne-moment-zmishanyii-80-g-70683.html",
+    "imageSourceImageUrl": "https://romus.ua/image/cache/catalog/products/70683_1-500x500.jpg",
+    "imageSourceDomain": "romus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 426,
@@ -3896,7 +4865,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "assets/products/426-monomakh-80g-malina-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://extrafood.com.ua/product/chaj-kvitkovyj-z-aromatom-malyny-summer-tea-monomah-80-g/",
+    "imageSourceImageUrl": "https://extrafood.com.ua/wp-content/uploads/2022/11/3240854980_chaj-kvitkovij-z.jpg",
+    "imageSourceDomain": "extrafood.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 427,
@@ -3904,7 +4878,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "assets/products/427-monomakh-80g-stravberri-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/ru/product/caj-80-g-monomah-mon-plaisir-cornij-cejlon-z-sipsinou-pelust-kvitiv-ta-aromatom-trop-fruktiv-mup",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/118571/catalog_product_main_118571.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 428,
@@ -3912,7 +4891,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 429,
@@ -3920,7 +4901,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 430,
@@ -3928,7 +4911,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 431,
@@ -3936,7 +4921,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "assets/products/431-monomakh-90g-gold-tseilon-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.spar.ua/romny/product/220143-chay-monomakh-90g-tseylon",
+    "imageSourceImageUrl": "https://shop.spar.ua/nk/images/email/2017-12-27-spar-43.jpg",
+    "imageSourceDomain": "shop.spar.ua",
+    "imageStatus": "found"
   },
   {
     "id": 432,
@@ -3944,7 +4934,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "assets/products/432-monomakh-90g-erl-grei-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://coffetea.com.ua/p1677429729-chaj-monomah-erl.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7849340893_w640_h640_chaj-monomah-erl.jpg",
+    "imageSourceDomain": "coffetea.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 433,
@@ -3952,7 +4947,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "assets/products/433-monomakh-90g-keniia-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/p1278834668-chaj-monomah-kenya.html",
+    "imageSourceImageUrl": "https://images.prom.ua/5470724109_w700_h500_chaj-monomah-kenya.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 434,
@@ -3960,7 +4960,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Мономах",
-    "image": ""
+    "image": "assets/products/434-monomakh-90g-tseilon-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.spar.ua/romny/product/220143-chay-monomakh-90g-tseylon",
+    "imageSourceImageUrl": "https://shop.spar.ua/nk/images/email/2017-12-27-spar-43.jpg",
+    "imageSourceDomain": "shop.spar.ua",
+    "imageStatus": "found"
   },
   {
     "id": 435,
@@ -3978,7 +4983,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гіта",
-    "image": ""
+    "image": "assets/products/436-gita-100pak-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://upiterhall.ru/bakaleya/chaj-kofe/chaj-gita-100pak-single-indiya-16/",
+    "imageSourceImageUrl": "https://upiterhall.ru/wp-content/uploads/2024/12/chaj-gita-100pak-single-indiya.jpg",
+    "imageSourceDomain": "upiterhall.ru",
+    "imageStatus": "found"
   },
   {
     "id": 437,
@@ -3986,7 +4996,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гіта",
-    "image": ""
+    "image": "assets/products/437-gita-24pak-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.21vek.by/tea/pottea_gita_10686613.html",
+    "imageSourceImageUrl": "https://www.21vek.by/img/up/logo_21vek.by.png",
+    "imageSourceDomain": "www.21vek.by",
+    "imageStatus": "found"
   },
   {
     "id": 438,
@@ -3994,7 +5009,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гіта",
-    "image": ""
+    "image": "assets/products/438-gita-24pak-limon-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.21vek.by/tea/pottea_gita_10686613.html",
+    "imageSourceImageUrl": "https://www.21vek.by/img/up/logo_21vek.by.png",
+    "imageSourceDomain": "www.21vek.by",
+    "imageStatus": "found"
   },
   {
     "id": 439,
@@ -4002,7 +5022,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гіта",
-    "image": ""
+    "image": "assets/products/439-gita-24pak-malina-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.legend-tea.ru/product/LT-05105817/",
+    "imageSourceImageUrl": "https://shop.legend-tea.ru/upload/CMax/c38/c38bd4377bc6d95252fbcd7ab1e9a9f9.png",
+    "imageSourceDomain": "shop.legend-tea.ru",
+    "imageStatus": "found"
   },
   {
     "id": 440,
@@ -4010,7 +5035,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гіта",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 441,
@@ -4018,7 +5045,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Гіта",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 442,
@@ -4076,7 +5105,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Нурі",
-    "image": ""
+    "image": "assets/products/447-nuri-50pak-visokogirnii-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://kavalavka.com/product/чай-чорний-принцеса-нурі-високогірни/",
+    "imageSourceImageUrl": "https://kavalavka.com/wp-content/uploads/2026/10/kvl-ready-P291.jpg",
+    "imageSourceDomain": "kavalavka.com",
+    "imageStatus": "found"
   },
   {
     "id": 448,
@@ -4084,7 +5118,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Нурі",
-    "image": ""
+    "image": "assets/products/448-nuri-100pak-visokogirnii-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://greenfield.com.ua/ua/p1647158189-chaj-printsessa-nuri.html",
+    "imageSourceImageUrl": "https://images.prom.ua/3845778647_w640_h640_chaj-printsessa-nuri.jpg",
+    "imageSourceDomain": "greenfield.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 449,
@@ -4092,7 +5131,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Нурі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 450,
@@ -4100,7 +5141,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Нурі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 451,
@@ -4108,7 +5151,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Нурі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 452,
@@ -4116,7 +5161,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Нурі",
-    "image": ""
+    "image": "assets/products/452-nuri-25pak-lisova-iagoda-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://noori-tea.ru/",
+    "imageSourceImageUrl": "https://noori-tea.ru/img/og_image.jpeg",
+    "imageSourceDomain": "noori-tea.ru",
+    "imageStatus": "found"
   },
   {
     "id": 453,
@@ -4124,7 +5174,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Нурі",
-    "image": ""
+    "image": "assets/products/453-nuri-25pak-polunichna-kazka-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/chay-princesa-nur-polunichna-kazka-chorniy-25-paketik-v-po-1-5g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2611377",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 454,
@@ -4132,7 +5187,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Нурі",
-    "image": ""
+    "image": "assets/products/454-nuri-25pak-s-graf-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://noori-tea.ru/",
+    "imageSourceImageUrl": "https://noori-tea.ru/img/og_image.jpeg",
+    "imageSourceDomain": "noori-tea.ru",
+    "imageStatus": "found"
   },
   {
     "id": 455,
@@ -4140,7 +5200,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Нурі",
-    "image": ""
+    "image": "assets/products/455-nuri-45g-visokogirnii-vor-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://greenfield.com.ua/ua/p1761923237-chaj-printsessa-nuri.html",
+    "imageSourceImageUrl": "https://images.prom.ua/3845791576_w640_h640_chaj-printsessa-nuri.jpg",
+    "imageSourceDomain": "greenfield.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 456,
@@ -4148,7 +5213,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Нурі",
-    "image": ""
+    "image": "assets/products/456-nuri-85g-visokogirnii-vor-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://greenfield.com.ua/ua/p1636622996-chaj-printsessa-nuri.html",
+    "imageSourceImageUrl": "https://images.prom.ua/3845791576_w640_h640_chaj-printsessa-nuri.jpg",
+    "imageSourceDomain": "greenfield.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 457,
@@ -4156,7 +5226,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Нурі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 458,
@@ -4164,7 +5236,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ява",
-    "image": ""
+    "image": "assets/products/458-iava-180g-zelenii-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/chay-princesa-yava-ekonom-zeleniy-bayhoviy-180g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2519931",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 459,
@@ -4172,7 +5249,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ява",
-    "image": ""
+    "image": "assets/products/459-iava-25pak-zhasmin-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://magnit.ru/product/1000177160-chay_zelenyy_printsessa_yava_aromat_zhasmina_25pak",
+    "imageSourceImageUrl": "https://images-foodtech.magnit.ru/Ri8JV_2jKpSsC1RYFTetxdc15CXIyltg0jaXfwkGAxk/rs:fit:1600:1600/plain/s3://img-dostavka/catalog/uf/ac4/ac43d5397462c76fef7890dfaa6a49ca/ca5ba5a9eafa8c0a093e9c7537ac768f.png@webp",
+    "imageSourceDomain": "magnit.ru",
+    "imageStatus": "found"
   },
   {
     "id": 460,
@@ -4180,7 +5262,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ява",
-    "image": ""
+    "image": "assets/products/460-iava-25pak-zelenii-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://magnit.ru/product/3091700141-printsessa_yava_chay_zelenyy_25pak_50g_k_up_orimitreyd_18",
+    "imageSourceImageUrl": "https://images-foodtech.magnit.ru/HM_Ikn_NFSoioNhm-VLx28mOI9dQNDxn7bPLIQ5hcBE/rs:fit:1600:1600/plain/s3://img-dostavka/catalog/uf/926/92660d773a84185255269f5421902a2e/020f2fb55d2f2c07cf8f3024a09b0576.png@webp",
+    "imageSourceDomain": "magnit.ru",
+    "imageStatus": "found"
   },
   {
     "id": 461,
@@ -4188,7 +5275,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ява",
-    "image": ""
+    "image": "assets/products/461-iava-25pak-karkade-lipnevii-sad-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/chay-karkade-v-paketikakh-yava",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-mpic/20420123/2a0000019ea93282b272a83839cd3af42cc3/orig",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 462,
@@ -4196,7 +5288,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ява",
-    "image": ""
+    "image": "assets/products/462-iava-25pak-karkade-iagidna-poliana-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://myspar.ru/catalog/chay/chay-zelenyy-printsessa-yava-karkade-25-pak/",
+    "imageSourceImageUrl": "https://s.myspar.ru/local/templates/2019/img/spar-og-logo.png",
+    "imageSourceDomain": "myspar.ru",
+    "imageStatus": "found"
   },
   {
     "id": 463,
@@ -4204,7 +5301,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ява",
-    "image": ""
+    "image": "assets/products/463-iava-25pak-miks-polunitsia-i-mango-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://produkt-shop.com.ua/chaj-travyanij-u-paketikah-25-sht-miks-polunitsya-mango-printsesa-yava-4823096806402-ua",
+    "imageSourceImageUrl": "https://produkt-shop.com.ua/image/cache/catalog/i/dn/if/7a1c09bbd9a8d1b716a9758ab70ac4aa-800x800.jpg",
+    "imageSourceDomain": "produkt-shop.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 464,
@@ -4212,7 +5314,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ява",
-    "image": ""
+    "image": "assets/products/464-iava-25pak-polunichnii-nastrii-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://auchan.zakaz.ua/uk/products/chai-printsesa-iava-37-5g--04605246004414/?_S=48246411",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/07.1593614506.ad72436478c_2020-07-01_YuliaT/07.1593614506.SNCPSG10.obj.0.1.jpg.oe.jpg.pf.jpg.350nowm.jpg.350x.jpg",
+    "imageSourceDomain": "auchan.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 465,
@@ -4220,7 +5327,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ява",
-    "image": ""
+    "image": "assets/products/465-iava-25pak-sokovitii-limon-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.opti-com.ru/catalog/product/120730999",
+    "imageSourceImageUrl": "https://files.opti-com.ru/products/wide/d2f1c8fc7d53e0f9fbb0f79403641b29.jpg",
+    "imageSourceDomain": "www.opti-com.ru",
+    "imageStatus": "found"
   },
   {
     "id": 466,
@@ -4228,7 +5340,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ява",
-    "image": ""
+    "image": "assets/products/466-iava-25pak-chebrets-ta-m-iata-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.ryadom-market.ru/product/6075",
+    "imageSourceImageUrl": "https://ryadom-market.ru/media/products/2025/11/24/zvk4770dzztxs221lzhzmqx2w3lveniu.jpg",
+    "imageSourceDomain": "www.ryadom-market.ru",
+    "imageStatus": "found"
   },
   {
     "id": 467,
@@ -4236,7 +5353,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ява",
-    "image": ""
+    "image": "assets/products/467-iava-85g-zhasmin-zel-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ideal.zakaz.ua/ru/products/chai-printsesa-iava-85g--04823096804514/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/a87c5c80be4e41d5a6e9cc370c2977c7/1769000169-s350x350.jpg",
+    "imageSourceDomain": "ideal.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 468,
@@ -4244,7 +5366,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ява",
-    "image": ""
+    "image": "assets/products/468-iava-85g-zelenii-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://listex.info/en/product/nezhnyy-zhasmin-85grh30p-zel-princessa-yava-ou-ua-4823096806341",
+    "imageSourceImageUrl": "https://icf.listex.info/med/5b74fc8a-92dd-fa57-b57b-30bb49655776.jpg",
+    "imageSourceDomain": "listex.info",
+    "imageStatus": "found"
   },
   {
     "id": 469,
@@ -4252,7 +5379,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Ява",
-    "image": ""
+    "image": "assets/products/469-iava-85g-limon-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/chay-printsessa-yava-limon",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-mpic/4728959/2a000001968161ae23e779c9c0d35daa3e55/orig",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 470,
@@ -4260,7 +5392,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 471,
@@ -4268,7 +5402,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "assets/products/471-tess-25pak-laim-grin-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.legend-tea.ru/product/НФ-00004415/",
+    "imageSourceImageUrl": "https://shop.legend-tea.ru/upload/CMax/c38/c38bd4377bc6d95252fbcd7ab1e9a9f9.png",
+    "imageSourceDomain": "shop.legend-tea.ru",
+    "imageStatus": "found"
   },
   {
     "id": 472,
@@ -4276,7 +5415,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "assets/products/472-tess-25pak-oranzh-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.legend-tea.ru/product/НФ-00004789/",
+    "imageSourceImageUrl": "https://shop.legend-tea.ru/upload/CMax/c38/c38bd4377bc6d95252fbcd7ab1e9a9f9.png",
+    "imageSourceDomain": "shop.legend-tea.ru",
+    "imageStatus": "found"
   },
   {
     "id": 473,
@@ -4284,7 +5428,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 474,
@@ -4292,7 +5438,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "assets/products/474-tess-25pak-s-graf-chornii-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://arilla.ru/products/tess-sedoj-graf-25-pak-tess-earl-grey",
+    "imageSourceImageUrl": "https://arilla.ru/og-image.png",
+    "imageSourceDomain": "arilla.ru",
+    "imageStatus": "found"
   },
   {
     "id": 475,
@@ -4300,7 +5451,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 476,
@@ -4308,7 +5461,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "assets/products/476-tess-25pak-stail-grin-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.legend-tea.ru/product/НФ-00003717/",
+    "imageSourceImageUrl": "https://shop.legend-tea.ru/upload/CMax/c38/c38bd4377bc6d95252fbcd7ab1e9a9f9.png",
+    "imageSourceDomain": "shop.legend-tea.ru",
+    "imageStatus": "found"
   },
   {
     "id": 477,
@@ -4316,7 +5474,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 478,
@@ -4324,7 +5484,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 479,
@@ -4332,7 +5494,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "assets/products/479-tess-25pak-tseilon-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://riat-market.ru/catalog/kofe_chay/chay-tess-khay-tseylon-25pak/",
+    "imageSourceImageUrl": "https://riat-market.ru/upload/iblock/c4e/u1ydg2n7fq5qz1k6yi0m8czyjoxcaviv.jpg",
+    "imageSourceDomain": "riat-market.ru",
+    "imageStatus": "found"
   },
   {
     "id": 480,
@@ -4340,7 +5507,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 481,
@@ -4348,7 +5517,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "assets/products/481-tess-80g-sanraiz-chornii-1-15.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://bigl.ua/ua/p2313899070-chaj-tess-sunrise",
+    "imageSourceImageUrl": "https://bigl.ua/cloud-cgi/static/corgi/build/js/images/social-preview-/NDZYmd.jpg",
+    "imageSourceDomain": "bigl.ua",
+    "imageStatus": "found"
   },
   {
     "id": 482,
@@ -4356,7 +5530,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "assets/products/482-tess-90g-goldberri-1-15.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.tesstea.co.uk/catalog/classic-collection/siesta/siesta-90-g/",
+    "imageSourceImageUrl": "http://teatess.com/img/opengraph_default.jpg",
+    "imageSourceDomain": "www.tesstea.co.uk",
+    "imageStatus": "found"
   },
   {
     "id": 483,
@@ -4364,7 +5543,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "assets/products/483-tess-90g-erl-grei-1-15.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.100sp.ru/good/688103194",
+    "imageSourceImageUrl": "https://www.100sp.ru/static/img/avatar-100sp.jpg",
+    "imageSourceDomain": "www.100sp.ru",
+    "imageStatus": "found"
   },
   {
     "id": 484,
@@ -4372,7 +5556,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "assets/products/484-tess-90g-laim-grin-1-15.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.tesstea.co.uk/catalog/classic-collection/siesta/siesta-90-g/",
+    "imageSourceImageUrl": "http://teatess.com/img/opengraph_default.jpg",
+    "imageSourceDomain": "www.tesstea.co.uk",
+    "imageStatus": "found"
   },
   {
     "id": 485,
@@ -4380,7 +5569,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "assets/products/485-tess-90g-oranzh-apel-sin-1-15.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://mida.mk.ua/chaj-kava/chay-asorti-2'-2-2'-2-2'-2/chay-chorniy/chaj-tess-chornij-orange-k-u-90g",
+    "imageSourceImageUrl": "https://mida.mk.ua/image/catalog/logo_pg.png?v=1",
+    "imageSourceDomain": "mida.mk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 486,
@@ -4388,7 +5582,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 487,
@@ -4396,7 +5592,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 488,
@@ -4404,7 +5602,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "assets/products/488-tess-90g-taim-limon-chebrets-1-15.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.tesstea.co.uk/",
+    "imageSourceImageUrl": "http://teatess.com/img/opengraph_default.jpg",
+    "imageSourceDomain": "www.tesstea.co.uk",
+    "imageStatus": "found"
   },
   {
     "id": 489,
@@ -4412,7 +5615,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "assets/products/489-tess-90g-fleim-1-15.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://teaberry.by/product/chaj-krasnyj-listovoj-tess-flame-90g/",
+    "imageSourceImageUrl": "https://teaberry.by/wp-content/uploads/2022/04/teaberry_by_preview.jpg",
+    "imageSourceDomain": "teaberry.by",
+    "imageStatus": "found"
   },
   {
     "id": 490,
@@ -4420,7 +5628,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "assets/products/490-tess-90g-flirt-1-15.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tavriav.zakaz.ua/ru/products/chai-tess-90g--04823096801940/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/61c6cff9cfcb4f97a46b206bd261f8f9/1761229840-s350x350.jpg",
+    "imageSourceDomain": "tavriav.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 491,
@@ -4428,7 +5641,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "assets/products/491-tess-90g-tseilon-1-15.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/chay-tseylon-tess",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-marketcms/475644/img-0ec60a9f-2803-4ab0-8408-ed0dd2cbec79.png/optimize",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 492,
@@ -4436,7 +5654,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "assets/products/492-tess-90g-cherri-1-15.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.tesstea.co.uk/en/",
+    "imageSourceImageUrl": "http://teatess.com/img/opengraph_default.jpg",
+    "imageSourceDomain": "www.tesstea.co.uk",
+    "imageStatus": "found"
   },
   {
     "id": 493,
@@ -4444,7 +5667,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "assets/products/493-tess-as-ti-no-1-plezha-sanraiz-laim-30sht-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/chay-sanrayz-tess",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-marketcms/475644/img-0ec60a9f-2803-4ab0-8408-ed0dd2cbec79.png/optimize",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 494,
@@ -4452,7 +5680,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "assets/products/494-tess-as-ti-no-2-goldberi-sanraiz-flirt-30sht-1-2.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/chay-sanrayz-tess",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-marketcms/475644/img-0ec60a9f-2803-4ab0-8408-ed0dd2cbec79.png/optimize",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 495,
@@ -4460,7 +5693,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Тесс",
-    "image": ""
+    "image": "assets/products/495-tess-as-ti-no-4-cherri-sanraiz-oranzh-30sht-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.tesstea.co.uk/",
+    "imageSourceImageUrl": "http://teatess.com/img/opengraph_default.jpg",
+    "imageSourceDomain": "www.tesstea.co.uk",
+    "imageStatus": "found"
   },
   {
     "id": 496,
@@ -4478,7 +5716,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Три слона",
-    "image": ""
+    "image": "assets/products/497-tri-slona-20pak-vishnia-karkade-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hohlov.com.ua/product-category/три-слона/",
+    "imageSourceImageUrl": "https://hohlov.com.ua/wp-content/uploads/2024/09/banner-1.png",
+    "imageSourceDomain": "hohlov.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 498,
@@ -4486,7 +5729,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Три слона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 499,
@@ -4494,7 +5739,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Три слона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 500,
@@ -4502,7 +5749,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Три слона",
-    "image": ""
+    "image": "assets/products/500-tri-slona-20pak-limon-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p2313899012-chaj-tri-slona.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6192137166_w700_h500_chaj-tri-slona.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 501,
@@ -4510,7 +5762,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Три слона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 502,
@@ -4518,7 +5772,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Три слона",
-    "image": ""
+    "image": "assets/products/502-tri-slona-20pak-m-iata-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/chaj-travyanij-z-myatoyu-tri-slona-201-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2628165",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 503,
@@ -4526,7 +5785,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Три слона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 504,
@@ -4534,7 +5795,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Три слона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 505,
@@ -4542,7 +5805,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Три слона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 506,
@@ -4550,7 +5815,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Три слона",
-    "image": ""
+    "image": "assets/products/506-tri-slona-20pak-persik-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://spacecoffee.com.ua/ru/p3043320051-chaj-chernyj-tri.html/",
+    "imageSourceImageUrl": "https://spacecoffee.com.ua/content/images/4/1024x768l80mc0/37279303329016.jpg",
+    "imageSourceDomain": "spacecoffee.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 507,
@@ -4558,7 +5828,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Три слона",
-    "image": ""
+    "image": "assets/products/507-tri-slona-20pak-romashka-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://liki.ua/shop/chay-kvitkoviy-tri-sloni-romashka-po-1-g-20-p235639",
+    "imageSourceImageUrl": "https://liki.ua/content/shop/products/235639/chay-tsvetochnyiy-tri-slona-romashka-v-filtr-paketah-po-1-g-bez-nitki-upakovka-20-sht-monomah-big-800-800-1665.jpg",
+    "imageSourceDomain": "liki.ua",
+    "imageStatus": "found"
   },
   {
     "id": 508,
@@ -4566,7 +5841,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Три слона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 509,
@@ -4574,7 +5851,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Три слона",
-    "image": ""
+    "image": "assets/products/509-tri-slona-20pak-chornitsia-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p257195266-chaj-tri-slona.html",
+    "imageSourceImageUrl": "https://images.prom.ua/4665212392_w700_h500_chaj-tri-slona.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 510,
@@ -4582,7 +5864,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Три слона",
-    "image": ""
+    "image": "assets/products/510-tri-slona-25pak-chornii-bergamot-z-nitkoiu-1-18.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://coffeeok.com.ua/ua/product/chernyj-chaj-tri-slona-s-bergamotom-v-paketikah-25-sht.html",
+    "imageSourceImageUrl": "https://coffeeok.com.ua/media/catalog/product/cache/3/image/265x/9df78eab33525d08d6e5fb8d27136e95/1/0/1003799-1.gif",
+    "imageSourceDomain": "coffeeok.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 511,
@@ -4590,7 +5877,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Три слона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 512,
@@ -4598,7 +5887,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Три слона",
-    "image": ""
+    "image": "assets/products/512-tri-slona-500g-zel-krupnol-1-11.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.eden.com.ua/ua/chay/chaj-chornij-listovij-tri-slona-krepkij-500g/",
+    "imageSourceImageUrl": "https://www.eden.com.ua/image/catalog/fototovarov/chay/chaj-chornij-listovij-tri-slona-krepkij-500g-eden.com.ua-38-044-222-10-10.jpg",
+    "imageSourceDomain": "www.eden.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 513,
@@ -4606,7 +5900,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Три слона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 514,
@@ -4614,7 +5910,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Три слона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 515,
@@ -4622,7 +5920,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Три слона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 516,
@@ -4630,7 +5930,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Чай",
     "manufacturer": "Три слона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 517,
@@ -4638,7 +5940,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Київ Мікс",
-    "image": ""
+    "image": "assets/products/517-krupa-grechana-kiyiv-miks-1kg-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://na-bazar.com.ua/ua/p3102349283-grechana-krupakiyiv-miks.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6836575869_w640_h640_grechana-krupakiyiv-miks-101kg.jpg",
+    "imageSourceDomain": "na-bazar.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 518,
@@ -4646,7 +5953,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Київ Мікс",
-    "image": ""
+    "image": "assets/products/518-makaroni-golden-pasta-bantik-400g-25.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://cosmos.zakaz.ua/ru/products/makaroni-400g--04820044843281/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/upload.version_1.0.e3603a2c37b1cf4474b86c244f0e00cf.350x350.jpeg",
+    "imageSourceDomain": "cosmos.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 519,
@@ -4654,7 +5966,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Київ Мікс",
-    "image": ""
+    "image": "assets/products/519-makaroni-golden-pasta-pir-ia-400g-25.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/makaronni-virobi-golden-pasta-pirya-400-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2634364",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 520,
@@ -4662,7 +5979,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Київ Мікс",
-    "image": ""
+    "image": "assets/products/520-makaroni-golden-pasta-rizhki-400g-tverdii-sort-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/makaronni-virobi-golden-pasta-rizhki-mali-400-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2650774",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 521,
@@ -4670,7 +5992,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Київ Мікс",
-    "image": ""
+    "image": "assets/products/521-makaroni-golden-pasta-spagetti-400g-25.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://cosmos.zakaz.ua/ru/products/makaroni-400g--04820044843281/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/upload.version_1.0.e3603a2c37b1cf4474b86c244f0e00cf.350x350.jpeg",
+    "imageSourceDomain": "cosmos.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 522,
@@ -4678,7 +6005,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Київ Мікс",
-    "image": ""
+    "image": "assets/products/522-makaroni-golden-pasta-spiral-kia-400g-tverdii-so.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://cosmos.zakaz.ua/ru/products/makaroni-400g--04820044843281/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/upload.version_1.0.e3603a2c37b1cf4474b86c244f0e00cf.350x350.jpeg",
+    "imageSourceDomain": "cosmos.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 523,
@@ -4686,7 +6018,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Київ Мікс",
-    "image": ""
+    "image": "assets/products/523-makaroni-kiyiv-miks-10sht-up-asorti.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p2096616497-makaroni-kiyiv-miks.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 524,
@@ -4694,7 +6031,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Київ Мікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 525,
@@ -4702,7 +6041,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Київ Мікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 526,
@@ -4710,7 +6051,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Київ Мікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 527,
@@ -4718,7 +6061,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Київ Мікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 528,
@@ -4726,7 +6071,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Київ Мікс",
-    "image": ""
+    "image": "assets/products/528-makaroni-kiyiv-miks-1kg-lokshina.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.spar.ua/romny/product/437863-makaroni-kiiv-miks-1kg-mushli",
+    "imageSourceImageUrl": "https://shop.spar.ua/nk/images/email/2017-12-27-spar-43.jpg",
+    "imageSourceDomain": "shop.spar.ua",
+    "imageStatus": "found"
   },
   {
     "id": 529,
@@ -4734,7 +6084,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Київ Мікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 530,
@@ -4742,7 +6094,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Київ Мікс",
-    "image": ""
+    "image": "assets/products/530-makaroni-kiyiv-miks-1kg-mushli-malen-ki.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.spar.ua/romny/product/494575-makaroni-kiiv-miks-1kg-mushli-malenki",
+    "imageSourceImageUrl": "https://shop.spar.ua/nk/images/email/2017-12-27-spar-43.jpg",
+    "imageSourceDomain": "shop.spar.ua",
+    "imageStatus": "found"
   },
   {
     "id": 531,
@@ -4750,7 +6107,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Київ Мікс",
-    "image": ""
+    "image": "assets/products/531-makaroni-kiyiv-miks-1kg-pavutinka.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.spar.ua/romny/product/327724-makaroni-kiiv-miks-1kg-pavutinka",
+    "imageSourceImageUrl": "https://shop.spar.ua/nk/images/email/2017-12-27-spar-43.jpg",
+    "imageSourceDomain": "shop.spar.ua",
+    "imageStatus": "found"
   },
   {
     "id": 532,
@@ -4758,7 +6120,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Київ Мікс",
-    "image": ""
+    "image": "assets/products/532-makaroni-kiyiv-miks-1kg-pero.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/makarony-tm-kiiv-miks-pero-1-kg-4820044840891.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/b7/b5/6600629_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 533,
@@ -4766,7 +6133,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Київ Мікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 534,
@@ -4774,7 +6143,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Київ Мікс",
-    "image": ""
+    "image": "assets/products/534-makaroni-kiyiv-miks-1kg-rizhki-malen-ki.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.rukavychka.ua/makar-rizhki-malenki-1kg-kijiv-miks-0804021037",
+    "imageSourceImageUrl": "https://market.rukavychka.ua/image/catalog/products/0804021037/0804021037.jpg",
+    "imageSourceDomain": "market.rukavychka.ua",
+    "imageStatus": "found"
   },
   {
     "id": 535,
@@ -4782,7 +6156,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Київ Мікс",
-    "image": ""
+    "image": "assets/products/535-makaroni-kiyiv-miks-1kg-spagetti-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/makaronni-virobi-spagetti-kiiv-miks-mu-1000g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2585472",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 536,
@@ -4790,7 +6169,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Київ Мікс",
-    "image": ""
+    "image": "assets/products/536-makaroni-kiyiv-miks-1kg-spagettini-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/makarony-tm-kiiv-miks-spagetiny-1kg.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/ba/ff/6601471_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 537,
@@ -4798,7 +6182,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Київ Мікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 538,
@@ -4806,7 +6192,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Київ Мікс",
-    "image": ""
+    "image": "assets/products/538-makaroni-kiyiv-miks-1kg-trubochki-malen-ka.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/makaronni-virobi-rizhki-kiiv-miks-mu-1000g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2585470",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 539,
@@ -4814,7 +6205,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Київ Мікс",
-    "image": ""
+    "image": "assets/products/539-makaroni-kiyiv-miks-1kg-cherv-iachki.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://torgline.com.ua/ua/p1711236655-makarony-kiev-miks.html",
+    "imageSourceImageUrl": "https://images.prom.ua/4069236975_w640_h640_makarony-kiev-miks.jpg",
+    "imageSourceDomain": "torgline.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 540,
@@ -4822,7 +6218,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Локшина швидкого приготування",
     "manufacturer": "Київ Мікс",
-    "image": ""
+    "image": "assets/products/540-makaroni-chavdar-lapsha-0-900kg-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tavriav.zakaz.ua/uk/categories/pasta-tavriav/tm=kiyiv-miks/",
+    "imageSourceImageUrl": "https://img01.zakaz.global/chains/tavriav/opengraph.jpg",
+    "imageSourceDomain": "tavriav.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 541,
@@ -4910,7 +6311,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "Бабушкина грядка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 550,
@@ -4918,7 +6321,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Бабушкина грядка",
-    "image": ""
+    "image": "assets/products/550-babush-griadka-ikra-kabachkova-500g-tvist-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metr.com.ua/shop/catalog/p/ikra-kabachkova-babusyna-hriadka-veres-500hr-00-00046955",
+    "imageSourceImageUrl": "https://metr.com.ua/icon-1024.png",
+    "imageSourceDomain": "metr.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 551,
@@ -4926,7 +6334,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Бабушкина грядка",
-    "image": ""
+    "image": "assets/products/551-babush-griadka-kvasolia-krupna-v-tomati-530g-tvi.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://obzhora.ua/product/kons-z-babusynoyi-hriadky-510h-kvasolia-v-ts-tv",
+    "imageSourceImageUrl": "https://obzhora.ua/storage/media/cache/products/import/1124576/55b3d349-718d-43b9-8de1-f0784115b3cc.webp",
+    "imageSourceDomain": "obzhora.ua",
+    "imageStatus": "found"
   },
   {
     "id": 552,
@@ -4934,7 +6347,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "Бабушкина грядка",
-    "image": ""
+    "image": "assets/products/552-babush-griadka-kvasolia-krupna-natural-na-bila-5.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1782438888-fasol-babushkinoj-gryadki.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 553,
@@ -4942,7 +6360,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Бабушкина грядка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 554,
@@ -4950,7 +6370,9 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Бабушкина грядка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 555,
@@ -4958,7 +6380,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Бабушкина грядка",
-    "image": ""
+    "image": "assets/products/555-babush-griadka-sik-1l-morkviano-iabluchnii-s-b-t.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://klassmarket.ua/sik-morkviano-iabluchnyi-sk-1l-babushkyna-hriadka/",
+    "imageSourceImageUrl": "https://klassmarket.ua/content/images/32/721x721l80mc0/84455505977623.jpg",
+    "imageSourceDomain": "klassmarket.ua",
+    "imageStatus": "found"
   },
   {
     "id": 556,
@@ -4966,7 +6393,12 @@ window.PRODUCTS = [
     "category": "Напитки",
     "type": "Соки та нектари",
     "manufacturer": "Бабушкина грядка",
-    "image": ""
+    "image": "assets/products/556-babush-griadka-sik-1l-tomatnii-cheri-s-b-tvist-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://foodmarket.ua/voda-soki-napoi/soki-ta-nektari/sik-tomatniy-1l-tv/",
+    "imageSourceImageUrl": "https://foodmarket.ua/images/detailed/9/БГ_томатний.jpg",
+    "imageSourceDomain": "foodmarket.ua",
+    "imageStatus": "found"
   },
   {
     "id": 557,
@@ -4974,7 +6406,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Бабушкина грядка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 558,
@@ -4982,7 +6416,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Бабушкина грядка",
-    "image": ""
+    "image": "assets/products/558-babush-griadka-tom-pasta-1560g-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://foodmarket.ua/s-babushkinoy-gryadki/",
+    "imageSourceImageUrl": "https://foodmarket.ua/images/feature_variant/10/БГ.png",
+    "imageSourceDomain": "foodmarket.ua",
+    "imageStatus": "found"
   },
   {
     "id": 559,
@@ -4990,7 +6429,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Бабушкина грядка",
-    "image": ""
+    "image": "assets/products/559-babush-griadka-tom-pasta-190g-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ukr-produkt.com/tomatna-pasta-z-babusynoi-hriadky-190-h/2529/",
+    "imageSourceImageUrl": "https://ukr-produkt.com/content/images/30/1254x1254l80tl30/tomatna-pasta-z-babusynoi-hriadky-190-h2529-43323237486852.png",
+    "imageSourceDomain": "ukr-produkt.com",
+    "imageStatus": "found"
   },
   {
     "id": 560,
@@ -4998,7 +6442,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Бабушкина грядка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 561,
@@ -5006,7 +6452,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Бабушкина грядка",
-    "image": ""
+    "image": "assets/products/561-babush-griadka-tomatna-pasta-400g-s-b-tvist-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/p2427056638-tmz-babusinoyi-gryadki.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 562,
@@ -5014,7 +6465,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Бабушкина грядка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 563,
@@ -5182,7 +6635,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "Екол",
-    "image": ""
+    "image": "assets/products/579-ekol-goroshok-420g-zh-b-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://na-bazar.com.ua/ua/p2721673225-goroshok-ecogreen-12420g.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6799080259_w640_h640_goroshok-ecogreen-.jpg",
+    "imageSourceDomain": "na-bazar.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 580,
@@ -5190,7 +6648,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "Екол",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 581,
@@ -5198,7 +6658,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Овочеві та фруктові консерви",
     "manufacturer": "Екол",
-    "image": ""
+    "image": "assets/products/581-ekol-kukurudza-sklo-390g-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ukr-produkt.com/kukurudza-tm-ekol-premium-sklo-400-h-zh-b12-sht/",
+    "imageSourceImageUrl": "https://ukr-produkt.com/content/images/11/1536x1024l80tl30/kukurudza-tm-ekol-premium-sklo-400-h-zh-b12-sht-92318247794329.png",
+    "imageSourceDomain": "ukr-produkt.com",
+    "imageStatus": "found"
   },
   {
     "id": 582,
@@ -5516,7 +6981,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Аквамарін",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 614,
@@ -5532,7 +6999,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Аквамарін",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 616,
@@ -5540,7 +7009,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Аквамарін",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 617,
@@ -5548,7 +7019,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Аквамарін",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 618,
@@ -5556,7 +7029,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Аквамарін",
-    "image": ""
+    "image": "assets/products/618-skumbriia-akvamarin-230g-36.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/skumbriya-d-o-akvamarin-230g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2626371",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 619,
@@ -5564,7 +7042,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Аквамарін",
-    "image": ""
+    "image": "assets/products/619-tovstolobik-akvamarin-230g-36.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/tovstolobik-obsmazheniy-v-t-s-akvamarin-230g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2564896",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 620,
@@ -5572,7 +7055,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Морський Мир",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 621,
@@ -5580,7 +7065,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Соуси та кетчупи",
     "manufacturer": "Морський Мир",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 622,
@@ -5588,7 +7075,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Соуси та кетчупи",
     "manufacturer": "Морський Мир",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 623,
@@ -5596,7 +7085,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Соуси та кетчупи",
     "manufacturer": "Морський Мир",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 624,
@@ -5604,7 +7095,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Соуси та кетчупи",
     "manufacturer": "Морський Мир",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 625,
@@ -5612,7 +7105,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Морський Мир",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 626,
@@ -5620,7 +7115,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Морський Мир",
-    "image": ""
+    "image": "assets/products/626-mors-kii-mir-tunets-natural-nii-240g-1-48.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/Tunets-naturalnyj-morskoj.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 627,
@@ -5628,7 +7128,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Соуси та кетчупи",
     "manufacturer": "Морський Мир",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 628,
@@ -5636,7 +7138,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Морський Мир",
-    "image": ""
+    "image": "assets/products/628-mors-kii-mir-shproti-v-oliyi-150g-1-72.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/shproti-morskiy-svit-150g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2597748",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 629,
@@ -5644,7 +7151,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Морський Мир",
-    "image": ""
+    "image": "assets/products/629-mors-kii-mir-shproti-v-oliyi-230g-1-48.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://na-bazar.com.ua/ua/p2727304190-shprotimorskij-svit-230g.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6799078063_w640_h640_shprotimorskij-svit-48.jpg",
+    "imageSourceDomain": "na-bazar.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 630,
@@ -5652,7 +7164,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Морський Мир",
-    "image": ""
+    "image": "assets/products/630-mors-kii-mir-shproti-v-oliyi-130g-1-36.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://na-bazar.com.ua/ua/p2727304198-shprotimorskij-svit-36130g.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6799082207_w640_h640_shprotimorskij-svit-36130g.jpg",
+    "imageSourceDomain": "na-bazar.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 631,
@@ -5660,7 +7177,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Морський Мир",
-    "image": ""
+    "image": "assets/products/631-mors-kii-mir-venisa-kil-ka-baltiis-ka-v-t-s-230g.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/konserva-tm-morskoi-myr-kilka-baltiiska-v-tomatnomu-sousi-240-h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/14/d9/6821081_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 632,
@@ -5668,7 +7190,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Морський Мир",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 633,
@@ -5676,7 +7200,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Морський Мир",
-    "image": ""
+    "image": "assets/products/633-mors-kii-mir-venisa-riba-rublena-v-t-s-240g-1-48.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/riba-morskij-svit-rublena-u-tomatnomu-sousi-240-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2638368",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 634,
@@ -5684,7 +7213,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Морський Мир",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 635,
@@ -5692,7 +7223,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Морський Мир",
-    "image": ""
+    "image": "assets/products/635-mors-kii-mir-venisa-sardini-v-oliyi-230g-1-48.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/sardina-naturalna-z-d-o-morskiy-svit-230g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2547849",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 636,
@@ -5700,7 +7236,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Морський Мир",
-    "image": ""
+    "image": "assets/products/636-mors-kii-mir-venisa-sardini-v-oliyi-240g-1-48.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/p2136394744-sardina-naturalni-dodavannyam.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 637,
@@ -5708,7 +7249,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Морський Мир",
-    "image": ""
+    "image": "assets/products/637-mors-kii-mir-venisa-skumbriia-atlantichna-240g-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/skumbriya-atlantichna-z-d-o-morskiy-svit-230g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2492480",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 638,
@@ -5716,7 +7262,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Морський Мир",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 639,
@@ -5724,7 +7272,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Морський Мир",
-    "image": ""
+    "image": "assets/products/639-pashtet-shprotnii-darinka-160g-1-36.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.kopiyochka.ua/catalog/bakaliya/pashtet-darynka-shprotnyj-160g/",
+    "imageSourceImageUrl": "https://www.kopiyochka.ua/media/catalog-images/I_IMG_PRD_137672.jpg",
+    "imageSourceDomain": "www.kopiyochka.ua",
+    "imageStatus": "found"
   },
   {
     "id": 640,
@@ -5732,7 +7285,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Морський Мир",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 641,
@@ -5740,7 +7295,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Прибалтіка",
-    "image": ""
+    "image": "assets/products/641-tunets-san-eduardo-podriblenenii-v-s-120g-z-b-1-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://eko.zakaz.ua/uk/products/riba-tunets-san-eduardo-150g--05060162905297/",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/590ef188e80d40e79339e21a862b849d/1796626392-s350x350.jpg",
+    "imageSourceDomain": "eko.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 642,
@@ -5748,7 +7308,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Прибалтіка",
-    "image": ""
+    "image": "assets/products/642-baltik-si-pechinka-triski-premium-kliuch-121g-1-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://coffee-sweets.com/ua/p2393435177-pechen-treski-baltic.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6335810393_w640_h640_pechen-treski-baltic.jpg",
+    "imageSourceDomain": "coffee-sweets.com",
+    "imageStatus": "found"
   },
   {
     "id": 643,
@@ -5756,7 +7321,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Прибалтіка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 644,
@@ -5764,7 +7331,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Прибалтіка",
-    "image": ""
+    "image": "assets/products/644-valmis-pashtet-shprotnii-premium-kliuch-160g-1-2.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://extrafood.com.ua/product/pashtet-shprotnyj-premium-valmis-160-g/",
+    "imageSourceImageUrl": "https://extrafood.com.ua/wp-content/uploads/2023/01/197517275.jpg",
+    "imageSourceDomain": "extrafood.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 645,
@@ -5772,7 +7344,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Прибалтіка",
-    "image": ""
+    "image": "assets/products/645-valmis-pechinka-triski-kliuch-deliuks-115g-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://evropeika.com/ua/p1495013252-pechen-treski-naturalnaya.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6316911263_w640_h640_pechen-treski-naturalnaya.jpg",
+    "imageSourceDomain": "evropeika.com",
+    "imageStatus": "found"
   },
   {
     "id": 646,
@@ -5780,7 +7357,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Соуси та кетчупи",
     "manufacturer": "Прибалтіка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 647,
@@ -5788,7 +7367,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Прибалтіка",
-    "image": ""
+    "image": "assets/products/647-valmis-s-omga-u-vlasnomu-soku-de-liuks-240g-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fanatdelikat.com.ua/products/somga-atlantichna-valmis-u-vlasnomu-soku-240g-24-shtyasch",
+    "imageSourceImageUrl": "https://fanatdelikat.com.ua/files/resized/products/image_8e8bb6bb.330x300.jpg",
+    "imageSourceDomain": "fanatdelikat.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 648,
@@ -5796,7 +7380,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Соуси та кетчупи",
     "manufacturer": "Прибалтіка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 649,
@@ -5804,7 +7390,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Прибалтіка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 650,
@@ -5812,7 +7400,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Прибалтіка",
-    "image": ""
+    "image": "assets/products/650-valmis-tunets-tsilii-u-vlasnomu-soku-150g-z-b-1-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fanatdelikat.com.ua/products/tunets-tsilij-valmis-u-vlasnomu-soku-150g-24-shtyasch",
+    "imageSourceImageUrl": "https://fanatdelikat.com.ua/files/resized/products/7386752481_w640_h640_tunets-tselyj-v.330x300.webp",
+    "imageSourceDomain": "fanatdelikat.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 651,
@@ -5820,7 +7413,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Прибалтіка",
-    "image": ""
+    "image": "assets/products/651-valmis-shproti-v-oliyi-de-liuks-sklo-250g-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p2585310019-shproty-masle-valmis.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 652,
@@ -5828,7 +7426,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Прибалтіка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 653,
@@ -5836,7 +7436,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Прибалтіка",
-    "image": ""
+    "image": "assets/products/653-valmis-shproti-v-oliyi-riz-ki-240g-kliuch-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://na-bazar.com.ua/p2931436232-shproti-valmis-rizki.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6428604347_w640_h640_shproti-valmis-rizki.jpg",
+    "imageSourceDomain": "na-bazar.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 654,
@@ -5844,7 +7449,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Вентспілс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 655,
@@ -5852,7 +7459,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Соуси та кетчупи",
     "manufacturer": "Вентспілс",
-    "image": ""
+    "image": "assets/products/655-ventspils-kil-ka-obsmazhena-v-tomat-sousi-kliuch.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://evropeika.com/ua/p1627810336-kilka-obzharennaya-tomatnom.html",
+    "imageSourceImageUrl": "https://images.prom.ua/3817490156_w640_h640_kilka-obzharennaya-v.jpg",
+    "imageSourceDomain": "evropeika.com",
+    "imageStatus": "found"
   },
   {
     "id": 656,
@@ -5860,7 +7472,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Соуси та кетчупи",
     "manufacturer": "Вентспілс",
-    "image": ""
+    "image": "assets/products/656-ventspils-kil-ka-obsmazhena-v-tomat-sousi-kliuch.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fanatdelikat.com.ua/products/kilka-obsmazhena-ventspils-v-tomatnomu-sousi-240g-24-shtyasch",
+    "imageSourceImageUrl": "https://fanatdelikat.com.ua/files/resized/products/kilka-v-tomate-latviya-240g.330x300.jpg",
+    "imageSourceDomain": "fanatdelikat.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 657,
@@ -5868,7 +7485,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Вентспілс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 658,
@@ -5876,7 +7495,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Вентспілс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 659,
@@ -5884,7 +7505,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Вентспілс",
-    "image": ""
+    "image": "assets/products/659-ventspils-sardina-atl-v-t-s-kliuch-240g-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://na-bazar.com.ua/ua/p2736512387-sardina-ventspils-atl.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6536583712_w640_h640_sardina-ventspils-atl.jpg",
+    "imageSourceDomain": "na-bazar.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 660,
@@ -5892,7 +7518,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Вентспілс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 661,
@@ -5900,7 +7528,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Вентспілс",
-    "image": ""
+    "image": "assets/products/661-ventspils-skumbriia-v-t-s-kliuch-240g-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://na-bazar.com.ua/ua/p1732854764-skumbriya-ventspils-24240g.html",
+    "imageSourceImageUrl": "https://images.prom.ua/1283447987_w640_h640_skumbriya-ventspils-ts.jpg",
+    "imageSourceDomain": "na-bazar.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 662,
@@ -5908,7 +7541,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Вентспілс",
-    "image": ""
+    "image": "assets/products/662-ventspils-shproti-v-oliyi-kliuch-160g-1-36.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://rodynna-schedrist.com/shproty-v-olii-ventspils-kliuch-160h36sht./",
+    "imageSourceImageUrl": "https://rodynna-schedrist.com/content/images/17/800x800l80mc0/49516143413774.jpg",
+    "imageSourceDomain": "rodynna-schedrist.com",
+    "imageStatus": "found"
   },
   {
     "id": 663,
@@ -5916,7 +7554,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Вентспілс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 664,
@@ -5924,7 +7564,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Вентспілс",
-    "image": ""
+    "image": "assets/products/664-ventspils-shproti-v-oliyi-kliuch-240g-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fanatdelikat.com.ua/products/shproti-kopcheni-ventspils-v-olii-240g-24-shtyasch",
+    "imageSourceImageUrl": "https://fanatdelikat.com.ua/files/resized/products/shproty-v-oliyi-ventspils-240g111.330x300.jpg",
+    "imageSourceDomain": "fanatdelikat.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 665,
@@ -5932,7 +7577,12 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Вентспілс",
-    "image": ""
+    "image": "assets/products/665-ventspils-shproti-v-oliyi-prozori-240g-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fanatdelikat.com.ua/products/shproti-kopcheni-ventspils-v-olii-240g-24-shtyasch",
+    "imageSourceImageUrl": "https://fanatdelikat.com.ua/files/resized/products/shproty-v-oliyi-ventspils-240g111.330x300.jpg",
+    "imageSourceDomain": "fanatdelikat.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 666,
@@ -5940,7 +7590,9 @@ window.PRODUCTS = [
     "category": "Консервы и сгущёнка",
     "type": "Риба консервована",
     "manufacturer": "Прибалтіка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 667,
@@ -5948,7 +7600,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Kiani",
-    "image": ""
+    "image": "assets/products/667-korm-dlia-kotiv-kiani-8kg-kurka-dlia-sterilizova.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://grandpetsfood.com.ua/kiani-urinary-8-kh-dlia-sterelizovanykh-kotiv/",
+    "imageSourceImageUrl": "https://grandpetsfood.com.ua/content/images/14/1512x1512l80mc90/sukhyi-korm-kiani-8-kh-dlia-sterilizovanykh-18225972255207.jpg",
+    "imageSourceDomain": "grandpetsfood.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 668,
@@ -5956,7 +7613,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Kiani",
-    "image": ""
+    "image": "assets/products/668-korm-dlia-kotiv-kiani-8kg-ialovichina-dlia-nabor.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://grandpetsfood.com.ua/kiani-adult-8-kh-dlia-naboru-vahy/",
+    "imageSourceImageUrl": "https://grandpetsfood.com.ua/content/images/13/1280x1280l80mc90/sukhyi-korm-kiani-8-kh-dlia-naboru-vahy-87018466276362.jpg",
+    "imageSourceDomain": "grandpetsfood.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 669,
@@ -6154,7 +7816,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "Вайз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 689,
@@ -6162,7 +7826,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "Вайз",
-    "image": ""
+    "image": "assets/products/689-vaiz-dog-korm-d-sobak-500g-m-iaso-ta-ovochi-akts.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-korm-dla-sobak-wise-dog-with-meat-and-vegetables-m-aso-ta-ovoci-500-g-000024505-1f02feec-2c83-6610-9c70-0976d4a0d85e.html",
+    "imageSourceImageUrl": "https://epicentrk.ua/upload/iblock/section/korm-dlya-sobak.webp",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 690,
@@ -6170,7 +7839,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "Вайз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 691,
@@ -6178,7 +7849,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Вайз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 692,
@@ -6186,7 +7859,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Вайз",
-    "image": ""
+    "image": "assets/products/692-vaiz-ket-korm-d-kotiv-10kg-miks-aktsiina-tsina.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.carpathianpetfood.com/uk/product/wise-cat-mix-miks/",
+    "imageSourceImageUrl": "https://shop.carpathianpetfood.com/wp-content/uploads/2024/08/mix.webp",
+    "imageSourceDomain": "shop.carpathianpetfood.com",
+    "imageStatus": "found"
   },
   {
     "id": 693,
@@ -6194,7 +7872,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Вайз",
-    "image": ""
+    "image": "assets/products/693-vaiz-ket-korm-d-kotiv-10kg-teliatina-aktsiina-ts.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/m2172582425257224870-suhoj-korm-dlya.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6936498321_w700_h500_suhoj-korm-dlya.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 694,
@@ -6202,7 +7885,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Вайз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 695,
@@ -6210,7 +7895,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Вайз",
-    "image": ""
+    "image": "assets/products/695-vaiz-ket-korm-d-kotiv-400g-indichka-ta-pechinka-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-korm-dla-kotiv-suhij-wise-cat-indicka-ta-pecinka-400-g-37202637-1f1a25d4-4e9d-63d8-b819-c7690a9f70b8.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/b2/9f/56/b29f560f-c8bc-4740-b3d4-793fba8cea70.jpg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 696,
@@ -6218,7 +7908,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Вайз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 697,
@@ -6226,7 +7918,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Вайз",
-    "image": ""
+    "image": "assets/products/697-vaiz-ket-korm-d-kotiv-400g-klasik-aktsiina-tsina.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-korm-dla-kotiv-suhij-wise-cat-klasik-400-g-37202574-1f1a25d4-4f42-669e-a54a-c7690a9f70b8.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/21/7a/b4/217ab4cd-57d7-4e07-aafe-3c5649229285.jpg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 698,
@@ -6234,7 +7931,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Вайз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 699,
@@ -6242,7 +7941,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Вайз",
-    "image": ""
+    "image": "assets/products/699-vaiz-ket-korm-d-kotiv-400g-miks-aktsiina-tsina.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.carpathianpetfood.com/uk/product/wise-cat-mix-miks/",
+    "imageSourceImageUrl": "https://shop.carpathianpetfood.com/wp-content/uploads/2024/08/mix.webp",
+    "imageSourceDomain": "shop.carpathianpetfood.com",
+    "imageStatus": "found"
   },
   {
     "id": 700,
@@ -6250,7 +7954,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Вайз",
-    "image": ""
+    "image": "assets/products/700-vaiz-ket-korm-d-kotiv-400g-riba-aktsiina-tsina.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/korm-sukhyi-dlia-kotiv-wise-cat-ryba-400-h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/0c/51/9636945_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 701,
@@ -6258,7 +7967,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Вайз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 702,
@@ -6266,7 +7977,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Вайз",
-    "image": ""
+    "image": "assets/products/702-vaiz-ket-korm-d-kotiv-400g-teliatina-z-dom-ptits.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/korm-sukhyi-dlia-kotiv-wise-cat-teliatyna-400-h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/0c/4f/9636943_2.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 703,
@@ -6274,7 +7990,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Вайз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 704,
@@ -6282,7 +8000,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Міс Кіс",
-    "image": ""
+    "image": "assets/products/704-korm-mis-kis-10kg-apetitna-kurka-aktsiina-tsina.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.heypets.com.ua/uk/catalog/2437-apetitna-kurka-10-kg.html",
+    "imageSourceImageUrl": "https://www.heypets.com.ua/resizer/no_cache/?root=./upload/catalog/items/&image=9cec793731d694cb032d2a57059.jfif&type=c",
+    "imageSourceDomain": "www.heypets.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 705,
@@ -6290,7 +8013,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Міс Кіс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 706,
@@ -6298,7 +8023,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Міс Кіс",
-    "image": ""
+    "image": "assets/products/706-korm-mis-kis-10kg-nizhna-teliatina-aktsiina-tsin.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://purimix.com.ua/ua/p3026990103-korm-dlya-kotiv.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7330504905_w640_h640_korm-dlya-kotiv.jpg",
+    "imageSourceDomain": "purimix.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 707,
@@ -6306,7 +8036,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Міс Кіс",
-    "image": ""
+    "image": "assets/products/707-korm-mis-kis-10kg-okeanichna-riba-aktsiina-tsina.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://purimix.com.ua/ua/p3027001181-korm-dlya-kotiv.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7330528235_w640_h640_korm-dlya-kotiv.jpg",
+    "imageSourceDomain": "purimix.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 708,
@@ -6314,7 +8049,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Міс Кіс",
-    "image": ""
+    "image": "assets/products/708-korm-mis-kis-10kg-iagnia-z-karpats-kimi-travami-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-korm-dla-kotiv-suhij-mis-kis-agna-10-kg-1f0eb455-ad8d-648e-898e-3786f900c093.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/c2/18/60/c2186083-7ec7-468c-aec6-cc1690c3ec84.png",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 709,
@@ -6352,7 +8092,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 713,
@@ -6360,7 +8102,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 714,
@@ -6368,7 +8112,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "assets/products/714-korm-dlia-kotiv-1-5kg-karpatian-pregnant-dlia-va.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-korm-suhij-dla-vagitnih-ta-laktuucih-kisok-carpathian-pet-food-pregnant-z-kurkou-ta-skumbrieu-15-kg-1ee4cb5b-8030-6cd2-81cc-d1709ae3589d.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/6d/79/c0/6d79c056-4bff-4e22-b459-216e2fbcf85b.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 715,
@@ -6376,7 +8125,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "assets/products/715-korm-dlia-kotiv-12kg-karpatian-adult-7-dlia-koti.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.carpathianpetfood.com/uk/product/carpathian-pet-food-adult7/",
+    "imageSourceImageUrl": "https://shop.carpathianpetfood.com/wp-content/uploads/2026/09/carpathian-pet-food-adult-7-plus-cat-12kg-1.webp",
+    "imageSourceDomain": "shop.carpathianpetfood.com",
+    "imageStatus": "found"
   },
   {
     "id": 716,
@@ -6384,7 +8138,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "assets/products/716-korm-dlia-kotiv-12kg-karpatian-inactive-dlia-mal.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.carpathianpetfood.com/uk/product/carpathian-pet-food-inactive/",
+    "imageSourceImageUrl": "https://shop.carpathianpetfood.com/wp-content/uploads/2026/09/carpathian-pet-food-inactive-cat-12kg-2.webp",
+    "imageSourceDomain": "shop.carpathianpetfood.com",
+    "imageStatus": "found"
   },
   {
     "id": 717,
@@ -6392,7 +8151,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "assets/products/717-korm-dlia-kotiv-12kg-karpatian-optimal-care-dlia.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.carpathianpetfood.com/ru/product/carpathian-pet-food-optimal-care/",
+    "imageSourceImageUrl": "https://shop.carpathianpetfood.com/wp-content/uploads/2026/09/carpathian-pet-food-optimal-care-cat-12kg-1.webp",
+    "imageSourceDomain": "shop.carpathianpetfood.com",
+    "imageStatus": "found"
   },
   {
     "id": 718,
@@ -6400,7 +8164,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "assets/products/718-korm-dlia-kotiv-12kg-karpatian-pregnant-dlia-vag.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.heypets.com.ua/uk/catalog/2469-carpathian-pet-food-pregnant-12-kg.html",
+    "imageSourceImageUrl": "https://www.heypets.com.ua/resizer/no_cache/?root=./upload/catalog/items/&image=30af8eb6e4e5a31caeee309cb03.jfif&type=c",
+    "imageSourceDomain": "www.heypets.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 719,
@@ -6408,7 +8177,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "assets/products/719-korm-dlia-kotiv-12kg-karpatian-sensitive-digesti.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.carpathianpetfood.com/uk/product/carpathian-pet-food-sensitive/",
+    "imageSourceImageUrl": "https://shop.carpathianpetfood.com/wp-content/uploads/2026/09/carpathian-pet-food-sensitive-digestive-system-cat-12kg-1.webp",
+    "imageSourceDomain": "shop.carpathianpetfood.com",
+    "imageStatus": "found"
   },
   {
     "id": 720,
@@ -6416,7 +8190,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 721,
@@ -6424,7 +8200,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 722,
@@ -6432,7 +8210,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "assets/products/722-korm-dlia-sobak-3kg-karpatian-junior-dlia-tsutse.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.carpathianpetfood.com/uk/product/carpathian-pet-food-junior/",
+    "imageSourceImageUrl": "https://shop.carpathianpetfood.com/wp-content/uploads/2026/09/carpathian-pet-food-junior-dog-12kg.webp",
+    "imageSourceDomain": "shop.carpathianpetfood.com",
+    "imageStatus": "found"
   },
   {
     "id": 723,
@@ -6440,7 +8223,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "assets/products/723-korm-dlia-sobak-12kg-karpatian-active-aktivnii-s.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/korm-sukhyi-dlia-doroslykh-sobak-yaki-vedut-aktyvnyi-sposib-zhyttia-dlia-usikh-porid-carpathian-pet-food-active-12-kh.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/04/79/6685817_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 724,
@@ -6448,7 +8236,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "assets/products/724-korm-dlia-sobak-12kg-karpatian-adult-7-dlia-soba.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.carpathianpetfood.com/uk/product/carpathian-pet-food-dog-adult7/",
+    "imageSourceImageUrl": "https://shop.carpathianpetfood.com/wp-content/uploads/2026/09/carpathian-pet-food-adult-7-plus-dog-12kg.webp",
+    "imageSourceDomain": "shop.carpathianpetfood.com",
+    "imageStatus": "found"
   },
   {
     "id": 725,
@@ -6456,7 +8249,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 726,
@@ -6464,7 +8259,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 727,
@@ -6472,7 +8269,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "assets/products/727-korm-dlia-sobak-12kg-karpatian-medium-adult-dlia.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://carpathianpetfood.com/products/carpathian-pet-food-medium-adult/",
+    "imageSourceImageUrl": "https://carpathianpetfood.com/wp-content/uploads/2025/08/medium-adult_2022-06.webp",
+    "imageSourceDomain": "carpathianpetfood.com",
+    "imageStatus": "found"
   },
   {
     "id": 728,
@@ -6480,7 +8282,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 729,
@@ -6488,7 +8292,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Наповнювач для котячого туалету",
     "manufacturer": "Мурка",
-    "image": ""
+    "image": "assets/products/729-napovniuvach-betonitovii-tm-murka-5kg-serednii.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://zoocomplex.com.ua/ua-product-168852/",
+    "imageSourceImageUrl": "https://zoocomplex.com.ua/image/cachewebp/catalog/0_product/offers_40/product-42605847-560x560.webp",
+    "imageSourceDomain": "zoocomplex.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 730,
@@ -6496,7 +8305,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Наповнювач для котячого туалету",
     "manufacturer": "Моя Чистюля",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 731,
@@ -6504,7 +8315,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Наповнювач для котячого туалету",
     "manufacturer": "Моя Чистюля",
-    "image": ""
+    "image": "assets/products/731-napovniuvach-drevesnii-granuli-tm-moia-chistiuli.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.heypets.com.ua/uk/catalog/1729-napolnitel-drevesniy-moya-chistyulya-original-3kg.html",
+    "imageSourceImageUrl": "https://www.heypets.com.ua/resizer/no_cache/?root=./upload/catalog/items/&image=bb923717e31f67fed81c13d6cf5c.jpg&type=c",
+    "imageSourceDomain": "www.heypets.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 732,
@@ -6512,7 +8328,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Наповнювач для котячого туалету",
     "manufacturer": "Моя Чистюля",
-    "image": ""
+    "image": "assets/products/732-napovniuvach-drevesnii-granuli-tm-moia-chistiuli.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/m5347057979337813443-napolnitel-drevesiny-moya.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7768209628_w700_h500_napolnitel-iz-drevesiny.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 733,
@@ -6520,7 +8341,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Наповнювач для котячого туалету",
     "manufacturer": "Котя",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 734,
@@ -6528,7 +8351,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Наповнювач для котячого туалету",
     "manufacturer": "Котя",
-    "image": ""
+    "image": "assets/products/734-napovniuvach-prirodnii-universal-nii-6kg-tm-koti.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://priroda.ua/uk/gigiyenichni-napovnyuvachi/580-drevesnyj-napolnitel-universalnyj.html",
+    "imageSourceImageUrl": "https://priroda.ua/2424-large_default/drevesnyj-napolnitel-universalnyj.jpg",
+    "imageSourceDomain": "priroda.ua",
+    "imageStatus": "found"
   },
   {
     "id": 735,
@@ -6536,7 +8364,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Наповнювач для котячого туалету",
     "manufacturer": "Котя",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 736,
@@ -6544,7 +8374,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Пан Кіт",
-    "image": ""
+    "image": "assets/products/736-korm-pan-kit-400g-klasik-1-20-aktsiina-tsina.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://zooopt.org.ua/suhyj-korm-dlya-kishok/suhyj-korm-dlya-kotiv-pan-kit-klasik-400-g",
+    "imageSourceImageUrl": "https://zooopt.org.ua/image/cache/catalog/i/lj/bk/4be3d68cd23b70eff8389461c4d60026-1170x1170.jpg",
+    "imageSourceDomain": "zooopt.org.ua",
+    "imageStatus": "found"
   },
   {
     "id": 737,
@@ -6552,7 +8387,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Пан Кіт",
-    "image": ""
+    "image": "assets/products/737-korm-pan-kit-400g-kurka-1-20-aktsiina-tsina.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.carpathianpetfood.com/ru/product/pan-kot-kurka/",
+    "imageSourceImageUrl": "https://shop.carpathianpetfood.com/wp-content/uploads/2021/10/kurka-1.webp",
+    "imageSourceDomain": "shop.carpathianpetfood.com",
+    "imageStatus": "found"
   },
   {
     "id": 738,
@@ -6560,7 +8400,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Пан Кіт",
-    "image": ""
+    "image": "assets/products/738-korm-pan-kit-400g-miks-1-20-aktsiina-tsina.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.carpathianpetfood.com/uk/product/pan-kot-mix-uk/",
+    "imageSourceImageUrl": "https://shop.carpathianpetfood.com/wp-content/uploads/2021/09/mix-1.webp",
+    "imageSourceDomain": "shop.carpathianpetfood.com",
+    "imageStatus": "found"
   },
   {
     "id": 739,
@@ -6568,7 +8413,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Пан Кіт",
-    "image": ""
+    "image": "assets/products/739-korm-pan-kit-400g-riba-1-20-aktsiina-tsina.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://express.auchan.ua/suhoj-korm-dlja-kotov-pan-kit-ryba-10-kg-1292073/",
+    "imageSourceImageUrl": "https://img.auchan.ua/rx/q_90,ofmt_webp/auchan.ua/media/catalog/product/a/5/a534072725c287c280ce173b0439e20998210805b3a69879bda05abf666d32ff_1_.jpg",
+    "imageSourceDomain": "express.auchan.ua",
+    "imageStatus": "found"
   },
   {
     "id": 740,
@@ -6576,7 +8426,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Пан Кіт",
-    "image": ""
+    "image": "assets/products/740-korm-pan-kit-400g-ialovichina-1-20-aktsiina-tsin.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.carpathianpetfood.com/uk/product/pan-kot-yalovichina/",
+    "imageSourceImageUrl": "https://shop.carpathianpetfood.com/wp-content/uploads/2021/10/yalovichina.webp",
+    "imageSourceDomain": "shop.carpathianpetfood.com",
+    "imageStatus": "found"
   },
   {
     "id": 741,
@@ -6584,7 +8439,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Пан Кіт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 742,
@@ -6592,7 +8449,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Пан Кіт",
-    "image": ""
+    "image": "assets/products/742-korm-pan-kit-kurka-10kg.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.carpathianpetfood.com/uk/product/pan-kot-kurka/",
+    "imageSourceImageUrl": "https://shop.carpathianpetfood.com/wp-content/uploads/2021/10/kurka-1.webp",
+    "imageSourceDomain": "shop.carpathianpetfood.com",
+    "imageStatus": "found"
   },
   {
     "id": 743,
@@ -6600,7 +8462,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Пан Кіт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 744,
@@ -6608,7 +8472,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Пан Кіт",
-    "image": ""
+    "image": "assets/products/744-korm-pan-kit-riba-10kg.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/korm-sukhoy-dlya-kotov-pan-kot-ryba-10-kg.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/6b/27/6581031_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 745,
@@ -6616,7 +8485,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Пан Кіт",
-    "image": ""
+    "image": "assets/products/745-korm-pan-kit-ialovichina-10kg.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.carpathianpetfood.com/uk/product/pan-kot-yalovichina/",
+    "imageSourceImageUrl": "https://shop.carpathianpetfood.com/wp-content/uploads/2021/10/yalovichina.webp",
+    "imageSourceDomain": "shop.carpathianpetfood.com",
+    "imageStatus": "found"
   },
   {
     "id": 746,
@@ -6624,7 +8498,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "Пан Кіт",
-    "image": ""
+    "image": "assets/products/746-korm-pan-pes-lait-10kg.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://zoomark.com.ua/pan-pes-lait-nizkokaloriinyi-korm-dlia-sobak-10kg",
+    "imageSourceImageUrl": "https://zoomark.com.ua/uploads/shop/products/large/9a804333c61fc05c1caf8dce76736621.jpg",
+    "imageSourceDomain": "zoomark.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 747,
@@ -6632,7 +8511,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "Пан Кіт",
-    "image": ""
+    "image": "assets/products/747-korm-pan-pes-likar-a-10kg.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.carpathianpetfood.com/uk/product/pan-pes-likar-a/",
+    "imageSourceImageUrl": "https://shop.carpathianpetfood.com/wp-content/uploads/2021/10/likar_a-1.webp",
+    "imageSourceDomain": "shop.carpathianpetfood.com",
+    "imageStatus": "found"
   },
   {
     "id": 748,
@@ -6640,7 +8524,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "Пан Кіт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 749,
@@ -6648,7 +8534,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "Пан Кіт",
-    "image": ""
+    "image": "assets/products/749-korm-pan-pes-chempion-10kg.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.heypets.com.ua/uk/catalog/49-pan-pes-chempion-10kg.html",
+    "imageSourceImageUrl": "https://www.heypets.com.ua/resizer/no_cache/?root=./upload/catalog/items/&image=35ebf720fceecec97a7deb552248.png&type=c",
+    "imageSourceDomain": "www.heypets.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 750,
@@ -6656,7 +8547,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "Пан Кіт",
-    "image": ""
+    "image": "assets/products/750-korm-pan-pes-iunior-10kg.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1919711376-pan-pes-yunior.html",
+    "imageSourceImageUrl": "https://images.prom.ua/4770905065_w700_h500_pan-pes-yunior.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 751,
@@ -6664,7 +8560,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Пан Кіт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 752,
@@ -6672,7 +8570,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Пан Кіт",
-    "image": ""
+    "image": "assets/products/752-korm-pan-kit-pauch-kachka-v-zhele-100g-1-24-akts.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.olx.ua/d/uk/obyavlenie/korm-pan-kt-100g-pauch-IDWB6zL.html",
+    "imageSourceImageUrl": "https://ireland.apollo.olxcdn.com:443/v1/files/4ldpkxsrbd2b2-UA/image;s=1200x0",
+    "imageSourceDomain": "www.olx.ua",
+    "imageStatus": "found"
   },
   {
     "id": 753,
@@ -6680,7 +8583,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Пан Кіт",
-    "image": ""
+    "image": "assets/products/753-korm-pan-kit-pauch-krolik-v-sousi-100g-1-24-akts.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-korm-dla-kotiv-pan-kit-krolik-u-sousi-pauc-100-g-24-st-000019837-1ef1df47-4fa2-6cfc-a068-371d134f460f.html",
+    "imageSourceImageUrl": "https://epicentrk.ua/upload/iblock/section/corm-for-cats.png",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 754,
@@ -6688,7 +8596,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Пан Кіт",
-    "image": ""
+    "image": "assets/products/754-korm-pan-kit-pauch-kurka-v-sousi-100g-1-24-aktsi.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.olx.ua/d/uk/obyavlenie/korm-pan-kt-100g-pauch-IDWB6zL.html",
+    "imageSourceImageUrl": "https://ireland.apollo.olxcdn.com:443/v1/files/4ldpkxsrbd2b2-UA/image;s=1200x0",
+    "imageSourceDomain": "www.olx.ua",
+    "imageStatus": "found"
   },
   {
     "id": 755,
@@ -6696,7 +8609,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Пан Кіт",
-    "image": ""
+    "image": "assets/products/755-korm-pan-kit-pauch-ragu-z-domashn-oiu-ptitseiu-t.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://zoo-vip.com.ua/ua/p2451519391-pan-kot-pauch.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6356294748_w640_h640_pan-kot-pauch.jpg",
+    "imageSourceDomain": "zoo-vip.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 756,
@@ -6704,7 +8622,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Пан Кіт",
-    "image": ""
+    "image": "assets/products/756-korm-pan-kit-pauch-riba-v-sousi-100g-1-24-aktsii.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.olx.ua/d/uk/obyavlenie/korm-pan-kt-100g-pauch-IDWB6zL.html",
+    "imageSourceImageUrl": "https://ireland.apollo.olxcdn.com:443/v1/files/4ldpkxsrbd2b2-UA/image;s=1200x0",
+    "imageSourceDomain": "www.olx.ua",
+    "imageStatus": "found"
   },
   {
     "id": 757,
@@ -6712,7 +8635,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Пан Кіт",
-    "image": ""
+    "image": "assets/products/757-korm-pan-kit-pauch-iagnia-v-sousi-100g-dlia-kosh.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.olx.ua/d/uk/obyavlenie/korm-pan-kt-100g-pauch-IDWB6zL.html",
+    "imageSourceImageUrl": "https://ireland.apollo.olxcdn.com:443/v1/files/4ldpkxsrbd2b2-UA/image;s=1200x0",
+    "imageSourceDomain": "www.olx.ua",
+    "imageStatus": "found"
   },
   {
     "id": 758,
@@ -6720,7 +8648,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Пан Кіт",
-    "image": ""
+    "image": "assets/products/758-korm-pan-kit-pauch-ialovichina-v-sousi-100g-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://petsscorner.com/product/4818/pan-kit-pauch-dlia-kotiv-yalovychyna-100-h",
+    "imageSourceImageUrl": "https://api.petsscorner.com/uploads/cache/products/36t65tY9xL8fPCfZtXzvi2AF-4927.webp",
+    "imageSourceDomain": "petsscorner.com",
+    "imageStatus": "found"
   },
   {
     "id": 759,
@@ -6748,7 +8681,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 762,
@@ -6756,7 +8691,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "assets/products/762-pauch-cat-carpathianpetfood-dlia-sterilizovanikh.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/korm-dlia-kotiv-carpathian-pet-food-indychka-v-zhele-80-h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/7c/49/7633993_2.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 763,
@@ -6764,7 +8704,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 764,
@@ -6772,7 +8714,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "assets/products/764-pauch-cat-carpathianpetfood-makrel-z-ovochami-u-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/korm-dlia-kotiv-carpathian-pet-food-z-makrelliu-i-ovochamy-v-sousi-100-h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/7c/47/7633991_2.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 765,
@@ -6780,7 +8727,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "assets/products/765-pauch-cat-carpathianpetfood-teliatina-z-kachkoiu.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/korm-dlia-kotiv-carpathian-pet-food-teliatyna-ta-kachka-v-sousi-100-h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/7c/4d/7633997_2.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 766,
@@ -6788,7 +8740,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 767,
@@ -6796,7 +8750,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "assets/products/767-pauch-dog-junior-carpathianpetfood-ialovichina-u.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-korm-dla-cucenat-vologij-carpathian-pet-food-junior-alovicina-u-sousi-pauc-100-g-h-24-st-000019755-1ee8a354-d4c9-697c-9b66-f5a5babdf64a.html",
+    "imageSourceImageUrl": "https://epicentrk.ua/upload/iblock/section/korm-dlya-sobak.webp",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 768,
@@ -6804,7 +8763,12 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для собак",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "assets/products/768-pauch-dog-mini-carpathian-m-iasne-asorti-kurka-i.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-korm-dla-sobak-vologij-carpathian-pet-food-mini-m-asne-asorti-v-sousi-meat-mix-in-sause-pauc-100-g-h-24-st-000019754-1ee8a355-59e4-6148-860d-451b1b2c69f5.html",
+    "imageSourceImageUrl": "https://epicentrk.ua/upload/iblock/section/korm-dlya-sobak.webp",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 769,
@@ -6812,7 +8776,9 @@ window.PRODUCTS = [
     "category": "Корма",
     "type": "Корм для котів",
     "manufacturer": "Карпатіан",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 770,
@@ -6820,7 +8786,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Королівський смак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 771,
@@ -6828,7 +8796,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Королівський смак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 772,
@@ -6836,7 +8806,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Королівський смак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 773,
@@ -6844,7 +8816,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Королівський смак",
-    "image": ""
+    "image": "assets/products/773-ketchup-do-shashliku-850ml-kor-smak-1-15.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/ketchup-korolivskiy-smak-k-shashlyku-850-g.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/ef/28/3141416_2.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 774,
@@ -6852,7 +8829,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Королівський смак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 775,
@@ -6860,7 +8839,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Королівський смак",
-    "image": ""
+    "image": "assets/products/775-mai-z-but-korol-smak-legkii-850g-15-1-15.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://novus.zakaz.ua/uk/categories/mayonnese/tm=korolivskii-smak/",
+    "imageSourceImageUrl": "https://img01.zakaz.global/chains/novus/opengraph.jpg",
+    "imageSourceDomain": "novus.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 776,
@@ -6868,7 +8852,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Королівський смак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 777,
@@ -6876,7 +8862,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Королівський смак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 778,
@@ -6884,7 +8872,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Королівський смак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 779,
@@ -6892,7 +8882,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Королівський смак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 780,
@@ -6900,7 +8892,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Королівський смак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 781,
@@ -6908,7 +8902,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Королівський смак",
-    "image": ""
+    "image": "assets/products/781-mai-znii-sous-korol-smak-lagidnii-1kg-d-p-30-1-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p2113248167-sous-majoneznyj-lagidnyj.html",
+    "imageSourceImageUrl": "https://images.prom.ua/5461620796_w700_h500_sous-majoneznyj-lagidnyj.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 782,
@@ -6916,7 +8915,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Королівський смак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 783,
@@ -6924,7 +8925,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Королівський смак",
-    "image": ""
+    "image": "assets/products/783-mai-znii-sous-korol-smak-lagidnii-500g-d-p-30-1-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prodbaza-opt.ua/majoneznij-sous-lagidnij-korolivskij-smak-30-doj-pak-500g",
+    "imageSourceImageUrl": "https://prodbaza-opt.ua/image/cache/pb-v1/catalog/product%20February/majoneznij-sous-lagidnij-korolivskij-smak-30-doj-pak-500g-500x500-q90.webp",
+    "imageSourceDomain": "prodbaza-opt.ua",
+    "imageStatus": "found"
   },
   {
     "id": 784,
@@ -6932,7 +8938,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Королівський смак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 785,
@@ -6940,7 +8948,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Королівський смак",
-    "image": ""
+    "image": "assets/products/785-tom-pasta-480g-korol-smak-tvist-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/pasta-tomatna-korolivskyi-smak-klasychna-25-480-hr-twist-off-4820175661877.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/9f/23/6987555_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 786,
@@ -6948,7 +8961,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Королівський смак",
-    "image": ""
+    "image": "assets/products/786-tom-pasta-70gr-25-tomatino-1-70.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/tomatnaya-pasta-korolivskij-smak-vlasovskaya-25-70-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2628638",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 787,
@@ -6956,7 +8974,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Королівський смак",
-    "image": ""
+    "image": "assets/products/787-tom-pasta-vlasivs-ka-70gr-25-korol-smak-1-45.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/tomatnaya-pasta-korolivskij-smak-vlasovskaya-25-70-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2628638",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 788,
@@ -6964,7 +8987,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Королівський смак",
-    "image": ""
+    "image": "assets/products/788-tomatna-pasta-makmai-domashnia-70g-25-soshe-1-40.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/tomatnaya-pasta-korolivskij-smak-vlasovskaya-25-70-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2628638",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 789,
@@ -6972,7 +9000,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 790,
@@ -6980,7 +9010,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "assets/products/790-25kg-bulgur-z-vermishelliu.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://banka-speciy.in.ua/ua/bulgur-z-vermishellju",
+    "imageSourceImageUrl": "https://banka-speciy.in.ua/image/catalog/Product/Food/spices/1007/bulgur-vermishel.jpg",
+    "imageSourceDomain": "banka-speciy.in.ua",
+    "imageStatus": "found"
   },
   {
     "id": 791,
@@ -6988,7 +9023,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 792,
@@ -6996,7 +9033,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 793,
@@ -7004,7 +9043,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 794,
@@ -7012,7 +9053,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 795,
@@ -7020,7 +9063,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "assets/products/795-25kg-krupa-pshenichna.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "http://bakaliya.od.ua/tproduct/190945627-224462124251-krupa-pshenichna-25kg",
+    "imageSourceImageUrl": "https://static.tildacdn.one/tild3366-6439-4865-a166-353266373233/krupa.jpg",
+    "imageSourceDomain": "bakaliya.od.ua",
+    "imageStatus": "found"
   },
   {
     "id": 796,
@@ -7028,7 +9076,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "assets/products/796-25kg-krupa-pshenichna-arnaut.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://apkua.com/ua/agroboard/i-538128/krupa-pshenichna-artek-i-kutya-mishki-25kg/",
+    "imageSourceImageUrl": "https://apkua.com/imgs/board/81/28/538128-1.webp",
+    "imageSourceDomain": "apkua.com",
+    "imageStatus": "found"
   },
   {
     "id": 797,
@@ -7036,7 +9089,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 798,
@@ -7044,7 +9099,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "assets/products/798-25kg-plastivtsi-vivsiani-gerkules.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ukr-produkt.com/plastivtsi-vivsiani-25-kh/2302/",
+    "imageSourceImageUrl": "https://ukr-produkt.com/content/images/3/1024x858l80tl30/47153469036453.jpg",
+    "imageSourceDomain": "ukr-produkt.com",
+    "imageStatus": "found"
   },
   {
     "id": 799,
@@ -7052,7 +9112,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "assets/products/799-25kg-pshono.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://youmarketsale.com.ua/bakaliya/krupi/pshonyana-krupa/pshono-vag-25kg",
+    "imageSourceImageUrl": "https://youmarketsale.com.ua/image/cache/catalog/prod_22931/Pshono_vag__25kg_1-500x500.jpg",
+    "imageSourceDomain": "youmarketsale.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 800,
@@ -7060,7 +9125,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "assets/products/800-25kg-ris-dovgii.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://flagmanfood.com/ris-dovgij-tajland-25kg",
+    "imageSourceImageUrl": "https://flagmanfood.com/product_images/ris-dovgij-tajland-25kg_1743497273085-805da318-b93b-4a21-8b76-7449d86cc1f8.png",
+    "imageSourceDomain": "flagmanfood.com",
+    "imageStatus": "found"
   },
   {
     "id": 801,
@@ -7068,7 +9138,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "assets/products/801-25kg-ris-kruglii.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://akorda-capital.kz/vkus-azii-lider-25-kg/",
+    "imageSourceImageUrl": "https://akorda-capital.kz/wp-content/uploads/2016/04/vkus-lider-25.jpg",
+    "imageSourceDomain": "akorda-capital.kz",
+    "imageStatus": "found"
   },
   {
     "id": 802,
@@ -7076,7 +9151,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 803,
@@ -7084,7 +9161,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 804,
@@ -7092,7 +9171,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "assets/products/804-bulgur-z-vermishelliu-700g-lider-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://povnyi-hlechyk.ua/shop/krupy/bulgur/bulgur-z-vermishellyu-700-g/",
+    "imageSourceImageUrl": "https://povnyi-hlechyk.ua/wp-content/uploads/2024/05/IMG_1931.jpg",
+    "imageSourceDomain": "povnyi-hlechyk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 805,
@@ -7100,7 +9184,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 806,
@@ -7108,7 +9194,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "assets/products/806-grechka-lider-0-8-kg-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/krupa-1-kg-rozumnij-vibir-grecana",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/173/catalog_product_main_173.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 807,
@@ -7116,7 +9207,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "assets/products/807-krupa-manna-lider-0-8-kg-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/krupa-1-kg-rozumnij-vibir-manna",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/345/catalog_product_main_345.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 808,
@@ -7124,7 +9220,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "assets/products/808-krupa-perlova-lider-0-8-kg-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ekor.ua/pearl-groats/",
+    "imageSourceImageUrl": "https://ekor.ua/wp-content/uploads/2023/05/pearl-barley.png",
+    "imageSourceDomain": "ekor.ua",
+    "imageStatus": "found"
   },
   {
     "id": 809,
@@ -7132,7 +9233,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "assets/products/809-krupa-pshenichna-artek-lider-0-8kg-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/krupa-08-kg-attuale-psenicna-artek",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/2475/catalog_product_main_2475.png",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 810,
@@ -7140,7 +9246,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "assets/products/810-krupa-pshenichna-lider-0-8-kg-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/ru/product/krupa-08-kg-attuale-psenicna-artek",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/2475/catalog_product_main_2475.png",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 811,
@@ -7148,7 +9259,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "assets/products/811-krupa-iachneva-lider-0-8kg-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/krupa-1-kg-rozumnij-vibir-acna",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/295/catalog_product_main_295.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 812,
@@ -7156,7 +9272,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "assets/products/812-plastivtsi-vivsiani-gerkules-lider-0-4kg-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/khlopya-ovsyanye-tm-kozub-produkt-gerkules-0-4-kg.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/ca/0d/6605325_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 813,
@@ -7164,7 +9285,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "assets/products/813-pshono-lider-0-8kg-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://stm-trade.com.ua/katalog/krupy/pshono/pshono-1-kg/",
+    "imageSourceImageUrl": "https://stm-trade.com.ua/_gatsby/file/8289330471783f6220a623af2f1d5903/DSC_0110-compressor-scaled-1.jpg?u=https%3A%2F%2Fstm-trade.com.ua%2Fadmin%2Fwp-content%2Fuploads%2F2023%2F09%2FDSC_0110-compressor-scaled-1.jpg",
+    "imageSourceDomain": "stm-trade.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 814,
@@ -7172,7 +9298,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "assets/products/814-ris-dovgii-lider-0-8kg-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/krupa-08-kg-hutorok-ris-dovgij-slifovani-mup",
+    "imageSourceImageUrl": "https://www.atbmarket.com/images/atb-ogimage.png",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 815,
@@ -7180,7 +9311,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "assets/products/815-ris-kruglii-lider-0-8kg-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/rys-art-foods-kruhlozernystyi-0-8kh-800-h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/a9/f9/7449081_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 816,
@@ -7188,7 +9324,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Крупи",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "assets/products/816-ris-proparenii-lider-0-8kg-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/krupa-1-kg-rozumnij-vibir-ris-proparenij",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/247/catalog_product_main_247.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 817,
@@ -7196,7 +9337,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Лукас",
-    "image": ""
+    "image": "assets/products/817-konf-arkadiia-3kg-fp-promo-lukas.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://lukas-sweet.shop/sweets/arcadia/",
+    "imageSourceImageUrl": "https://lukas-sweet.shop/image/catalog/tovari/konfeti/arcadia-lukas.jpg",
+    "imageSourceDomain": "lukas-sweet.shop",
+    "imageStatus": "found"
   },
   {
     "id": 818,
@@ -7204,7 +9350,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Лукас",
-    "image": ""
+    "image": "assets/products/818-konf-lukasia-abrikos-2-5kg-fp-lukas.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://lukas-sweet.shop/sweets/lukasia-apricot/",
+    "imageSourceImageUrl": "https://lukas-sweet.shop/image/catalog/tovari/konfeti/lukasia-apricot-lukas.jpg",
+    "imageSourceDomain": "lukas-sweet.shop",
+    "imageStatus": "found"
   },
   {
     "id": 819,
@@ -7212,7 +9363,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Лукас",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 820,
@@ -7220,7 +9373,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Лукас",
-    "image": ""
+    "image": "assets/products/820-konf-ptich-e-moloko-2-3kg-fp-lukas.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://solodkiyvozik.com.ua/konfety-ptiche-moloko-lukas-2kg",
+    "imageSourceImageUrl": "https://solodkiyvozik.com.ua/image/cache/catalog/Assorti/l_ptichemoloko-600x315w.png",
+    "imageSourceDomain": "solodkiyvozik.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 821,
@@ -7228,7 +9386,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Лукас",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 822,
@@ -7236,7 +9396,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Лукас",
-    "image": ""
+    "image": "assets/products/822-konf-tuzia-klasik-2-5kg-fp-lukas.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://lukas-sweet.shop/sweets/tuzya-classic/",
+    "imageSourceImageUrl": "https://lukas-sweet.shop/image/catalog/tovari/konfeti/tuzya-classic-lukas.jpg",
+    "imageSourceDomain": "lukas-sweet.shop",
+    "imageStatus": "found"
   },
   {
     "id": 823,
@@ -7244,7 +9409,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Лукас",
-    "image": ""
+    "image": "assets/products/823-konf-odamer-2-5-kg.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/cukerki-lukas-odamer-vagovi",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/25361/catalog_product_main_25361.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 824,
@@ -7252,7 +9422,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Лукас",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 825,
@@ -7260,7 +9432,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Лукас",
-    "image": ""
+    "image": "assets/products/825-sloika-kruasan-vishnia-1-44kg-fp-lukas.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://lukas-sweet.shop/croissants/kruasanchik-z-vishnevim-napovnjuvachem14/",
+    "imageSourceImageUrl": "https://lukas-sweet.shop/image/catalog/tovari/kruasani/kruasanchik-z-vishnevim-napovnjuvachem-mal.jpg",
+    "imageSourceDomain": "lukas-sweet.shop",
+    "imageStatus": "found"
   },
   {
     "id": 826,
@@ -7268,7 +9445,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Лукас",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 827,
@@ -7276,7 +9455,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Цикорій і какао",
     "manufacturer": "Лукас",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 828,
@@ -7284,7 +9465,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Лукас",
-    "image": ""
+    "image": "assets/products/828-sloika-kruasan-malina-1-44kg-fp-lukas.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://lukas-sweet.shop/croissants/kruasanchik-z-malinovim-napovnjuvachem/",
+    "imageSourceImageUrl": "https://lukas-sweet.shop/image/catalog/tovari/kruasani/kruasanchik-z-malinovim-napovnjuvachem-mal.jpg",
+    "imageSourceDomain": "lukas-sweet.shop",
+    "imageStatus": "found"
   },
   {
     "id": 829,
@@ -7292,7 +9478,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Лукас",
-    "image": ""
+    "image": "assets/products/829-sloika-kruasan-marakuiia-1-44kg-fp-lukas.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://lukas-sweet.shop/croissants/",
+    "imageSourceImageUrl": "https://lukas-sweet.shop/image/catalog/logo/xlogo_lukas.png",
+    "imageSourceDomain": "lukas-sweet.shop",
+    "imageStatus": "found"
   },
   {
     "id": 830,
@@ -7300,7 +9491,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Лукас",
-    "image": ""
+    "image": "assets/products/830-sloika-kruasan-mol-krem-1-44kg-fp-lukas.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://lukas-sweet.shop/croissants/",
+    "imageSourceImageUrl": "https://lukas-sweet.shop/image/catalog/logo/xlogo_lukas.png",
+    "imageSourceDomain": "lukas-sweet.shop",
+    "imageStatus": "found"
   },
   {
     "id": 831,
@@ -7308,7 +9504,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Лукас",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 832,
@@ -7316,7 +9514,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Лукас",
-    "image": ""
+    "image": "assets/products/832-sloika-kruasan-fistashka1-44kg-fp-lukas.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://lukas-sweet.shop/croissants/croissant-with-boiled-condensed-milk/",
+    "imageSourceImageUrl": "https://lukas-sweet.shop/image/catalog/tovari/kruasani/croissant-with-phisachio-mal.jpg",
+    "imageSourceDomain": "lukas-sweet.shop",
+    "imageStatus": "found"
   },
   {
     "id": 833,
@@ -7324,7 +9527,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Мерсі",
-    "image": ""
+    "image": "assets/products/833-grinka-dobra-grinka-110g-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://westfood.com.ua/products/hrinky-dobra-hrinka-110h-miks-vysivkykrip-up20sht",
+    "imageSourceImageUrl": "https://westfood.com.ua/static/content/thumbs/300x300/e/81/31f09ea1877596d0-w:ab8a33c9764370facb03ae5549eb781e.png",
+    "imageSourceDomain": "westfood.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 834,
@@ -7332,7 +9540,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Мерсі",
-    "image": ""
+    "image": "assets/products/834-grinka-dobra-grinka-130g-paket-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hlib.ua/catalog/brands/dobra-grinka",
+    "imageSourceImageUrl": "https://img.hlib.ua/226/H81rLp9YD9cPytlHuMMQZAA0Qbbso2vlFjgNbAqB.jpg",
+    "imageSourceDomain": "hlib.ua",
+    "imageStatus": "found"
   },
   {
     "id": 835,
@@ -7340,7 +9553,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Мерсі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 836,
@@ -7348,7 +9563,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Сухарики та грінки",
     "manufacturer": "Мерсі",
-    "image": ""
+    "image": "assets/products/836-mersi-grinki-100g-1-35.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/uk/categories/saltine-rusks-metro/method=1/",
+    "imageSourceImageUrl": "https://img01.zakaz.global/chains/metro/opengraph.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 837,
@@ -7356,7 +9576,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Мерсі",
-    "image": ""
+    "image": "assets/products/837-mersi-korzhi-dlia-torta-medovik-500g-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tavriav.zakaz.ua/uk/products/korzhi-mersi-500g--04820228490058/",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/fe37c2bcdc694a578b7deef4025d1228/1774621175-s350x350.jpg",
+    "imageSourceDomain": "tavriav.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 838,
@@ -7364,7 +9589,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Мерсі",
-    "image": ""
+    "image": "assets/products/838-mersi-korzhi-dlia-torta-napoleon-400g-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p2472543388-korzhi-dlya-tortov.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6876867436_w700_h500_korzhi-dlya-tortov.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 839,
@@ -7372,7 +9602,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Нестле",
-    "image": ""
+    "image": "assets/products/839-bat-aero-molochnii-30g-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/batoncik-30-g-nestle-aero-molocnij-poristij",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/116617/catalog_product_main_116617.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 840,
@@ -7380,7 +9615,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Нестле",
-    "image": ""
+    "image": "assets/products/840-bat-kit-kat-40g-1-24-192.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/ru/products/batonchik-kitkat-40g--03800020417577/",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/c97a7cc8a11447e0b5d5555f7ae0cca5/1784262863-s350x350.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 841,
@@ -7388,7 +9628,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Нестле",
-    "image": ""
+    "image": "assets/products/841-bat-kit-kat-64g-king-saiz-1-1-1-24-96.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.spar.ua/uzhhorod/product/163464-vafli-kit-kat-chanki-king-size-11-64g-nestle",
+    "imageSourceImageUrl": "https://shop.spar.ua/nk/images/email/2017-12-27-spar-43.jpg",
+    "imageSourceDomain": "shop.spar.ua",
+    "imageStatus": "found"
   },
   {
     "id": 842,
@@ -7396,7 +9641,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Нестле",
-    "image": ""
+    "image": "assets/products/842-bat-lain-40g-arakhis-1-48.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://mida.mk.ua/bat-nestle-lion-arahis-40?manufacturer_id=1633",
+    "imageSourceImageUrl": "https://mida.mk.ua/image/catalog/logo_pg.png?v=1",
+    "imageSourceDomain": "mida.mk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 843,
@@ -7404,7 +9654,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Нестле",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 844,
@@ -7412,7 +9664,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Нестле",
-    "image": ""
+    "image": "assets/products/844-bat-lain-90g-2-1-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://torba.zakaz.ua/uk/products/batonchik-lain-90g--07613030731713/",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/9ddf551318d2456ea0aa0a98f7aa12b1/1763563996-s350x350.jpg",
+    "imageSourceDomain": "torba.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 845,
@@ -7420,7 +9677,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Нестле",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 846,
@@ -7428,7 +9687,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Нестле",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 847,
@@ -7436,7 +9697,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Нестле",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 848,
@@ -7444,7 +9707,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Нестле",
-    "image": ""
+    "image": "assets/products/848-vafli-artek-71g-klasichni-1-45.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.rukavychka.ua/vafli-artek-klasichnij-71g-svitoch-0502020472",
+    "imageSourceImageUrl": "https://market.rukavychka.ua/image/catalog/products/0502020472/0502020472.jpg",
+    "imageSourceDomain": "market.rukavychka.ua",
+    "imageStatus": "found"
   },
   {
     "id": 849,
@@ -7452,7 +9720,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Нестле",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 850,
@@ -7460,7 +9730,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Локшина швидкого приготування",
     "manufacturer": "Мівіна",
-    "image": ""
+    "image": "assets/products/850-mivina-vermishel-sh-p-60g-kurka-1-72.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/mivina-vermishel-kuryacha-60g-nabor-3-plus1-sht-m-up",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2495160",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 851,
@@ -7468,7 +9743,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Локшина швидкого приготування",
     "manufacturer": "Мівіна",
-    "image": ""
+    "image": "assets/products/851-mivina-pr-va-160g-kurka-1-26.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/priprava-mivina-so-vkusom-kuricy-160-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2630477",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 852,
@@ -7476,7 +9756,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Локшина швидкого приготування",
     "manufacturer": "Мівіна",
-    "image": ""
+    "image": "assets/products/852-mivina-pr-va-80g-gribna-1-60.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/Priprava-mivina-gribnaya-80g.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 853,
@@ -7484,7 +9769,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Локшина швидкого приготування",
     "manufacturer": "Мівіна",
-    "image": ""
+    "image": "assets/products/853-mivina-pr-va-80g-kurka-1-60.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/priprava-mivina-so-vkusom-kuricy-80-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2630647",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 854,
@@ -7492,7 +9782,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Локшина швидкого приготування",
     "manufacturer": "Мівіна",
-    "image": ""
+    "image": "assets/products/854-mivina-pr-va-80g-m-iasna-1-60.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/priprava-myasnaya-80-g-mivina.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/55/25/1529125_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 855,
@@ -7500,7 +9795,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Локшина швидкого приготування",
     "manufacturer": "Мівіна",
-    "image": ""
+    "image": "assets/products/855-mivina-piure-kart-37g-vershki-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prodbaza-opt.ua/pyure-kartop-shvid-prigot-mivina-smak-vershki-37g/bakaliya-zagalna/bakaliya/kartoplyane-pyure",
+    "imageSourceImageUrl": "https://prodbaza-opt.ua/image/cache/pb-v1/catalog/also/liza%207/1mivina/%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202024-10-07%20%D0%B2%2011.27.53-406x500-q90.webp",
+    "imageSourceDomain": "prodbaza-opt.ua",
+    "imageStatus": "found"
   },
   {
     "id": 856,
@@ -7508,7 +9808,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Локшина швидкого приготування",
     "manufacturer": "Мівіна",
-    "image": ""
+    "image": "assets/products/856-mivina-piure-kart-37g-kurka-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/pyure-mivina-shvidkogo-prigotuvannya-zi-smakom-kurki-kartoplyane-37-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2645793",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 857,
@@ -7516,7 +9821,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Мівіна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 858,
@@ -7524,7 +9831,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Торчин",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 859,
@@ -7532,7 +9841,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Торчин",
-    "image": ""
+    "image": "assets/products/859-zapravka-dlia-borshcha-torchin-buriak-doi-pak-22.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/zapravka-220-g-torcin-burakovo-tomatna-dpak",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/65623/catalog_product_main_65623.png",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 860,
@@ -7540,7 +9854,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Торчин",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 861,
@@ -7548,7 +9864,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Торчин",
-    "image": ""
+    "image": "assets/products/861-ketchup-torchin-chili-d-p-250g-1-40.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.torchyn.ua/products/chyli",
+    "imageSourceImageUrl": "https://www.torchyn.ua/sites/default/files/2023-06/4820001316087_%20Ketchup%20250g_Chili_front.png",
+    "imageSourceDomain": "www.torchyn.ua",
+    "imageStatus": "found"
   },
   {
     "id": 862,
@@ -7556,7 +9877,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Торчин",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 863,
@@ -7564,7 +9887,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Торчин",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 864,
@@ -7572,7 +9897,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Торчин",
-    "image": ""
+    "image": "assets/products/864-priprava-torchin-10-ovochiv-60g-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/priprava-universalnaya-10-ovoschey-60-g-torchin.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/55/26/1529126_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 865,
@@ -7580,7 +9910,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Торчин",
-    "image": ""
+    "image": "assets/products/865-sous-soievii-torchin-klasichnii-190g-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.torchyn.ua/products/klasychnyi-smak",
+    "imageSourceImageUrl": "https://www.torchyn.ua/sites/default/files/2026-06/Toechyn-SoySauce-classic-1_0.png",
+    "imageSourceDomain": "www.torchyn.ua",
+    "imageStatus": "found"
   },
   {
     "id": 866,
@@ -7718,7 +10053,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Жувальна гумка",
     "manufacturer": "Орбіт",
-    "image": ""
+    "image": "assets/products/879-airveis-miata-14g-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/zuvalna-gumka-14-g-wrigleys-orbit-white-osvizauca-mata",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/70275/catalog_product_main_70275.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 880,
@@ -7726,7 +10066,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Жувальна гумка",
     "manufacturer": "Орбіт",
-    "image": ""
+    "image": "assets/products/880-orbit-vait-klasik-14g-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/uk/products/gumka-orbit-14g--metro00000040099484/",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/86faa1912f4d4805a1dbd46bdff234b8/1729767730-s350x350.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 881,
@@ -7734,7 +10079,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Жувальна гумка",
     "manufacturer": "Орбіт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 882,
@@ -7742,7 +10089,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Жувальна гумка",
     "manufacturer": "Орбіт",
-    "image": ""
+    "image": "assets/products/882-orbit-vinterfresh-14g-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.rukavychka.ua/zhg-vinterfresh-14g-orbit-0513000123",
+    "imageSourceImageUrl": "https://market.rukavychka.ua/image/catalog/products/0513000123/0513000123.jpg",
+    "imageSourceDomain": "market.rukavychka.ua",
+    "imageStatus": "found"
   },
   {
     "id": 883,
@@ -7750,7 +10102,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Жувальна гумка",
     "manufacturer": "Орбіт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 884,
@@ -7758,7 +10112,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Жувальна гумка",
     "manufacturer": "Орбіт",
-    "image": ""
+    "image": "assets/products/884-orbit-ekstra-bablmint-14g-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://filizhanka.com/ua/products/orbit-bablmint-14g-58789.html",
+    "imageSourceImageUrl": "https://filizhanka.com/images/products/products/zobragennya-viber-2026-04-21-14-28-21-172.jpg",
+    "imageSourceDomain": "filizhanka.com",
+    "imageStatus": "found"
   },
   {
     "id": 885,
@@ -7766,7 +10125,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Жувальна гумка",
     "manufacturer": "Орбіт",
-    "image": ""
+    "image": "assets/products/885-orbit-ekstra-m-iata-14g-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tabletki.ua/uk/Orbit/1038302/",
+    "imageSourceImageUrl": "https://root.cdntbl.com/img/goods/13b6029d-72b5-11eb-bac6-0050569aacb6/1/img_0.webp?v=AAAAABHo3P0",
+    "imageSourceDomain": "tabletki.ua",
+    "imageStatus": "found"
   },
   {
     "id": 886,
@@ -7774,7 +10138,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Жувальна гумка",
     "manufacturer": "Орбіт",
-    "image": ""
+    "image": "assets/products/886-orbit-ekstra-peipermint-14g-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tabletki.ua/uk/Orbit/1038302/",
+    "imageSourceImageUrl": "https://root.cdntbl.com/img/goods/13b6029d-72b5-11eb-bac6-0050569aacb6/1/img_0.webp?v=AAAAABHo3P0",
+    "imageSourceDomain": "tabletki.ua",
+    "imageStatus": "found"
   },
   {
     "id": 887,
@@ -7782,7 +10151,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Жувальна гумка",
     "manufacturer": "Орбіт",
-    "image": ""
+    "image": "assets/products/887-orbit-ekstra-polunitsia-14g-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tabletki.ua/uk/Orbit/1034782/",
+    "imageSourceImageUrl": "https://root.cdntbl.com/img/goods/13b0b2ca-3614-11eb-bac2-0050569aacb6/1/img_0.webp?v=AAAAABJHjUU",
+    "imageSourceDomain": "tabletki.ua",
+    "imageStatus": "found"
   },
   {
     "id": 888,
@@ -7790,7 +10164,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Жувальна гумка",
     "manufacturer": "Орбіт",
-    "image": ""
+    "image": "assets/products/888-orbit-kavun-14g-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/zuvalna-gumka-14g-wrigleys-orbit-sokovitij-kavun",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/70291/catalog_product_main_70291.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 889,
@@ -7798,7 +10177,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Жувальна гумка",
     "manufacturer": "Орбіт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 890,
@@ -7806,7 +10187,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Жувальна гумка",
     "manufacturer": "Орбіт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 891,
@@ -7814,7 +10197,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Жувальна гумка",
     "manufacturer": "Орбіт",
-    "image": ""
+    "image": "assets/products/891-orbit-solodka-m-iata-14g-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/zuvalna-gumka-14g-wrigleys-orbit-solodka-mata",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/70331/catalog_product_main_70331.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 892,
@@ -7822,7 +10210,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Жувальна гумка",
     "manufacturer": "Орбіт",
-    "image": ""
+    "image": "assets/products/892-orbit-fruktovii-kokteil-14g-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/uk/products/zhuvalna-gumka-orbit-14g--metro00000042070429/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/3b2ae8dc8658458b8a414d57cca5c369/1772448552-s350x350.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 893,
@@ -7830,7 +10223,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Жувальна гумка",
     "manufacturer": "Орбіт",
-    "image": ""
+    "image": "assets/products/893-orbit-iabluko-14g-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tabletki.ua/uk/Orbit/1034875/",
+    "imageSourceImageUrl": "https://root.cdntbl.com/img/goods/40233fd9-3862-11eb-bac2-0050569aacb6/1/img_0.webp?v=AAAAABJHkK4",
+    "imageSourceDomain": "tabletki.ua",
+    "imageStatus": "found"
   },
   {
     "id": 894,
@@ -7858,7 +10256,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Форми для випічки",
     "manufacturer": "ЛЮБ",
-    "image": ""
+    "image": "assets/products/896-liub-paperovi-formi-dlia-vipichki-assorti-100g-7.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://lubystok.shop/product/yu--paperovi-formy-dlia-vypichky-100h-rozmir-70-85-250sht-dlia-praisiv",
+    "imageSourceImageUrl": "https://lubystok.shop/uploads/images/products/original/image_d7a222c8-a711-11ea-81fd-002590ebb0db.jpg",
+    "imageSourceDomain": "lubystok.shop",
+    "imageStatus": "found"
   },
   {
     "id": 897,
@@ -7866,7 +10269,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Форми для випічки",
     "manufacturer": "ЛЮБ",
-    "image": ""
+    "image": "assets/products/897-liub-paperovi-formi-dlia-vipichki-assorti-200g-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://lubystok.shop/product/yu--paperovi-formy-dlia-vypichky-200h-rozmir-90-85-200sht-dlia-praisiv",
+    "imageSourceImageUrl": "https://lubystok.shop/uploads/images/products/original/image_1c4c4fde-a712-11ea-81fd-002590ebb0db.jpg",
+    "imageSourceDomain": "lubystok.shop",
+    "imageStatus": "found"
   },
   {
     "id": 898,
@@ -7874,7 +10282,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Форми для випічки",
     "manufacturer": "ЛЮБ",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 899,
@@ -7882,7 +10292,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Форми для випічки",
     "manufacturer": "ЛЮБ",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 900,
@@ -7890,7 +10302,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "ЛЮБ",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 901,
@@ -7898,7 +10312,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "ЛЮБ",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 902,
@@ -7906,7 +10322,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "ЛЮБ",
-    "image": ""
+    "image": "assets/products/902-liub-posipka-miks-palichka-5g-25-400.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p2105646584-posypka-kruglaya-prozrachnaya.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 903,
@@ -7914,7 +10335,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "ЛЮБ",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 904,
@@ -7922,7 +10345,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "ЛЮБ",
-    "image": ""
+    "image": "assets/products/904-liub-posipka-stik-4sht-no-1-perlamutro.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://do-smaku.com.ua/kondyterski-posypky/posypka-stik-4v1-perlamutrova-dobryk-24g/",
+    "imageSourceImageUrl": "https://do-smaku.com.ua/wp-content/uploads/2020/01/posypka-stik-4v1-perlamutrova-dobryk-24g.jpg",
+    "imageSourceDomain": "do-smaku.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 905,
@@ -7930,7 +10358,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Прикраси та декор до Великодня",
     "manufacturer": "ЛЮБ",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 906,
@@ -7938,7 +10368,12 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Прикраси та декор до Великодня",
     "manufacturer": "ЛЮБ",
-    "image": ""
+    "image": "assets/products/906-liub-prikrasa-malenki-bedriki.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://zelena.ua/ua/prazdnichnyj-dekor/pashalnyj-dekor.html",
+    "imageSourceImageUrl": "https://zelena.ua/img/front/zelena_bf_cover.png",
+    "imageSourceDomain": "zelena.ua",
+    "imageStatus": "found"
   },
   {
     "id": 907,
@@ -7946,7 +10381,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Прикраси та декор до Великодня",
     "manufacturer": "ЛЮБ",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 908,
@@ -7954,7 +10391,12 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Прикраси та декор до Великодня",
     "manufacturer": "ЛЮБ",
-    "image": ""
+    "image": "assets/products/908-liub-prikrasa-soniachnii-lug.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://zelena.ua/ua/prazdnichnyj-dekor/pashalnyj-dekor.html",
+    "imageSourceImageUrl": "https://zelena.ua/img/front/zelena_bf_cover.png",
+    "imageSourceDomain": "zelena.ua",
+    "imageStatus": "found"
   },
   {
     "id": 909,
@@ -7962,7 +10404,12 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Прикраси та декор до Великодня",
     "manufacturer": "ЛЮБ",
-    "image": ""
+    "image": "assets/products/909-liub-termozbizhka-paskhal-na-assori-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://torbasuper.com.ua/ua/g91250748-vse-dlya-pashi",
+    "imageSourceImageUrl": "https://images.prom.ua/2909202788_w640_h640_vse-dlya-velikodnya.jpg",
+    "imageSourceDomain": "torbasuper.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 910,
@@ -7970,7 +10417,12 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Прикраси та декор до Великодня",
     "manufacturer": "ЛЮБ",
-    "image": ""
+    "image": "assets/products/910-ps-liub-prikrasa-zaichik-z-metelikami-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://lubystok.shop/category/dekor-dlia-kulychei",
+    "imageSourceImageUrl": "https://lubystok.shop/uploads/images/categories/big/image_c66c7157-9673-11ea-81e6-002590ebb0db.jpg",
+    "imageSourceDomain": "lubystok.shop",
+    "imageStatus": "found"
   },
   {
     "id": 911,
@@ -7978,7 +10430,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Прикраси та декор до Великодня",
     "manufacturer": "ЛЮБ",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 912,
@@ -7986,7 +10440,12 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Прикраси та декор до Великодня",
     "manufacturer": "ЛЮБ",
-    "image": ""
+    "image": "assets/products/912-ps-liub-prikrasa-kurchata-v-shkarlupi-21.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://slado.ua/ua/nabir-kurchata-v-shkarlupi",
+    "imageSourceImageUrl": "https://slado.ua/image/cache/catalog/external/image_55d7dc50-ad3b-11ed-a66f-000c2938a7af-500x500.jpg",
+    "imageSourceDomain": "slado.ua",
+    "imageStatus": "found"
   },
   {
     "id": 913,
@@ -7994,7 +10453,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Прикраси та декор до Великодня",
     "manufacturer": "ЛЮБ",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 914,
@@ -8002,7 +10463,12 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Прикраси та декор до Великодня",
     "manufacturer": "ЛЮБ",
-    "image": ""
+    "image": "assets/products/914-ps-liub-prikrasa-fialka-z-posipkoiu-28.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://lubystok.shop/category/dekor-dlia-kulychei",
+    "imageSourceImageUrl": "https://lubystok.shop/uploads/images/categories/big/image_c66c7157-9673-11ea-81e6-002590ebb0db.jpg",
+    "imageSourceDomain": "lubystok.shop",
+    "imageStatus": "found"
   },
   {
     "id": 915,
@@ -8010,7 +10476,12 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Прикраси та декор до Великодня",
     "manufacturer": "ЛЮБ",
-    "image": ""
+    "image": "assets/products/915-ps-liub-prikrasa-khv-z-kvitami-ta-posipkoiu-28.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://lubystok.shop/category/dekor-dlia-kulychei",
+    "imageSourceImageUrl": "https://lubystok.shop/uploads/images/categories/big/image_c66c7157-9673-11ea-81e6-002590ebb0db.jpg",
+    "imageSourceDomain": "lubystok.shop",
+    "imageStatus": "found"
   },
   {
     "id": 916,
@@ -8018,7 +10489,9 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Прикраси та декор до Великодня",
     "manufacturer": "ЛЮБ",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 917,
@@ -8026,7 +10499,12 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Прикраси та декор до Великодня",
     "manufacturer": "ЛЮБ",
-    "image": ""
+    "image": "assets/products/917-ps-liub-prikrasa-iangoliatko-z-posipkoiu-28.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://olve.ua/product/yalynkova-prykrasa-yanholiatko-sribliasta/",
+    "imageSourceImageUrl": "https://olve.ua/wp-content/uploads/2026/02/yangol-silver.webp",
+    "imageSourceDomain": "olve.ua",
+    "imageStatus": "found"
   },
   {
     "id": 918,
@@ -8034,7 +10512,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "assets/products/918-pr-va-ideliia-12-ovochiv-ta-trav-60g-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/priprava-60-g-idelia-12-ovociv-ta-trav-universalna-zi-smakom-ovociv-v-granulah-mup",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/87623/catalog_product_main_87623.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 919,
@@ -8042,7 +10525,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "assets/products/919-vermishel-roltik-zi-smakom-kurki-60g-104.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/vermishel-reeva-zi-smakom-gostroyi-kurki-60-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2633060",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 920,
@@ -8050,7 +10538,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Локшина швидкого приготування",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "assets/products/920-riva-v-l-gribi-75g-tarilka-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/ru/product/loksina-75-g-reeva-svidkogo-prigotuvanna-zi-smakom-gribiv-pst",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/86727/catalog_product_main_86727.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 921,
@@ -8058,7 +10551,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Локшина швидкого приготування",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "assets/products/921-riva-v-l-kurka-75g-tarilka-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/lapsha-reeva-yaichnaya-bystrogo-prigotovleniya-so-vkusom-kuritsy-chasha-75-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2633467",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 922,
@@ -8066,7 +10564,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Локшина швидкого приготування",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "assets/products/922-riva-v-l-svinina-75g-tarilka-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p2616306402-lapsha-bystrogo-prigotovleniya.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6657488020_w700_h500_lapsha-bystrogo-prigotovleniya.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 923,
@@ -8074,7 +10577,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Локшина швидкого приготування",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "assets/products/923-riva-v-l-ialovichina-75g-tarilka-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-loksina-svidkogo-prigotuvanna-reeva-75-g-alovicina-965881-1f160eff-d364-68cc-8015-c938a4df81d6.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/4d/e2/6e/4de26e5e-6957-4556-9b92-ce4fa139917f.jpg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 924,
@@ -8082,7 +10590,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 925,
@@ -8090,7 +10600,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "assets/products/925-riva-vermishel-sh-p-60g-gribi-1-60.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/vermisel-60-g-reeva-svidkogo-prigotuvanna-zi-smakom-gribiv-mup",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/36167/catalog_product_main_36167.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 926,
@@ -8098,7 +10613,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "assets/products/926-riva-vermishel-sh-p-60g-kurka-1-60.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/vermishel-reeva-zi-smakom-gostroyi-kurki-60-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2633060",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 927,
@@ -8106,7 +10626,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "assets/products/927-riva-vermishel-sh-p-60g-kurka-gostra-1-60.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/vermishel-reeva-zi-smakom-gostroyi-kurki-60-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2633060",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 928,
@@ -8114,7 +10639,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "assets/products/928-riva-vermishel-sh-p-60g-sir-ta-bekon-1-60.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/vermishel-reeva-shvydkoho-pryhotuvannia-zi-smakom-syru-ta-bekonu-60-h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/bf/37/9486135_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 929,
@@ -8122,7 +10652,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "assets/products/929-riva-krem-sup-gribnii-krutoni-15-5g-1-28.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-krem-sup-reeva-z-krutonami-gribnij-15-5-g-965907-1f11bd0b-1502-6d56-8a8c-abef03662323.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/7e/b3/22/7eb32263-bed6-4169-8fc5-c7e1b74ad452.jpg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 930,
@@ -8130,7 +10665,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "assets/products/930-riva-krem-sup-kurka-krutoni-17g-1-28.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/krem-sup-17-g-reeva-kuracij-z-krutonami-mup",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/37405/catalog_product_main_37405.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 931,
@@ -8138,7 +10678,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 932,
@@ -8146,7 +10688,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "assets/products/932-riva-lokshina-kurka-85g-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/ru/product/loksina-85-g-reeva-svidkogo-prigotuvanna-zi-smakom-kurki-mup",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/86695/catalog_product_main_86695.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 933,
@@ -8154,7 +10701,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "assets/products/933-riva-lokshina-smazhena-kurka-85g-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/ru/product/loksina-85-g-reeva-svidkogo-prigotuvanna-zi-smakom-kurki-mup",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/86695/catalog_product_main_86695.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 934,
@@ -8162,7 +10714,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Макарони",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 935,
@@ -8170,7 +10724,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 936,
@@ -8178,7 +10734,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "assets/products/936-riva-pr-va-150g-kurka-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.spar.ua/lutsk_shop/product/523567-priprava-reeva-150g-universalna-kurka",
+    "imageSourceImageUrl": "https://shop.spar.ua/nk/images/email/2017-12-27-spar-43.jpg",
+    "imageSourceDomain": "shop.spar.ua",
+    "imageStatus": "found"
   },
   {
     "id": 937,
@@ -8186,7 +10747,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "assets/products/937-riva-pr-va-80g-gribna-1-25.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/priprava-reeva-universalnaya-gribnaya-80g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2633596",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 938,
@@ -8194,7 +10760,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 939,
@@ -8202,7 +10770,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 940,
@@ -8210,7 +10780,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Картопляне пюре",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "assets/products/940-riva-piure-paket-40g-bilii-grib-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://novus.zakaz.ua/uk/products/piure-kartopliane-reeva-40g-ukrayina--04820179259704/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/d3a2f3519aed4c8facace742da5185ac/1745320531-s350x350.jpg",
+    "imageSourceDomain": "novus.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 941,
@@ -8218,7 +10793,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Картопляне пюре",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 942,
@@ -8226,7 +10803,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Картопляне пюре",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 943,
@@ -8234,7 +10813,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Картопляне пюре",
     "manufacturer": "Ріва",
-    "image": ""
+    "image": "assets/products/943-riva-piure-paket-40g-ialovichina-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/piure-kartopliane-reeva-yalovychyna-40-h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/bf/6b/9486187_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 944,
@@ -8242,7 +10826,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/944-vaf-tsukerki-slivki-lenivki-1kg.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://roshen.in.ua/tsukerki-vafelni-slivki-lenivki/",
+    "imageSourceImageUrl": "https://roshen.in.ua/image/cache/catalog/foto%20new/54_LAZY%20COW%20(WAFERS)%20RU-500x500.png",
+    "imageSourceDomain": "roshen.in.ua",
+    "imageStatus": "found"
   },
   {
     "id": 945,
@@ -8250,7 +10839,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 946,
@@ -8258,7 +10849,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Батончики",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/946-vafel-ni-batonchiki-roshetto-penat-34g-1-25-200.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/vafli-34-g-rosen-roshetto-dark-glazurovani-sokoladnou-glazuru",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/11419/catalog_product_main_11419.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 947,
@@ -8266,7 +10862,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/947-vafel-ni-trubochki-konafetto-gorikhova-nachinka-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/vafelni-trubocki-156g-rosen-konafetto-milk",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/3506/catalog_product_main_3506.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 948,
@@ -8274,7 +10875,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 949,
@@ -8282,7 +10885,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 950,
@@ -8290,7 +10895,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 951,
@@ -8298,7 +10905,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/951-vafli-glazurovani-leniva-korivka-1kg-roshen.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://greenfield.com.ua/ua/p2066237137-konfety-vafelnye-lenivaya.html",
+    "imageSourceImageUrl": "https://images.prom.ua/5276556338_w640_h640_konfety-vafelnye-lenivaya.jpg",
+    "imageSourceDomain": "greenfield.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 952,
@@ -8306,7 +10918,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 953,
@@ -8314,7 +10928,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/953-vafli-roshen-vafers-72g-moloko-1-22.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/vafli-roshen-wafers-moloko-72-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2587637",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 954,
@@ -8322,7 +10941,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/954-galaretka-roshen-tsukerki-1kg-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/cukerki-rosen-galaretka",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/3059/catalog_product_main_3059.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 955,
@@ -8330,7 +10954,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/955-dzhelli-tsukerki-1kg-1-10.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://roshen.in.ua/zheleyni-tsukerki-dzhelli/",
+    "imageSourceImageUrl": "https://roshen.in.ua/image/cache/catalog/5_Jelly-All%20EN-500x500.png",
+    "imageSourceDomain": "roshen.in.ua",
+    "imageStatus": "found"
   },
   {
     "id": 956,
@@ -8338,7 +10967,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 957,
@@ -8346,7 +10977,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 958,
@@ -8354,7 +10987,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/958-iris-toffi-iumis-roshen-1kg-1-7.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/m2872441340119760230-tsukerki-roshen-toffi.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7556643721_w700_h500_tsukerki-roshen-toffi.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 959,
@@ -8362,7 +11000,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/959-k-l-barbaris-karamel-kino-roshen-1kg-1-8.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/m7452373542579873994-karamel-karamelkino-barbaris.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7337309190_w700_h500_karamel-barbaris-roshen.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 960,
@@ -8370,7 +11013,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/960-k-l-beri-1-8.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/tsukerki-roshen-beri-karamel-z-nachinkoyu-vagova",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2645553",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 961,
@@ -8378,7 +11026,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 962,
@@ -8386,7 +11036,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 963,
@@ -8394,7 +11046,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/963-k-l-diushes-roshen-1kg-1-8.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://roshen.in.ua/karamel-karamelkino-dyushes/",
+    "imageSourceImageUrl": "https://roshen.in.ua/image/cache/catalog/foto%20new/11_KARAMELKINO%20DUCHESS%20PEAR_11-500x500.png",
+    "imageSourceDomain": "roshen.in.ua",
+    "imageStatus": "found"
   },
   {
     "id": 964,
@@ -8402,7 +11059,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/964-k-l-evkalipt-mentol-1kg-1-8.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://roshen.in.ua/karamel-roshen-evkalipt-mentol/",
+    "imageSourceImageUrl": "https://roshen.in.ua/image/cache/catalog/foto%20new/16_ROSHEN_EUCALYPTUS_MENTHOL_16-500x500.png",
+    "imageSourceDomain": "roshen.in.ua",
+    "imageStatus": "found"
   },
   {
     "id": 965,
@@ -8410,7 +11072,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 966,
@@ -8418,7 +11082,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 967,
@@ -8426,7 +11092,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Кава",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/967-k-l-kofelike-1kg-1-7.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://eko.zakaz.ua/uk/products/tsukerka-roshen-ukrayina--ekomarket00000000676383/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/39dbc3ed80a74c11b783ec943a570d41/1773737308-s350x350.jpg",
+    "imageSourceDomain": "eko.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 968,
@@ -8434,7 +11105,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/968-k-l-minteks-lemon-1kg-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1856274201-konfety-roshen-minteks.html",
+    "imageSourceImageUrl": "https://images.prom.ua/4554698666_w700_h500_konfety-roshen-minteks.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 969,
@@ -8442,7 +11118,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/969-k-l-minteks-lisova-iagoda-1kg-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/m2884251577258880891-tsukerki-roshen-mintex.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6718707347_w700_h500_tsukerki-roshen-mintex.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 970,
@@ -8450,7 +11131,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 971,
@@ -8458,7 +11141,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 972,
@@ -8466,7 +11151,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/972-k-l-rachki-roshen-1kg-1-7.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://roshen.in.ua/karamel-rachky-roshen-1kg/",
+    "imageSourceImageUrl": "https://roshen.in.ua/image/cache/catalog/foto%20new/41_CRABS-500x500.png",
+    "imageSourceDomain": "roshen.in.ua",
+    "imageStatus": "found"
   },
   {
     "id": 973,
@@ -8474,7 +11164,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/973-k-l-roshen-yogurtini-1kg-1-8.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://roshen.in.ua/karamel-yogurtini-roshen-1kg/",
+    "imageSourceImageUrl": "https://roshen.in.ua/image/cache/catalog/foto%20new/44_Yogurtini_group_44-500x500.png",
+    "imageSourceDomain": "roshen.in.ua",
+    "imageStatus": "found"
   },
   {
     "id": 974,
@@ -8482,7 +11177,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/974-k-l-roshen-batter-milk-1kg-1-8.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://roshen.in.ua/karamel-butter-milk-roshen-1kg/",
+    "imageSourceImageUrl": "https://roshen.in.ua/image/cache/catalog/foto%20new/21_Butter-Milk_21-500x500.png",
+    "imageSourceDomain": "roshen.in.ua",
+    "imageStatus": "found"
   },
   {
     "id": 975,
@@ -8490,7 +11190,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/975-k-l-tsitrusovii-miks-1kg-1-7.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://roshen.in.ua/karamel-tsitrusoviy-miks/",
+    "imageSourceImageUrl": "https://roshen.in.ua/image/cache/catalog/foto%20new/15_BONBONITA%20CITRUS%20MIX-500x500.png",
+    "imageSourceDomain": "roshen.in.ua",
+    "imageStatus": "found"
   },
   {
     "id": 976,
@@ -8498,7 +11203,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 977,
@@ -8516,7 +11223,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 979,
@@ -8524,7 +11233,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 980,
@@ -8532,7 +11243,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Лолліпопс",
-    "image": ""
+    "image": "assets/products/980-lollipops-gum-kola-0-92kg-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/karamel-kola-lollipops-gum-roshen-mu-920g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2612116",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 981,
@@ -8540,7 +11256,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Лолліпопс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 982,
@@ -8548,7 +11266,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Лолліпопс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 983,
@@ -8556,7 +11276,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Лолліпопс",
-    "image": ""
+    "image": "assets/products/983-lollipops-z-koktel-nimi-smakami-0-92kg-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/karamel-roshen-lollipops-z-koktelnymy-smakamy-920-h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/a5/43/6792515_2.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 984,
@@ -8564,7 +11289,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Мрія",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 985,
@@ -8572,7 +11299,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Мрія",
-    "image": ""
+    "image": "assets/products/985-mriia-vanil-nii-tsukor-10g-1-58.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.ukr.coffee/vanilniy-tsukor-10-g/",
+    "imageSourceImageUrl": "https://shop.ukr.coffee/content/images/19/1024x1024l80mc0/vanilniy-tsukor-10-g-37570236630797.png",
+    "imageSourceDomain": "shop.ukr.coffee",
+    "imageStatus": "found"
   },
   {
     "id": 986,
@@ -8580,7 +11312,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Мрія",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 987,
@@ -8588,7 +11322,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Кисіль, пудинги, желе",
     "manufacturer": "Мрія",
-    "image": ""
+    "image": "assets/products/987-mriia-zhele-ananas-78g-1-56.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://natole.com.ua/zhele-ananas-78-h-mriia/",
+    "imageSourceImageUrl": "https://natole.com.ua/content/images/13/1024x1280l80mc10/zhele-ananas-78-h-mriia-49810818225325.jpg",
+    "imageSourceDomain": "natole.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 988,
@@ -8596,7 +11335,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Кисіль, пудинги, желе",
     "manufacturer": "Мрія",
-    "image": ""
+    "image": "assets/products/988-mriia-zhele-apel-sin-78g-1-56.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://natole.com.ua/zhele-apelsyn-78-h-mriia/3010/",
+    "imageSourceImageUrl": "https://natole.com.ua/content/images/11/1024x1280l80mc10/zhele-apelsyn-78-h-mriiaid-47261965571656.jpg",
+    "imageSourceDomain": "natole.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 989,
@@ -8604,7 +11348,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Кисіль, пудинги, желе",
     "manufacturer": "Мрія",
-    "image": ""
+    "image": "assets/products/989-mriia-zhele-vishnia-78g-1-56.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fora.ua/product/zhele-mriia-zi-smakom-vyshni-915968",
+    "imageSourceImageUrl": "https://fora.ua/images/fora/shared-new.png?v=2",
+    "imageSourceDomain": "fora.ua",
+    "imageStatus": "found"
   },
   {
     "id": 990,
@@ -8612,7 +11361,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Кисіль, пудинги, желе",
     "manufacturer": "Мрія",
-    "image": ""
+    "image": "assets/products/990-mriia-zhele-ekzotik-78g-1-56.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metr.com.ua/shop/catalog/p/zhele-mriia-ekzotyk-78h-00-00136236",
+    "imageSourceImageUrl": "https://metr.com.ua/1c-images/scraped/12f8ee09-3a64-11f1-b97b-ecb1d78aacf3/web_auto_1786076761921_0.png",
+    "imageSourceDomain": "metr.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 991,
@@ -8620,7 +11374,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Кисіль, пудинги, желе",
     "manufacturer": "Мрія",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 992,
@@ -8628,7 +11384,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Кисіль, пудинги, желе",
     "manufacturer": "Мрія",
-    "image": ""
+    "image": "assets/products/992-mriia-zhele-lisovi-iagodi-78g-1-56.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://klassmarket.ua/zhele-lisovi-yahody-m-u-78h-mriia/",
+    "imageSourceImageUrl": "https://klassmarket.ua/content/images/15/1800x1800l80mc0/87248370276298.png",
+    "imageSourceDomain": "klassmarket.ua",
+    "imageStatus": "found"
   },
   {
     "id": 993,
@@ -8636,7 +11397,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Кисіль, пудинги, желе",
     "manufacturer": "Мрія",
-    "image": ""
+    "image": "assets/products/993-mriia-zhele-polunitsia-78g-1-56.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://natole.com.ua/zhele-polunytsia-78-h-mriia/",
+    "imageSourceImageUrl": "https://natole.com.ua/content/images/16/1024x1280l80mc10/zhele-polunytsia-78-h-mriia-32825817902049.jpg",
+    "imageSourceDomain": "natole.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 994,
@@ -8644,7 +11410,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Мрія",
-    "image": ""
+    "image": "assets/products/994-mriia-kakao-poroshok-22-ekstra-60g-1-26.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://novus.zakaz.ua/uk/products/kakao-mriia-60g-ukrayina--04823077646249/",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/710913a3ad24456187f6b4ad3811897c/1740558157-s350x350.jpg",
+    "imageSourceDomain": "novus.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 995,
@@ -8652,7 +11423,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Мрія",
-    "image": ""
+    "image": "assets/products/995-mriia-kakao-poroshok-80g-1-40.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/kakao-porosok-80g-mria-mup",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/101295/catalog_product_main_101295.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 996,
@@ -8660,7 +11436,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Мрія",
-    "image": ""
+    "image": "assets/products/996-mriia-koritsia-melena-15g-1-38.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/priprava-mriya-koricya-melena-15-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2643702",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 997,
@@ -8668,7 +11449,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Мрія",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 998,
@@ -8676,7 +11459,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Мрія",
-    "image": ""
+    "image": "assets/products/998-mriia-limona-kislota-100g-1-48.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://listex.info/uk/product/limonnaya-kislota-ub-100g-48sht-ua-4820154832960",
+    "imageSourceImageUrl": "https://icf.listex.info/med/3b417e9e-71bc-874e-2771-855e8ceb0448.jpg",
+    "imageSourceDomain": "listex.info",
+    "imageStatus": "found"
   },
   {
     "id": 999,
@@ -8684,7 +11472,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Мрія",
-    "image": ""
+    "image": "assets/products/999-mriia-limona-kislota-170g-velika-1-26.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://listex.info/uk/product/limonna-kislota-ub-170g-ua-4823077653537",
+    "imageSourceImageUrl": "https://icf.listex.info/med/9f6de623-81b0-c022-9c9f-f6e740db7c95.jpg",
+    "imageSourceDomain": "listex.info",
+    "imageStatus": "found"
   },
   {
     "id": 1000,
@@ -8692,7 +11485,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Мрія",
-    "image": ""
+    "image": "assets/products/1000-mriia-paprika-kopchena-melena-20g-1-34.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/priprava-mriya-paprika-kopchena-melena-20-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2643699",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1001,
@@ -8700,7 +11498,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Мрія",
-    "image": ""
+    "image": "assets/products/1001-mriia-paprika-melena-20g-1-34.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/priprava-mriya-paprika-kopchena-melena-20-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2643699",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1002,
@@ -8708,7 +11511,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Мрія",
-    "image": ""
+    "image": "assets/products/1002-mriia-perets-dukhmianii-goroshok-15g-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://rodynna-schedrist.com/perets-mriia-horoshok-dukhmianyi-15-h-30sht./",
+    "imageSourceImageUrl": "https://rodynna-schedrist.com/content/images/23/800x800l80mc0/55912285167783.jpg",
+    "imageSourceDomain": "rodynna-schedrist.com",
+    "imageStatus": "found"
   },
   {
     "id": 1003,
@@ -8716,7 +11524,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Мрія",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1004,
@@ -8724,7 +11534,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Мрія",
-    "image": ""
+    "image": "assets/products/1004-mriia-perets-chornii-goroshok-20g-1-32.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/perets-chernyy-goroshek-tm-mriya-20-g-4820154830140.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/fe/f6/3145462_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1005,
@@ -8732,7 +11547,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Мрія",
-    "image": ""
+    "image": "assets/products/1005-mriia-perets-chornii-melenii-20g-1-38.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/perets-mechta-chernyy-molotyy-20-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/175228",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1006,
@@ -8740,7 +11560,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Мрія",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1007,
@@ -8748,7 +11570,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/1007-pechivo-do-kavi-priazhene-moloko-roshen-185g-1-2.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/pechene-sakharnoe-roshen-k-kofe-toplenoe-moloko-vkf-28-sht-4823077614675-185-g.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/6c/c4/2714820_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1008,
@@ -8756,7 +11583,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1009,
@@ -8764,7 +11593,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Ловіта",
-    "image": ""
+    "image": "assets/products/1009-pechivo-lovita-127g-funduk.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://natole.com.ua/pechyvo-lovita-funduk-127h-roshen/",
+    "imageSourceImageUrl": "https://natole.com.ua/content/images/36/1023x1280l80mc10/54452522-41798432832026.jpg",
+    "imageSourceDomain": "natole.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1010,
@@ -8772,7 +11606,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Ловіта",
-    "image": ""
+    "image": "assets/products/1010-pechivo-lovita-135g-dzhelli-z-klub-nach.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/pechyvo-roshen-lovita-jelly-cookies-z-zheleinoiu-nachynkoiu-135-h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/57/3f/6444863_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1011,
@@ -8780,7 +11619,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Ловіта",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1012,
@@ -8788,7 +11629,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1013,
@@ -8796,7 +11639,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1014,
@@ -8804,7 +11649,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1015,
@@ -8812,7 +11659,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/1015-tsukerki-sparkling-snow-1kg-1-5.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://okvej.com.ua/ua/konfety-sparkling-snow-roshen-1-kh/",
+    "imageSourceImageUrl": "https://okvej.com.ua/content/images/21/1254x1254l80tl10/konfety-sparkling-snow-roshen-1-kh-24183688489089.png",
+    "imageSourceDomain": "okvej.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1016,
@@ -8820,7 +11672,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/1016-tsukerki-bo-ber-1kg-5.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://listex.info/uk/product/konfety-boo-bear-rc-1kg-5pak-ua-4823077649875",
+    "imageSourceImageUrl": "https://icf.listex.info/med/8f5c8b18-361c-25fa-f0aa-c297a2a0eafc.jpg",
+    "imageSourceDomain": "listex.info",
+    "imageStatus": "found"
   },
   {
     "id": 1017,
@@ -8828,7 +11685,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1018,
@@ -8836,7 +11695,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/1018-tsukerki-dzhoni-kroker-peanat-1kg-1-4.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metr.com.ua/shop/catalog/p/tsukerky-roshen-dzhoni-kroker-horikh-1kh-00-00143450",
+    "imageSourceImageUrl": "https://metr.com.ua/icon-1024.png",
+    "imageSourceDomain": "metr.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1019,
@@ -8844,7 +11708,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/1019-tsukerki-dzhoni-kroker-koko-nat-1kg-1-4.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metr.com.ua/shop/catalog/p/tsukerky-roshen-dzhoni-kroker-kokos-1kh-00-00131385",
+    "imageSourceImageUrl": "https://metr.com.ua/1c-images/scraped/9ffafd1a-dfce-11f0-b974-ecb1d78aacf3/web_auto_1785826899197_0.jpg",
+    "imageSourceDomain": "metr.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1020,
@@ -8852,7 +11721,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/1020-tsukerki-dzhoni-kroker-milk-1kg-1-4.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/m2704106839321647734-konfety-roshen-roshen.html",
+    "imageSourceImageUrl": "https://images.prom.ua/4183204981_w700_h500_konfety-roshen-roshen.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1021,
@@ -8860,7 +11734,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/1021-tsukerki-dzhoni-kroker-choko-1kg-1-4.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://roshen.in.ua/tsukerki-johnny-krocker-choco/",
+    "imageSourceImageUrl": "https://roshen.in.ua/image/cache/catalog/foto%20new/7_JOHNNY%20KROCKER%20CHOCO-500x500.png",
+    "imageSourceDomain": "roshen.in.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1022,
@@ -8868,7 +11747,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/1022-tsukerki-krok-z-arakhisovoiu-pastoiu-1kg-1-8.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.sweetsklad.com.ua/product/цукерки-krock-з-арахісовою-пастою-roshen-1кг/",
+    "imageSourceImageUrl": "https://www.sweetsklad.com.ua/wp-content/uploads/2025/01/крокарахіс-884x1000-1-png.avif",
+    "imageSourceDomain": "www.sweetsklad.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1023,
@@ -8876,7 +11760,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/1023-tsukerki-krok-go-z-arakhisom-1kg-1-7.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://roshen.in.ua/cukerky-krock-go-z-arahisom-1kg/",
+    "imageSourceImageUrl": "https://roshen.in.ua/image/cache/catalog/4445545445-500x500.png",
+    "imageSourceDomain": "roshen.in.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1024,
@@ -8884,7 +11773,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/1024-tsukerki-milaksi-1kg-4.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://natole.com.ua/tsukerky-milaksi-roshen-1k/",
+    "imageSourceImageUrl": "https://natole.com.ua/content/images/44/1023x1280l80mc10/52042317613456.jpg",
+    "imageSourceDomain": "natole.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1025,
@@ -8892,7 +11786,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/1025-tsukerki-sorrento-2kg-1-5.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://roshen.in.ua/tsukerki-sorrento-roshen/",
+    "imageSourceImageUrl": "https://roshen.in.ua/image/cache/catalog/foto%20new/sorrento-3775x-500x500.png",
+    "imageSourceDomain": "roshen.in.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1026,
@@ -8900,7 +11799,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/1026-tsukerki-flaksi-kokos-0-5kg-8.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/cukerki-rosen-flaksi-kokos-vagovi",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/103417/catalog_product_main_103417.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 1027,
@@ -8908,7 +11812,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Цикорій і какао",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1028,
@@ -8916,7 +11822,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/1028-chokolateriia-tsukerki-shok-ta-pralinovi-korobka.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/konfety/fs/brend-roshen/upakovka-korobka/",
+    "imageSourceImageUrl": "https://epicentrk.ua/upload/iblock/section_new/5036.png",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1029,
@@ -8924,7 +11835,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/1029-shalena-bdzhilka-fruti-1kg-1-9.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://roshen.in.ua/jelly-candy-bee/",
+    "imageSourceImageUrl": "https://roshen.in.ua/image/cache/catalog/product/84b15f442a2aff10233f8841df03674c-500x500.png",
+    "imageSourceDomain": "roshen.in.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1030,
@@ -8932,7 +11848,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/1030-shok-tsukerki-kara-kum-roshen-1kg-1-7.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.dendipro.com/catalog/tsukerki-roshen-kara-kum-1-kg/",
+    "imageSourceImageUrl": "https://www.dendipro.com/Media/shop-7753-new/%D0%9F%D0%B5%D1%87%D0%B8%D0%B2%D0%BE_%D1%86%D1%83%D0%BA%D0%B5%D1%80%D0%BA%D0%B8/%D0%A6%D1%83%D0%BA%D0%B5%D1%80%D0%BA%D0%B8/10_kara_kum-500x500.png",
+    "imageSourceDomain": "www.dendipro.com",
+    "imageStatus": "found"
   },
   {
     "id": 1031,
@@ -8940,7 +11861,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/1031-shok-tsukerki-ko-ko-choko-white-1kg-1-5.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://roshen.in.ua/tsukerki-ko-ko-choco-white/",
+    "imageSourceImageUrl": "https://roshen.in.ua/image/cache/catalog/foto%20new/20_KO-KO%20CHOCO%20WHITE-500x500.png",
+    "imageSourceDomain": "roshen.in.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1032,
@@ -8948,7 +11874,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/1032-shok-tsukerki-lishchina-1kg-1-6.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://roshen.in.ua/tsukerki-lishchina/",
+    "imageSourceImageUrl": "https://roshen.in.ua/image/cache/catalog/foto%20new/55_lezhina%20UA-500x500.png",
+    "imageSourceDomain": "roshen.in.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1033,
@@ -8956,7 +11887,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/1033-shok-tsukerki-romashka-roshen-1kg-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/uk/products/tsukerka-roshen-1000g-ukrayina--04823077604478/",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/77e20d3973f643b4a5a4e51567ae3989/1767096678-s350x350.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1034,
@@ -8964,7 +11900,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/1034-shok-tsukerki-chervonii-mak-roshen-1kg-1-7.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://roshen.in.ua/chervoniy-mak/",
+    "imageSourceImageUrl": "https://roshen.in.ua/image/cache/catalog/foto%20new/35_krasni_mak2%20(1)_new-500x500.png",
+    "imageSourceDomain": "roshen.in.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1035,
@@ -8972,7 +11913,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Лакмі",
-    "image": ""
+    "image": "assets/products/1035-shokolad-lakmi-85g-mololchnii-poristii-z-molochn.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/ru/product/sokolad-85-g-rosen-lacmi-bubble-crisp-molocnij-poristij-z-molocnou-nacinkou-z-krispi-mup",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/99809/catalog_product_main_99809.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 1036,
@@ -8980,7 +11926,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Лакмі",
-    "image": ""
+    "image": "assets/products/1036-shokolad-lakmi-90g-molochnii-1-22.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fora.ua/product/shokolad-molochnyi-roshen-lacmi-819988",
+    "imageSourceImageUrl": "https://fora.ua/images/fora/shared-new.png?v=2",
+    "imageSourceDomain": "fora.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1037,
@@ -8988,7 +11939,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Лакмі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1038,
@@ -8996,7 +11949,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Лакмі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1039,
@@ -9004,7 +11959,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Лакмі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1040,
@@ -9012,7 +11969,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Лакмі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1041,
@@ -9020,7 +11979,9 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Цикорій і какао",
     "manufacturer": "Лакмі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1042,
@@ -9028,7 +11989,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Лакмі",
-    "image": ""
+    "image": "assets/products/1042-shokolad-lakmi-100g-mololchnii-z-molochnoiu-nach.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/sokolad-100-g-lacmi-molocnij-z-molocnou-nacinkou-karamellu-ta-pecivom-z-kakao",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/53929/catalog_product_main_53929.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 1043,
@@ -9036,7 +12002,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Лакмі",
-    "image": ""
+    "image": "assets/products/1043-shokolad-lakmi-260g-molochnii-1-15.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/molochnyi-shokolad-roshen-lacmi-big-bite-molochnyi-260-h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/32/4f/7418447_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1044,
@@ -9044,7 +12015,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Лакмі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1045,
@@ -9052,7 +12025,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Лакмі",
-    "image": ""
+    "image": "assets/products/1045-shokolad-lakmi-290g-molochnii-z-shokol-gorikhovo.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/sokolad-290-g-lacmi-molocnij-z-sokoladno-gorihovou-nacinkou-ta-pecivom",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/31469/catalog_product_main_31469.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 1046,
@@ -9060,7 +12038,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Цикорій і какао",
     "manufacturer": "Лакмі",
-    "image": ""
+    "image": "assets/products/1046-shokolad-lakmi-295g-z-molochnoiu-ta-shok-nachink.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/sokolad-295g-lacmi-molocnij-z-arahisom-ta-karamelno-arahisovou-nacinkou",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/31465/catalog_product_main_31465.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 1047,
@@ -9068,7 +12051,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Лакмі",
-    "image": ""
+    "image": "assets/products/1047-shokolad-lakmi-295g-molochnii-arakhis-karamel-1-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/sokolad-295g-lacmi-molocnij-z-arahisom-ta-karamelno-arahisovou-nacinkou",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/31465/catalog_product_main_31465.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 1048,
@@ -9076,7 +12064,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Лакмі",
-    "image": ""
+    "image": "assets/products/1048-shokolad-lakmi-mol-z-shokoladnoiu-nach-ta-vaflei.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/shokolad-roshen-lacmi-molochnyj-s-shokoladnoj-nachinkoj-i-vaflej-105g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2596903",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1049,
@@ -9084,7 +12077,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/1049-shokolad-roshen-molochnii-vkf-90g-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://safaritrade.com.ua/product/shokolad-roshen-molochnyj/",
+    "imageSourceImageUrl": "https://safaritrade.com.ua/wp-content/uploads/2020/09/000001053.jpg",
+    "imageSourceDomain": "safaritrade.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1050,
@@ -9092,7 +12090,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1051,
@@ -9100,7 +12100,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/1051-shokolad-roshen-poristii-bilii-karamel-nii-80g-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/sokolad-80g-rosen-bilij-poristij-karamelnij",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/95905/catalog_product_main_95905.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 1052,
@@ -9108,7 +12113,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1053,
@@ -9116,7 +12123,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1054,
@@ -9124,7 +12133,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/1054-shokolad-roshen-poristii-molochnii-80g-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.kopiyochka.ua/catalog/solodoshhi/shokolad-roshen-porystyj-molochnyj-80g/",
+    "imageSourceImageUrl": "https://www.kopiyochka.ua/media/2025/08/133878-2.png",
+    "imageSourceDomain": "www.kopiyochka.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1055,
@@ -9132,7 +12146,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1056,
@@ -9140,7 +12156,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Рошен",
-    "image": ""
+    "image": "assets/products/1056-shokolapki-tsukerki-1kg-1-7.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://konfety-optom.com.ua/ua/p1273298978-konfety-shokolapki-roshen.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7043077276_w640_h640_konfety-shokolapki-1.jpg",
+    "imageSourceDomain": "konfety-optom.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1057,
@@ -9148,7 +12169,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Руна",
-    "image": ""
+    "image": "assets/products/1057-runa-adzhika-abkhaz-ka-212g-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.stopudov.ua/shop/adzhika-runa-abhazka-212g-6-p527",
+    "imageSourceImageUrl": "https://market.stopudov.ua/content/shop/products/527/pr_1634398796-prod-480x480-f4b8.jpg",
+    "imageSourceDomain": "market.stopudov.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1058,
@@ -9156,7 +12182,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Руна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1059,
@@ -9164,7 +12192,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Руна",
-    "image": ""
+    "image": "assets/products/1059-runa-adzhika-po-domashn-omu-485g-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://auchan.ua/ua/adzhika-po-domashnemu-runa-s-b-485g-1271337/",
+    "imageSourceImageUrl": "https://img.auchan.ua/rx/q_90,ofmt_webp/auchan.ua/media/catalog/product/s/r/src.1645176621.sncpsg10.obj.0.1.jpg.oe.jpg.pf.jpg.350nowm.jpg.350x.jpg",
+    "imageSourceDomain": "auchan.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1060,
@@ -9172,7 +12205,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Руна",
-    "image": ""
+    "image": "assets/products/1060-runa-adzhika-po-kavkaz-ki-212g-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prodbaza-opt.ua/adgika-runa-po-kavkazki-212g/bakaliya-zagalna/sousi-spetsiji/sousi",
+    "imageSourceImageUrl": "https://prodbaza-opt.ua/image/cache/pb-v1/catalog/product/sauces/adjika/adzika-po-kavkazki-500x500-q90.webp",
+    "imageSourceDomain": "prodbaza-opt.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1061,
@@ -9180,7 +12218,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Руна",
-    "image": ""
+    "image": "assets/products/1061-runa-girchitsia-dizhons-ka-z-estragonom-210g-1-6.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://runa.ua/ua/dizhonska-z-estragonom/",
+    "imageSourceImageUrl": "https://runa.ua/wp-content/uploads/2017/01/mustard_dijon_294x357_restyle.png",
+    "imageSourceDomain": "runa.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1062,
@@ -9188,7 +12231,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Руна",
-    "image": ""
+    "image": "assets/products/1062-runa-girchitsia-mitsna-210g-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.myimo.com.ua/girchicja-micna-runa-210g.html",
+    "imageSourceImageUrl": "https://shop.myimo.com.ua/media/catalog/product/cache/6517c62f5899ad6aa0ba23ceb3eeff97/c/e/ce274d3a-8ea2-4e9c-9cc4-b886df96d083_1.jpg",
+    "imageSourceDomain": "shop.myimo.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1063,
@@ -9196,7 +12244,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Руна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1064,
@@ -9204,7 +12254,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Руна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1065,
@@ -9212,7 +12264,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Руна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1066,
@@ -9220,7 +12274,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Руна",
-    "image": ""
+    "image": "assets/products/1066-runa-sous-ketcha-485g-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/sous-runa-ketcha-485-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/280748",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1067,
@@ -9228,7 +12287,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Руна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1068,
@@ -9236,7 +12297,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Руна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1069,
@@ -9244,7 +12307,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Руна",
-    "image": ""
+    "image": "assets/products/1069-runa-sous-solodkii-chili-490g-1-12.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://runa.ua/ua/sous-sweet-chilli-1-1/",
+    "imageSourceImageUrl": "https://runa.ua/wp-content/uploads/2021/02/UA_SWEET_chilli_294x357_restyle.png",
+    "imageSourceDomain": "runa.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1070,
@@ -9252,7 +12320,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Руна",
-    "image": ""
+    "image": "assets/products/1070-runa-sous-tomatnii-chili-485g-1-12.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://runa.ua/ua/sous-tomato-chili/",
+    "imageSourceImageUrl": "https://runa.ua/wp-content/uploads/2017/01/UA_tomato_chilli_restyle_294x357.png",
+    "imageSourceDomain": "runa.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1071,
@@ -9260,7 +12333,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Руна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1072,
@@ -9268,7 +12343,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Соуси та кетчупи",
     "manufacturer": "Руна",
-    "image": ""
+    "image": "assets/products/1072-runa-sous-shashlichnii-485g-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/sous-runa-shashlychnyy-485-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/129099",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1073,
@@ -9346,7 +12426,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Сонечко",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1081,
@@ -9354,7 +12436,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Сонечко",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1082,
@@ -9362,7 +12446,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Сонечко",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1083,
@@ -9370,7 +12456,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Сонечко",
-    "image": ""
+    "image": "assets/products/1083-nasinnia-garbuzove-smazhene-100g-pidsolene-1-10-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/Zharenye-semechki-tykvennye.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1084,
@@ -9378,7 +12469,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Сонечко",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1085,
@@ -9386,7 +12479,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Сонечко",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1086,
@@ -9394,7 +12489,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Сонечко",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1087,
@@ -9402,7 +12499,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Сонечко",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1088,
@@ -9410,7 +12509,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Сонечко",
-    "image": ""
+    "image": "assets/products/1088-nasinnia-son-smazhene-vidbirne-75g-krupniashki-p.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fora.ua/product/nasinnia-soniashnyka-semki-s-smazhene-975568",
+    "imageSourceImageUrl": "https://fora.ua/images/fora/shared-new.png?v=2",
+    "imageSourceDomain": "fora.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1089,
@@ -9418,7 +12522,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Сонечко",
-    "image": ""
+    "image": "assets/products/1089-nasinnia-son-smazhene-sonechko-v-dolontsi-200g-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://scorpion.in.ua/sonechko/",
+    "imageSourceImageUrl": "https://scorpion.in.ua/content/images/44/350x263l80mc0/25690016314507.jpg",
+    "imageSourceDomain": "scorpion.in.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1090,
@@ -9426,7 +12535,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Сонечко",
-    "image": ""
+    "image": "assets/products/1090-nasinnia-son-smazhene-sonechko-v-dolontsi-70g-po.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/Semena-solnyshko.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1091,
@@ -9434,7 +12548,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Сонечко",
-    "image": ""
+    "image": "assets/products/1091-nasinnia-son-smazhene-sonechko-v-dolontsi-70g-po.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/Semena-solnyshko.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1092,
@@ -9442,7 +12561,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Сонечко",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1093,
@@ -9450,7 +12571,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Сонечко",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1094,
@@ -9458,7 +12581,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Сонечко",
-    "image": ""
+    "image": "assets/products/1094-iadro-son-smazhene-220g-1-10-40.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/nasinnia-soniashnyka-yadro-smazhene-solone.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/6f/1e/10120990_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1095,
@@ -9466,7 +12594,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Сонечко",
-    "image": ""
+    "image": "assets/products/1095-iadro-son-smazhene-220g-pidsolene-1-10-40.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/nasinnia-soniashnyka-yadro-smazhene-solone.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/6f/1e/10120990_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1096,
@@ -9474,7 +12607,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Сонечко",
-    "image": ""
+    "image": "assets/products/1096-iadro-son-smazhene-sonechko-v-dolontsi-80g-1-10-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://torba.zakaz.ua/uk/products/vishukanii-smak--04820101201467/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/ef333d346a7a42589c592d331ecf2684/1755793587-s350x350.jpg",
+    "imageSourceDomain": "torba.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1097,
@@ -9482,7 +12620,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Флінт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1098,
@@ -9490,7 +12630,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Флінт",
-    "image": ""
+    "image": "assets/products/1098-grinki-zhitn-o-pshenichni-chasnik-90-g.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/hrinky-flint-zhytno-pshenychni-khvyliasti-chasnyk-craft-bread-chips-90-h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/ed/cb/7269835_2.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1099,
@@ -9498,7 +12643,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Флінт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1100,
@@ -9506,7 +12653,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Флінт",
-    "image": ""
+    "image": "assets/products/1100-sukhariki-flint-100gr-pshen-zhit-bekon-1-45.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-suhariki-flint-psenicno-zitni-bekon-100-g-1f19ae4e-5881-6d0c-ae7c-c396248ad46e.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/10/58/98/105898cd-6edc-48f6-a8c0-c9bc9ed7f6e2.jpg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1101,
@@ -9514,7 +12666,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Флінт",
-    "image": ""
+    "image": "assets/products/1101-sukhariki-flint-100gr-pshen-zhit-gribna-patel-ni.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/suhariki-flint-gribna-patelnya-pshenichno-zhitni-100-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2635895",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1102,
@@ -9522,7 +12679,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Флінт",
-    "image": ""
+    "image": "assets/products/1102-sukhariki-flint-100gr-pshen-zhit-krab-1-45.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-suhariki-flint-psenicno-zitni-krab-100-g-1f117ae2-d6e1-6410-8654-01433f6904ed.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/31/0f/74/310f74aa-5527-44e8-b6dc-ef7f23e860d8.jpg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1103,
@@ -9530,7 +12692,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Флінт",
-    "image": ""
+    "image": "assets/products/1103-sukhariki-flint-100gr-pshen-zhit-rul-ka-z-pechi-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/suhariki-flint-rulka-z-pechi-pshenichno-zhitni-100-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2635894",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1104,
@@ -9538,7 +12705,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Флінт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1105,
@@ -9546,7 +12715,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Флінт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1106,
@@ -9554,7 +12725,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Флінт",
-    "image": ""
+    "image": "assets/products/1106-sukhariki-flint-100gr-pshen-zhit-kholodets-z-khr.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-suhariki-flint-psenicno-zitni-holodec-z-hronom-100-g-1f117ae2-d03a-6a26-92f2-01433f6904ed.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/2e/b4/12/2eb41275-03f6-475a-8386-5f96bf9ec11d.jpg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1107,
@@ -9562,7 +12738,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Флінт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1108,
@@ -9570,7 +12748,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Флінт",
-    "image": ""
+    "image": "assets/products/1108-sukhariki-flint-140gr-pshen-zhit-saliami-1-40.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-suhariki-flint-psenicno-zitni-salami-140-g-1f117ae2-d445-6ab2-8369-01433f6904ed.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/60/ca/3a/60ca3aca-6bf0-43c0-8759-1fe0d7456c4a.jpg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1109,
@@ -9578,7 +12761,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Флінт",
-    "image": ""
+    "image": "assets/products/1109-sukhariki-flint-140gr-pshen-zhit-smetana-zelen-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-suhariki-flint-psenicno-zitni-smetana-ta-zelen-140-g-1f117ae2-d1e1-65a0-964a-01433f6904ed.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/60/54/18/60541891-6f51-4fa2-ad6f-a984084df047.png",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1110,
@@ -9586,7 +12774,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Флінт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1111,
@@ -9594,7 +12784,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Флінт",
-    "image": ""
+    "image": "assets/products/1111-sukhariki-flint-60gr-pshen-zhit-bekon-1-65.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://via.com.ua/sukharyky-pshenychno-zhytni-flint-zi-smakom-bekon-60-h",
+    "imageSourceImageUrl": "https://via.com.ua/image/cache/import_files/4f/4fb0c82e-d981-11f0-926c-00027db3a6420-500x450.jpeg",
+    "imageSourceDomain": "via.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1112,
@@ -9602,7 +12797,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Флінт",
-    "image": ""
+    "image": "assets/products/1112-sukhariki-flint-60gr-pshen-zhit-krab-1-75.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-suhariki-flint-psenicno-zitni-krab-60-g-1f117ae2-dc6a-6ea4-bf64-01433f6904ed.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/bc/71/2e/bc712e1c-81c1-45a9-85d7-a49256976fbd.jpg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1113,
@@ -9610,7 +12810,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Флінт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1114,
@@ -9618,7 +12820,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Флінт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1115,
@@ -9626,7 +12830,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Флінт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1116,
@@ -9634,7 +12840,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Флінт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1117,
@@ -9642,7 +12850,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Флінт",
-    "image": ""
+    "image": "assets/products/1117-sukhariki-flint-65-15gr-pshen-zhit-krevetki-sous.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/ru/products/sukhariki-flint-80g--04823127302156/",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/2bcad03bcfac460db855e1b1d527dc1c/1769602903-s350x350.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1118,
@@ -9650,7 +12863,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Лейз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1119,
@@ -9658,7 +12873,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Лейз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1120,
@@ -9666,7 +12883,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Лейз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1121,
@@ -9674,7 +12893,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Лейз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1122,
@@ -9682,7 +12903,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Лейз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1123,
@@ -9690,7 +12913,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Лейз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1124,
@@ -9698,7 +12923,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Лейз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1125,
@@ -9706,7 +12933,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Лейз",
-    "image": ""
+    "image": "assets/products/1125-leiz-chipsi-120g-bekon-1-21.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.spar.ua/uzhhorod/product/193802-chipsi-leyz-bekon-120g",
+    "imageSourceImageUrl": "https://shop.spar.ua/nk/images/email/2017-12-27-spar-43.jpg",
+    "imageSourceDomain": "shop.spar.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1126,
@@ -9714,7 +12946,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Лейз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1127,
@@ -9722,7 +12956,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Лейз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1128,
@@ -9730,7 +12966,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Лейз",
-    "image": ""
+    "image": "assets/products/1128-leiz-chipsi-120g-krab-1-21.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/cipsi-120-g-lays-kartoplani-zi-smakom-krabu",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/119655/catalog_product_main_119655.png",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 1129,
@@ -9738,7 +12979,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Лейз",
-    "image": ""
+    "image": "assets/products/1129-leiz-chipsi-120g-m-iasna-patel-nia-z-gribami-1-2.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/chipsi-kartoplyani-lays-myasna-patelnya-z-gribami-120-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2643981",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1130,
@@ -9746,7 +12992,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Лейз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1131,
@@ -9754,7 +13002,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Лейз",
-    "image": ""
+    "image": "assets/products/1131-leiz-chipsi-120g-rifleni-smetana-ta-tsibulia-1-2.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://listex.info/uk/product/chipsi-kartoplyani-rifleni-zi-smakom-smetani-ta-cibuli-tm-lays-120-g-polscha-ua-4823063125512?setlanguage=ru_ua&setLanguage=UA_UA",
+    "imageSourceImageUrl": "https://icf.listex.info/med/22fed967-d1cf-2bd7-8abd-b62735df29b1.jpg",
+    "imageSourceDomain": "listex.info",
+    "imageStatus": "found"
   },
   {
     "id": 1132,
@@ -9762,7 +13015,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Лейз",
-    "image": ""
+    "image": "assets/products/1132-leiz-chipsi-120g-sir-1-21.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.spar.ua/uzhhorod/product/193812-chipsi-leyz-z-sillyu-120g",
+    "imageSourceImageUrl": "https://shop.spar.ua/nk/images/email/2017-12-27-spar-43.jpg",
+    "imageSourceDomain": "shop.spar.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1133,
@@ -9770,7 +13028,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Лейз",
-    "image": ""
+    "image": "assets/products/1133-leiz-chipsi-120g-smetana-ta-zelen-1-21.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/m-2121711775058442461-chipsy-lejs-lays.html",
+    "imageSourceImageUrl": "https://images.prom.ua/3893151262_w700_h500_chipsy-lejs-lays.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1134,
@@ -9778,7 +13041,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Лейз",
-    "image": ""
+    "image": "assets/products/1134-leiz-chipsi-140g-sil-1-21.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://soctorgcenter.ru/product/77-leyz-140g-rifl-losos-v-slivochnom-s-se-19",
+    "imageSourceImageUrl": "https://soctorgcenter.ru/product/77-leyz-140g-rifl-losos-v-slivochnom-s-se-19/opengraph-image-163sfk?1eeb42e3b03665d4",
+    "imageSourceDomain": "soctorgcenter.ru",
+    "imageStatus": "found"
   },
   {
     "id": 1135,
@@ -9786,7 +13054,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Лейз",
-    "image": ""
+    "image": "assets/products/1135-leiz-chipsi-95g-zi-smakom-kovbasa-chorizo-ta-tsi.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/chipsi-lays-zi-smakom-kovbaski-chorizo-ta-tsibulka-kartoplyani-95-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2655799",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1136,
@@ -9794,7 +13067,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Лейз",
-    "image": ""
+    "image": "assets/products/1136-leiz-chipsi-95g-zi-smakom-lobstera-1-21.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://rodynna-schedrist.com/chipsy-lays-95h-lobster-21sht/",
+    "imageSourceImageUrl": "https://rodynna-schedrist.com/content/images/30/692x820l80mc0/38175403973188.jpg",
+    "imageSourceDomain": "rodynna-schedrist.com",
+    "imageStatus": "found"
   },
   {
     "id": 1137,
@@ -9802,7 +13080,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Лейз",
-    "image": ""
+    "image": "assets/products/1137-leiz-chipsi-95g-zi-smakom-sal-si-1-21.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/ru/product/cipsi-95-g-lays-max-kartoplani-zi-smakom-salsi-mup",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/93723/catalog_product_main_93723.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 1138,
@@ -9810,7 +13093,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Лейз",
-    "image": ""
+    "image": "assets/products/1138-leiz-chipsi-95g-zi-smakom-chili-ta-laimu-strong-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/uk/products/chipsi-leiz-95g-ukrayina--04823063128797/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/2ea36931f8dd4b48ab3ee46e3103b6f7/1777276607-s350x350.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1139,
@@ -9818,7 +13106,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Лейз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1140,
@@ -9826,7 +13116,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Лейз",
-    "image": ""
+    "image": "assets/products/1140-leiz-chipsi-95g-smetana-ta-tsibulia-rifleni-1-21.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/chypsy-lays-kartopliani-smetana-ta-tsybulia-ryfleni-max-95h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/71/f0/10121712_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1141,
@@ -9834,7 +13129,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Люкс",
-    "image": ""
+    "image": "assets/products/1141-chipsi-liuks-rif-125g-lisichki-1-22.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.spar.ua/romny/product/410092-chipsi-lyuks-125g-lisichki-rifleni",
+    "imageSourceImageUrl": "https://shop.spar.ua/nk/images/email/2017-12-27-spar-43.jpg",
+    "imageSourceDomain": "shop.spar.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1142,
@@ -9842,7 +13142,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Люкс",
-    "image": ""
+    "image": "assets/products/1142-chipsy-liuks-71g-krab-1-42.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/uk/products/chipsi-liuks-71g--07622210177247/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/1fa599c395c24ed3b14969ea80c04c70/1679656897-s350x350.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1143,
@@ -9850,7 +13155,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Люкс",
-    "image": ""
+    "image": "assets/products/1143-chipsy-liuks-71g-smetana-luk-1-42.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://listex.info/product/chipsy-lyuks-smetanaluk-71g",
+    "imageSourceImageUrl": "https://icf.listex.info/med/4ec5029f-e75b-6207-7784-9ed7e0290cd1.jpg",
+    "imageSourceDomain": "listex.info",
+    "imageStatus": "found"
   },
   {
     "id": 1144,
@@ -9858,7 +13168,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Люкс",
-    "image": ""
+    "image": "assets/products/1144-chipsi-liuks-170g-krab-1-18.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.spar.ua/slavuta/product/622748-chipsi-lyuks-170g-krab",
+    "imageSourceImageUrl": "https://shop.spar.ua/nk/images/email/2017-12-27-spar-43.jpg",
+    "imageSourceDomain": "shop.spar.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1145,
@@ -9866,7 +13181,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Люкс",
-    "image": ""
+    "image": "assets/products/1145-chipsi-liuks-71g-bekon-1-42.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://rodynna-schedrist.com/chipsy-liuks-71h-bekon42sht/",
+    "imageSourceImageUrl": "https://rodynna-schedrist.com/content/images/40/850x850l80mc0/93736185450421.jpg",
+    "imageSourceDomain": "rodynna-schedrist.com",
+    "imageStatus": "found"
   },
   {
     "id": 1146,
@@ -9874,7 +13194,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Люкс",
-    "image": ""
+    "image": "assets/products/1146-chipsi-liuks-125g-bekon-1-22.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hophey.ua/product/chipsy-lyuks-zi-smakom-bekonu-125g",
+    "imageSourceImageUrl": "https://hophey.ua/upload/iblock/f3b/36e5634w9rln8ir494xtl3y5g7d3fr11/chyps-lyuks-so-vkusom-bekona-125g.jpg",
+    "imageSourceDomain": "hophey.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1147,
@@ -9882,7 +13207,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Люкс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1148,
@@ -9890,7 +13217,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Люкс",
-    "image": ""
+    "image": "assets/products/1148-chipsi-liuks-125g-sir-1-22.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.spar.ua/romny/product/615472-chipsi-lyuks-125g-sir",
+    "imageSourceImageUrl": "https://shop.spar.ua/nk/images/email/2017-12-27-spar-43.jpg",
+    "imageSourceDomain": "shop.spar.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1149,
@@ -9898,7 +13230,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Люкс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1150,
@@ -9906,7 +13240,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Люкс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1151,
@@ -9914,7 +13250,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Люкс",
-    "image": ""
+    "image": "assets/products/1151-chipsi-liuks-133g-miks-sirnikh-smakiv-1-22.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/chipsi-lyuks-sir-133-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2522624",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1152,
@@ -9922,7 +13263,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Люкс",
-    "image": ""
+    "image": "assets/products/1152-chipsi-liuks-133g-paprika-1-22.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/chipsi-lyuks-paprika-133-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2522617",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1153,
@@ -9930,7 +13276,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Люкс",
-    "image": ""
+    "image": "assets/products/1153-chipsi-liuks-rif-125g-lisichki-1-22.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.spar.ua/romny/product/410092-chipsi-lyuks-125g-lisichki-rifleni",
+    "imageSourceImageUrl": "https://shop.spar.ua/nk/images/email/2017-12-27-spar-43.jpg",
+    "imageSourceDomain": "shop.spar.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1154,
@@ -9938,7 +13289,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Люкс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1155,
@@ -9946,7 +13299,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "assets/products/1155-chipsi-chipster-s-100g-smak-borshchu-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://owl-ua.shop/UA41164",
+    "imageSourceImageUrl": "https://owl-ua.shop/media/image/product/965/lg/chipsters-kartoffelchips-borschtsch-100g.jpg",
+    "imageSourceDomain": "owl-ua.shop",
+    "imageStatus": "found"
   },
   {
     "id": 1156,
@@ -9954,7 +13312,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "assets/products/1156-chipsi-chipster-s-110g-vasabi-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/chypsy-chipsters-khvyliasti-zi-smakom-vasabi-110-h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/2f/39/6762297_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1157,
@@ -9962,7 +13325,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1158,
@@ -9970,7 +13335,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "assets/products/1158-chipsi-chipster-s-110g-kovbaski-z-girchitseiu-1-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/ru/product/cipsi-110-g-chipsters-kartoplani-zi-smakom-kovbaski-z-girciceu-mup",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/33783/catalog_product_main_33783.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 1159,
@@ -9978,7 +13348,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "assets/products/1159-chipsi-chipster-s-110g-tomat-spaisi-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/cipsi-110g-flint-chipsters-kartoplani-zi-smakom-tomatu-spajsi",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/2574/catalog_product_main_2574.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 1160,
@@ -9986,7 +13361,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1161,
@@ -9994,7 +13371,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "assets/products/1161-chipsi-chipster-s-120g-krab-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://rostmarket.com.ua/chipsi-zi-smakom-krab-tm-chipster-s-120g.html",
+    "imageSourceImageUrl": "https://rostmarket.com.ua/media/catalog/product/cache/5ad715418e3aa42736f652c8b2364097/5/1/5193128_1.jpg",
+    "imageSourceDomain": "rostmarket.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1162,
@@ -10002,7 +13384,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "assets/products/1162-chipsi-chipster-s-120g-kril-tsia-barbekiu-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ta-da.ua/products/1160821",
+    "imageSourceImageUrl": "https://api.ta-da.net.ua/uploads/goods/4a7a6939-9502-11ee-9383-ac1f6bd8a6e9.png",
+    "imageSourceDomain": "ta-da.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1163,
@@ -10010,7 +13397,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "assets/products/1163-chipsi-chipster-s-120g-m-iaso-gril-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://rodynna-schedrist.com/chipsy-chipsters-120h-miaso-hryl16sht/",
+    "imageSourceImageUrl": "https://rodynna-schedrist.com/content/images/24/850x850l80mc0/70316915372593.jpg",
+    "imageSourceDomain": "rodynna-schedrist.com",
+    "imageStatus": "found"
   },
   {
     "id": 1164,
@@ -10018,7 +13410,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "assets/products/1164-chipsi-chipster-s-120g-sir-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/chipsi-flint-chipster-s-sir-i-cibulyu-120-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2609772",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1165,
@@ -10026,7 +13423,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "assets/products/1165-chipsi-chipster-s-120g-sir-ta-tsibulia-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://rodynna-schedrist.com/chipsy-chipsters-120h-syr-ta-tsybulia16sht/",
+    "imageSourceImageUrl": "https://rodynna-schedrist.com/content/images/27/850x850l80mc0/35154669194378.jpg",
+    "imageSourceDomain": "rodynna-schedrist.com",
+    "imageStatus": "found"
   },
   {
     "id": 1166,
@@ -10034,7 +13436,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "assets/products/1166-chipsi-chipster-s-120g-smetana-zelen-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://rostmarket.com.ua/chipsi-zi-smakom-smetana-i-zelen-tm-chipster-s-120g.html",
+    "imageSourceImageUrl": "https://rostmarket.com.ua/media/catalog/product/cache/5ad715418e3aa42736f652c8b2364097/5/1/5193039_1.jpg",
+    "imageSourceDomain": "rostmarket.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1167,
@@ -10042,7 +13449,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1168,
@@ -10050,7 +13459,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1169,
@@ -10058,7 +13469,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "assets/products/1169-chipsi-chipster-s-130g-chedder-bbq-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://listex.info/uk/product/tm-chipsters-chipsi-kartoplyani-hvilyasti-zi-smakom-chedder-bbq-130g-16sht-ua-4820182748745?setlanguage=ru_ua&setLanguage=UA_UA",
+    "imageSourceImageUrl": "https://icf.listex.info/med/1cf926a9-cd43-8d76-43ab-d52f395febbd.jpg",
+    "imageSourceDomain": "listex.info",
+    "imageStatus": "found"
   },
   {
     "id": 1170,
@@ -10066,7 +13482,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "assets/products/1170-chipsi-chipster-s-150g-krab-1-18.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/uk/products/chipsi-chipsters-150g--04823127313695/",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/a3b86580ab9c4e988c53e64f022758ee/1765561950-s350x350.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1171,
@@ -10074,7 +13495,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1172,
@@ -10082,7 +13505,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "assets/products/1172-chipsi-chipster-s-160g-smetana-ta-tsibulia-1-18.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://listex.info/uk/product/tm-chipsters-chipsi-kartoplyani-zi-smakom-smetana-ta-cibulya-170g-18sht-ua-4823127301708",
+    "imageSourceImageUrl": "https://icf.listex.info/med/7f338ae7-29f4-18db-1fb4-f4ab54c99b4b.jpg",
+    "imageSourceDomain": "listex.info",
+    "imageStatus": "found"
   },
   {
     "id": 1173,
@@ -10090,7 +13518,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1174,
@@ -10098,7 +13528,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "assets/products/1174-chipsi-chipster-s-170g-smetana-ta-tsibulia-1-18.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-cipsi-chipster-s-smetana-ta-cibula-4820182748011-1efcec2b-e196-6ebe-8802-c9abd59e81f7.html",
+    "imageSourceImageUrl": "https://epicentrk.ua/upload/iblock/section_new/6284.png",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1175,
@@ -10106,7 +13541,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "assets/products/1175-chipsi-chipster-s-180g-tekhas-kii-steik-1-18.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://mida.mk.ua/chipsi-kartoplyani-tehaskiy-steyk-chipsters-mu-180g?manufacturer_id=1517",
+    "imageSourceImageUrl": "https://mida.mk.ua/image/catalog/logo_pg.png?v=1",
+    "imageSourceDomain": "mida.mk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1176,
@@ -10114,7 +13554,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "assets/products/1176-chipsi-chipster-s-60g-bekon-1-28.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ribne-chudo.com.ua/ru/p/4415",
+    "imageSourceImageUrl": "https://ribne-chudo.com.ua/photos/4415.jpeg?v=2",
+    "imageSourceDomain": "ribne-chudo.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1177,
@@ -10122,7 +13567,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1178,
@@ -10130,7 +13577,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "assets/products/1178-chipsi-chipster-s-60g-sir-1-28.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.spar.ua/romny/product/223939-chipsi-chipsters-60g-sir",
+    "imageSourceImageUrl": "https://shop.spar.ua/nk/images/email/2017-12-27-spar-43.jpg",
+    "imageSourceDomain": "shop.spar.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1179,
@@ -10138,7 +13590,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "assets/products/1179-chipsi-chipster-s-60g-smetana-ta-tsibulia-1-28.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hohlov.com.ua/product-category/снеки/чіпси-чіпстерс/",
+    "imageSourceImageUrl": "https://hohlov.com.ua/wp-content/uploads/2024/09/banner-1.png",
+    "imageSourceDomain": "hohlov.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1180,
@@ -10146,7 +13603,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "assets/products/1180-chipsi-chipster-s-60g-smetana-zelen-1-28.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.spar.ua/romny/product/223938-chipsi-chipsters-60g-smetana-zelen",
+    "imageSourceImageUrl": "https://shop.spar.ua/nk/images/email/2017-12-27-spar-43.jpg",
+    "imageSourceDomain": "shop.spar.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1181,
@@ -10154,7 +13616,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Чіпси",
     "manufacturer": "Чіпстерз",
-    "image": ""
+    "image": "assets/products/1181-chipsi-chipster-s-88g-z-silliu-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hophey.ua/product/chipsy-kartoplyani-chipsters-z-silluy-88g",
+    "imageSourceImageUrl": "https://hophey.ua/upload/iblock/64c/8ezxpdojsa4ihmm6e8gbhhbydqg19unu/chyps-kartofeln-e-chipsters-s-solyu-88g.jpg",
+    "imageSourceDomain": "hophey.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1182,
@@ -10162,7 +13629,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1183,
@@ -10170,7 +13639,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1184,
@@ -10178,7 +13649,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1184-vanilin-2g-iuna-1-50-650.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/products/vanilin-2gr-50shtup-tm-yuna-pak",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/1538f43a-a322-11ee-bc15-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1185,
@@ -10186,7 +13662,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1186,
@@ -10194,7 +13672,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1187,
@@ -10202,7 +13682,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Ямуна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1188,
@@ -10210,7 +13692,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1188-girchitsia-goroshok-tsila-20g-tm-iuna-1-30-120.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://rodynna-schedrist.com/pryprava-yuna-hirchytsia-horoshkom-tsila-20h-30sht-120sht.iashch/",
+    "imageSourceImageUrl": "https://rodynna-schedrist.com/content/images/34/850x850l80mc0/72688311379842.jpg",
+    "imageSourceDomain": "rodynna-schedrist.com",
+    "imageStatus": "found"
   },
   {
     "id": 1189,
@@ -10218,7 +13705,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1189-girchichnii-poroshok-100g-iuna-1-25.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://rodynna-schedrist.com/pryprava-yuna-hirchychnyi-poroshok-100h-25sht/",
+    "imageSourceImageUrl": "https://rodynna-schedrist.com/content/images/35/850x850l80mc0/82852370264969.jpg",
+    "imageSourceDomain": "rodynna-schedrist.com",
+    "imageStatus": "found"
   },
   {
     "id": 1190,
@@ -10226,7 +13718,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1191,
@@ -10234,7 +13728,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1192,
@@ -10242,7 +13738,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1193,
@@ -10250,7 +13748,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1194,
@@ -10258,7 +13758,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1194-zhelatin-shvidkorozchinnii-15g-iuna-1-40-480.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.spar.ua/slavuta/product/260531-zhelatin-yuna-15g-shvidkorozchinniy",
+    "imageSourceImageUrl": "https://shop.spar.ua/nk/images/email/2017-12-27-spar-43.jpg",
+    "imageSourceDomain": "shop.spar.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1195,
@@ -10266,7 +13771,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1195-zhelatin-shvidkorozchinnii-25g-iuna-1-30-360.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/products/zhelatin-shvidkorozchinnij-25gr-30shtup-tm-yuna-pak",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/088bb359-a3c0-11ee-bc15-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1196,
@@ -10274,7 +13784,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1197,
@@ -10282,7 +13794,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1198,
@@ -10290,7 +13804,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1198-zhele-80g-kivi-iuna-1-40.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/ru/products/zhele-kivi-80gr-tm-yuna-pak",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/1a52811c-a3c0-11ee-bc15-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1199,
@@ -10298,7 +13817,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1200,
@@ -10306,7 +13827,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1200-zhele-80g-malina-iuna-1-40.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/products/zhele-malina-80gr-tm-yuna-pak",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/2cca30de-a3c0-11ee-bc15-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1201,
@@ -10314,7 +13840,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Цукерки та льодяники",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1201-zhele-80g-polunitsia-iuna-1-40.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/products/zhele-polunitsya-80gr-tm-yuna-pak",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/38746467-a3c0-11ee-bc15-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1202,
@@ -10322,7 +13853,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1202-zgushchuvach-kharchovii-12g-iuna-1-20-160.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://rodynna-schedrist.com/zghushchuvach-kharchovyi-smetanka-yuna-12h20sht160sht.iashch./",
+    "imageSourceImageUrl": "https://rodynna-schedrist.com/content/images/5/850x850l80mc0/80866033571718.jpg",
+    "imageSourceDomain": "rodynna-schedrist.com",
+    "imageStatus": "found"
   },
   {
     "id": 1203,
@@ -10330,7 +13866,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1203-zelen-kropu-sush-8g-tm-iuna-1-120.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/ru/products/zelen-kropu-sushenij-8gr-30shtup-tm-yuna-pak",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/945227de-a325-11ee-bc15-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1204,
@@ -10338,7 +13879,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1204-zelen-petrushki-sush-8g-tm-iuna-1-100.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/p1014165360-zelen-petrushki-sushena.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1205,
@@ -10346,7 +13892,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Сухофрукти",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1206,
@@ -10354,7 +13902,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Сухофрукти",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1206-izium-vagovii-dams-kii-pal-chik-10kg.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://nashe-vse.com/ua/-zyum-sv-tliy-damskiy-palchik-fasovaniy-kg",
+    "imageSourceImageUrl": "https://nashe-vse.com/image/cache/000001538_zyum_sv_tliy_damskiy_palchik_fasovaniy-550x550.jpg",
+    "imageSourceDomain": "nashe-vse.com",
+    "imageStatus": "found"
   },
   {
     "id": 1207,
@@ -10362,7 +13915,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Сухофрукти",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1207-izium-vagovii-zolotii-7000-5kg.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://goodfruits.com.ua/product/izyum-zolotyj/",
+    "imageSourceImageUrl": "https://goodfruits.com.ua/wp-content/uploads/2024/02/izyum-zolotyj-scaled-1.jpg",
+    "imageSourceDomain": "goodfruits.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1208,
@@ -10370,7 +13928,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1208-imbir-melenii-10g-iuna-1-10-200.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://rodynna-schedrist.com/imbyr-yuna-10h-1020200sht/",
+    "imageSourceImageUrl": "https://rodynna-schedrist.com/content/images/50/850x850l80mc0/65057051129963.jpg",
+    "imageSourceDomain": "rodynna-schedrist.com",
+    "imageStatus": "found"
   },
   {
     "id": 1209,
@@ -10378,7 +13941,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1210,
@@ -10386,7 +13951,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Кисіль, пудинги, желе",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1210-kisil-60g-iuna-vishnia-1-50.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/ru/products/kisil-vishnya-60-g-tm-yuna-pak",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/e0caa148-a325-11ee-bc15-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1211,
@@ -10394,7 +13964,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Кисіль, пудинги, желе",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1212,
@@ -10402,7 +13974,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Кисіль, пудинги, желе",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1213,
@@ -10410,7 +13984,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Кисіль, пудинги, желе",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1213-kisil-60g-iuna-malina-1-50.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/ru/products/kisil-malina-60gr-10shtup-tm-yuna-pak",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/fdfd9c15-a325-11ee-bc15-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1214,
@@ -10418,7 +13997,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Кисіль, пудинги, желе",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1214-kisil-60g-iuna-persik-1-50.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/p1027892954-kisil-smakom-persika.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1215,
@@ -10426,7 +14010,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Кисіль, пудинги, желе",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1216,
@@ -10434,7 +14020,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1217,
@@ -10442,7 +14030,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1218,
@@ -10450,7 +14040,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1218-kokosova-struzhka-bila-velika-100g-iuna-1-50.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://do-smaku.com.ua/spetsiyi-ta-prypravy/kokosova-struzhka-yuna-bila-100g/",
+    "imageSourceImageUrl": "https://do-smaku.com.ua/wp-content/uploads/kokosova-struzhka-yuna-bila-100g-1.jpg",
+    "imageSourceDomain": "do-smaku.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1219,
@@ -10458,7 +14053,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1219-kokosova-struzhka-kol-orova-20g-iuna-1-30-180.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ideal.zakaz.ua/uk/products/struzhka-iuna-pak-100g-ukrayina--04820150030261/",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/a337e9b00da041449c79cca2fd7c94cb/1759725144-s350x350.jpg",
+    "imageSourceDomain": "ideal.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1220,
@@ -10466,7 +14066,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1220-koritsia-melena-15g-iuna-zavzhdi-lito-1-30-120.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/products/koritsya-melena-15gr-30shtup-tm-yuna-pak",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/5fd60942-a327-11ee-bc15-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1221,
@@ -10474,7 +14079,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1221-koriandr-goroshok-15g-iuna-1-20-80.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://rodynna-schedrist.com/pryprava-yuna-koriandr-horoshok-15h-20sht.80/",
+    "imageSourceImageUrl": "https://rodynna-schedrist.com/content/images/7/850x850l80mc0/73167946095629.jpg",
+    "imageSourceDomain": "rodynna-schedrist.com",
+    "imageStatus": "found"
   },
   {
     "id": 1222,
@@ -10482,7 +14092,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1222-koriandr-melenii-15g-iuna-1-30-120.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://rodynna-schedrist.com/pryprava-yuna-koriandr-melenyi-15h-30sht-120-shtiashch./",
+    "imageSourceImageUrl": "https://rodynna-schedrist.com/content/images/8/850x850l80mc0/39723462442632.jpg",
+    "imageSourceDomain": "rodynna-schedrist.com",
+    "imageStatus": "found"
   },
   {
     "id": 1223,
@@ -10490,7 +14105,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1224,
@@ -10498,7 +14115,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1224-krokhmal-350g-iuna-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/products/krohmal-kartoplyanij-350gr-tm-yuna-pak",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/1f79af72-a328-11ee-bc15-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1225,
@@ -10506,7 +14128,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1226,
@@ -10514,7 +14138,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Сухофрукти",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1226-kuraga-vagova-10kg.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/kuraga-sushena-vagova",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2657493",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1227,
@@ -10522,7 +14151,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Сухофрукти",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1228,
@@ -10530,7 +14161,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1228-kurkuma-melena-10g-tm-iuna-1-10-200.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/ru/products/kurkuma-10gr-10shtup-tm-yuna-pak",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/8080d72b-a328-11ee-bc15-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1229,
@@ -10538,7 +14174,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1230,
@@ -10546,7 +14184,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1231,
@@ -10554,7 +14194,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1231-lavrove-listia-tsile-20g-iuna-1-80.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/ru/products/lavrovij-list-tsilij-20-gr-tm-yuna-pak",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/5c3c01dd-a3c0-11ee-bc15-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1232,
@@ -10562,7 +14207,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1232-limonna-kislota-100g-iuna-1-130.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/products/limonna-kislota-100gr-tm-yuna-pak",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/131a3a84-a329-11ee-bc15-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1233,
@@ -10570,7 +14220,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1234,
@@ -10578,7 +14230,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1234-maioran-10g-1-10-70.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://bigl.ua/ua/p1984922054-majoran-una-pack",
+    "imageSourceImageUrl": "https://bigl.ua/cloud-cgi/static/corgi/build/js/images/social-preview-/NDZYmd.jpg",
+    "imageSourceDomain": "bigl.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1235,
@@ -10586,7 +14243,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1235-mak-100g-tm-iuna-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/p2180889232-mak-100g.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1236,
@@ -10594,7 +14256,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Горіхи та насіння",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1237,
@@ -10602,7 +14266,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Горіхи та насіння",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1238,
@@ -10610,7 +14276,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Горіхи та насіння",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1239,
@@ -10618,7 +14286,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1239-oregano-10g-1-10-70.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://rodynna-schedrist.com/pryprava-yuna-orehano-10h-10sht-70sht-yashch/",
+    "imageSourceImageUrl": "https://rodynna-schedrist.com/content/images/15/850x850l80mc0/57424642572085.jpg",
+    "imageSourceDomain": "rodynna-schedrist.com",
+    "imageStatus": "found"
   },
   {
     "id": 1240,
@@ -10626,7 +14299,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1241,
@@ -10634,7 +14309,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1242,
@@ -10642,7 +14319,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1243,
@@ -10650,7 +14329,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1244,
@@ -10658,7 +14339,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1245,
@@ -10666,7 +14349,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1246,
@@ -10674,7 +14359,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1246-posipka-kul-ka-1-20-500.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/products/posipka-kulka-miks20shtpak-tm-yuna-pak",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/9a5f7179-b37c-11ed-bc02-00155d77d906.330x300.jpeg",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1247,
@@ -10682,7 +14372,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1247-posipka-palichka-1-20-500.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://pekar-konditer.com.ua/uk/posypka-palochka",
+    "imageSourceImageUrl": "https://pekar-konditer.com.ua/image/cache/catalog/neww/PK_1195-510x343.jpg",
+    "imageSourceDomain": "pekar-konditer.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1248,
@@ -10690,7 +14385,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1249,
@@ -10698,7 +14395,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1250,
@@ -10706,7 +14405,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1251,
@@ -10714,7 +14415,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1252,
@@ -10722,7 +14425,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1252-pr-va-do-m-iasa-25g-pani-spetsiia-1-10-70.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://rodynna-schedrist.com/pryprava-yuna-do-miasa-25h-10sht.710/",
+    "imageSourceImageUrl": "https://rodynna-schedrist.com/content/images/43/651x1023l80mc0/24010223615844.jpg",
+    "imageSourceDomain": "rodynna-schedrist.com",
+    "imageStatus": "found"
   },
   {
     "id": 1253,
@@ -10730,7 +14438,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1253-pr-va-do-morkvi-gostra-25g-pani-spetsiia-1-10-70.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/ru/products/priprava-do-morkvi-po-korejski-gostra-25gr-10shtup-tm-pani-spetsiya",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/ba1d5f4d-a32a-11ee-bc15-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1254,
@@ -10738,7 +14451,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1255,
@@ -10746,7 +14461,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1255-pr-va-do-plovu-25g-pani-spetsiia-1-10-70.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/products/priprava-do-plovu-25gr-10shtup-tm-pani-spetsiya",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/00320b36-a32b-11ee-bc15-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1256,
@@ -10754,7 +14474,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1256-pr-va-do-ribal-s-koyi-ukhi-25g-pani-spetsiia-1-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://rodynna-schedrist.com/pryprava-yuna-do-rybalskoi-ukhy-25h-10sht.710/",
+    "imageSourceImageUrl": "https://rodynna-schedrist.com/content/images/45/850x850l80mc0/21894394896016.jpg",
+    "imageSourceDomain": "rodynna-schedrist.com",
+    "imageStatus": "found"
   },
   {
     "id": 1257,
@@ -10762,7 +14487,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1257-pr-va-do-ribi-25g-pani-spetsiia-1-10-70.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/ru/products/priprava-do-ribi-25gr-10shtup-tm-pani-spetsiya",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/27c4cdd7-a32b-11ee-bc15-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1258,
@@ -10770,7 +14500,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1259,
@@ -10778,7 +14510,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1259-pr-va-do-sala-pikantna-25g-pani-spetsiia-1-10-70.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://rodynna-schedrist.com/pryprava-yuna-do-sala-pikantna-25-h-10-sht./",
+    "imageSourceImageUrl": "https://rodynna-schedrist.com/content/images/48/850x850l80mc0/44305803799709.jpg",
+    "imageSourceDomain": "rodynna-schedrist.com",
+    "imageStatus": "found"
   },
   {
     "id": 1260,
@@ -10786,7 +14523,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1261,
@@ -10794,7 +14533,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1261-pr-va-do-shashliku-25g-pani-spetsiia-1-10-70.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.spar.ua/krasiliv/product/392378-priprava-yuna-25g-do-shashliku",
+    "imageSourceImageUrl": "https://shop.spar.ua/nk/images/email/2017-12-27-spar-43.jpg",
+    "imageSourceDomain": "shop.spar.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1262,
@@ -10802,7 +14546,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1263,
@@ -10810,7 +14556,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1263-pr-va-z-zhelatinom-20g-do-kholodtsiu-1-70.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://rodynna-schedrist.com/pryprava-yuna-z-zhelatynom-do-kholodtsiu-20h-10sht.70sht.iashch./",
+    "imageSourceImageUrl": "https://rodynna-schedrist.com/content/images/3/850x850l80mc0/16570780397148.jpg",
+    "imageSourceDomain": "rodynna-schedrist.com",
+    "imageStatus": "found"
   },
   {
     "id": 1264,
@@ -10818,7 +14569,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1265,
@@ -10826,7 +14579,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1266,
@@ -10834,7 +14589,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1266-priprava-do-glitveinu-25g-1-10-70.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p2849322708-priprava-glintvejnu-25g.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1267,
@@ -10842,7 +14602,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Сухофрукти",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1268,
@@ -10850,7 +14612,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1268-rozpushuvach-tista-18g-iuna-1-20-120.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.spar.ua/krasiliv/product/292343-rozpushuvach-tista-yuna-18g-vipikayko",
+    "imageSourceImageUrl": "https://shop.spar.ua/nk/images/email/2017-12-27-spar-43.jpg",
+    "imageSourceDomain": "shop.spar.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1269,
@@ -10858,7 +14625,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1269-rozpushuvach-tista-18g-iuna-1-20-160.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.spar.ua/krasiliv/product/292343-rozpushuvach-tista-yuna-18g-vipikayko",
+    "imageSourceImageUrl": "https://shop.spar.ua/nk/images/email/2017-12-27-spar-43.jpg",
+    "imageSourceDomain": "shop.spar.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1270,
@@ -10866,7 +14638,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Цукор та сіль",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1271,
@@ -10874,7 +14648,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1272,
@@ -10882,7 +14658,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1272-sumish-pertsiv-goroshok-gariacha-p-iatirka-15g-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://do-smaku.com.ua/spetsiyi-ta-prypravy/smes-percev-goroshek-juna-15g/",
+    "imageSourceImageUrl": "https://do-smaku.com.ua/wp-content/uploads/iuna-5ka.jpg",
+    "imageSourceDomain": "do-smaku.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1273,
@@ -10890,7 +14671,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1273-sumish-pertsiv-melena-gariacha-p-iatirka-15g-1-3.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://do-smaku.com.ua/spetsiyi-ta-prypravy/smes-percev-goroshek-juna-15g/",
+    "imageSourceImageUrl": "https://do-smaku.com.ua/wp-content/uploads/iuna-5ka.jpg",
+    "imageSourceDomain": "do-smaku.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1274,
@@ -10898,7 +14684,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1275,
@@ -10906,7 +14694,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Сухофрукти",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1275-tsukati-100g-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.spar.ua/krasiliv/product/281751-sukhofrukti-yuna-100g-rodzinki",
+    "imageSourceImageUrl": "https://shop.spar.ua/nk/images/email/2017-12-27-spar-43.jpg",
+    "imageSourceDomain": "shop.spar.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1276,
@@ -10914,7 +14707,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1276-tsukrova-pudra-200g-iuna-1-25.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/products/pudra-tsukrova-200gr-tm-yuna-pak",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/d46be71d-a32b-11ee-bc15-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1277,
@@ -10922,7 +14720,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1277-tsukrova-pudra-400g-iuna-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/ru/products/pudra-tsukrova-400gr-tm-yuna-pak",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/978afb11-a3c0-11ee-bc15-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1278,
@@ -10930,7 +14733,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1279,
@@ -10938,7 +14743,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Сухофрукти",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1279-chornosliv-vagovii-5kg.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://markos.com.ua/shop/chornosliv-vyaleniy-vagoviy-v-yaschiku-5-kg/",
+    "imageSourceImageUrl": "https://markos.com.ua/Media/shop-12165/%D0%9F%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%B8/photo_2025-06-28_11-58-37.jpg",
+    "imageSourceDomain": "markos.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1280,
@@ -10946,7 +14756,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Ямуна",
-    "image": ""
+    "image": "assets/products/1280-iamuna-limonna-kislota-100g-1-25.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/uk/products/limonna-kislota-iamuna-100g-ukrayina--04823079103535/",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/efb852d0ba1f498a8adde54d8c67f90d/1736534823-s350x350.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1281,
@@ -10954,7 +14769,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Ямуна",
-    "image": ""
+    "image": "assets/products/1281-iamuna-soda-300g-1-25.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ukr-produkt.com/soda-yamuna-300-h/1996/",
+    "imageSourceImageUrl": "https://ukr-produkt.com/content/images/47/458x458l80tl30/91652083830412.jpg",
+    "imageSourceDomain": "ukr-produkt.com",
+    "imageStatus": "found"
   },
   {
     "id": 1282,
@@ -10962,7 +14782,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Ямуна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1283,
@@ -10970,7 +14792,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Ямуна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1284,
@@ -10978,7 +14802,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Для випічки",
     "manufacturer": "Ямуна",
-    "image": ""
+    "image": "assets/products/1284-iamuna-krakhmal-kukurudzianii-200g-1-35.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://la-torta.ua/ua/krahmal-kukuruznyy-yamuna/",
+    "imageSourceImageUrl": "https://la-torta.ua/content/images/21/1174x1174l80mc30/krahmal-kukuruznyy-yamuna-42205995139563.jpg",
+    "imageSourceDomain": "la-torta.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1285,
@@ -10986,7 +14815,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Заправки та супи",
     "manufacturer": "Ямуна",
-    "image": ""
+    "image": "assets/products/1285-iamuna-priprava-do-kartofeliu-25g.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://rovik.com.ua/bacaliya/spices/smeci-speciy/pryprava-do-kartopli-yamuna-25g",
+    "imageSourceImageUrl": "https://rovik.com.ua/image/cache/catalog/jamuna-kartoplja-690x410.jpg",
+    "imageSourceDomain": "rovik.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1286,
@@ -10994,7 +14828,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Ямуна",
-    "image": ""
+    "image": "assets/products/1286-iamuna-priprava-morkov-po-koreiski-25g.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://almi.com.ua/ru/specii/pripravy/priprava-yamuna-do-morkovi-po-koreyski-25g.html",
+    "imageSourceImageUrl": "https://almi.com.ua/image/catalog/import_cat/f1_5630.jpg",
+    "imageSourceDomain": "almi.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1287,
@@ -11002,7 +14841,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Спеції та приправи",
     "manufacturer": "Ямуна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1288,
@@ -11010,7 +14851,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Інша бакалея",
     "manufacturer": "Галина Бланка",
-    "image": ""
+    "image": "assets/products/1288-galina-blanka-gribnaia-10g-1-48.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://igooods.ru/products/5357-gribnoy-bulon-tm-gallina-blanca-galina-blanka-48-kubikov-10g",
+    "imageSourceImageUrl": "https://d9ae6ad5-3627-4bf2-85a7-22bbd5549e94.selcdn.net/uploads/picture/picture/6765/biggest_8410300104599.jpg",
+    "imageSourceDomain": "igooods.ru",
+    "imageStatus": "found"
   },
   {
     "id": 1289,
@@ -11018,7 +14864,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Інша бакалея",
     "manufacturer": "Галина Бланка",
-    "image": ""
+    "image": "assets/products/1289-galina-blanka-kuriacha-10g-1-48.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://sladko-vsem.ru/bakalejnye-tovary-i-konservaciya/pripravy-i-specii/specii-i-pripravy-fasovka/kurinyy-bulon-gallina-blanca-galina-blanka-v-kubikah-10-g-48-kubikov/",
+    "imageSourceImageUrl": "https://sladko-vsem.ru/image/cache/catalog/Приправы%20Специи/2024-06-07_11-05-59-500x500.jpg",
+    "imageSourceDomain": "sladko-vsem.ru",
+    "imageStatus": "found"
   },
   {
     "id": 1290,
@@ -11116,7 +14967,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Лекорна",
-    "image": ""
+    "image": "assets/products/1299-lekorna-brizoli-bili-50g-1-15.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://www.lekorna.com/uk/bryzoli-lekorna",
+    "imageSourceImageUrl": "https://www.lekorna.com/images/products/brizoli_bg.png",
+    "imageSourceDomain": "www.lekorna.com",
+    "imageStatus": "found"
   },
   {
     "id": 1300,
@@ -11124,7 +14980,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Лекорна",
-    "image": ""
+    "image": "assets/products/1300-lekorna-brizoli-rzhani-50g-1-40.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://www.lekorna.com/uk/bryzoli-lekorna",
+    "imageSourceImageUrl": "https://www.lekorna.com/images/products/brizoli_bg.png",
+    "imageSourceDomain": "www.lekorna.com",
+    "imageStatus": "found"
   },
   {
     "id": 1301,
@@ -11132,7 +14993,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Печиво та вафлі",
     "manufacturer": "Лекорна",
-    "image": ""
+    "image": "assets/products/1301-lekorna-vafel-ni-koshiki-38g-shouboks-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/uk/products/korzinka-lekorna-38g--04820107710031/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/d6a70b078700422ba715f1d31c35e1a7/1772650643-s350x350.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1302,
@@ -11140,7 +15006,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Печиво та вафлі",
     "manufacturer": "Лекорна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1303,
@@ -11148,7 +15016,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Печиво та вафлі",
     "manufacturer": "Лекорна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1304,
@@ -11266,7 +15136,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Діатоста",
-    "image": ""
+    "image": "assets/products/1315-sukhariki-diatosta-kanape-90g-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://olammarket.com.ua/sukhari-diatosta-90h-minigrill-up-20sht/",
+    "imageSourceImageUrl": "https://olammarket.com.ua/content/images/10/1512x1512l80mc0/sukhari-diatosta-90h-minigrill-up-20sht-29251175934905.jpg",
+    "imageSourceDomain": "olammarket.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1316,
@@ -11274,7 +15149,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Сухарики та грінки",
     "manufacturer": "Діатоста",
-    "image": ""
+    "image": "assets/products/1316-tosti-minigril-diatosta-pshenichni-90g-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://westfood.com.ua/products/tosty-pshenychni-minigrill-diatosta-90h-v-up20sht",
+    "imageSourceImageUrl": "https://westfood.com.ua/static/content/thumbs/300x300/0/31/7f3bd77af2057728-w:051baf3ff22d1ff3f1208b305c712310.png",
+    "imageSourceDomain": "westfood.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1317,
@@ -11282,7 +15162,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Кисіль, пудинги, желе",
     "manufacturer": "Ямуна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1318,
@@ -11290,7 +15172,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Нутелла та пасти",
     "manufacturer": "Фереро",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1319,
@@ -11298,7 +15182,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Нутелла та пасти",
     "manufacturer": "Фереро",
-    "image": ""
+    "image": "assets/products/1319-nutella-400g-ferero-1-15.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.ferrero.com/ua/uk/",
+    "imageSourceImageUrl": "https://www.ferrero.com/ua/brands/ferrero/themes/custom/ferrero_theme/assets/images/share-img.jpg?t=1797438344",
+    "imageSourceDomain": "www.ferrero.com",
+    "imageStatus": "found"
   },
   {
     "id": 1320,
@@ -11306,7 +15195,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Фереро",
-    "image": ""
+    "image": "assets/products/1320-rafaello-t-15-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://sweetfood.biz/ua/p744420721-konfety-rafaello-raffaello.html",
+    "imageSourceImageUrl": "https://images.prom.ua/1250431166_w640_h640_konfety-rafaello-.jpg",
+    "imageSourceDomain": "sweetfood.biz",
+    "imageStatus": "found"
   },
   {
     "id": 1321,
@@ -11314,7 +15208,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Кіндер",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1322,
@@ -11322,7 +15218,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Кіндер",
-    "image": ""
+    "image": "assets/products/1322-shokolad-kinder-50g-t-4-8-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/sokolad-50g-kinder-sokolad",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/1874/catalog_product_main_1874.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 1323,
@@ -11330,7 +15231,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Кіндер",
-    "image": ""
+    "image": "assets/products/1323-iaitse-shok-kinder-avatar-1-72.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://candyshop.com.ua/product/kinder-siurpryz-iajtse-kolorbots-20hr-1sht-1-72/",
+    "imageSourceImageUrl": "https://candyshop.com.ua/wp-content/uploads/2026/10/20261016_2047021.jpg",
+    "imageSourceDomain": "candyshop.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1324,
@@ -11338,7 +15244,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Кіндер",
-    "image": ""
+    "image": "assets/products/1324-iaitse-shok-kinder-dzhoi-1-72.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://retromagaz.com/product/nabir-sokoladne-iaice-kinder-joy-for-girls-20g-72st",
+    "imageSourceImageUrl": "https://retromagaz.com/uploads/products/8f/f3/site_fo95g5m9d_d328bb5e.png",
+    "imageSourceDomain": "retromagaz.com",
+    "imageStatus": "found"
   },
   {
     "id": 1325,
@@ -11346,7 +15257,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Кіндер",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1326,
@@ -11354,7 +15267,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Кіндер",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1327,
@@ -11362,7 +15277,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Кіндер",
-    "image": ""
+    "image": "assets/products/1327-iaitse-shok-kinder-siurpriz-20g-dlia-khlopchikiv.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/yayce-shokoladne-syurpriz-kinder-20g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/125387",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1328,
@@ -11370,7 +15290,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Кіндер",
-    "image": ""
+    "image": "assets/products/1328-iaitse-shok-kinder-siurpriz-20g-dlia-khlopchikiv.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/yayce-shokoladne-syurpriz-kinder-20g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/125387",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1329,
@@ -11698,7 +15623,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Джоні Тічер",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1362,
@@ -11706,7 +15633,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Джоні Тічер",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1363,
@@ -11714,7 +15643,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Джоні Тічер",
-    "image": ""
+    "image": "assets/products/1363-dzhoni-ticher-sirop-0-9kg-vanil-1-9-aktsiina-tsi.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1295069838-vanil-sirop-johnny.html",
+    "imageSourceImageUrl": "https://images.prom.ua/3886329447_w700_h500_vanil-sirop-09.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1364,
@@ -11722,7 +15656,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Джоні Тічер",
-    "image": ""
+    "image": "assets/products/1364-dzhoni-ticher-sirop-0-9kg-granat-grenadin-1-9-ak.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://bigl.ua/ua/p2703800595-sirop-johnny-teacher",
+    "imageSourceImageUrl": "https://bigl.ua/cloud-cgi/static/corgi/build/js/images/social-preview-/NDZYmd.jpg",
+    "imageSourceDomain": "bigl.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1365,
@@ -11730,7 +15669,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Джоні Тічер",
-    "image": ""
+    "image": "assets/products/1365-dzhoni-ticher-sirop-0-9kg-dinia-zhovta-1-9-aktsi.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://greenbee.com.ua/ua/p1295069846-dinya-zhovta-sirop.html",
+    "imageSourceImageUrl": "https://images.prom.ua/3886335627_w640_h640_dinya-zhovta-sirop.jpg",
+    "imageSourceDomain": "greenbee.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1366,
@@ -11738,7 +15682,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Джоні Тічер",
-    "image": ""
+    "image": "assets/products/1366-dzhoni-ticher-sirop-0-9kg-lisova-iagoda-1-9-akts.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1088388131-sirop-johnny-teacher.html",
+    "imageSourceImageUrl": "https://images.prom.ua/2100389741_w700_h500_sirop-tm-johnny.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1367,
@@ -11746,7 +15695,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Джоні Тічер",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1368,
@@ -11754,7 +15705,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Джоні Тічер",
-    "image": ""
+    "image": "assets/products/1368-dzhoni-ticher-sirop-0-9kg-shokolad-bilii-1-9-akt.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://scorpion.in.ua/dzhoni-ticher/",
+    "imageSourceImageUrl": "https://scorpion.in.ua/content/images/29/350x350l80mc0/40954240114211.jpg",
+    "imageSourceDomain": "scorpion.in.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1369,
@@ -11762,7 +15718,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Джоні Тічер",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1370,
@@ -11770,7 +15728,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Джоні Тічер",
-    "image": ""
+    "image": "assets/products/1370-dzhoni-ticher-chai-50g-zhuravlina-apel-sin-1-10-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://dakris.com.ua/ua/chai-kontsentryrovannyi-johnny-teacher-kliukva-apelsyn-50-hr",
+    "imageSourceImageUrl": "https://dakris.com.ua/content/images/48/1102x1280l80bl0/chai-kontsentryrovannyi-johnny-teacher-kliukva-apelsyn-50-hr-68989726417160.jpg",
+    "imageSourceDomain": "dakris.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1371,
@@ -11778,7 +15741,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Джоні Тічер",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1372,
@@ -11786,7 +15751,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Джоні Тічер",
-    "image": ""
+    "image": "assets/products/1372-dzhoni-ticher-chai-50g-lokhina-ialivets-1-10-100.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://studiocup.com.ua/ua/p1503470710-chaj-lohina-yalivets.html",
+    "imageSourceImageUrl": "https://images.prom.ua/3414926030_w640_h640_chaj-lohina-yalivets.jpg",
+    "imageSourceDomain": "studiocup.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1373,
@@ -11794,7 +15764,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Джоні Тічер",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1374,
@@ -11802,7 +15774,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Джоні Тічер",
-    "image": ""
+    "image": "assets/products/1374-dzhoni-ticher-chai-50g-mango-laim-1-10-100.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/m-9135338602054724136-chaj-mango-lajm.html",
+    "imageSourceImageUrl": "https://images.prom.ua/3401871670_w700_h500_chaj-mango-.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1375,
@@ -11810,7 +15787,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Джоні Тічер",
-    "image": ""
+    "image": "assets/products/1375-dzhoni-ticher-chai-50g-oblipikhovo-medovii-1-10-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://auchan.ua/ua/chaj-fruktovo-medovij-auchan-oblipiha-ta-imbir-koncentrat-50-g-4823090140571-2069335/",
+    "imageSourceImageUrl": "https://img.auchan.ua/rx/q_90,ofmt_webp/auchan.ua/media/catalog/product/f/d/fd9ab762a8a3724bdd90d1f4a6952ca0.jpeg",
+    "imageSourceDomain": "auchan.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1376,
@@ -11818,7 +15800,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Джоні Тічер",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1377,
@@ -11826,7 +15810,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Джоні Тічер",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1378,
@@ -11834,7 +15820,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Джоні Тічер",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1379,
@@ -11922,7 +15910,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1387-red-blek-sirop-0-7l-0-9kg-amaretto-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.rivne-coffee.com.ua/product/syrop-amaretto-07-l-09-kg-redblack/",
+    "imageSourceImageUrl": "https://www.rivne-coffee.com.ua/wp-content/uploads/2026/11/amaretto-syrop-07-rb.jpg",
+    "imageSourceDomain": "www.rivne-coffee.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1388,
@@ -11930,7 +15923,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1389,
@@ -11938,7 +15933,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1390,
@@ -11946,7 +15943,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1390-red-blek-sirop-0-7l-0-9kg-banan-polunitsia-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop-magistr-coffee.com.ua/product/sirop-redblack-banan-polunicya-07-l-09-kg/",
+    "imageSourceImageUrl": "https://shop-magistr-coffee.com.ua/content/images/27/1000x1000l80mc0/68958913201605.jpg",
+    "imageSourceDomain": "shop-magistr-coffee.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1391,
@@ -11954,7 +15956,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Bounty",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1392,
@@ -11962,7 +15966,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1393,
@@ -11970,7 +15976,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1393-red-blek-sirop-0-7l-0-9kg-beiliz-polunichnii-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.rivne-coffee.com.ua/product/kopiyasyrop-polunyczya-07-l-09-kg-redblack/",
+    "imageSourceImageUrl": "https://www.rivne-coffee.com.ua/wp-content/uploads/2026/11/polunychnyj-bejlis-syrop-07-rb.jpg",
+    "imageSourceDomain": "www.rivne-coffee.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1394,
@@ -11978,7 +15989,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1394-red-blek-sirop-0-7l-0-9kg-bliu-kiurasao-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tudo.com.ua/ua/p3006752407-sirop-red-and.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7278542436_w640_h640_sirop-red-and.jpg",
+    "imageSourceDomain": "tudo.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1395,
@@ -11986,7 +16002,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1395-red-blek-sirop-0-7l-0-9kg-vanil-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop-magistr-coffee.com.ua/product/syrop-vanil-redblack/",
+    "imageSourceImageUrl": "https://shop-magistr-coffee.com.ua/content/images/13/1086x1448l80mc0/productsyrop-vanil-redblack-59374024487710.jpg",
+    "imageSourceDomain": "shop-magistr-coffee.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1396,
@@ -11994,7 +16015,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1397,
@@ -12002,7 +16025,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1397-red-blek-sirop-0-7l-0-9kg-vishnia-v-shokoladi-1-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fantiki.com.ua/p3006768102-sirop-red-and.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7278572748_w640_h640_sirop-red-and.jpg",
+    "imageSourceDomain": "fantiki.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1398,
@@ -12010,7 +16038,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1398-red-blek-sirop-0-7l-0-9kg-grenadin-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://domposudu.com/ua/p3006491453-sirop-red-and.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7277838810_w640_h640_sirop-red-and.jpg",
+    "imageSourceDomain": "domposudu.com",
+    "imageStatus": "found"
   },
   {
     "id": 1399,
@@ -12018,7 +16051,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1399-red-blek-sirop-0-7l-0-9kg-grusha-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop-magistr-coffee.com.ua/product/syrop-grusha-redblack/",
+    "imageSourceImageUrl": "https://shop-magistr-coffee.com.ua/content/images/18/1086x1448l80mc0/productsyrop-grusha-redblack-87715751856747.jpg",
+    "imageSourceDomain": "shop-magistr-coffee.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1400,
@@ -12026,7 +16064,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1400-red-blek-sirop-0-7l-0-9kg-dzhanduia-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://pack-house.com.ua/ingredienty-dlia-napoiv/syropy/syrop-red-and-black-dzhanduya",
+    "imageSourceImageUrl": "https://pack-house.com.ua/image/catalog/products/Sirop/69.png",
+    "imageSourceDomain": "pack-house.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1401,
@@ -12034,7 +16077,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1402,
@@ -12042,7 +16087,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1403,
@@ -12050,7 +16097,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1403-red-blek-sirop-0-7l-0-9kg-imbirnii-prianik-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop-magistr-coffee.com.ua/product/syrop-imbyrnyj-pryanyk-redblack/",
+    "imageSourceImageUrl": "https://shop-magistr-coffee.com.ua/content/images/32/1086x1448l80mc0/productsyrop-imbyrnyj-pryanyk-redblack-83316735207936.jpg",
+    "imageSourceDomain": "shop-magistr-coffee.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1404,
@@ -12058,7 +16110,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1404-red-blek-sirop-0-7l-0-9kg-irlands-kii-krem-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tbs-ua.com/product/ірландський-крем-сироп-ред-блек-07-л-irish-cream-syrup/",
+    "imageSourceImageUrl": "https://tbs-ua.com/wp-content/uploads/2025/09/ірландський-крем.jpg",
+    "imageSourceDomain": "tbs-ua.com",
+    "imageStatus": "found"
   },
   {
     "id": 1405,
@@ -12066,7 +16123,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1405-red-blek-sirop-0-7l-0-9kg-kavun-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop-magistr-coffee.com.ua/product/syrop-kavun-redblack/",
+    "imageSourceImageUrl": "https://shop-magistr-coffee.com.ua/content/images/37/1086x1448l80mc0/productsyrop-kavun-redblack-28557519767655.jpg",
+    "imageSourceDomain": "shop-magistr-coffee.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1406,
@@ -12074,7 +16136,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1407,
@@ -12082,7 +16146,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1408,
@@ -12090,7 +16156,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1409,
@@ -12098,7 +16166,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1410,
@@ -12106,7 +16176,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1410-red-blek-sirop-0-7l-0-9kg-kokos-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tudo.com.ua/ua/p3006752429-sirop-red-and.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7278543058_w640_h640_sirop-red-and.jpg",
+    "imageSourceDomain": "tudo.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1411,
@@ -12114,7 +16189,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1411-red-blek-sirop-0-7l-0-9kg-limon-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop-magistr-coffee.com.ua/product/sirop-redblack-limonad-07-l-09-kg/",
+    "imageSourceImageUrl": "https://shop-magistr-coffee.com.ua/content/images/14/1086x1448l80mc0/productsirop-redblack-limonad-07-l-09-kg-36569541249279.jpg",
+    "imageSourceDomain": "shop-magistr-coffee.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1412,
@@ -12122,7 +16202,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1412-red-blek-sirop-0-7l-0-9kg-lisova-iagoda-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://domposudu.com/ua/p3006491467-sirop-red-and.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7277844118_w640_h640_sirop-red-and.jpg",
+    "imageSourceDomain": "domposudu.com",
+    "imageStatus": "found"
   },
   {
     "id": 1413,
@@ -12130,7 +16215,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1413-red-blek-sirop-0-7l-0-9kg-makadams-kii-gorikh-1-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop-magistr-coffee.com.ua/product/syrop-makadamskyj-gorih-redblack/",
+    "imageSourceImageUrl": "https://shop-magistr-coffee.com.ua/content/images/43/1086x1448l80mc0/productsyrop-makadamskyj-gorih-redblack-33245466301215.jpg",
+    "imageSourceDomain": "shop-magistr-coffee.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1414,
@@ -12138,7 +16228,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1415,
@@ -12146,7 +16238,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1416,
@@ -12154,7 +16248,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1417,
@@ -12162,7 +16258,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1418,
@@ -12170,7 +16268,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Орео",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1419,
@@ -12178,7 +16278,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1419-red-blek-sirop-0-7l-0-9kg-persik-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://vhozsklad.com.ua/ua/p1842890508-sirop-red-and.html",
+    "imageSourceImageUrl": "https://images.prom.ua/8004843429_w640_h640_sirop-persikovyj-red-and-black.jpg",
+    "imageSourceDomain": "vhozsklad.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1420,
@@ -12186,7 +16291,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1421,
@@ -12194,7 +16301,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1422,
@@ -12202,7 +16311,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1422-red-blek-sirop-0-7l-0-9kg-polunichnii-mokhito-1-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p2649967245-sirop-klubnichnyj-mohito.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6706204331_w700_h500_sirop-klubnichnyj-mohito.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1423,
@@ -12210,7 +16324,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1424,
@@ -12218,7 +16334,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1424-red-blek-sirop-0-7l-0-9kg-sinabon-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p2268109133-sirop-red-and.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6028398991_w700_h500_sirop-red-and-black-z.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1425,
@@ -12226,7 +16347,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Snickers",
-    "image": ""
+    "image": "assets/products/1425-red-blek-sirop-0-7l-0-9kg-snikers-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://torbasuper.com.ua/ua/p1847751820-sirop-red-and.html",
+    "imageSourceImageUrl": "https://images.prom.ua/4849480809_w640_h640_sirop-red-and-black-snikers.jpg",
+    "imageSourceDomain": "torbasuper.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1426,
@@ -12234,7 +16360,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1426-red-blek-sirop-0-7l-0-9kg-solona-karamel-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tudo.com.ua/ua/p3006752447-sirop-red-and.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7278543789_w640_h640_sirop-red-and.jpg",
+    "imageSourceDomain": "tudo.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1427,
@@ -12242,7 +16373,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1427-red-blek-sirop-0-7l-0-9kg-fistashka-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fantiki.com.ua/ua/p3006768140-sirop-red-and.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7278573376_w640_h640_sirop-red-and.jpg",
+    "imageSourceDomain": "fantiki.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1428,
@@ -12250,7 +16386,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1429,
@@ -12258,7 +16396,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1430,
@@ -12266,7 +16406,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1430-red-blek-sirop-0-7l-0-9kg-chornitsia-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://milkdiller.ua/siropi-ta-topingi/siropi/sirop-chornitsja-0-7-l-0-9-kg-sklo-red-black",
+    "imageSourceImageUrl": "https://milkdiller.ua/image/catalog/1c/catalogimages/rbchornytsa.png",
+    "imageSourceDomain": "milkdiller.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1431,
@@ -12274,7 +16419,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1431-red-blek-sirop-0-7l-0-9kg-shokolad-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tudo.com.ua/ua/p3006752453-sirop-red-and.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7278543797_w640_h640_sirop-red-and.jpg",
+    "imageSourceDomain": "tudo.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1432,
@@ -12282,7 +16432,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1432-red-blek-sirop-0-7l-0-9kg-shokoladnii-sendvich-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop-magistr-coffee.com.ua/product/syrop-oreo-redblack/",
+    "imageSourceImageUrl": "https://shop-magistr-coffee.com.ua/content/images/20/1086x1448l80mc0/productsyrop-oreo-redblack-90320176053351.jpg",
+    "imageSourceDomain": "shop-magistr-coffee.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1433,
@@ -12290,7 +16445,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1433-red-blek-sirop-0-7l-0-9kg-iabluko-1-9.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fantiki.com.ua/ua/p3006768144-sirop-red-and.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7278573380_w640_h640_sirop-red-and.jpg",
+    "imageSourceDomain": "fantiki.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1434,
@@ -12298,7 +16458,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1435,
@@ -12306,7 +16468,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1435-topping-red-blek-0-28kg-karamel-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://cuplus.com.ua/topinhy-rb/",
+    "imageSourceImageUrl": "https://cuplus.com.ua/content/images/31/1080x1080l80mc0/43604082051367.jpg",
+    "imageSourceDomain": "cuplus.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1436,
@@ -12314,7 +16481,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1437,
@@ -12322,7 +16491,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1437-topping-red-blek-0-28kg-polunitsia-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://foodfestival.com.ua/114-syropy-ta-topingy/",
+    "imageSourceImageUrl": "https://foodfestival.com.ua/image/cache/catalog/categories/syropu-topppings-400x400.jpg",
+    "imageSourceDomain": "foodfestival.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1438,
@@ -12330,7 +16504,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1439,
@@ -12338,7 +16514,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1439-topping-red-blek-0-28kg-shokoladnii-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://cuplus.com.ua/topinhy-rb/",
+    "imageSourceImageUrl": "https://cuplus.com.ua/content/images/31/1080x1080l80mc0/43604082051367.jpg",
+    "imageSourceDomain": "cuplus.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1440,
@@ -12346,7 +16527,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1441,
@@ -12354,7 +16537,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1441-topping-red-blek-0-6kg-vishnia-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.beselect.com.ua/product/toppyng-vyshnya-0-6l-red-end-blek/",
+    "imageSourceImageUrl": "https://www.beselect.com.ua/wp-content/uploads/2023/09/IMG_7512-scaled.jpg",
+    "imageSourceDomain": "www.beselect.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1442,
@@ -12362,7 +16550,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1443,
@@ -12370,7 +16560,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1443-topping-red-blek-0-6kg-karamel-solona-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://pekari.com.ua/ua/p2817803390-topping-red-and.html",
+    "imageSourceImageUrl": "https://pekari.com.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "pekari.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1444,
@@ -12378,7 +16573,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1444-topping-red-blek-0-6kg-kivi-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://myhoreca.com.ua/ua/topping-redampblack-polunicja-06-kg-12jash",
+    "imageSourceImageUrl": "https://myhoreca.com.ua/im/catalog/3/34a120c31b-1_resize_1200x1200.JPEG",
+    "imageSourceDomain": "myhoreca.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1445,
@@ -12386,7 +16586,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1446,
@@ -12394,7 +16596,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1446-topping-red-blek-0-6kg-polunitsia-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://myhoreca.com.ua/ua/topping-redampblack-polunicja-06-kg-12jash",
+    "imageSourceImageUrl": "https://myhoreca.com.ua/im/catalog/3/34a120c31b-1_resize_1200x1200.JPEG",
+    "imageSourceDomain": "myhoreca.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1447,
@@ -12402,7 +16609,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Сиропи та топінги",
     "manufacturer": "Ред&Блек",
-    "image": ""
+    "image": "assets/products/1447-topping-red-blek-0-6kg-shokolad-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.beselect.com.ua/product/topping-red-end-blek-shokolad/",
+    "imageSourceImageUrl": "http://www.beselect.com.ua/wp-content/uploads/2023/09/IMG_7504-scaled.webp",
+    "imageSourceDomain": "www.beselect.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1448,
@@ -12410,7 +16622,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Цукор та сіль",
     "manufacturer": "Юна Пак",
-    "image": ""
+    "image": "assets/products/1448-tsukor-stik-5g-iuna-1-200-2000.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://youmarketsale.com.ua/bakaliya/cukor/cukor-stik-5g-yuna",
+    "imageSourceImageUrl": "https://youmarketsale.com.ua/image/cache/catalog/prod_24051/TSukor_stik_5g_UYna_1-500x500.jpg",
+    "imageSourceDomain": "youmarketsale.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1449,
@@ -12418,7 +16635,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Конті",
-    "image": ""
+    "image": "assets/products/1449-konti-vafli-dzhek-4kg.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://konti.ua/catalog/product/tsukerki-dzhek",
+    "imageSourceImageUrl": "https://konti.ua/download/konti-djek-2025-clas.jpg",
+    "imageSourceDomain": "konti.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1450,
@@ -12446,7 +16668,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Конті",
-    "image": ""
+    "image": "assets/products/1452-p-e-kontik-super-90g-vanil-1-36.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://konti.ua/catalog/product/pechivo-sendvich-super-kontik-vanilniy-molochniy",
+    "imageSourceImageUrl": "https://konti.ua/download/superkontik-90-vanila.jpg",
+    "imageSourceDomain": "konti.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1453,
@@ -12454,7 +16681,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Конті",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1454,
@@ -12462,7 +16691,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Конті",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1455,
@@ -12470,7 +16701,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Конті",
-    "image": ""
+    "image": "assets/products/1455-p-e-kontik-super-90g-kokos-1-50.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://konti.ua/catalog/product/pechivo-sendvich-super-kontik-z-kokosom-molochniy",
+    "imageSourceImageUrl": "https://konti.ua/download/superkontik-90-coconut.jpg",
+    "imageSourceDomain": "konti.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1456,
@@ -12478,7 +16714,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Конті",
-    "image": ""
+    "image": "assets/products/1456-p-e-kontik-super-90g-moloko-1-36.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://konti.ua/catalog/product/super-kontik-milk-flavor",
+    "imageSourceImageUrl": "https://konti.ua/download/super-kontik-milk-90.jpg",
+    "imageSourceDomain": "konti.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1457,
@@ -12486,7 +16727,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Печиво та вафлі",
     "manufacturer": "Конті",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1458,
@@ -12494,7 +16737,9 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Горіхи та насіння",
     "manufacturer": "Конті",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1459,
@@ -12502,7 +16747,12 @@ window.PRODUCTS = [
     "category": "Бакалея",
     "type": "Печиво та вафлі",
     "manufacturer": "Конті",
-    "image": ""
+    "image": "assets/products/1459-pech-kontik-45g-kokos-v-glazuri-1-90.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://konti.ua/catalog/product/pechivo-sendvich-super-kontik-z-kokosom-molochniy",
+    "imageSourceImageUrl": "https://konti.ua/download/superkontik-90-coconut.jpg",
+    "imageSourceDomain": "konti.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1460,
@@ -12510,7 +16760,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Конті",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1461,
@@ -12518,7 +16770,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Орео",
-    "image": ""
+    "image": "assets/products/1461-pechivo-oreo-110g-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://candyshop.com.ua/product/pechyvo-oreo-110h-1-16/",
+    "imageSourceImageUrl": "https://candyshop.com.ua/wp-content/uploads/2023/02/pechene-oreo-110-g.jpg",
+    "imageSourceDomain": "candyshop.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1462,
@@ -12526,7 +16783,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Орео",
-    "image": ""
+    "image": "assets/products/1462-pechivo-oreo-95g-1-28.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/pecivo-95g-oreo-z-kakao-ta-kremovou-nacinkou-vanilnogo-smaku",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/4434/catalog_product_main_4434.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 1463,
@@ -12534,7 +16796,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Печиво та вафлі",
     "manufacturer": "Орео",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1464,
@@ -12672,7 +16936,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Корона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1478,
@@ -12680,7 +16946,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Корона",
-    "image": ""
+    "image": "assets/products/1478-shokolad-korona-85g-chornii-1-25.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/shokolad-chorniy-korona-85g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/115668",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1479,
@@ -12688,7 +16959,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Мілка",
-    "image": ""
+    "image": "assets/products/1479-shokolad-milka-100g-rodzinki-1-23.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://syto-pyano.com.ua/shokolad-milka-100h-rodzynky-funduk/",
+    "imageSourceImageUrl": "https://syto-pyano.com.ua/content/images/37/441x327l80mc0/shokolad-milka-100h-rodzynky-funduk-49057535292520.png",
+    "imageSourceDomain": "syto-pyano.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1480,
@@ -12696,7 +16972,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Мілка",
-    "image": ""
+    "image": "assets/products/1480-shokolad-milka-80g-gorikh-1-25.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://torgcentr.com.ua/ru/product/358988-shokolad-milka-podribneniy-lisoviy-gorih-milka-broken-haselnuss-80g-25shtyashch.html",
+    "imageSourceImageUrl": "https://torgcentr.fra1.digitaloceanspaces.com/images/002/276/002276930.jpeg",
+    "imageSourceDomain": "torgcentr.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1481,
@@ -12704,7 +16985,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Мілка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1482,
@@ -12712,7 +16995,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Мілка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1483,
@@ -12720,7 +17005,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Мілка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1484,
@@ -12728,7 +17015,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Мілка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1485,
@@ -12736,7 +17025,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Мілка",
-    "image": ""
+    "image": "assets/products/1485-shokolad-milka-90g-noisete-1-25.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://4leto.ru/product/shok-plitka-milka-noisette-milka-nusset-90g-25",
+    "imageSourceImageUrl": "https://cdn.insales-shop.ru/images/products/1/7097/3486129081/image.jpg",
+    "imageSourceDomain": "4leto.ru",
+    "imageStatus": "found"
   },
   {
     "id": 1486,
@@ -12744,7 +17038,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Мілка",
-    "image": ""
+    "image": "assets/products/1486-shokolad-milka-90g-polunitsia-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/shokolad-polunicya-krem-kraft-milka-90g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/334114",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1487,
@@ -12752,7 +17051,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Мілка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1488,
@@ -12760,7 +17061,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Мілка",
-    "image": ""
+    "image": "assets/products/1488-shokolad-milka-90g-tsilii-mindal-1-21.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/shokolad-milka-tselyy-mindal-90-g-7622210308139.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/6d/08/2714888_2.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1489,
@@ -12768,7 +17074,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Мілка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1490,
@@ -12776,7 +17084,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Мілка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1491,
@@ -12784,7 +17094,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Мілка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1492,
@@ -12792,7 +17104,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Мілка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1493,
@@ -12800,7 +17114,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Мілка",
-    "image": ""
+    "image": "assets/products/1493-shokolad-milka-270g-tsilii-gorikh-1-13.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/catalog/303-shokolad/f/torgova-marka=milka",
+    "imageSourceImageUrl": "https://www.atbmarket.com/images/atb-ogimage.png",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 1494,
@@ -12808,7 +17127,9 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Мілка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1495,
@@ -12816,7 +17137,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Мілка",
-    "image": ""
+    "image": "assets/products/1495-shokolad-milka-300g-arakhis-1-13.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.iva-candy.com.ua/products/shokolad-milka-300hr-213",
+    "imageSourceImageUrl": "https://firebasestorage.googleapis.com/v0/b/iva-candy.firebasestorage.app/o/products%2FjsWKYz2qxwXeLwx5J9GB%2F0_______________300__.jpg?alt=media&token=ad649539-3d73-41ab-904f-51e43cc89014",
+    "imageSourceDomain": "www.iva-candy.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1496,
@@ -12824,7 +17150,12 @@ window.PRODUCTS = [
     "category": "Чай и кофе",
     "type": "Цикорій і какао",
     "manufacturer": "Мілка",
-    "image": ""
+    "image": "assets/products/1496-shokolad-milka-300g-kakao-1-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.iva-candy.com.ua/products/shokolad-milka-300hr-213",
+    "imageSourceImageUrl": "https://firebasestorage.googleapis.com/v0/b/iva-candy.firebasestorage.app/o/products%2FjsWKYz2qxwXeLwx5J9GB%2F0_______________300__.jpg?alt=media&token=ad649539-3d73-41ab-904f-51e43cc89014",
+    "imageSourceDomain": "www.iva-candy.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1497,
@@ -12832,7 +17163,9 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Мілка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1498,
@@ -12840,7 +17173,12 @@ window.PRODUCTS = [
     "category": "Сладости",
     "type": "Шоколад",
     "manufacturer": "Мілка",
-    "image": ""
+    "image": "assets/products/1498-shokolad-milka-300g-polunichnii-chizkeik-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.spar.ua/romny/product/330948-shokolad-milka-300g-polunichniy-chizkeyk",
+    "imageSourceImageUrl": "https://shop.spar.ua/nk/images/email/2017-12-27-spar-43.jpg",
+    "imageSourceDomain": "shop.spar.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1499,
@@ -12848,7 +17186,12 @@ window.PRODUCTS = [
     "category": "Снеки",
     "type": "Горіхи та насіння",
     "manufacturer": "Мілка",
-    "image": ""
+    "image": "assets/products/1499-shokolad-milka-300g-toffi-gorikh-karamel-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/shokolad-milka-z-tsilymy-horikhamy-ta-karamelliu-300h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/b1/97/7188887_2.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1500,
@@ -12896,7 +17239,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Туалетний папір та рушники",
     "manufacturer": "Каховинка",
-    "image": ""
+    "image": "assets/products/1504-kakhovinka-paperovii-rushnik-80m-300-vidriviv-1-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/bumazhnye-polotentsa-kokhavinka-1-sht.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/46/1c/149020_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1505,
@@ -12904,7 +17252,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Туалетний папір та рушники",
     "manufacturer": "Каховинка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1506,
@@ -12912,7 +17262,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Туалетний папір та рушники",
     "manufacturer": "Каховинка",
-    "image": ""
+    "image": "assets/products/1506-kakhovinka-tualetnii-papir-antiseptichnii-rozhev.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://mixpack.biz/uk/product/tualetnij-papir-kohavinka-antiseptichniy-rozhevij/",
+    "imageSourceImageUrl": "https://mixpack.biz/wp-content/uploads/2018/03/tualetnaya-bumaga-makulaturnaya-bez-gilzi-kohavinka-551.jpg",
+    "imageSourceDomain": "mixpack.biz",
+    "imageStatus": "found"
   },
   {
     "id": 1507,
@@ -12920,7 +17275,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Туалетний папір та рушники",
     "manufacturer": "Каховинка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1508,
@@ -12928,7 +17285,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Туалетний папір та рушники",
     "manufacturer": "Каховинка",
-    "image": ""
+    "image": "assets/products/1508-kakhovinka-tualetnii-papir-klasichnii-1-48.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.kpf.ua/katalog/tualetnyj-papir-kohavynka-classic/",
+    "imageSourceImageUrl": "https://www.kpf.ua/wp-content/uploads/2026/10/klasychnyj.jpg",
+    "imageSourceDomain": "www.kpf.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1509,
@@ -12936,7 +17298,9 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Туалетний папір та рушники",
     "manufacturer": "Каховинка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1510,
@@ -12944,7 +17308,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Туалетний папір та рушники",
     "manufacturer": "Каховинка",
-    "image": ""
+    "image": "assets/products/1510-kakhovins-ka-papirnia-tualetnii-papir-na-gil-zi-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/tualetnaya-bumaga/fs/brend-kokhavynska-papirnia/",
+    "imageSourceImageUrl": "https://epicentrk.ua/upload/iblock/section_new/3125.png",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1511,
@@ -12952,7 +17321,12 @@ window.PRODUCTS = [
     "category": "Посуда, пакеты, ХоРеКа",
     "type": "Туалетний папір та рушники",
     "manufacturer": "Каховинка",
-    "image": ""
+    "image": "assets/products/1511-kakhovins-ka-papirnia-tualetnii-papir-na-gil-zi-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-tualetnij-papir-kohavins-ka-papirna-zoloto-na-gil-zi-4-h-sarovij-4-ruloni-po-18-m-155-vidriviv-2477789495-1f087205-2ce1-6e18-88b7-2bd8d82a238c.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/4e/49/56/4e4956ba-fc26-4cd6-b277-18849196480a.jpg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1512,
@@ -13130,7 +17504,12 @@ window.PRODUCTS = [
     "category": "Прочее",
     "type": "Запальнички, газ, пальники",
     "manufacturer": "Tom Gas",
-    "image": ""
+    "image": "assets/products/1529-gaz-100ml-tom-gas-turechchina-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://energia.com.ua/product-category/hoztovary/zazhigalki-gaz-gorelki-i-prochee/",
+    "imageSourceImageUrl": "https://energia.com.ua/wp-content/uploads/categories/1.9-Зажигалки-Газ-Горелки-и-прочее.jpg",
+    "imageSourceDomain": "energia.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1530,
@@ -13378,7 +17757,12 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Зошити, папір, альбоми",
     "manufacturer": "Лідер",
-    "image": ""
+    "image": "assets/products/1554-karton-kol-orovii-dvostoronnii-a4-10-kol-10l-lid.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://vereda.com.ua/p2655822384-kolorovij-karton-dvostoronnij.html/",
+    "imageSourceImageUrl": "https://vereda.com.ua/content/images/42/800x800l80mc0/46354821285266.jpg",
+    "imageSourceDomain": "vereda.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1555,
@@ -13636,7 +18020,12 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Ручки та олівці",
     "manufacturer": "Монтекс",
-    "image": ""
+    "image": "assets/products/1580-ruchka-monteks-chernaia-1-12-144.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://cristal-socks.com/uk/product/muzhskie-noski-monteks-art-ig112-6-sherstyanye-12-par-v-1-up/",
+    "imageSourceImageUrl": "https://cristal-socks.com/wp-content/uploads/2024/09/IG112-6-mix-1.jpg",
+    "imageSourceDomain": "cristal-socks.com",
+    "imageStatus": "found"
   },
   {
     "id": 1581,
@@ -13694,7 +18083,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Ручки та олівці",
     "manufacturer": "Карвіна",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1587,
@@ -13702,7 +18093,12 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Ручки та олівці",
     "manufacturer": "Карвіна",
-    "image": ""
+    "image": "assets/products/1587-ruchka-karvina-chorna-1-50-1000.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p2142191610-ruchka-sharikovaya-corvina.html",
+    "imageSourceImageUrl": "https://images.prom.ua/4380716251_w700_h500_ruchka-sharikovaya-corvina.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1588,
@@ -13730,7 +18126,9 @@ window.PRODUCTS = [
     "category": "Канцтовари",
     "type": "Ручки та олівці",
     "manufacturer": "Монтекс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1591,
@@ -14958,7 +19356,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Арко",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1714,
@@ -14966,7 +19366,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Арко",
-    "image": ""
+    "image": "assets/products/1714-arko-bal-zam-pislia-golinnia-200ml-sensitiv-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/balzam-pislia-holinnia-arko-sensitive-sensitiv-200-ml.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/3b/9b/8666011_2.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1715,
@@ -14974,7 +19379,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Арко",
-    "image": ""
+    "image": "assets/products/1715-arko-gel-dlia-golinnia-200-40ml-sensitiv.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://novich.com.ua/hel-dlia-holinnia-arko-sensitive-200-ml/8119/",
+    "imageSourceImageUrl": "https://novich.com.ua/content/images/20/447x447l80mc0/hel-dlia-holinnia-arko-sensitive-200-ml8119-16742913369567.jpeg",
+    "imageSourceDomain": "novich.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1716,
@@ -14982,7 +19392,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Арко",
-    "image": ""
+    "image": "assets/products/1716-arko-gel-dlia-golinnia-200ml-kul.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/gel-dlya-golinnya-kul-arko-200ml",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/1140/1140/164714",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1717,
@@ -14990,7 +19405,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Арко",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1718,
@@ -14998,7 +19415,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Арко",
-    "image": ""
+    "image": "assets/products/1718-arko-krem-dlia-golinnia-kul-65ml-1-12-72.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metr.com.ua/shop/catalog/p/arko-krem-dlia-holinnia-kul-65-ml-00-00001111",
+    "imageSourceImageUrl": "https://metr.com.ua/1c-images/scraped/448d6d86-698f-11ec-8dd1-1c872c5dbe9b/web_auto_1785553516896_0.jpg",
+    "imageSourceDomain": "metr.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1719,
@@ -15006,7 +19428,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Арко",
-    "image": ""
+    "image": "assets/products/1719-arko-krem-dlia-golinnia-sensitiv-65ml-1-12-72.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://stohid.net.ua/p2342992964-krem-dlya-golinnya.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6927495517_w640_h640_krem-dlya-golinnya.jpg",
+    "imageSourceDomain": "stohid.net.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1720,
@@ -15014,7 +19441,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Арко",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1721,
@@ -15022,7 +19451,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Арко",
-    "image": ""
+    "image": "assets/products/1721-arko-men-antiperspirant-kul-kovii-50ml-grin-drim.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://new.blisk.ua/product/36520",
+    "imageSourceImageUrl": "https://blisk.ua/sites/default/files/styles/1200x630/public/share_images/share.jpg.webp?itok=YNjb4VaQ",
+    "imageSourceDomain": "new.blisk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1722,
@@ -15030,7 +19464,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Арко",
-    "image": ""
+    "image": "assets/products/1722-arko-men-antiperspirant-kul-kovii-50ml-kul-fresh.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://blisk.ua/product/36495",
+    "imageSourceImageUrl": "https://blisk.ua/sites/default/files/styles/1200x630/public/share_images/share.jpg.webp?itok=YNjb4VaQ",
+    "imageSourceDomain": "blisk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1723,
@@ -15038,7 +19477,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Арко",
-    "image": ""
+    "image": "assets/products/1723-arko-men-antiperspirant-kul-kovii-50ml-self-konf.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hozsklad.ua/ua/product/714122",
+    "imageSourceImageUrl": "https://images.hozsklad.ua/images/products/MKU-49688.jpg",
+    "imageSourceDomain": "hozsklad.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1724,
@@ -15046,7 +19490,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Арко",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1725,
@@ -15054,7 +19500,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Арко",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1726,
@@ -15062,7 +19510,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Арко",
-    "image": ""
+    "image": "assets/products/1726-arko-men-gel-d-dushu-260ml-2v1-chornii.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metr.com.ua/shop/catalog/p/arko-men-hel-d-dusha-2v1-260-ml-chornyi-00-00076892",
+    "imageSourceImageUrl": "https://metr.com.ua/1c-images/scraped/699ee0c9-69c3-11ec-8dd1-1c872c5dbe9b/web_auto_1794238557780_0.jpg",
+    "imageSourceDomain": "metr.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1727,
@@ -15070,7 +19523,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Арко",
-    "image": ""
+    "image": "assets/products/1727-arko-men-dezodorant-sprei-150ml-blek-al-fa.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://online.metro-cc.ru/products/arko-men-black-150-ml",
+    "imageSourceImageUrl": "https://cdn.metro-cc.ru/ru/ru_pim_74829001001_01.png",
+    "imageSourceDomain": "online.metro-cc.ru",
+    "imageStatus": "found"
   },
   {
     "id": 1728,
@@ -15078,7 +19536,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Арко",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1729,
@@ -15086,7 +19546,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Арко",
-    "image": ""
+    "image": "assets/products/1729-arko-men-stanok-dlia-golinnia-t2-regular-3sht-up.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/stanok-dla-golinna-3st-arko-men-t2-regular",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/24635/catalog_product_main_24635.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 1730,
@@ -15094,7 +19559,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Арко",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1731,
@@ -15102,7 +19569,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Арко",
-    "image": ""
+    "image": "assets/products/1731-arko-pina-dlia-golinnia-200ml-sensitiv-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://apteka911.ua/ua/shop/pina-dlya-golinnya-arko-men-arko-men-sensitive-sensitiv-dlya-chutlivoyi-shkiri-200-ml-p58052",
+    "imageSourceImageUrl": "https://apteka911.ua/content/shop/products/58052/photos/8690506090043-58052-big-1500x1500-5869.jpg",
+    "imageSourceDomain": "apteka911.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1732,
@@ -15110,7 +19582,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Арко",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1733,
@@ -15118,7 +19592,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Арко",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1734,
@@ -15126,7 +19602,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Арко",
-    "image": ""
+    "image": "assets/products/1734-arko-pina-dlia-golinnia-300ml-sensitiv-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://rostmarket.com.ua/arko-pina-dlja-golinnja-sensetive-300ml.html",
+    "imageSourceImageUrl": "https://rostmarket.com.ua/media/catalog/product/cache/5ad715418e3aa42736f652c8b2364097/4/1/4182525_1_1.jpg",
+    "imageSourceDomain": "rostmarket.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1735,
@@ -15134,7 +19615,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Арко",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1736,
@@ -15212,7 +19695,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1744,
@@ -15220,7 +19705,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "assets/products/1744-duru-krem-gel-d-dushu-250ml-nizhnii-dogliad-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fora.ua/product/krem-gel-dlia-dushu-duru-nizhnyi-dogliad-994125",
+    "imageSourceImageUrl": "https://fora.ua/images/fora/shared-new.png?v=2",
+    "imageSourceDomain": "fora.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1745,
@@ -15228,7 +19718,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "assets/products/1745-duru-gel-d-dushu-250ml-sakura-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://novex.ru/catalog/product/np-duru-gel-d-dusha-sakura-250ml-duru-hydro-pure-mylo-sakura-106g/",
+    "imageSourceImageUrl": "https://novex.ru/uploads/products/157568/64af4677a9635e385a60a1cf72e10d5d.jpg",
+    "imageSourceDomain": "novex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 1746,
@@ -15236,7 +19731,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "assets/products/1746-duru-gel-d-dushu-450ml-aloie-vera.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/gel-dla-dusu-450-ml-duru-aloe-vera-svizist-okeanu-gibiskus-i-zasmin-pflakon",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/72721/catalog_product_main_72721.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 1747,
@@ -15244,7 +19744,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "assets/products/1747-duru-gel-d-dushu-450ml-svizhist-okeanu.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/hel-dlia-dushu-duru-fresh-sensations-okeanska-svizhist-450-ml.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/cc/8b/8113291_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1748,
@@ -15252,7 +19757,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1749,
@@ -15260,7 +19767,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "assets/products/1749-duru-milo-2v1-100g-fioletova-orkhideia-1-48.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mylo-duru-2-v-1-fioletova-orkhideia-100-h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/3b/8d/8665997_2.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1750,
@@ -15268,7 +19780,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "assets/products/1750-duru-milo-2v1-100g-tsvitinnia-vishni-1-48.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fora.ua/product/mylo-duru-2v1-tsvitinnia-vyshni-963797",
+    "imageSourceImageUrl": "https://fora.ua/images/fora/shared-new.png?v=2",
+    "imageSourceDomain": "fora.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1751,
@@ -15276,7 +19793,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1752,
@@ -15284,7 +19803,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "assets/products/1752-duru-milo-gospodars-ke-120g-2sht-universal-1-42.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/hospodarske-mylo-duru-clean-white-universalne-120-h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/d9/35/6674741_2.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1753,
@@ -15292,7 +19816,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "assets/products/1753-duru-milo-gospodars-ke-120g-4sht-vidbiliuiuche-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/hospodarske-mylo-duru-clean-white-vidbiliuiuche-120-h-4-sht-up.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/d9/31/6674737_2.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1754,
@@ -15300,7 +19829,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1755,
@@ -15308,7 +19839,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "assets/products/1755-duru-milo-gospodars-ke-120g-dlia-vidalennia-plia.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/milo-gospodarce-120-g-duru-dla-vidalenna-skladnih-plam-mup",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/66149/catalog_product_main_66149.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 1756,
@@ -15316,7 +19852,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "assets/products/1756-duru-milo-gospodars-ke-120g-universal-1-48.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/hospodarske-mylo-duru-clean-white-universalne-120-h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/d9/35/6674741_2.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1757,
@@ -15324,7 +19865,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1758,
@@ -15332,7 +19875,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "assets/products/1758-duru-ridke-milo-300ml-tsvetinnia-vishni-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mylo-duru-kvity-vyshni-300-ml.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/3f/e5/7290853_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1759,
@@ -15340,7 +19888,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Колгейт",
-    "image": ""
+    "image": "assets/products/1759-z-pasta-kolgeit-125ml-potriina-diia-1-12-48.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/pasta-zubna-125-ml-colgate-potrijna-dia-kup",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/71829/catalog_product_main_71829.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 1760,
@@ -15348,7 +19901,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Колгейт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1761,
@@ -15356,7 +19911,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Колгейт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1762,
@@ -15364,7 +19921,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Колгейт",
-    "image": ""
+    "image": "assets/products/1762-z-pasta-kolgeit-150ml-tsiliushchi-travi-1-12-48.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metr.com.ua/shop/catalog/p/kolheit-150ml-tsiliushchi-travy-00-00006182",
+    "imageSourceImageUrl": "https://metr.com.ua/1c-images/scraped/789c8233-6992-11ec-8dd1-1c872c5dbe9b/web_auto_1785547826134_0.jpg",
+    "imageSourceDomain": "metr.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1763,
@@ -15372,7 +19934,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Колгейт",
-    "image": ""
+    "image": "assets/products/1763-z-pasta-kolgeit-75ml-vidbiliuiucha-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/zubna-pasta-colgate-total-kompleksne-vidbiliuvannia-bahatofunktsionalna-antybakterialna-75-ml.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/95/15/9147669_14.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1764,
@@ -15380,7 +19947,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Колгейт",
-    "image": ""
+    "image": "assets/products/1764-z-pasta-kolgeit-75ml-maks-vait-kristal-z-shch-re.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/ru/products/zubna-pasta-kolgeit--08718951313835/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/a3ce3429fcc849dab56f97fc4dcf2362/1777889894-s350x350.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1765,
@@ -15388,7 +19960,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Колгейт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1766,
@@ -15396,7 +19970,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Колгейт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1767,
@@ -15404,7 +19980,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Колгейт",
-    "image": ""
+    "image": "assets/products/1767-z-pasta-kolgeit-75ml-maksimal-nii-zakhist-vid-ka.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/zubna-pasta-colgate-zakhyst-vid-kariiesu-75-ml-133-h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/60/dd/7168221_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1768,
@@ -15412,7 +19993,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Колгейт",
-    "image": ""
+    "image": "assets/products/1768-z-pasta-kolgeit-75ml-potriina-diia-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/m-7446536241649410461-zubna-pasta-colgate.html",
+    "imageSourceImageUrl": "https://images.prom.ua/5491664930_w700_h500_zubna-pasta-colgate.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1769,
@@ -15420,7 +20006,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Колгейт",
-    "image": ""
+    "image": "assets/products/1769-z-pasta-kolgeit-75ml-propolis-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.colgate.com.ua/products",
+    "imageSourceImageUrl": "https://www.colgate.com.ua/content/dam/cloud/cp-sites-aem/colgate-brand/colgate-logo.png",
+    "imageSourceDomain": "www.colgate.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1770,
@@ -15428,7 +20019,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Колгейт",
-    "image": ""
+    "image": "assets/products/1770-z-pasta-kolgeit-75ml-tsiliushchi-travi-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/Pasta-colgate-travy.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1771,
@@ -15436,7 +20032,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Колгейт",
-    "image": ""
+    "image": "assets/products/1771-z-pasta-kolgeit-vizibl-vait-z-shchitka-zig-zag-d.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.colgate.com.ua/products",
+    "imageSourceImageUrl": "https://www.colgate.com.ua/content/dam/cloud/cp-sites-aem/colgate-brand/colgate-logo.png",
+    "imageSourceDomain": "www.colgate.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1772,
@@ -15494,7 +20095,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Колгейт",
-    "image": ""
+    "image": "assets/products/1777-zubna-shchitka-kolgeit-ekspert-chistoti-1-1-sere.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hotline.ua/ua/krasota-zubnye-schetkipoint-flosy/colgate-zubn-schtki-ekspert-chistoti-seredno-zhorstkost-1plus1-sht-8714789732244/",
+    "imageSourceImageUrl": "https://hotline.ua/img/tx/588/5884904585.jpg",
+    "imageSourceDomain": "hotline.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1778,
@@ -15502,7 +20108,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Колгейт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1779,
@@ -15510,7 +20118,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Колгейт",
-    "image": ""
+    "image": "assets/products/1779-zubna-shchitka-kolgeit-zig-zag-derevne-vugillia-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/sitka-zubna-21-st-colgate-zig-zag-derevne-vugilla-maka",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/24569/catalog_product_main_24569.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 1780,
@@ -15518,7 +20131,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Колгейт",
-    "image": ""
+    "image": "assets/products/1780-zubna-shchitka-kolgeit-zig-zag-derevne-vugillia-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/zubna-schitka-zigzag-plyus-ugol-serednya-kolgeyt-2-plus1",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/1140/1140/2603325",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1781,
@@ -15526,7 +20144,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Колгейт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1782,
@@ -15534,7 +20154,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Колгейт",
-    "image": ""
+    "image": "assets/products/1782-zubna-shchitka-kolgeit-optik-vait-360.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.colgate.com.ua/products/toothbrush/colgate-360-optic-white-toothbrush",
+    "imageSourceImageUrl": "https://www.colgate.com.ua/content/dam/cp-sites-aem/oral-care/oral-care-center/pim/uk_ua/toothbrush/empty-property/61006004-front-packshot-6803c-kcr64-bzr_x56an.png",
+    "imageSourceDomain": "www.colgate.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1783,
@@ -15542,7 +20167,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Колгейт",
-    "image": ""
+    "image": "assets/products/1783-zubna-shchitka-kolgeit-prem-ier-chistoti-seredni.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.colgate.com.ua/products",
+    "imageSourceImageUrl": "https://www.colgate.com.ua/content/dam/cloud/cp-sites-aem/colgate-brand/colgate-logo.png",
+    "imageSourceDomain": "www.colgate.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1784,
@@ -15550,7 +20180,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Карапуз",
-    "image": ""
+    "image": "assets/products/1784-karapuz-gel-1-5l-dlia-prannia-ditiachoyi-bilizni.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p2509514889-gel-dlya-stirki.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1785,
@@ -15558,7 +20193,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Карапуз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1786,
@@ -15566,7 +20203,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Карапуз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1787,
@@ -15574,7 +20213,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Карапуз",
-    "image": ""
+    "image": "assets/products/1787-karapuz-krem-milo-ditiache-ridke-400g-fitokomple.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/karapuz-krem-mylo-fitokompleks-400-h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/d1/99/8507801_2.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1788,
@@ -15582,7 +20226,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Карапуз",
-    "image": ""
+    "image": "assets/products/1788-karapuz-oliika-ditiacha-190ml-romashka.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tabletki.ua/uk/Karapuz/1020212/",
+    "imageSourceImageUrl": "https://root.cdntbl.com/img/goods/e34ee3b0-5fb4-11ea-baae-000c29ab36d9/1/img_0.webp?v=AAAAAA2tMrU",
+    "imageSourceDomain": "tabletki.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1789,
@@ -15590,7 +20239,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Карапуз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1790,
@@ -15598,7 +20249,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Карапуз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1791,
@@ -15606,7 +20259,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Карапуз",
-    "image": ""
+    "image": "assets/products/1791-karapuz-prisipka-ditiacha-50g-5-trav-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hozsklad.ua/ua/product/800774",
+    "imageSourceImageUrl": "https://images.hozsklad.ua/images/products/MKU-20190.jpg",
+    "imageSourceDomain": "hozsklad.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1792,
@@ -15614,7 +20272,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Карапуз",
-    "image": ""
+    "image": "assets/products/1792-karapuz-prisipka-ditiacha-50g-sensitiv-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://blisk.ua/product/15763",
+    "imageSourceImageUrl": "https://blisk.ua/sites/default/files/styles/1200x630/public/share_images/share.jpg.webp?itok=YNjb4VaQ",
+    "imageSourceDomain": "blisk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1793,
@@ -15622,7 +20285,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Карапуз",
-    "image": ""
+    "image": "assets/products/1793-karapuz-sil-dlia-vann-ditiacha-500g-shavliia-ta-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tabletki.ua/uk/Karapuz/1096039/",
+    "imageSourceImageUrl": "https://root.cdntbl.com/img/goods/802c9e75-abc7-11ef-9210-000c29baf0b7/1/img_0.webp?v=AAAAABCIoz4",
+    "imageSourceDomain": "tabletki.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1794,
@@ -15630,7 +20298,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Карапуз",
-    "image": ""
+    "image": "assets/products/1794-karapuz-shampun-ditiachii-250ml-levenia-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tabletki.ua/uk/Карапуз-Львенок/1020198/",
+    "imageSourceImageUrl": "https://root.cdntbl.com/img/goods/231c3d8d-5ebf-11ea-baab-000c29ab36d9/1/img_0.webp?v=AAAAABCLGhA",
+    "imageSourceDomain": "tabletki.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1795,
@@ -15638,7 +20311,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Карапуз",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1796,
@@ -15646,7 +20321,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Карапуз",
-    "image": ""
+    "image": "assets/products/1796-karapuz-shampun-ditiachii-250ml-slonenia-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tabletki.ua/uk/Karapuz/1020197/",
+    "imageSourceImageUrl": "https://root.cdntbl.com/img/goods/231c3d8b-5ebf-11ea-baab-000c29ab36d9/1/img_0.webp?v=AAAAABE7eus",
+    "imageSourceDomain": "tabletki.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1797,
@@ -15654,7 +20334,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Серветки та хустинки",
     "manufacturer": "Карма",
-    "image": ""
+    "image": "assets/products/1797-karma-ganchirka-dlia-pidlogi-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/Salfetki-i-tryapki-dlya-pola.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1798,
@@ -15662,7 +20347,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Карма",
-    "image": ""
+    "image": "assets/products/1798-karma-gel-d-mittia-posudu-500ml-aktiv-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://nika24.com/ua/zasib-dlya-myttya-posudu-carma-aktyv-500ml",
+    "imageSourceImageUrl": "https://nika24.com/image/cache/catalog/products/000015287-400x400.jpg",
+    "imageSourceDomain": "nika24.com",
+    "imageStatus": "found"
   },
   {
     "id": 1799,
@@ -15670,7 +20360,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Карма",
-    "image": ""
+    "image": "assets/products/1799-karma-gel-d-mittia-posudu-500ml-grin-eko-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://nika24.com/ua/zasib-dlya-myttya-posudu-carma-aktyv-500ml",
+    "imageSourceImageUrl": "https://nika24.com/image/cache/catalog/products/000015287-400x400.jpg",
+    "imageSourceDomain": "nika24.com",
+    "imageStatus": "found"
   },
   {
     "id": 1800,
@@ -15678,7 +20373,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Карма",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1801,
@@ -15686,7 +20383,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Карма",
-    "image": ""
+    "image": "assets/products/1801-karma-gel-d-mittia-posudu-500ml-svizhist-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-zasib-dla-mitta-posudu-carma-svizist-500-ml-2450984490-1f08d8d0-fab0-67fe-b1db-a3b7a81f8727.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/de/cf/a7/decfa798-7146-4f2d-baff-ba83674ab408.jpg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1802,
@@ -15694,7 +20396,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Карма",
-    "image": ""
+    "image": "assets/products/1802-karma-gel-d-mittia-posudu-500ml-soda-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-zasib-dla-mitta-posudu-carma-500-ml-soda-efekt-844439-1f0e0422-a8c4-688c-be70-057ea04aa808.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/51/89/72/518972ca-2cf0-4d86-95a1-103f9a537e73.jpg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1803,
@@ -15702,7 +20409,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Карма",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1804,
@@ -15710,7 +20419,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Карма",
-    "image": ""
+    "image": "assets/products/1804-karma-gel-d-mittia-posudu-doi-pak-400ml-soda-1-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hozsklad.ua/ua/product/322703",
+    "imageSourceImageUrl": "https://images.hozsklad.ua/images/products/MKU-02540.jpg",
+    "imageSourceDomain": "hozsklad.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1805,
@@ -15718,7 +20432,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Карма",
-    "image": ""
+    "image": "assets/products/1805-karma-gel-d-mittia-posudu-doi-pak-450ml-aktiv-1-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hozsklad.ua/ua/product/742259",
+    "imageSourceImageUrl": "https://images.hozsklad.ua/images/products/MKU-02281.jpg",
+    "imageSourceDomain": "hozsklad.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1806,
@@ -15726,7 +20445,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Карма",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1807,
@@ -15734,7 +20455,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Карма",
-    "image": ""
+    "image": "assets/products/1807-karma-zasib-d-chishchennia-trub-60g-z-kholodnoiu.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/m2340087343977595270-ochistitel-trub-60g.html",
+    "imageSourceImageUrl": "https://images.prom.ua/5926631159_w700_h500_sredstvo-dlya-chistki.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1808,
@@ -15742,7 +20468,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Карма",
-    "image": ""
+    "image": "assets/products/1808-karma-milo-ridke-gospodars-ke-3l.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/hospodarske-mylo-carma-ridke-3l.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/e1/39/8446265_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1809,
@@ -15750,7 +20481,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Карма",
-    "image": ""
+    "image": "assets/products/1809-karma-poroshok-dlia-chishchennia-500g-limon-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/poroshok-dlia-chyshchennia-carma-lymon-500-h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/f7/bb/9631675_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1810,
@@ -15758,7 +20494,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Максі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1811,
@@ -15766,7 +20504,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Максі",
-    "image": ""
+    "image": "assets/products/1811-maksi-pauer-zasib-d-mittia-posudu-1l-banan-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/sredstvo-dlya-ruchnogo-mytya-posudy-maxi-power-banan-s-gubkoy-1-l.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/77/5f/1210207_2.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1812,
@@ -15774,7 +20517,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Максі",
-    "image": ""
+    "image": "assets/products/1812-maksi-pauer-zasib-d-mittia-posudu-1l-kavun-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/zasib-dlia-ruchnoho-myttia-posudu-maxi-power-kavun-hubka-1-l.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/8b/1d/7375645_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1813,
@@ -15782,7 +20530,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Максі",
-    "image": ""
+    "image": "assets/products/1813-maksi-pauer-zasib-d-mittia-posudu-1l-limon-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/zasib-dlya-mittya-posudu-maxi-power-limon-1-l",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2659693",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1814,
@@ -15790,7 +20543,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Максі",
-    "image": ""
+    "image": "assets/products/1814-maksi-pauer-zasib-d-mittia-posudu-1l-mango-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/uk/products/zasib-maksi-pauer-1000ml--04820204702076/",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/099ef74a93de4183854bfe921d225284/1743649528-s350x350.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1815,
@@ -15798,7 +20556,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Максі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1816,
@@ -15806,7 +20566,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Максі",
-    "image": ""
+    "image": "assets/products/1816-maksi-pauer-zasib-d-mittia-posudu-1l-platinum-1-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/sredstvo-dlya-ruchnogo-mytya-posudy-maxi-power-platinum-gubka-ds7644-1-l.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/77/7b/882555_2.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1817,
@@ -15814,7 +20579,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Максі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1818,
@@ -15822,7 +20589,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "assets/products/1818-milo-duru-1-1-80g-5sht-zelenii-chai.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metr.com.ua/shop/catalog/p/duru-1-1-mylo-5-80h-zelenyi-chai-00-00110479",
+    "imageSourceImageUrl": "https://metr.com.ua/1c-images/scraped/55645fc7-5940-11ee-b94d-ecb1d78aacf3/web_auto_1785758548032_0.jpg",
+    "imageSourceDomain": "metr.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1819,
@@ -15830,7 +20602,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1820,
@@ -15838,7 +20612,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1821,
@@ -15846,7 +20622,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "assets/products/1821-milo-duru-1-1-ekopak-z-chai-80g-4sht-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mylo-duru-1-1-ekopak-krem-i-zelenyy-chay-80-g-4-sht-up.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/bb/e3/6470627_3.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1822,
@@ -15854,7 +20635,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "assets/products/1822-milo-duru-1-1-ekopak-mors-ki-minerali-80g-4sht-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mylo-duru-1-1-ekopak-krem-i-morskie-mineraly-80-g-4-sht-up.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/bb/e1/6470625_2.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1823,
@@ -15862,7 +20648,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1824,
@@ -15870,7 +20658,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "assets/products/1824-milo-duru-senseishns-80g-vech-aromat.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mylo-duru-sensations-vechirnii-aromat-80-h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/3b/85/8665989_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1825,
@@ -15878,7 +20671,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "assets/products/1825-milo-duru-senseishns-80g-litnii-briz.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metr.com.ua/shop/catalog/p/duru-sensations-mylo-80h-litnii-bryz-00-00130176",
+    "imageSourceImageUrl": "https://metr.com.ua/1c-images/scraped/43343400-c48d-11f0-b971-ecb1d78aacf3/web_manual_1796661628402_0.jpg",
+    "imageSourceDomain": "metr.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1826,
@@ -15886,7 +20684,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "assets/products/1826-milo-duru-senseishns-80g-rozkish-shovku.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mylo-duru-sensations-rozkish-shovku-80-h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/3b/87/8665991_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1827,
@@ -15894,7 +20697,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "assets/products/1827-milo-duru-soft-ekopak-kalendula-80g-4sht-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mylo-duru-1-1-ekopak-krem-i-kalendula-80-g-4-sht-up.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/bb/e7/6470631_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1828,
@@ -15902,7 +20710,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "assets/products/1828-milo-duru-stakan-1-1-100g-4sht-orkhideia-zi-zvol.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p2499135682-tualetne-milo-duru.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6492119955_w700_h500_tualetnoe-mylo-duru.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1829,
@@ -15910,7 +20723,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1830,
@@ -15918,7 +20733,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "assets/products/1830-milo-duru-stakan-fresh-sens-4sht-150g-okeans-kii.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-milo-duru-fresh-sensations-150-g-okeans-kij-briz-4-st-800562-1f09a4ef-c14c-67f6-a94f-29356b7879cb.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/69/77/3c/69773c18-07c1-4578-9f7f-0ca4b0a25a74.jpg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1831,
@@ -15926,7 +20746,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1832,
@@ -15934,7 +20756,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "assets/products/1832-milo-duru-stakan-fresh-sens-4sht-okeans-kii-briz.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://blisk.ua/product/30795",
+    "imageSourceImageUrl": "https://blisk.ua/sites/default/files/styles/1200x630/public/share_images/share.jpg.webp?itok=YNjb4VaQ",
+    "imageSourceDomain": "blisk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1833,
@@ -15942,7 +20769,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "assets/products/1833-milo-duru-fresh-senseishns-kvitkova-khmara-150g.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-milo-duru-fresh-sensations-150-g-kvitkova-hmara-760219-1f09a4ef-c101-66e8-a2ca-29356b7879cb.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/fb/dd/d9/fbddd9ce-7459-4be8-9fec-1ab545a5387a.jpg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1834,
@@ -15950,7 +20782,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дуру",
-    "image": ""
+    "image": "assets/products/1834-milo-duru-fresh-senseishns-okeans-kii-briz-150g.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-milo-duru-fresh-sensations-150-g-okeans-kij-briz-4-st-800562-1f09a4ef-c14c-67f6-a94f-29356b7879cb.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/69/77/3c/69773c18-07c1-4578-9f7f-0ca4b0a25a74.jpg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1835,
@@ -15978,7 +20815,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Окей",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1838,
@@ -15986,7 +20825,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Окей",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1839,
@@ -15994,7 +20835,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Окей",
-    "image": ""
+    "image": "assets/products/1839-okei-kisnevii-400g-poroshok-avtomat-universal-1-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://laverna.online/store/okey-пральний-порошок-400г-universal-автомат-10/",
+    "imageSourceImageUrl": "https://laverna.online/wp-content/uploads/2026/11/Screenshot-2026-11-04-at-09.33.21.png",
+    "imageSourceDomain": "laverna.online",
+    "imageStatus": "found"
   },
   {
     "id": 1840,
@@ -16002,7 +20848,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Окей",
-    "image": ""
+    "image": "assets/products/1840-okei-kisnevii-400g-poroshok-dlia-ruchnogo-pranni.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hotline.ua/ua/pobutova_himiia-sredstva-dlya-stirki/okey-kisnevij-poroshok-universal-400-g-4820049384390/",
+    "imageSourceImageUrl": "https://hotline.ua/img/tx/560/5608138805.jpg",
+    "imageSourceDomain": "hotline.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1841,
@@ -16010,7 +20861,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Окей",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1842,
@@ -16018,7 +20871,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Окей",
-    "image": ""
+    "image": "assets/products/1842-okei-kisnevii-450g-pliamovividnik-doi-pak-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/pliamovyvidnyk-okey-kysnevyi-doi-pak-450-h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/c0/51/8372305_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1843,
@@ -16026,7 +20884,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Окей",
-    "image": ""
+    "image": "assets/products/1843-okei-kisnevii-500g-vidbiliuvach-100-doi-pak-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/vidbiliuvach-kysnevmisnyi-okey-100-doi-pak-500-h.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/ff/0b/7798539_2.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1844,
@@ -16034,7 +20897,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Окей",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1845,
@@ -16042,7 +20907,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Окей",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1846,
@@ -16050,7 +20917,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Хімія (інше)",
     "manufacturer": "Окей",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1847,
@@ -16058,7 +20927,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Палмолів",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1848,
@@ -16066,7 +20937,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Палмолів",
-    "image": ""
+    "image": "assets/products/1848-palmoliv-shampun-350ml-2v1-proti-lupi-dika-m-iat.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tabletki.ua/uk/Palmolive/1129991/",
+    "imageSourceImageUrl": "https://root.cdntbl.com/img/goods/1017c8f1-d140-11f1-be01-b8ce402e849a/1/img_0.webp?v=AAAAABNhYuE",
+    "imageSourceDomain": "tabletki.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1849,
@@ -16074,7 +20950,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Палмолів",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1850,
@@ -16202,7 +21080,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Профі-клін",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1863,
@@ -16210,7 +21090,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Профі-клін",
-    "image": ""
+    "image": "assets/products/1863-profi-klin-zasib-dlia-mittia-skla-500ml-more.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://blisk.ua/product/05986",
+    "imageSourceImageUrl": "https://blisk.ua/sites/default/files/styles/1200x630/public/share_images/share.jpg.webp?itok=YNjb4VaQ",
+    "imageSourceDomain": "blisk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1864,
@@ -16218,7 +21103,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Профі-клін",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1865,
@@ -16226,7 +21113,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Профі-клін",
-    "image": ""
+    "image": "assets/products/1865-profi-klin-zasib-dlia-chishchennia-trub-60g-z-kh.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tabletki.ua/uk/Profi-Clean/1129063/",
+    "imageSourceImageUrl": "https://root.cdntbl.com/img/goods/4a35c5be-c16b-11f1-be00-ebf88b71d960/1/img_0.webp?v=AAAAABNCOJ4",
+    "imageSourceDomain": "tabletki.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1866,
@@ -16234,7 +21126,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Профі-клін",
-    "image": ""
+    "image": "assets/products/1866-profi-klin-ridke-milo-460ml-kavun-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://b2c.yulamix.com/ua/mode/item-23383.html",
+    "imageSourceImageUrl": "https://b2c.yulamix.com/resize_image.php?filename=000026446.jpg&const=128&width=800&height=600&r=255&g=255&b=255&v=1797607777&cb=20261110b-1797607777",
+    "imageSourceDomain": "b2c.yulamix.com",
+    "imageStatus": "found"
   },
   {
     "id": 1867,
@@ -16242,7 +21139,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Профі-клін",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1868,
@@ -16250,7 +21149,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Профі-клін",
-    "image": ""
+    "image": "assets/products/1868-profi-klin-ridke-milo-460ml-iabluko-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.alka.com.ua/product/рідке-мило-profi-clean-яблуко-460мл/",
+    "imageSourceImageUrl": "https://www.alka.com.ua/wp-content/uploads/2026/10/4820204703318.webp",
+    "imageSourceDomain": "www.alka.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1869,
@@ -16278,7 +21182,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Факс",
-    "image": ""
+    "image": "assets/products/1871-faks-ekopak-milo-70g-5sht-avokado-ta-krem-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://mojdodyr.com/ua/p225434128-tualetnoe-mylo-fax.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7624157711_w640_h640_tualetnoe-mylo-fax.jpg",
+    "imageSourceDomain": "mojdodyr.com",
+    "imageStatus": "found"
   },
   {
     "id": 1872,
@@ -16286,7 +21195,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Факс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1873,
@@ -16294,7 +21205,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Факс",
-    "image": ""
+    "image": "assets/products/1873-faks-ekopak-milo-70g-5sht-polunitsia-ta-krem-1-2.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p3221498280-krem-mylo-tualetnoe.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1874,
@@ -16302,7 +21218,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Факс",
-    "image": ""
+    "image": "assets/products/1874-faks-ekopak-milo-70g-5sht-iabluko-i-oliia-avokad.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://auchan.zakaz.ua/uk/products/milo-faks-375g--08690506045807/",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/7496e3a316b2466db0912fa352ebc290/1782006206-s350x350.jpg",
+    "imageSourceDomain": "auchan.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1875,
@@ -16310,7 +21231,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Факс",
-    "image": ""
+    "image": "assets/products/1875-faks-milo-tual-100g-kheppi-khoum-kviti-limona-1-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/uk/products/milo-faks-100g-turechchina--08690506541651/",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/b618d2c13efe41f6a456586e297c624f/1727509395-s350x350.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1876,
@@ -16318,7 +21244,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Факс",
-    "image": ""
+    "image": "assets/products/1876-faks-milo-tual-100g-kheppi-khoum-molochne-1-72.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metr.com.ua/shop/catalog/p/faks-happy-home-mylo-100hr-molochne-00-00006926",
+    "imageSourceImageUrl": "https://metr.com.ua/1c-images/scraped/fd4cbdc9-6992-11ec-8dd1-1c872c5dbe9b/web_auto_1785758547350_0.webp",
+    "imageSourceDomain": "metr.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1877,
@@ -16326,7 +21257,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Факс",
-    "image": ""
+    "image": "assets/products/1877-faks-milo-tual-100g-kheppi-khoum-rozhevi-kviti-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p2859458415-mylo-tualetnoe-100g.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6986023876_w700_h500_mylo-tualetnoe-100g.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1878,
@@ -16334,7 +21270,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Факс",
-    "image": ""
+    "image": "assets/products/1878-faks-milo-tual-100g-kheppi-khoum-svizhii-dogliad.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metr.com.ua/shop/catalog/p/faks-happy-home-mylo-100hr-svizhyi-dohliad-00-00006418",
+    "imageSourceImageUrl": "https://metr.com.ua/1c-images/scraped/a2c8174a-6992-11ec-8dd1-1c872c5dbe9b/web_auto_1785547830296_0.jpg",
+    "imageSourceDomain": "metr.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1879,
@@ -16452,7 +21393,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Чисто",
-    "image": ""
+    "image": "assets/products/1890-chisto-zasib-d-mittia-posudu-500ml-limon-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hozsklad.ua/ua/product/618897",
+    "imageSourceImageUrl": "https://images.hozsklad.ua/images/products/MKU-03875.jpg",
+    "imageSourceDomain": "hozsklad.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1891,
@@ -16460,7 +21406,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Чисто",
-    "image": ""
+    "image": "assets/products/1891-chisto-frutino-ridke-milo-460ml-lemongras-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tavriav.zakaz.ua/uk/products/milo--04820204701864/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/b3990525c67a4403be0303dd2ececa1e/1761563725-s350x350.jpg",
+    "imageSourceDomain": "tavriav.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1892,
@@ -16468,7 +21419,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Чисто",
-    "image": ""
+    "image": "assets/products/1892-chisto-frutino-ridke-milo-460ml-mango-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tavriav.zakaz.ua/uk/products/milo--04820204701840/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/a80c8a27deed455ebdda7752090e2497/1763031578-s350x350.jpg",
+    "imageSourceDomain": "tavriav.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1893,
@@ -16476,7 +21432,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Чисто",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1894,
@@ -16484,7 +21442,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Чисто",
-    "image": ""
+    "image": "assets/products/1894-chisto-frutino-ridke-milo-doi-pak-450ml-polunits.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://island-purity.com.ua/chisto-fruttino-ridke-milo-doj-pak-450ml-strawberry-21917/",
+    "imageSourceImageUrl": "https://island-purity.com.ua/content/images/45/700x700l80bl20/68036859545223.jpg",
+    "imageSourceDomain": "island-purity.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1895,
@@ -16502,7 +21465,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Вухастик",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1897,
@@ -16510,7 +21475,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Вухастик",
-    "image": ""
+    "image": "assets/products/1897-vukhastik-gel-dlia-prannia-ditiachoyi-bilizni-75.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.foxtrot.com.ua/uk/shop/sredstva-dlya-stirki-vuhastik-dlya-dityachoyi-bilizni-750ml-4820268100900.html",
+    "imageSourceImageUrl": "https://files.foxtrot.com.ua/PhotoNew/img_0_32415_2362_0_1_yUTjMd.jpg",
+    "imageSourceDomain": "www.foxtrot.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1898,
@@ -16518,7 +21488,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Вухастик",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1899,
@@ -16526,7 +21498,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Вухастик",
-    "image": ""
+    "image": "assets/products/1899-vukhastik-zasib-pliamovividnii-500g-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tabletki.ua/uk/Ушастик/1108263/",
+    "imageSourceImageUrl": "https://root.cdntbl.com/img/goods/3804f7d3-3187-11f0-9224-000c29baf0b7/1/img_0.webp?v=AAAAABNNex4",
+    "imageSourceDomain": "tabletki.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1900,
@@ -16534,7 +21511,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Вухастик",
-    "image": ""
+    "image": "assets/products/1900-vukhastik-krem-milo-ridke-300g-aloe-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tabletki.ua/uk/Ушастик/1079477/",
+    "imageSourceImageUrl": "https://root.cdntbl.com/img/goods/ae3483f4-a656-11ee-9203-000c29baf0b7/1/img_0.webp?v=AAAAAA2ffLI",
+    "imageSourceDomain": "tabletki.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1901,
@@ -16542,7 +21524,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Вухастик",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1902,
@@ -16550,7 +21534,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Вухастик",
-    "image": ""
+    "image": "assets/products/1902-vukhastik-opoliskuvach-dlia-ditiachoyi-bilizni-7.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/kondytsioner-opoliskuvach-vukhastyk-z-ekstraktom-aloe-0-75-l.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/4a/81/7817857_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1903,
@@ -16558,7 +21547,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Вухастик",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1904,
@@ -16566,7 +21557,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Вухастик",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1905,
@@ -16574,7 +21567,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Вухастик",
-    "image": ""
+    "image": "assets/products/1905-vukhastik-pr-poroshok-400g-1-22.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://yulamix.com/product/pralnyy-poroshok-vukhastyk-avtomat-400hr-22sht-0498/",
+    "imageSourceImageUrl": "https://b2c.yulamix.com/resize_image.php?filename=000017088.jpg&const=128&width=800&height=800&r=255&g=255&b=255&v=20261009&cb=20261110b-20261009",
+    "imageSourceDomain": "yulamix.com",
+    "imageStatus": "found"
   },
   {
     "id": 1906,
@@ -16582,7 +21580,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Вухастик",
-    "image": ""
+    "image": "assets/products/1906-vukhastik-pr-poroshok-6kg.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/m5423337471484183813-stiralnyj-poroshok-6kg.html",
+    "imageSourceImageUrl": "https://images.prom.ua/5176805499_w700_h500_stiralnyj-poroshok-6kg.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1907,
@@ -16590,7 +21593,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Вухастик",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1908,
@@ -16598,7 +21603,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Вухастик",
-    "image": ""
+    "image": "assets/products/1908-vukhastik-pr-poroshok-9kg.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/pralnyi-poroshok-dlia-mashynnoho-ta-ruchnoho-prannia-vukhastyk-9-kh.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/4a/7d/7817853_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1909,
@@ -16606,7 +21616,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Вухастик",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1910,
@@ -16614,7 +21626,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Вухастик",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1911,
@@ -16812,7 +21826,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1931,
@@ -16820,7 +21836,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "assets/products/1931-sarmiks-aktiv-pr-poroshok-d-vsikh-tipiv-prannia-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://kharkiv.zakaz.ua/uk/products/poroshok-pralnii-sarmiks-300g--04820268104199/",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/ce27fd3c124f4c2dba34066f4eb6ec7e/1758719789-s350x350.jpg",
+    "imageSourceDomain": "kharkiv.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1932,
@@ -16828,7 +21849,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "assets/products/1932-sarmiks-aktiv-pr-poroshok-d-vsikh-tipiv-prannia-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://kharkiv.zakaz.ua/uk/products/poroshok-pralnii-sarmiks-300g--04820268104199/",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/ce27fd3c124f4c2dba34066f4eb6ec7e/1758719789-s350x350.jpg",
+    "imageSourceDomain": "kharkiv.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1933,
@@ -16836,7 +21862,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1934,
@@ -16844,7 +21872,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1935,
@@ -16852,7 +21882,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "assets/products/1935-sarmiks-gel-d-mittia-posudu-450ml-limon-doi-pak-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/gel-dlya-mittya-posudu-sarmix-limon-450-ml",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2658553",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1936,
@@ -16860,7 +21895,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1937,
@@ -16868,7 +21905,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1938,
@@ -16876,7 +21915,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1939,
@@ -16884,7 +21925,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "assets/products/1939-sarmiks-gel-d-mittia-posudu-500ml-limon-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ta-da.ua/products/1238606",
+    "imageSourceImageUrl": "https://api.ta-da.net.ua/uploads/goods/1553b9ff-5b07-11f0-9397-ac1f6bd8a6e9.png",
+    "imageSourceDomain": "ta-da.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1940,
@@ -16892,7 +21938,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "assets/products/1940-sarmiks-gel-d-mittia-posudu-500ml-magnoliia-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metr.com.ua/shop/catalog/p/sarmiks-hel-d-posudu-500ml-mahnoliia-00-00127596",
+    "imageSourceImageUrl": "https://metr.com.ua/1c-images/scraped/6eed2084-8d7e-11f0-b96f-ecb1d78aacf3/web_auto_1794189037843_0.jpg",
+    "imageSourceDomain": "metr.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1941,
@@ -16900,7 +21951,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1942,
@@ -16908,7 +21961,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "assets/products/1942-sarmiks-gel-d-mittia-posudu-500ml-svizhist-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/sredstvo-dlya-mytya-posudy-sarma-svezhest-500-ml",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2639071",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1943,
@@ -16916,7 +21974,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1944,
@@ -16924,7 +21984,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1945,
@@ -16932,7 +21994,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1946,
@@ -16940,7 +22004,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "assets/products/1946-sarmiks-gel-d-mittia-posudu-900ml-limon-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metr.com.ua/shop/catalog/p/sarmiks-hel-d-posudu-900ml-lymon-00-00127251",
+    "imageSourceImageUrl": "https://metr.com.ua/1c-images/scraped/a3e7d744-8806-11f0-b96f-ecb1d78aacf3/web_auto_1785553517043_0.jpg",
+    "imageSourceDomain": "metr.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1947,
@@ -16948,7 +22017,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1948,
@@ -16956,7 +22027,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "assets/products/1948-sarmiks-zasib-dlia-vidalennia-zhiru-z-kukh-pover.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/m4625189402985114777-sredstvo-dlya-udaleniya.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7497700579_w700_h500_sredstvo-dlya-udaleniya.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1949,
@@ -16964,7 +22040,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1950,
@@ -16972,7 +22050,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "assets/products/1950-sarmiks-zasib-chist-dlia-vannoyi-500ml-z-trigero.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://novus.zakaz.ua/uk/products/chistiachii-zasib-sarmiks-500ml-ukrayina--04820268104380/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/82faa2b4d6c94976ae3ea982d5cb40a1/1759128419-s350x350.jpg",
+    "imageSourceDomain": "novus.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1951,
@@ -16980,7 +22063,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "assets/products/1951-sarmiks-konditsioner-d-bilizni-900ml-vel-vetovii.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://listex.info/uk/product/sarmix-zasib-dpoloskannya-bilizni-kondicioner-velvet-bouquet-900-ml-ua-4820268105073",
+    "imageSourceImageUrl": "https://icf.listex.info/med/c6bbd0a2-35a5-e890-32ba-1807f9686258.jpg",
+    "imageSourceDomain": "listex.info",
+    "imageStatus": "found"
   },
   {
     "id": 1952,
@@ -16988,7 +22076,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "assets/products/1952-sarmiks-konditsioner-d-bilizni-900ml-kotton-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/kondytsioner-dlia-bilyzny-sarmix-creamy-cloud-900-ml",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2664073",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1953,
@@ -16996,7 +22089,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1954,
@@ -17004,7 +22099,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1955,
@@ -17012,7 +22109,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1956,
@@ -17020,7 +22119,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1957,
@@ -17028,7 +22129,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1958,
@@ -17036,7 +22139,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "assets/products/1958-sarmiks-pr-poroshok-aktiv-6kg-gor-svizhist.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://auchan.ua/ua/pral-nij-poroshok-sarma-aktiv-girs-ka-svizhist-6-kg-4820268100566-1852804/",
+    "imageSourceImageUrl": "https://img.auchan.ua/rx/q_90,ofmt_webp/auchan.ua/media/catalog/product/a/6/a6fad5433b8fbdb2f7f6c0ba31ba4626.jpeg",
+    "imageSourceDomain": "auchan.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1959,
@@ -17044,7 +22152,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "assets/products/1959-sarmiks-pr-poroshok-aktiv-8kg-gor-svizhist.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://resteam.com.ua/ua/p1982190693-poroshok-stiralnyj-sarmiks.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6880313613_w640_h640_poroshok-stiralnyj-8.jpg",
+    "imageSourceDomain": "resteam.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1960,
@@ -17052,7 +22165,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Сармікс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1961,
@@ -17080,7 +22195,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Bojena",
-    "image": ""
+    "image": "assets/products/1963-bojena-ridke-krem-milo-aromatizovane-500ml-dozat.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://dsh.com.ua/ua/zhydkoe-krem-mylo-aromatyzyrovannoe-lotos-ynzhyr-500-ml-dozator-tm-bojena/",
+    "imageSourceImageUrl": "https://dsh.com.ua/content/images/13/1143x1800l80nn60/zhydkoe-krem-mylo-aromatyzyrovannoe-lotos-ynzhyr-500-ml-dozator-tm-bojena-94882573075279.jpg",
+    "imageSourceDomain": "dsh.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1964,
@@ -17088,7 +22208,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Bojena",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1965,
@@ -17096,7 +22218,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Bojena",
-    "image": ""
+    "image": "assets/products/1965-bojena-ridke-krem-milo-aromatizovane-500ml-dozat.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://dsh.com.ua/ua/zhydkoe-krem-mylo-aromatyzyrovannoe-lotos-ynzhyr-500-ml-dozator-tm-bojena/",
+    "imageSourceImageUrl": "https://dsh.com.ua/content/images/13/1143x1800l80nn60/zhydkoe-krem-mylo-aromatyzyrovannoe-lotos-ynzhyr-500-ml-dozator-tm-bojena-94882573075279.jpg",
+    "imageSourceDomain": "dsh.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1966,
@@ -17104,7 +22231,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "assets/products/1966-gel-dlia-prannia-active-wash-color-4kg.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-gel-dla-pranna-donat-active-wash-universal-universal-nij-4-kg-13412564-1ee8f61b-5fe3-6c88-9a83-a99f307cd0dc.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/89/fe/65/89fe65dd-c8b3-4904-a450-40ca3a90a6c4.jpg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1967,
@@ -17112,7 +22244,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1968,
@@ -17120,7 +22254,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1969,
@@ -17128,7 +22264,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1970,
@@ -17136,7 +22274,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "assets/products/1970-donat-antizhir-sprei-d-znezhirennia-1kg-dbailiva.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-sprej-dla-znezirenna-donat-clean-nature-antizir-dbajliva-sila-1000-g-1f1ed7dd-84fc-6e6e-989f-f751aa29c701.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/ed/30/32/donat-clean-nature-antyzhyr-sprey-dlia-znezhyrennia-dbaylyva-syla-1000-g-ed303274-f200-40ce-a5cf-47994c5d8689.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1971,
@@ -17144,7 +22287,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1972,
@@ -17152,7 +22297,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1973,
@@ -17160,7 +22307,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "assets/products/1973-donat-bal-zam-d-mittia-posudu-1l-dozator-kharcho.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/balzam-dlya-mittya-posudu-donat-clean-nature-harchova-soda-ta-bila-glina-1-l",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2659709",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1974,
@@ -17168,7 +22320,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "assets/products/1974-donat-bal-zam-d-mittia-posudu-1l-doi-pak-fistash.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hotline.ua/ua/pobutova_himiia-sredstva-dlya-mytya-posudy/td-donat-balzam-dlya-mittya-posudu-1000ml-na-osnov-fstashkovo-olivi-doj-pak-clean-nature-4/",
+    "imageSourceImageUrl": "https://hotline.ua/public/i/img-265.gif",
+    "imageSourceDomain": "hotline.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1975,
@@ -17176,7 +22333,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "assets/products/1975-donat-bal-zam-d-mittia-posudu-1l-doi-pak-kharcho.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/balzam-dlya-mittya-posudu-donat-clean-nature-harchova-soda-ta-bila-glina-1-l",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2659709",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1976,
@@ -17184,7 +22346,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "assets/products/1976-donat-bal-zam-d-mittia-posudu-5l-fistashkova-oli.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://bigl.ua/ua/p3208687175-sredstvo-dlya-mytya",
+    "imageSourceImageUrl": "https://bigl.ua/cloud-cgi/static/corgi/build/js/images/social-preview-/NDZYmd.jpg",
+    "imageSourceDomain": "bigl.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1977,
@@ -17192,7 +22359,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1978,
@@ -17200,7 +22369,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1979,
@@ -17208,7 +22379,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1980,
@@ -17216,7 +22389,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "assets/products/1980-donat-gel-d-mittia-posudu-1l-doi-pak-sitsiliis-k.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://torg-optom.com.ua/uk/index.php?route=product/product&product_id=37275",
+    "imageSourceImageUrl": "https://torg-optom.com.ua/image/cache/import_files/4e/4e70c54d-7e54-11f0-8eb9-3497f6007936-800x800-product_popup.jpeg",
+    "imageSourceDomain": "torg-optom.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1981,
@@ -17224,7 +22402,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "assets/products/1981-donat-gel-d-mittia-posudu-1l-doi-pak-kharchova-s.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://coffeecups.kiev.ua/donat-zasib-dlya-myttya-posudu-gel-doj-pak-1l.html",
+    "imageSourceImageUrl": "https://coffeecups.kiev.ua/image/catalog/41279030 (2).png",
+    "imageSourceDomain": "coffeecups.kiev.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1982,
@@ -17232,7 +22415,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "assets/products/1982-donat-gel-d-mittia-posudu-5l-sitsiliis-kii-limon.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://domestik.com.ua/zasib-dlya-myttya-posudu-donat-5l",
+    "imageSourceImageUrl": "https://domestik.com.ua/image/cache/catalog/myyuchi-zasoby/_____Donat_5_-400x500.jpg",
+    "imageSourceDomain": "domestik.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1983,
@@ -17240,7 +22428,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "assets/products/1983-donat-gel-d-mittia-posudu-5l-kharchova-soda.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-gel-dla-mitta-donat-clean-nature-posudu-na-osnovi-harcovoi-sodi-5-l-13673759-1eea4cb6-96c4-6b6a-a4de-43e600c944d2.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/06/d1/ce/06d1cebf-6ec5-49a4-94ab-783eec2c392f.jpg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1984,
@@ -17248,7 +22441,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "assets/products/1984-donat-gel-d-unitaziv-750ml-na-osn-solianoyi-kisl.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/zasib-dlya-chischennya-unitaza-donat-clean-nature-blue-argentum-na-osnovi-solyanoyi-kisloti-750-ml",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2659713",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1985,
@@ -17256,7 +22454,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "assets/products/1985-donat-gel-d-unitaziv-750ml-na-osn-solianoyi-kisl.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/zasib-dlya-chischennya-unitaza-donat-clean-nature-rust-cleaner-na-osnovi-solyanoyi-kisloti-750-ml",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2659714",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1986,
@@ -17264,7 +22467,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "assets/products/1986-donat-zasib-d-akrilovikh-vann-sprei-d-vidalennia.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://dsh.com.ua/ua/tiazhelaia-khymyia/13403/",
+    "imageSourceImageUrl": "https://dsh.com.ua/content/images/4/630x630l80nn60/25564025582460.jpg",
+    "imageSourceDomain": "dsh.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1987,
@@ -17272,7 +22480,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "assets/products/1987-donat-zasib-d-mittia-pidlogi-1100ml-tsitrusova-s.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-zasib-dla-mitta-pidlogi-donat-clean-nature-citrusova-svizist-1100-ml-1f1f4959-3589-64f2-b9e4-b13f05d1a73b.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/74/4a/d9/donat-clean-nature-zasib-dlia-myttia-pidlogy-tsytrusova-svizhist-1100-ml-744ad97f-bb51-4220-bc20-85a890798022.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1988,
@@ -17280,7 +22493,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "assets/products/1988-donat-ridke-krem-milo-1l-doi-pak-lokhina-1-14.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://dsh.com.ua/ua/copyzhydkoe-krem-mylo-aromatyzyrovannoe-tropycheskye-frukty-5-l-butylka-tm-bojena/",
+    "imageSourceImageUrl": "https://dsh.com.ua/content/images/15/1143x1800l80nn60/copyzhydkoe-krem-mylo-aromatyzyrovannoe-tropycheskye-frukty-5-l-butylka-tm-bojena-22789150475578.jpg",
+    "imageSourceDomain": "dsh.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1989,
@@ -17288,7 +22506,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "assets/products/1989-donat-ridke-krem-milo-1l-doi-pak-oblipikha-1-14.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://blisk.ua/product/85076",
+    "imageSourceImageUrl": "https://blisk.ua/sites/default/files/styles/1200x630/public/share_images/share.jpg.webp?itok=YNjb4VaQ",
+    "imageSourceDomain": "blisk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1990,
@@ -17296,7 +22519,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1991,
@@ -17304,7 +22529,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "assets/products/1991-donat-ridke-krem-milo-5l-lokhina.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prybambasy.com.ua/ua/p3110604372-ridke-krem-milo.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7789629958_w640_h640_ridke-krem-milo-5l.jpg",
+    "imageSourceDomain": "prybambasy.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1992,
@@ -17312,7 +22542,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1993,
@@ -17320,7 +22552,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "assets/products/1993-donat-ridke-krem-milo-5l-romashka.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p3077491357-krem-milo-ridke.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7452113044_w700_h500_krem-milo-ridke-donat.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1994,
@@ -17328,7 +22565,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Хімія (інше)",
     "manufacturer": "Донат",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1995,
@@ -17336,7 +22575,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Хімія (інше)",
     "manufacturer": "ТАК",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1996,
@@ -17344,7 +22585,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "ТАК",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 1997,
@@ -17352,7 +22595,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "ТАК",
-    "image": ""
+    "image": "assets/products/1997-tak-ridke-gospodars-ke-milo-5l.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://dsh.com.ua/ua/copyzhydkoe-mylo-khoziaistvennoe-5-l-tm-tak/",
+    "imageSourceImageUrl": "https://dsh.com.ua/content/images/22/267x540l80nn60/copyzhydkoe-mylo-khoziaistvennoe-5-l-tm-tak-26824864888211.jpg",
+    "imageSourceDomain": "dsh.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1998,
@@ -17360,7 +22608,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "ТАК",
-    "image": ""
+    "image": "assets/products/1998-tak-tm-shampun-d-volossia-1l-aloe-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p3190741489-shampun-dlya-volos.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7038649827_w700_h500_shampun-1l-dlya.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 1999,
@@ -17368,7 +22621,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "ТАК",
-    "image": ""
+    "image": "assets/products/1999-tak-tm-shampun-d-volossia-1l-granat-vitamin-v5-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://bigl.ua/ua/p3312804610-shampun-dlya-volos",
+    "imageSourceImageUrl": "https://bigl.ua/cloud-cgi/static/corgi/build/js/images/social-preview-/NDZYmd.jpg",
+    "imageSourceDomain": "bigl.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2000,
@@ -17376,7 +22634,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "ТАК",
-    "image": ""
+    "image": "assets/products/2000-tak-tm-shampun-d-volossia-1l-med-ta-listia-chaiu.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://torg-optom.com.ua/uk/index.php?route=product/product&product_id=37002",
+    "imageSourceImageUrl": "https://torg-optom.com.ua/image/cache/import_files/4f/4f75ec89-b7d2-11ef-9b5d-3497f6007936-800x800-product_popup.jpeg",
+    "imageSourceDomain": "torg-optom.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2001,
@@ -17384,7 +22647,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "ТАК",
-    "image": ""
+    "image": "assets/products/2001-tak-tm-shampun-d-volossia-500ml-granat-vitamin-v.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://kalimbee.com.ua/shampun-tm-tak-hranat-i-vitamin-b5-500-ml/",
+    "imageSourceImageUrl": "https://kalimbee.com.ua/content/images/37/853x1280l80mc0/88037979066190.png",
+    "imageSourceDomain": "kalimbee.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2002,
@@ -17392,7 +22660,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Блендамед",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2003,
@@ -17400,7 +22670,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Блендамед",
-    "image": ""
+    "image": "assets/products/2003-blendamed-zubna-pasta-75ml-3d-vait-klasichna-sv-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://online.metro-cc.ru/products/zubnaya-pasta-blend-a-med-3d-white-luxe-75ml",
+    "imageSourceImageUrl": "https://cdn.metro-cc.ru/ru/ru_pim_284353001001_01.png",
+    "imageSourceDomain": "online.metro-cc.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2004,
@@ -17408,7 +22683,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Блендамед",
-    "image": ""
+    "image": "assets/products/2004-blendamed-zubna-pasta-75ml-antikariies-nizhne-vi.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/zubna-pasta-blend-a-med-anty-kariies-original-75-ml.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/c5/c3/7587267_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2005,
@@ -17416,7 +22696,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Блендамед",
-    "image": ""
+    "image": "assets/products/2005-blendamed-zubna-pasta-75ml-antikariies-oridzhina.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/zubna-pasta-blend-a-med-anty-kariies-original-75-ml.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/c5/c3/7587267_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2006,
@@ -17424,7 +22709,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Зубні пасти",
     "manufacturer": "Блендамед",
-    "image": ""
+    "image": "assets/products/2006-blendamed-zubna-pasta-75ml-antikariies-simeinii-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/pasta-zubna-75ml-blend-a-med-anti-karies-delikatne-vidbiluvanna-kup",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/124317/catalog_product_main_124317.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 2007,
@@ -17432,7 +22722,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Гала",
-    "image": ""
+    "image": "assets/products/2007-gala-poroshok-dlia-prannia-avtomat-1-5kg-fr-arom.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/pralnij-poroshok-gala-akva-pudra-frantsuzkij-aromat-avtomat-15-kg",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2660460",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2008,
@@ -17440,7 +22735,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Гала",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2009,
@@ -17448,7 +22745,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Гала",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2010,
@@ -17456,7 +22755,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Гала",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2011,
@@ -17464,7 +22765,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Гала",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2012,
@@ -17472,7 +22775,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Гала",
-    "image": ""
+    "image": "assets/products/2012-gala-poroshok-dlia-prannia-avtomat-3kg.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://kcr.com.ua/pralniy-poroshok-gala-avtomat-3kg-dlya-zmishanikh-tkanin-more-konvaliya-frants.-aromat/",
+    "imageSourceImageUrl": "https://kcr.com.ua/content/images/8/800x600l80mc0/pralniy-poroshok-gala-avtomat-3kg-dlya-zmishanikh-tkanin-more-konvaliya-frants.-aromat-65800804627389.png",
+    "imageSourceDomain": "kcr.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2013,
@@ -17480,7 +22788,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Гала",
-    "image": ""
+    "image": "assets/products/2013-gala-poroshok-dlia-prannia-avtomat-405g-frants-a.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/pralnij-poroshok-gala-akva-pudra-frantsuzkij-aromat-avtomat-405-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2660459",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2014,
@@ -17488,7 +22801,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Гала",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2015,
@@ -17496,7 +22811,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Гала",
-    "image": ""
+    "image": "assets/products/2015-gala-poroshok-dlia-prannia-avtomat-900g.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/Stiralnyj-poroshok-gala.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2016,
@@ -17504,7 +22824,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Гала",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2017,
@@ -17512,7 +22834,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Гала",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2018,
@@ -17600,7 +22924,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Жилет",
-    "image": ""
+    "image": "assets/products/2026-zhilet-gel-dlia-golinnia-200ml-okholodzhuiuchii-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metr.com.ua/shop/catalog/p/zhylet-hel-d-b-200ml-series-okholodzhuiuchyi-00-00125092",
+    "imageSourceImageUrl": "https://metr.com.ua/1c-images/scraped/e2f8c76a-574f-11f0-b96b-ecb1d78aacf3/web_auto_1786785912690_0.png",
+    "imageSourceDomain": "metr.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2027,
@@ -17608,7 +22937,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Жилет",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2028,
@@ -17616,7 +22947,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Ленор",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2029,
@@ -17624,7 +22957,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Ленор",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2030,
@@ -17632,7 +22967,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Ленор",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2031,
@@ -17640,7 +22977,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Ленор",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2032,
@@ -17648,7 +22987,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Ленор",
-    "image": ""
+    "image": "assets/products/2032-konditsioner-lenor-798ml-probudzhennia-vesni-1-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://chila.ua/product/kondicioner-dlya-tkanin-lenor-798-ml-probudzennya-vesni",
+    "imageSourceImageUrl": "https://chila.ua/uploads/product_galleries/51/e3/w1336_ftd71t7fc_69afa563.png",
+    "imageSourceDomain": "chila.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2033,
@@ -17656,7 +23000,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Ленор",
-    "image": ""
+    "image": "assets/products/2033-konditsioner-lenor-798ml-chutliva-shkira-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://sokilpack.com/kontsentrovanyi-kondytsioner-dlia-bilyzny-lenor-798ml-dlia-chutlyvoi-shkiry-sht",
+    "imageSourceImageUrl": "https://sokilpack.com/image/cache/placeholder-500x500.png",
+    "imageSourceDomain": "sokilpack.com",
+    "imageStatus": "found"
   },
   {
     "id": 2034,
@@ -17664,7 +23013,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Сейфгард",
-    "image": ""
+    "image": "assets/products/2034-milo-ridke-seifgard-225ml-aloe-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/milo-225-ml-safeguard-ridke-klasicnij-z-antibakterialnim-efektom",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/124143/catalog_product_main_124143.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 2035,
@@ -17672,7 +23026,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Сейфгард",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2036,
@@ -17680,7 +23036,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Сейфгард",
-    "image": ""
+    "image": "assets/products/2036-milo-ridke-seifgard-225ml-iaskravo-bile-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/milo-225-ml-safeguard-ridke-klasicnij-z-antibakterialnim-efektom",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/124143/catalog_product_main_124143.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 2037,
@@ -17688,7 +23049,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Сейфгард",
-    "image": ""
+    "image": "assets/products/2037-milo-ridke-seifgard-390ml-aloe-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/antybakterialne-ridke-mylo-safeguard-z-aloe-390-ml.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/00/eb/7602411_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2038,
@@ -17696,7 +23062,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Сейфгард",
-    "image": ""
+    "image": "assets/products/2038-milo-ridke-seifgard-450ml-klasichne-bile.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/mylo-ridke-safeguard-klasychne-bile-450-ml",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2664713",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2039,
@@ -17704,7 +23075,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Сейфгард",
-    "image": ""
+    "image": "assets/products/2039-milo-seifgard-100g-aloe-1-72.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/uk/products/milo-seifgard-100g--08006530236676/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/9ebccac34e4c42ed8ede4149c778fd7e/1787126714-s350x350.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2040,
@@ -17712,7 +23088,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Сейфгард",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2041,
@@ -17720,7 +23098,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Сейфгард",
-    "image": ""
+    "image": "assets/products/2041-milo-seifgard-100g-limon-1-72.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://westfood.com.ua/products/mylo-safeguard-100h-lymon-up72sht",
+    "imageSourceImageUrl": "https://westfood.com.ua/static/opengraph.png",
+    "imageSourceDomain": "westfood.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2042,
@@ -17768,7 +23151,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Аріель",
-    "image": ""
+    "image": "assets/products/2046-poroshok-d-prannia-ariel-2-1kg-girs-ke-dzherelo-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://nika24.com/ua/poroshok-dlya-prannya-ariel-avtomat-girske-dzherelo-21-kg",
+    "imageSourceImageUrl": "https://nika24.com/image/cache/catalog/products/000021522-400x400.jpg",
+    "imageSourceDomain": "nika24.com",
+    "imageStatus": "found"
   },
   {
     "id": 2047,
@@ -17776,7 +23164,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Аріель",
-    "image": ""
+    "image": "assets/products/2047-poroshok-d-prannia-ariel-3-4kg-kolor-1-4.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hotline.ua/ua/pobutova_himiia-sredstva-dlya-stirki/ariel-pralnij-poroshok-color-34-kg-8006530177825/",
+    "imageSourceImageUrl": "https://hotline.ua/img/tx/587/5871619835.jpg",
+    "imageSourceDomain": "hotline.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2048,
@@ -17784,7 +23177,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Аріель",
-    "image": ""
+    "image": "assets/products/2048-poroshok-d-prannia-ariel-7-1kg-kolor.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/pralnyi-poroshok-dlia-mashynnoho-ta-ruchnoho-prannia-ariel-akva-pudra-color-7-1-kh.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/b4/14/10073108_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2049,
@@ -17792,7 +23190,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Аріель",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2050,
@@ -17860,7 +23260,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Діскріт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2057,
@@ -17868,7 +23270,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Діскріт",
-    "image": ""
+    "image": "assets/products/2057-pr-diskrit-shchod-60sht-deo-voter-lili-mul-tifor.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://liki.ua/shop/prokladki-schodenni-discreet-deo-water-lily-multiform-60-sht-p10763",
+    "imageSourceImageUrl": "https://liki.ua/content/shop/products/10763/discreet-prokl-ezhednev-deo-water-lily-multiform-60-procter-gamble-big-800x800-87c3.jpg",
+    "imageSourceDomain": "liki.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2058,
@@ -17876,7 +23283,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Натурелла",
-    "image": ""
+    "image": "assets/products/2058-pr-naturella-klasik-4k-normal-duo-18sht-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/prokladki-naturella-classic",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-mpic/16334824/2a0000019ce1e1e4d2fd627d6b04c958648d/orig",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2059,
@@ -17884,7 +23296,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Натурелла",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2060,
@@ -17892,7 +23306,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Натурелла",
-    "image": ""
+    "image": "assets/products/2060-pr-naturella-klasik-5k-maksi-romashka-8-18.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://upakovka-spb.ru/prokladki-naturella-maksi-8sht-18-s-kryl5kap/",
+    "imageSourceImageUrl": "https://upakovka-spb.ru/wa-data/public/shop/products/36/72/27236/images/14787/14787.750x0.jpg",
+    "imageSourceDomain": "upakovka-spb.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2061,
@@ -17900,7 +23319,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Натурелла",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2062,
@@ -17908,7 +23329,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Натурелла",
-    "image": ""
+    "image": "assets/products/2062-pr-naturella-ul-tra-4-k-lait-romashka-40sht.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/prokladki-yezhednevnyye-naturella",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-marketcms/475644/img-0ec60a9f-2803-4ab0-8408-ed0dd2cbec79.png/optimize",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2063,
@@ -17916,7 +23342,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Натурелла",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2064,
@@ -17924,7 +23352,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Натурелла",
-    "image": ""
+    "image": "assets/products/2064-pr-naturella-ul-tra-4k-normal-arom-10-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.letu.ru/product/naturella-prokladki-ultra-normal/159100194/sku/174800024",
+    "imageSourceImageUrl": "https://www.letu.ru/dist/assets/images/letu-share.png?v2",
+    "imageSourceDomain": "www.letu.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2065,
@@ -17932,7 +23365,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Натурелла",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2066,
@@ -17940,7 +23375,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Натурелла",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2067,
@@ -17948,7 +23385,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Натурелла",
-    "image": ""
+    "image": "assets/products/2067-pr-naturella-ul-tra-normal-20sht-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tabletki.ua/uk/Naturella-Ultra/1020253/",
+    "imageSourceImageUrl": "https://root.cdntbl.com/img/goods/04b08ad4-62d4-11ea-baae-000c29ab36d9/1/img_0.webp?v=AAAAAA0V5E0",
+    "imageSourceDomain": "tabletki.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2068,
@@ -17956,7 +23398,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Натурелла",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2069,
@@ -17964,7 +23408,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Натурелла",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2070,
@@ -17972,7 +23418,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Натурелла",
-    "image": ""
+    "image": "assets/products/2070-pr-naturella-shchod-lait-kalendula-trio-52sht-1-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.edencosmetics.ru/catalog/prokladki_ezhednevnye_camomile_light_trio_52sht_-313643/",
+    "imageSourceImageUrl": "https://www.edencosmetics.ru/upload/iblock/0cf/ujolov9om7k7pxrkqrroxamxm976ycqv/e4b629fd_caaf_11eb_8ff0_a0369f217a69_a8b3c286_cade_11eb_8ff0_a0369f217a69.jpeg",
+    "imageSourceDomain": "www.edencosmetics.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2071,
@@ -17980,7 +23431,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Натурелла",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2072,
@@ -17988,7 +23441,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Натурелла",
-    "image": ""
+    "image": "assets/products/2072-pr-naturella-shchod-normal-trio-52sht-1-8.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.rigla.ru/product/naturella-prokladki-yezhednevnyye-s-romashkoy-normal-trio-no52-108569",
+    "imageSourceImageUrl": "https://cdn.rigla.ru/media/catalog/product/cache/afad95d7734d2fa6d0a8ba78597182b7/1/0/108569-5-5-e-4-55e4b38565427dc6235ca1bafe74acccd3d6524d_108569.jpeg",
+    "imageSourceDomain": "www.rigla.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2073,
@@ -17996,7 +23454,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Олвейс",
-    "image": ""
+    "image": "assets/products/2073-pr-olveis-klassik-nich-6sht-1-18.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/Prokladki-olvejs-nochnye.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2074,
@@ -18004,7 +23467,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Олвейс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2075,
@@ -18012,7 +23477,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Олвейс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2076,
@@ -18020,7 +23487,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Олвейс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2077,
@@ -18028,7 +23497,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Олвейс",
-    "image": ""
+    "image": "assets/products/2077-pr-olveis-ul-tra-arom-3k-lait-10-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.rigla.ru/product/olveys-prokladki-gigiyenicheskiye-ultra-layt-no10-52842",
+    "imageSourceImageUrl": "https://cdn.rigla.ru/media/catalog/product/cache/afad95d7734d2fa6d0a8ba78597182b7/5/2/52842-5-0-b-6-50b623904187c2ad9fd96b0423a2ce70eb80c252_52842.jpeg",
+    "imageSourceDomain": "www.rigla.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2078,
@@ -18036,7 +23510,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Олвейс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2079,
@@ -18044,7 +23520,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Олвейс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2080,
@@ -18052,7 +23530,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Олвейс",
-    "image": ""
+    "image": "assets/products/2080-pr-olveis-ul-tra-arom-5k-den-super-8-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.rigla.ru/product/olveys-prokladki-gigiyenicheskiye-ultra-super-no8-52841",
+    "imageSourceImageUrl": "https://cdn.rigla.ru/media/catalog/product/cache/afad95d7734d2fa6d0a8ba78597182b7/5/2/52841-0-3-6-e-036e5d97636869b81d7584795bd961ebfc391f48_52841.jpeg",
+    "imageSourceDomain": "www.rigla.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2081,
@@ -18060,7 +23543,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Олвейс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2082,
@@ -18068,7 +23553,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Олвейс",
-    "image": ""
+    "image": "assets/products/2082-pr-olveis-ul-tra-arom-6k-den-ta-nich-duo-14sht-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://apteka911.ua/ua/shop/prokladki-gigienichni-zhinochi-always-olveys-ultra-night-secure-ultra-nayt-sekyur-nichni-ekstra-zahist-ultratonki-aromatizovani-6-sht-p252370",
+    "imageSourceImageUrl": "https://apteka911.ua/content/shop/products/252370/photos/8001841733050-252370-big-1500x1500-af78.jpg",
+    "imageSourceDomain": "apteka911.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2083,
@@ -18076,7 +23566,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Олвейс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2084,
@@ -18084,7 +23576,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Олвейс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2085,
@@ -18092,7 +23586,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Олвейс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2086,
@@ -18100,7 +23596,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Олвейс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2087,
@@ -18108,7 +23606,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Олвейс",
-    "image": ""
+    "image": "assets/products/2087-pr-olveis-ul-tra-arom-normal-40sht.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tabletki.ua/uk/Always-Ultra/1074663/",
+    "imageSourceImageUrl": "https://root.cdntbl.com/img/goods/987f3f62-584c-11ee-bae1-000c293d1d23/1/img_0.webp?v=AAAAAA0aW2U",
+    "imageSourceDomain": "tabletki.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2088,
@@ -18116,7 +23619,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Олвейс",
-    "image": ""
+    "image": "assets/products/2088-pr-olveis-ul-tra-arom-normal-4-20sht-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://europa-market.ru/product/prokladki_olveyz_20_sht_ultra_normal_duo-24221",
+    "imageSourceImageUrl": "https://europa-market.ru/files/uploads/image/000/24221.jpg",
+    "imageSourceDomain": "europa-market.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2089,
@@ -18124,7 +23632,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Котекс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2090,
@@ -18132,7 +23642,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Котекс",
-    "image": ""
+    "image": "assets/products/2090-prokladki-koteks-ul-tra-soft-normal-peds-10-16.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.letu.ru/product/kotex-prokladki-gigienicheskie-ultra-soft-normal/140901125/sku/156301338",
+    "imageSourceImageUrl": "https://www.letu.ru/dist/assets/images/letu-share.png?v2",
+    "imageSourceDomain": "www.letu.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2091,
@@ -18140,7 +23655,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Гігієна (прокладки, підгузки)",
     "manufacturer": "Котекс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2092,
@@ -18148,7 +23665,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Савекс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2093,
@@ -18156,7 +23675,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Савекс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2094,
@@ -18164,7 +23685,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Савекс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2095,
@@ -18172,7 +23695,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Савекс",
-    "image": ""
+    "image": "assets/products/2095-saveks-poroshok-300g-avt-parfium-losk-2v1-kolor-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://klassmarket.ua/poroshok-praln-ruch-parfum-lock-2v1-fresh-300h-savex/",
+    "imageSourceImageUrl": "https://klassmarket.ua/content/images/38/700x700l80mc0/42112874694819.png",
+    "imageSourceDomain": "klassmarket.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2096,
@@ -18180,7 +23708,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Савекс",
-    "image": ""
+    "image": "assets/products/2096-saveks-poroshok-300g-ruchka-parfium-losk-2v1-dli.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://klassmarket.ua/poroshok-praln-ruch-parfum-lock-2v1-fresh-300h-savex/",
+    "imageSourceImageUrl": "https://klassmarket.ua/content/images/38/700x700l80mc0/42112874694819.png",
+    "imageSourceDomain": "klassmarket.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2097,
@@ -18188,7 +23721,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Савекс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2098,
@@ -18196,7 +23731,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Савекс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2099,
@@ -18204,7 +23741,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Савекс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2100,
@@ -18252,7 +23791,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Жилет",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2105,
@@ -18260,7 +23801,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Жилет",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2106,
@@ -18268,7 +23811,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Жилет",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2107,
@@ -18276,7 +23821,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Жилет",
-    "image": ""
+    "image": "assets/products/2107-stanok-zhilet-blue3-komfort-12sht.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.alka.com.ua/product/станок-одноразовий-gillette-blue3-comfort-2/",
+    "imageSourceImageUrl": "https://www.alka.com.ua/wp-content/uploads/2026/07/265600.png",
+    "imageSourceDomain": "www.alka.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2108,
@@ -18284,7 +23834,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Жилет",
-    "image": ""
+    "image": "assets/products/2108-stanok-zhilet-blue3-slalom-komfort-5sht-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/stanky-odnorazovi-gillette-blue3-comfort-slalom-5-sht.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/3f/cf/7290831_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2109,
@@ -18292,7 +23847,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Жилет",
-    "image": ""
+    "image": "assets/products/2109-stanok-zhilet-blue3-slalom-komfort-8sht-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hotline.ua/ua/krasota-stanki-pomazki-dlya-britya/gillette-odnorazov-stanki-dlya-golnnya-britvi-cholovch-blue-3-comfort-slalom-8-sht/",
+    "imageSourceImageUrl": "https://hotline.ua/img/tx/587/5871625825.jpg",
+    "imageSourceDomain": "hotline.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2110,
@@ -18300,7 +23860,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Жилет",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2111,
@@ -18308,7 +23870,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Жилет",
-    "image": ""
+    "image": "assets/products/2111-stanok-zhilet-g2-10sht-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/stanok-odnorazovyy-2-s-dlinoy-ruchkoy-10-sht.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/93/c1/103361_7.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2112,
@@ -18316,7 +23883,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Жилет",
-    "image": ""
+    "image": "assets/products/2112-stanok-zhilet-g2-5sht-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.letu.ru/product/gillette-odnorazovye-stanki-gillette2/165700332",
+    "imageSourceImageUrl": "https://www.letu.ru/dist/assets/images/letu-share.png?v2",
+    "imageSourceDomain": "www.letu.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2113,
@@ -18344,7 +23916,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Фейрі",
-    "image": ""
+    "image": "assets/products/2115-feiri-zasib-miinii-0-9l-limon-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/m7789694893742298804-sredstvo-dlya-mytya.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7528770104_w700_h500_sredstvo-dlya-mytya.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2116,
@@ -18352,7 +23929,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Фейрі",
-    "image": ""
+    "image": "assets/products/2116-feiri-zasib-miinii-0-9l-iabluko-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/zasib-dlia-ruchnoho-myttia-posudu-fairy-yabluko-0-9-l.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/fb/c1/9894849_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2117,
@@ -18360,7 +23942,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Фейрі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2118,
@@ -18368,7 +23952,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Фейрі",
-    "image": ""
+    "image": "assets/products/2118-feiri-zasib-miinii-450ml-granat-1-21.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://westfood.com.ua/products/myiuchyy-zasib-fairy-hranat-450-ml-v-up21sht",
+    "imageSourceImageUrl": "https://westfood.com.ua/static/content/thumbs/300x300/e/b3/8e2bf88ca5ccd9a8-w:b3c8ab1c19cc5630bfba1b3302cf1b3e.png",
+    "imageSourceDomain": "westfood.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2119,
@@ -18376,7 +23965,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Фейрі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2120,
@@ -18384,7 +23975,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Фейрі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2121,
@@ -18392,7 +23985,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Фейрі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2122,
@@ -18400,7 +23995,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для миття посуду",
     "manufacturer": "Фейрі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2123,
@@ -18408,7 +24005,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Пантин",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2124,
@@ -18416,7 +24015,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Пантин",
-    "image": ""
+    "image": "assets/products/2124-sh-n-pantin-250ml-intensivne-vidnovlennia-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/shampun-pantene-intensivnoe-vosstanovlenie-250-ml.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/a0/de/106718_16.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2125,
@@ -18424,7 +24028,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Пантин",
-    "image": ""
+    "image": "assets/products/2125-sh-n-pantin-400ml-akva-lait-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/shampuni-pantene-aqua-light",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-mpic/17740302/2a0000019d29cb675b3b6a6947b628d6fde5/orig",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2126,
@@ -18432,7 +24041,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Пантин",
-    "image": ""
+    "image": "assets/products/2126-sh-n-pantin-400ml-guste-ta-mitsne-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/sampun-400-ml-pantene-pro-v-guste-ta-micne",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/124053/catalog_product_main_124053.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 2127,
@@ -18440,7 +24054,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Пантин",
-    "image": ""
+    "image": "assets/products/2127-sh-n-pantin-400ml-dodatkovii-ob-iem-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/shampun-pantene-dopolnitelnyy-obem-400-ml-207679.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/2b/3f/207679_19.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2128,
@@ -18448,7 +24067,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Пантин",
-    "image": ""
+    "image": "assets/products/2128-sh-n-pantin-400ml-intensivne-vidnovlennia-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/shampun-pantene-intensive-repair-intensyvne-vidnovlennia-400-ml.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/68/b1/6645937_10.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2129,
@@ -18456,7 +24080,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Хед&Шолдерс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2130,
@@ -18464,7 +24090,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Хед&Шолдерс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2131,
@@ -18472,7 +24100,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Хед&Шолдерс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2132,
@@ -18480,7 +24110,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Хед&Шолдерс",
-    "image": ""
+    "image": "assets/products/2132-sh-n-khed-sholders-250ml-svizhist-mentolu-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/shampun-head-shoulders-svizhist-mentolu-250-ml.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/4a/0f/7817743_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2133,
@@ -18488,7 +24123,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Хед&Шолдерс",
-    "image": ""
+    "image": "assets/products/2133-sh-n-khed-sholders-250ml-iabluko-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.letu.ru/product/head-shoulders-shampun-protiv-perhoti-yablochnaya-svezhest/160300209",
+    "imageSourceImageUrl": "https://www.letu.ru/dist/assets/images/letu-share.png?v2",
+    "imageSourceDomain": "www.letu.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2134,
@@ -18496,7 +24136,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Хед&Шолдерс",
-    "image": ""
+    "image": "assets/products/2134-sh-n-khed-sholders-400ml-gliboke-zvolozhennia-1-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/shampuni-kheden-sholders-400-ml-obyem",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-marketcms/475644/img-0ec60a9f-2803-4ab0-8408-ed0dd2cbec79.png/optimize",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2135,
@@ -18504,7 +24149,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Хед&Шолдерс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2136,
@@ -18512,7 +24159,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Хед&Шолдерс",
-    "image": ""
+    "image": "assets/products/2136-sh-n-khed-sholders-400ml-svizhist-mentolu-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/shampun-head-shoulders-led-arktiki-400-ml.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/2b/3b/207675_19.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2137,
@@ -18520,7 +24172,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Хед&Шолдерс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2138,
@@ -18528,7 +24182,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Хед&Шолдерс",
-    "image": ""
+    "image": "assets/products/2138-sh-n-khed-sholders-400ml-iabluchna-sv-t-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/shampuni-kheden-sholders-400-ml-obyem",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-mpic/4080967/img_id202432757792901293.jpeg/orig",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2139,
@@ -18536,7 +24195,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Хед&Шолдерс",
-    "image": ""
+    "image": "assets/products/2139-sh-n-khed-sholders-540ml-osnovnii-dogliad-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/ru/product/sampun-540ml-headshoulders-2v1-osnovnij-dogladsvizist-mentolugliboke-zvolozenna-pflakon",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/60881/catalog_product_main_60881.png",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 2140,
@@ -18544,7 +24208,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Хед&Шолдерс",
-    "image": ""
+    "image": "assets/products/2140-sh-n-khed-sholders-old-spais-400ml-aromat-okeana.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/kheden-sholders-shampun-old-spays",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-marketcms/475644/img-0ec60a9f-2803-4ab0-8408-ed0dd2cbec79.png/optimize",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2141,
@@ -18552,7 +24221,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Хед&Шолдерс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2142,
@@ -18560,7 +24231,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Аріель",
-    "image": ""
+    "image": "assets/products/2142-ariel-kapsuli-3v1-100sht-18-2g-kolor.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/uk/categories/capsules-for-washing-metro/tm=ariel/",
+    "imageSourceImageUrl": "https://img01.zakaz.global/chains/metro/opengraph.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2143,
@@ -18568,7 +24244,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Аріель",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2144,
@@ -18576,7 +24254,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Аріель",
-    "image": ""
+    "image": "assets/products/2144-ariel-kapsuli-3v1-18sht-original-1-3.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://rozena.com.ua/product/kapsuly-dlya-prannya-ariel-3v1-sht/",
+    "imageSourceImageUrl": "https://rozena.com.ua/wp-content/uploads/2025/01/ariel1.png",
+    "imageSourceDomain": "rozena.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2145,
@@ -18584,7 +24267,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Аріель",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2146,
@@ -18592,7 +24277,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Аріель",
-    "image": ""
+    "image": "assets/products/2146-ariel-kapsuli-3v1-50sht-kolor-1-2.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://getfood.com.ua/product/kapsuli-dlya-prannya-ariel-23-sht-ariel-3v1-pod",
+    "imageSourceImageUrl": "https://getfood.com.ua/uploads/2022/10/kapsuli_ar_50_sht-removebg-preview-1.png",
+    "imageSourceDomain": "getfood.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2147,
@@ -18600,7 +24290,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Аріель",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2148,
@@ -18608,7 +24300,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Аріель",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2149,
@@ -18616,7 +24310,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Аріель",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2150,
@@ -18624,7 +24320,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Аріель",
-    "image": ""
+    "image": "assets/products/2150-ariel-kapsuli-3v1-70sht-19-1g-girs-ke-dzherelo-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.foxtrot.com.ua/uk/shop/sredstva-dlya-stirki-ariel-kapsuli-dlya-prannya-vse-v-1-girske-dzherelo-70-sht.html",
+    "imageSourceImageUrl": "https://files.foxtrot.com.ua/PhotoNew/img_0_32415_2205_0_1_Dwmfs0.jpg",
+    "imageSourceDomain": "www.foxtrot.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2151,
@@ -18632,7 +24333,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Аріель",
-    "image": ""
+    "image": "assets/products/2151-ariel-kapsuli-3v1-72sht-girs-ka-svizhist-1-2.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/Ariel-3v1-kapsuly.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2152,
@@ -18640,7 +24346,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Аріель",
-    "image": ""
+    "image": "assets/products/2152-ariel-kapsuli-3v1-72sht-kolor-1-2.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/kapsuly-dlia-mashynnoho-prannia-ariel-pods-all-in-1-color-72-sht.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/51/1f/7360799_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2153,
@@ -18648,7 +24359,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Ленор",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2154,
@@ -18656,7 +24369,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Аріель",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2155,
@@ -18664,7 +24379,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Ленор",
-    "image": ""
+    "image": "assets/products/2155-gel-dlia-prannia-ariel-6l-lenor.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://getfood.com.ua/product/gel-dlya-stirki-ariel-universalnyj-6-l-ariel-whites-colors",
+    "imageSourceImageUrl": "https://getfood.com.ua/uploads/2022/10/ariel.jpg",
+    "imageSourceDomain": "getfood.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2156,
@@ -18672,7 +24392,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Аріель",
-    "image": ""
+    "image": "assets/products/2156-gel-dlia-prannia-ariel-6l-premium.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p2829374662-gel-dlya-stirki.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7637325905_w700_h500_gel-dlya-stirki.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2157,
@@ -18680,7 +24405,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Ленор",
-    "image": ""
+    "image": "assets/products/2157-gel-dlia-prannia-ariel-6l-universal-lenor.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://obyava.ua/ua/universalniy-gel-dlya-prannya-ariel-whites-colors-z-lenor-6l-120-pranniv-niderlandi-29455063.html",
+    "imageSourceImageUrl": "https://img01.obyava.ua/classified/0/2945/5063/coxt0lijwnykec5u.jpg",
+    "imageSourceDomain": "obyava.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2158,
@@ -18698,7 +24428,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Персіл",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2160,
@@ -18706,7 +24438,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Персіл",
-    "image": ""
+    "image": "assets/products/2160-gel-dlia-prannia-persil-6l-premium-silan.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/Persil-gel-6-l.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2161,
@@ -18714,7 +24451,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Персіл",
-    "image": ""
+    "image": "assets/products/2161-gel-dlia-prannia-persil-6l-universal.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/Persil-gel-6-l.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2162,
@@ -18732,7 +24474,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Флов",
-    "image": ""
+    "image": "assets/products/2163-gel-dlia-prannia-tm-flov-univers-3l-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/m6974649458622567881-gel-dlya-stirki.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7615685034_w700_h500_gel-dlya-stirki.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2164,
@@ -18740,7 +24487,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Флов",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2165,
@@ -18748,7 +24497,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Дада",
-    "image": ""
+    "image": "assets/products/2165-dada-gel-1l-dlia-prannia-ditiachogo-odiagu-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-gel-dla-pranna-ditacogo-odagu-dada-1-l-2481463085-1f0785d1-85a0-62d2-b00c-1f92bb1179b6.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/e4/7b/db/e47bdb18-4389-4e7c-a9d2-7d3ca7268581.jpg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2166,
@@ -18756,7 +24510,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Дада",
-    "image": ""
+    "image": "assets/products/2166-dada-poroshok-2-4kg-dlia-prannia-ditiachogo-odia.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-porosok-dla-pranna-ditacogo-odagu-dada-2400-g-2481452364-1f0785e4-3440-6334-8a34-897bd0da61d9.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/c9/02/dc/c902dc17-ed04-4b74-afd2-a46313405864.jpg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2167,
@@ -18764,7 +24523,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Дада",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2168,
@@ -18772,7 +24533,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Дада",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2169,
@@ -18780,7 +24543,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Дада",
-    "image": ""
+    "image": "assets/products/2169-dada-trusiki-no-4-32sht.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/podguzniki-trusiki-dada-extra-soft-4-maxi-9-15-kg-32-sht.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/a9/a8/4041128_3.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2170,
@@ -18788,7 +24556,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Дада",
-    "image": ""
+    "image": "assets/products/2170-dada-trusiki-no-5-12-17kg-30sht.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hozsklad.ua/ua/product/617595",
+    "imageSourceImageUrl": "https://images.hozsklad.ua/images/products/MKU-80658.jpg",
+    "imageSourceDomain": "hozsklad.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2171,
@@ -18796,7 +24569,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Дада",
-    "image": ""
+    "image": "assets/products/2171-dada-trusiki-no-6-15-kg-28sht.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/podguzniki-trusiki-dada-extra-soft-6-xl-15-kg-28-sht.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/a9/ac/4041132_3.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2172,
@@ -18804,7 +24582,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Флов",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2173,
@@ -18812,7 +24592,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Флов",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2174,
@@ -18820,7 +24602,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Флов",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2175,
@@ -18828,7 +24612,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Флов",
-    "image": ""
+    "image": "assets/products/2175-kapsuli-dlia-prannia-tm-flov-univers-4v1-30sht-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p2916121084-kapsuli-dlya-prannya.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7065688195_w700_h500_kapsuly-dlya-stirki.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2176,
@@ -18836,7 +24625,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Лоск",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2177,
@@ -18844,7 +24635,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Лоск",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2178,
@@ -18852,7 +24645,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Лоск",
-    "image": ""
+    "image": "assets/products/2178-losk-kapsuli-3v1-kolor-duo-40sht.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/m647654716390579682-kapsuli-dlya-prannya.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7228315664_w700_h500_kapsuli-dlya-prannya.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2179,
@@ -18860,7 +24658,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Персіл",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2180,
@@ -18868,7 +24668,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Персіл",
-    "image": ""
+    "image": "assets/products/2180-persil-kapsuli-dlia-prannia-3v1-100sht-universal.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/Kapsuly-persil.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2181,
@@ -18876,7 +24681,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Персіл",
-    "image": ""
+    "image": "assets/products/2181-persil-kapsuli-dlia-prannia-3v1-68sht-kolor.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/Kapsuly-persil.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2182,
@@ -18884,7 +24694,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Персіл",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2183,
@@ -18892,7 +24704,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Дада",
-    "image": ""
+    "image": "assets/products/2183-pidguzki-dada-no-3-4-9kg-50sht.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://dada.in.ua/",
+    "imageSourceImageUrl": "https://dada.in.ua/content/images/2/1500x1500l90nn0/14991177672841.jpg",
+    "imageSourceDomain": "dada.in.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2184,
@@ -18900,7 +24717,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Дада",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2185,
@@ -18908,7 +24727,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Дада",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2186,
@@ -18916,7 +24737,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Дада",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2187,
@@ -18924,7 +24747,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Подолянка",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2188,
@@ -18932,7 +24757,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Подолянка",
-    "image": ""
+    "image": "assets/products/2188-podolianka-pral-nii-poroshok-avtomat-400g-1-40.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1677890244-stiralnyj-poroshok-podolyanka.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7294231518_w700_h500_stiralnyj-poroshok-podolyanka.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2189,
@@ -18940,7 +24770,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Подолянка",
-    "image": ""
+    "image": "assets/products/2189-podolianka-pral-nii-poroshok-ditiachii-400g-1-22.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1677890244-stiralnyj-poroshok-podolyanka.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7294231518_w700_h500_stiralnyj-poroshok-podolyanka.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2190,
@@ -18948,7 +24783,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Аріель",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2191,
@@ -18956,7 +24793,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Персіл",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2192,
@@ -18974,7 +24813,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Аріель",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2194,
@@ -18982,7 +24823,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Ленор",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2195,
@@ -18990,7 +24833,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Персіл",
-    "image": ""
+    "image": "assets/products/2195-poroshok-dlia-prannia-3kg-persil-vidro-universal.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ekoshyk.com/universalnyi-pralnyi-poroshok-persil-deep-clean-3-kh/",
+    "imageSourceImageUrl": "https://ekoshyk.com/content/images/30/1200x1200l80mc0/39478885497857.jpg",
+    "imageSourceDomain": "ekoshyk.com",
+    "imageStatus": "found"
   },
   {
     "id": 2196,
@@ -19008,7 +24856,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Аріель",
-    "image": ""
+    "image": "assets/products/2197-poroshok-dlia-prannia-5kg-ariel-vidro-kolor.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/uk/categories/powder-detergent-metro/tm=ariel/",
+    "imageSourceImageUrl": "https://img01.zakaz.global/chains/metro/opengraph.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2198,
@@ -19016,7 +24869,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Ленор",
-    "image": ""
+    "image": "assets/products/2198-poroshok-dlia-prannia-5kg-ariel-vidro-lenor.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/pralnyi-poroshok-dlia-mashynnoho-prannia-ariel-akva-pudra-touch-of-lenor-5-4-kh.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/e4/33/6874163_6.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2199,
@@ -19024,7 +24882,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Персіл",
-    "image": ""
+    "image": "assets/products/2199-poroshok-dlia-prannia-5kg-persil-vidro-universal.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/Persil-5-kg.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2200,
@@ -19042,7 +24905,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Освіжувачі повітря",
     "manufacturer": "Айфреш",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2202,
@@ -19050,7 +24915,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Освіжувачі повітря",
     "manufacturer": "Айфреш",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2203,
@@ -19058,7 +24925,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Освіжувачі повітря",
     "manufacturer": "Айфреш",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2204,
@@ -19066,7 +24935,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Освіжувачі повітря",
     "manufacturer": "Айфреш",
-    "image": ""
+    "image": "assets/products/2204-aifresh-osvizhuvach-povitria-300ml-fruktovii-1-2.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/osvizhuvach-povitrya-sokoviti-frukti-ifresh-300ml",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2619493",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2205,
@@ -19074,7 +24948,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Освіжувачі повітря",
     "manufacturer": "Айфреш",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2206,
@@ -19082,7 +24958,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Хімія (інше)",
     "manufacturer": "Акс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2207,
@@ -19090,7 +24968,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Хімія (інше)",
     "manufacturer": "Акс",
-    "image": ""
+    "image": "assets/products/2207-aks-antiperspirant-50g-olivets-dark-tempteishn.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.21vek.by/deodorants/axe_9121562/reviews.html",
+    "imageSourceImageUrl": "https://www.21vek.by/img/up/logo_21vek.by.png",
+    "imageSourceDomain": "www.21vek.by",
+    "imageStatus": "found"
   },
   {
     "id": 2208,
@@ -19098,7 +24981,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Акс",
-    "image": ""
+    "image": "assets/products/2208-aks-gel-d-dushu-250ml-ais-chil.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metr.com.ua/shop/catalog/p/aks-hel-d-dushu-chol-aischyl-250ml-00-00057759",
+    "imageSourceImageUrl": "https://metr.com.ua/1c-images/scraped/7c264a3e-69b6-11ec-8dd1-1c872c5dbe9b/web_auto_1785757692594_0.jpg",
+    "imageSourceDomain": "metr.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2209,
@@ -19106,7 +24994,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Акс",
-    "image": ""
+    "image": "assets/products/2209-aks-gel-d-dushu-250ml-apollo.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://xn--80auv.xn--80aswg/products/geli-dlia-dusa/axe-apollo-shower-gel-250-ml",
+    "imageSourceImageUrl": "https://37cb0a75-7043-4bb6-a2ff-5ec67cff6bc2.selstorage.ru/storage/product/images/0/0/993/993/6735c5ce1dd12258466702.jpg",
+    "imageSourceDomain": "xn--80auv.xn--80aswg",
+    "imageStatus": "found"
   },
   {
     "id": 2210,
@@ -19114,7 +25007,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Акс",
-    "image": ""
+    "image": "assets/products/2210-aks-gel-d-dushu-250ml-blek.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.21vek.by/soaps_shower_gels/axe_012.html",
+    "imageSourceImageUrl": "https://cdn21vek.by/imgproxy/large/plain/img/galleries/722/108/722108_34bfe2b5b711ce8b3c4371225e7b5533.jpg",
+    "imageSourceDomain": "www.21vek.by",
+    "imageStatus": "found"
   },
   {
     "id": 2211,
@@ -19122,7 +25020,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Акс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2212,
@@ -19130,7 +25030,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Акс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2213,
@@ -19138,7 +25040,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Акс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2214,
@@ -19146,7 +25050,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Акс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2215,
@@ -19154,7 +25060,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Акс",
-    "image": ""
+    "image": "assets/products/2215-aks-gel-d-dushu-400ml-dark-tempteishn.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.21vek.by/soaps_shower_gels/axe_026.html",
+    "imageSourceImageUrl": "https://www.21vek.by/img/up/logo_21vek.by.png",
+    "imageSourceDomain": "www.21vek.by",
+    "imageStatus": "found"
   },
   {
     "id": 2216,
@@ -19162,7 +25073,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Акс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2217,
@@ -19170,7 +25083,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Акс",
-    "image": ""
+    "image": "assets/products/2217-aks-dezodorant-aerozol-150ml-blek-nait.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://online.metro-cc.ru/products/axe-aerozol-black-night-150ml",
+    "imageSourceImageUrl": "https://cdn.metro-cc.ru/ru/ru_pim_360040001001_01.png",
+    "imageSourceDomain": "online.metro-cc.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2218,
@@ -19178,7 +25096,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Акс",
-    "image": ""
+    "image": "assets/products/2218-aks-dezodorant-aerozol-150ml-dark-tempteishn.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://galamart.ru/product/dezodorant-aerozol-aks-dark-tempteishn-150ml_975-006/",
+    "imageSourceImageUrl": "https://storage.yandexcloud.net/galamart/images/2454bcad-33f6-11f1-ba48-0050568f6746/1.webp",
+    "imageSourceDomain": "galamart.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2219,
@@ -19186,7 +25109,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "assets/products/2219-antiperspirant-reksona-50ml-zhinochii-kul-kovii-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://novus.zakaz.ua/uk/products/dezodorant-reksona-50ml-velikobritaniia--00000050097111/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/1.1644959037.ad72436478c_2022-02-16_Tatyana_L/1.1644959037.SNCPSG10.obj.0.1.jpg.oe.jpg.pf.jpg.350nowm.jpg.350x.jpg",
+    "imageSourceDomain": "novus.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2220,
@@ -19194,7 +25122,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2221,
@@ -19202,7 +25132,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "assets/products/2221-antiperspirant-reksona-50ml-zhinochii-kul-kovii-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/antiperspirant-zhenskiy-rexona-svezhest-dusha-50-ml.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/cc/ca/117962_13.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2222,
@@ -19210,7 +25145,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "assets/products/2222-antiperspirant-reksona-50ml-zhinochii-kul-kovii-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://novus.zakaz.ua/uk/products/dezodorant-reksona-50ml-velikobritaniia--00000046022769/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/c9cb7b81b3ac438c89ef9d290c2bce71/1740492165-s350x350.jpg",
+    "imageSourceDomain": "novus.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2223,
@@ -19218,7 +25158,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "assets/products/2223-antiperspirant-reksona-50ml-zhinochii-kul-kovii-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://novus.zakaz.ua/uk/products/dezodorant-reksona-50ml--00000050096114/",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/0ca43a2d0f7c4ac889e67624f34ac9e8/1747672537-s350x350.jpg",
+    "imageSourceDomain": "novus.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2224,
@@ -19226,7 +25171,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2225,
@@ -19234,7 +25181,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "assets/products/2225-antiperspirant-reksona-50ml-zhinochii-kul-kovii-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/antiperspirant-zhenskiy-rexona-svezhest-dusha-50-ml.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/cc/ca/117962_13.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2226,
@@ -19242,7 +25194,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "assets/products/2226-antiperspirant-reksona-50ml-zhinochii-kul-kovii-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/antiperspirant-rexona-yaskraviy-buket-kulkoviy-zhinochiy-50-ml",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2623157",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2227,
@@ -19250,7 +25207,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "assets/products/2227-antiperspirant-reksona-50ml-men-kul-kovii-kobal-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/antiperspirant-muzhskoy-rexona-kobalt-50-ml.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/96/8a/104074_17.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2228,
@@ -19258,7 +25220,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "assets/products/2228-antiperspirant-reksona-50ml-men-kul-kovii-nevidi.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/dezodorant-muzhskoy-rexona-dlya-chernogo-i-belogo-50-ml.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/bd/c8/179656_11.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2229,
@@ -19266,7 +25233,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "assets/products/2229-antiperspirant-reksona-50ml-men-kul-kovii-sport-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-dezodorant-kul-kovij-rexona-men-sport-defence-50-ml-17579-1ef7ff6c-49ff-6156-b57c-c3692e22bf2e.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/f8/38/41/f83841e6-5be0-4841-be59-30e83b4b400d.jpg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2230,
@@ -19274,7 +25246,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2231,
@@ -19282,7 +25256,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2232,
@@ -19290,7 +25266,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "assets/products/2232-antiperspirant-reksona-50ml-olivets-nevidimii-na.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shiko.com.ua/ua/p1156798825-antiperspirant-rexona-olivets.html",
+    "imageSourceImageUrl": "https://images.prom.ua/5304812639_w640_h640_antiperspirant-rexona-olivets.jpg",
+    "imageSourceDomain": "shiko.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2233,
@@ -19298,7 +25279,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "assets/products/2233-antiperspirant-reksona-50ml-olivets-prozorii-kri.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://vizok.market/antyperspiranty/21070/",
+    "imageSourceImageUrl": "https://vizok.market/content/images/21/300x630l80mc0/30821061420180.jpg",
+    "imageSourceDomain": "vizok.market",
+    "imageStatus": "found"
   },
   {
     "id": 2234,
@@ -19306,7 +25292,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "assets/products/2234-antiperspirant-reksona-50ml-olivets-iaskravii-bu.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/m-4706712733017946136-antiperspirant-olivets-rexona.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7874001643_w700_h500_rexona-antiperspirant-stok.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2235,
@@ -19314,7 +25305,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "assets/products/2235-antiperspirant-reksona-men-50ml-olivets-kvant-su.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ekoshyk.com/antyperspirant-olivets-rexona-men-kvant-sukhosti-50-ml/",
+    "imageSourceImageUrl": "https://ekoshyk.com/content/images/5/900x1200l80mc0/98355479969795.jpg",
+    "imageSourceDomain": "ekoshyk.com",
+    "imageStatus": "found"
   },
   {
     "id": 2236,
@@ -19322,7 +25318,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2237,
@@ -19330,7 +25328,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "assets/products/2237-antiperspirant-reksona-men-50ml-olivets-nevidima.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hotline.ua/ua/krasota-antiperspiranty/rexona-antipersprant-olvec-men-nevidima-svzhst-50-ml-59085751/",
+    "imageSourceImageUrl": "https://hotline.ua/img/tx/592/5924447265.jpg",
+    "imageSourceDomain": "hotline.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2238,
@@ -19338,7 +25341,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2239,
@@ -19346,7 +25351,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "assets/products/2239-antiprespirant-reksona-150ml-antibakt-svizhist.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://online.metro-cc.ru/products/rexona-antiperspirant-sprej-antibakterialnaya-svezhest-150ml",
+    "imageSourceImageUrl": "https://cdn.metro-cc.ru/ru/ru_pim_439637001001_01.png",
+    "imageSourceDomain": "online.metro-cc.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2240,
@@ -19354,7 +25364,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2241,
@@ -19362,7 +25374,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "assets/products/2241-antiprespirant-reksona-150ml-legkist-bavovni.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/antiperspirant-zhenskiy-rexona-s-ekstraktom-khlopka-150-ml.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/96/84/104068_14.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2242,
@@ -19370,7 +25387,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2243,
@@ -19378,7 +25397,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "assets/products/2243-antiprespirant-reksona-150ml-prozorii-kristal.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://blisk.ua/product/10430",
+    "imageSourceImageUrl": "https://blisk.ua/sites/default/files/styles/1200x630/public/share_images/share.jpg.webp?itok=YNjb4VaQ",
+    "imageSourceDomain": "blisk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2244,
@@ -19386,7 +25410,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2245,
@@ -19394,7 +25420,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2246,
@@ -19402,7 +25430,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2247,
@@ -19410,7 +25440,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2248,
@@ -19418,7 +25450,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2249,
@@ -19426,7 +25460,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Рексона",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2250,
@@ -19434,7 +25470,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Бік",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2251,
@@ -19442,7 +25480,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Бік",
-    "image": ""
+    "image": "assets/products/2251-bik-ledi-stanok-dlia-golinnia-pure-3-rozh-4sht-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/stanok-dlya-britya-bic-bic-pure-3-lady-4-sht.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/d1/b0/577968_4.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2252,
@@ -19450,7 +25493,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Бік",
-    "image": ""
+    "image": "assets/products/2252-bik-leza-dlia-stanka-karta-5sht-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/Lezviya-dlya-britya-bik.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2253,
@@ -19458,7 +25506,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Бік",
-    "image": ""
+    "image": "assets/products/2253-bik-metal-stanok-dlia-golinnia-10sht-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://wes.zt.ua/ua/p1752913414-stanok-dlya-britya.html",
+    "imageSourceImageUrl": "https://images.prom.ua/4215356041_w640_h640_stanok-dlya-britya.jpg",
+    "imageSourceDomain": "wes.zt.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2254,
@@ -19466,7 +25519,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Бік",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2255,
@@ -19474,7 +25529,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Бік",
-    "image": ""
+    "image": "assets/products/2255-bik-metal-stanok-dlia-golinnia-5-1sht-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metr.com.ua/shop/catalog/p/brytva-bic-metal-odnor-stanok-kulok-5-1sht-00-00103413",
+    "imageSourceImageUrl": "https://metr.com.ua/1c-images/scraped/27f60163-b1f1-11ed-92f9-1c872c5dbe9b/web_auto_1785532018272_0.jpg",
+    "imageSourceDomain": "metr.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2256,
@@ -19482,7 +25542,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для гоління",
     "manufacturer": "Бік",
-    "image": ""
+    "image": "assets/products/2256-bik-metal-stanok-dlia-golinnia-5sht-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p2570813958-odnorazovye-stanki-dlya.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6598255492_w700_h500_odnorazovye-stanki-dlya.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2257,
@@ -19490,7 +25555,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Освіжувачі повітря",
     "manufacturer": "Бреф",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2258,
@@ -19498,7 +25565,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Освіжувачі повітря",
     "manufacturer": "Бреф",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2259,
@@ -19506,7 +25575,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Освіжувачі повітря",
     "manufacturer": "Бреф",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2260,
@@ -19514,7 +25585,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Освіжувачі повітря",
     "manufacturer": "Бреф",
-    "image": ""
+    "image": "assets/products/2260-bref-blok-dlia-unitaza-50g-blakitna-voda-svizhi-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/bloki-dlya-unitaza-bref",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-marketcms/475644/img-0ec60a9f-2803-4ab0-8408-ed0dd2cbec79.png/optimize",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2261,
@@ -19522,7 +25598,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Освіжувачі повітря",
     "manufacturer": "Бреф",
-    "image": ""
+    "image": "assets/products/2261-bref-blok-dlia-unitaza-50g-sila-aktiv-limon-1-10.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://novex.ru/catalog/product/osv-ochist-d-unit-henkel-bref-4v1-sila-aktiv-limonnaya-svezhest-51g-f10/",
+    "imageSourceImageUrl": "https://novex.ru/uploads/products/50993/91d79bed2b80b21e1ddc54545e7a91b7.png",
+    "imageSourceDomain": "novex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2262,
@@ -19570,7 +25651,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "assets/products/2266-dav-antiperspirant-150ml-dotik-svizhosti.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/dezodorant-sprey-zhinochiy-dotik-svizhosti-dav-150ml",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/1140/1140/2598201",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2267,
@@ -19578,7 +25664,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "assets/products/2267-dav-antiperspirant-150ml-nizhnist-pudri.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/dezodorant-sprey-nizhnist-pudri-zhinochiy-dav-150ml",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/1140/1140/2575567",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2268,
@@ -19586,7 +25677,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "assets/products/2268-dav-antiperspirant-50ml-chol-kul-kovii-nevidima-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metro.zakaz.ua/uk/products/dezodorant-dav-50ml--metro00000050120000/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/add66a2462554d50a4b2e2de822b3a09/1796911467-s350x350.jpg",
+    "imageSourceDomain": "metro.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2269,
@@ -19594,7 +25690,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "assets/products/2269-dav-antiperspirant-50ml-kul-kovii-granat.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metr.com.ua/shop/catalog/p/dav-deo-kulkovyi-hranat-50ml-00-00123309",
+    "imageSourceImageUrl": "https://metr.com.ua/1c-images/scraped/14b99516-3ad5-11f0-b96a-ecb1d78aacf3/web_auto_1785758547321_0.jpg",
+    "imageSourceDomain": "metr.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2270,
@@ -19602,7 +25703,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "assets/products/2270-dav-antiperspirant-50ml-kul-kovii-grusha-aloe.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ta-da.ua/products/1184395",
+    "imageSourceImageUrl": "https://api.ta-da.net.ua/uploads/goods/9146bfcb-18cc-11ef-9387-ac1f6bd8a6e9.png",
+    "imageSourceDomain": "ta-da.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2271,
@@ -19610,7 +25716,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2272,
@@ -19618,7 +25726,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2273,
@@ -19626,7 +25736,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2274,
@@ -19634,7 +25746,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2275,
@@ -19642,7 +25756,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "assets/products/2275-dav-antiperspirant-men-150ml-tal-k.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ungshop.prom.ua/ua/p2571557440-antiperspirant-dezodorant-sprej.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6599324376_w640_h640_antiperspirant-dezodorant-sprej-dove.jpg",
+    "imageSourceDomain": "ungshop.prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2276,
@@ -19650,7 +25769,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2277,
@@ -19658,7 +25779,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "assets/products/2277-dav-antiperspirant-olivets-50ml-chol-ekstra-sviz.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/antyperspirant-dlia-cholovikiv-dove-ekstra-svizhist-50-ml.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/ea/d9/9497305_2.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2278,
@@ -19666,7 +25792,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2279,
@@ -19674,7 +25802,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "assets/products/2279-dav-antiperspirant-olivets-50ml-chol-prokholodna.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hotline.ua/ua/krasota-antiperspiranty/dove-antipersprant-olvec-menpluscare-proholodna-svzhst-50-ml/",
+    "imageSourceImageUrl": "https://hotline.ua/public/i/img-265.gif",
+    "imageSourceDomain": "hotline.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2280,
@@ -19682,7 +25815,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "assets/products/2280-dav-antiperspirant-olivets-50ml-grusha-ta-aloie-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ta-da.ua/products/1184395",
+    "imageSourceImageUrl": "https://api.ta-da.net.ua/uploads/goods/9146bfcb-18cc-11ef-9387-ac1f6bd8a6e9.png",
+    "imageSourceDomain": "ta-da.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2281,
@@ -19690,7 +25828,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2282,
@@ -19698,7 +25838,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2283,
@@ -19706,7 +25848,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "assets/products/2283-dav-bal-zam-opoliskuvach-200ml-vidnovlennia.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/balzam-opoliskuvach-dove-intensivne-vidnovlennya-dlya-poshkodzhenogo-volossya-200-ml",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/346612",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2284,
@@ -19714,7 +25861,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2285,
@@ -19722,7 +25871,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2286,
@@ -19730,7 +25881,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2287,
@@ -19738,7 +25891,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "assets/products/2287-dav-gel-d-dushu-250ml-zhivil-nii-dogliad.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://apteka.ru/product/dav-krem-gel-dlya-dusha-glubokoe-pitanie-i-uvlazhnenie-250-ml-6850ff1ae25445d0e21d9a6b/instructions/",
+    "imageSourceImageUrl": "https://images.apteka.ru/original_meta-logo.png",
+    "imageSourceDomain": "apteka.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2288,
@@ -19746,7 +25904,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2289,
@@ -19754,7 +25914,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "assets/products/2289-dav-gel-d-dushu-250ml-nizhnist-pevoniyi.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/krem-gel-dlya-dusha-dove-renewing-peony-rose-oil-250-ml",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2565606",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2290,
@@ -19762,7 +25927,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2291,
@@ -19770,7 +25937,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2292,
@@ -19778,7 +25947,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "assets/products/2292-dav-gel-d-dushu-450ml-dotik-svizhosti.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/krem-gel-dlya-dusha-dove-refreshing-cucumberandgreen-tea-scent-450ml",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2637901",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2293,
@@ -19786,7 +25960,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2294,
@@ -19794,7 +25970,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2295,
@@ -19802,7 +25980,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "assets/products/2295-dav-krem-dlia-ruk-75ml-kokos-oliia-ta-migd-moloc.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://apteka.ru/svobodnii/product/dav-krem-dlya-ruk-kokosovoe-maslo-i-mindalnoe-molochko-75-ml-69243d4c3d2500079603bd48/",
+    "imageSourceImageUrl": "https://images.apteka.ru/original_854cf1fa-b5da-4c48-9cfb-90bf9cb36556.webp",
+    "imageSourceDomain": "apteka.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2296,
@@ -19810,7 +25993,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "assets/products/2296-dav-krem-dlia-ruk-75ml-osnovnii-dogliad-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/kremy-dlya-ruk-dove",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-mpic/17962538/2a0000019f4d5c58851da0e8036dfdde8c03/orig",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2297,
@@ -19818,7 +26006,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "assets/products/2297-dav-krem-milo-135g-dotik-svizhosti.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/krem-milo-135g-dove-tverde-dotik-svizosti",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/93933/catalog_product_main_93933.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 2298,
@@ -19826,7 +26019,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "assets/products/2298-dav-krem-milo-135g-krasa-ta-dogliad.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/krem-milo-135g-dove-krasa-ta-doglad",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/95077/catalog_product_main_95077.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 2299,
@@ -19834,7 +26032,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "assets/products/2299-dav-krem-milo-135g-molochko-i-peliustki-zhasminu.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/krem-milo-dove-kokosove-molochko-ta-pelyustki-zhasminu-135-g",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2650687",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2300,
@@ -19842,7 +26045,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "assets/products/2300-dav-krem-milo-135g-rozheva-nizhnist.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-krem-milo-dove-rozeva-niznist-135-g-1efb2326-b72e-6a0c-b11c-c3d409667705.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/da/9c/9c/da9c9cac-5c5f-4050-819a-17e9392b85f0.jpg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2301,
@@ -19850,7 +26058,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2302,
@@ -19858,7 +26068,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2303,
@@ -19866,7 +26078,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2304,
@@ -19874,7 +26088,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "assets/products/2304-dav-krem-milo-90g-krasa-ta-dogliad.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-krem-milo-dove-krasa-ta-doglad-90-g-38026574-1f1b5130-095c-6cd2-a1ab-21756ec424e9.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/7f/18/63/7f186367-2949-46b8-a11f-8052819f4399.webp",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2305,
@@ -19882,7 +26101,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2306,
@@ -19890,7 +26111,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "assets/products/2306-dav-shampun-250ml-zhivil-nii-dogliad.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/shampun-dove-pitatelnyy-ukhod-250-ml.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/fd/b1/130481_9.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2307,
@@ -19898,7 +26124,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "assets/products/2307-dav-shampun-250ml-intensivne-vidnovlennia.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/shampun-dove-repair-therapy-intensivnoe-vostanovlenie-250-ml-.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/cc/af/117935_10.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2308,
@@ -19906,7 +26137,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2309,
@@ -19914,7 +26147,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2310,
@@ -19922,7 +26157,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2311,
@@ -19930,7 +26167,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "assets/products/2311-dav-shampun-400ml-zhivil-nii-dogliad.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p2472930701-shampun-400-zhilnyj.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2312,
@@ -19938,7 +26180,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2313,
@@ -19946,7 +26190,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2314,
@@ -19954,7 +26200,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "assets/products/2314-dav-shampun-400ml-siaiuchii-blisk.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metr.com.ua/shop/catalog/p/dav-shampun-siaiuchyi-blysk-400-ml-00-00062974",
+    "imageSourceImageUrl": "https://metr.com.ua/1c-images/scraped/11965ef5-69ba-11ec-8dd1-1c872c5dbe9b/web_manual_1796661631411_0.jpg",
+    "imageSourceDomain": "metr.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2315,
@@ -19962,7 +26213,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Дав",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2316,
@@ -19970,7 +26223,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Доместос",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2317,
@@ -19978,7 +26233,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Доместос",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2318,
@@ -19986,7 +26243,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Доместос",
-    "image": ""
+    "image": "assets/products/2318-domestos-0-5l-24-godini-khvoina-svizhist-1-28.webp",
+    "imageSourceType": "official",
+    "imageSourceUrl": "https://www.domestos.ua/home.html",
+    "imageSourceImageUrl": "https://www.domestos.ua/images/h0nadbhvm6m4/nAlbbdnmORfcsb1NPg9r0/3022f7f9050948221d05d47d77f5d9ad/RG9tZXN0b3NfSG9tZXBhZ2UuUE5H/1280w-428h/%D0%B2%D1%81%D1%8F-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%86%D1%96%D1%8F-domestos.jpg",
+    "imageSourceDomain": "www.domestos.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2319,
@@ -19994,7 +26256,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Доместос",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2320,
@@ -20002,7 +26266,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Доместос",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2321,
@@ -20010,7 +26276,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Доместос",
-    "image": ""
+    "image": "assets/products/2321-domestos-1l-24-godini-rozhevii-shtorm-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/chistyaschee-sredstvo-domestos-rozovyy-shtorm-1-l.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/21/0e/925966_14.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2322,
@@ -20018,7 +26289,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Доместос",
-    "image": ""
+    "image": "assets/products/2322-domestos-1l-24-godini-svizhist-atlantiki-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/universalnoe-sredstvo-domestos-atlanticheskaya-svezhest-1-l.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/4f/12/85778_26.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2323,
@@ -20026,7 +26302,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Доместос",
-    "image": ""
+    "image": "assets/products/2323-domestos-1l-24-godini-khvoina-svizhist-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-zasib-universal-nij-domestos-hvojna-svizist-24-godini-1-l-1ef0484a-2f3f-6946-be64-cf57f19468bd.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/69/46/a4/6946a478-3f57-44b7-be2f-167a87edd541.jpg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2324,
@@ -20034,7 +26315,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Доместос",
-    "image": ""
+    "image": "assets/products/2324-domestos-1l-zasib-chist-dlia-unitaza-bilosnizhni.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hotline.ua/ua/pobutova_himiia-sredstva-dlya-uborki/domestos-sredstvo-dlya-unitaza-1000-ml-ultra-belyj/",
+    "imageSourceImageUrl": "https://hotline.ua/img/tx/587/5877265285.jpg",
+    "imageSourceDomain": "hotline.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2325,
@@ -20042,7 +26328,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Доместос",
-    "image": ""
+    "image": "assets/products/2325-domestos-1l-zasib-chist-dlia-unitaza-ekspert-sil.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/universalnoe-sredstvo-domestos-ekspert-sila-1-l.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/ac/16/175126_13.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2326,
@@ -20050,7 +26341,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Доместос",
-    "image": ""
+    "image": "assets/products/2326-domestos-2l-24-godini-svizhist-atlantiki-1-6.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hotline.ua/ua/pobutova_himiia-sredstva-dlya-uborki/domestos-universalnoe-sredstvo-svezhest-atlantiki-24-chasa-2-l-8718114416496/",
+    "imageSourceImageUrl": "https://hotline.ua/img/tx/589/5895664645.jpg",
+    "imageSourceDomain": "hotline.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2327,
@@ -20058,7 +26354,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Доместос",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2328,
@@ -20066,7 +26364,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Доместос",
-    "image": ""
+    "image": "assets/products/2328-domestos-700ml-svizhist-okeanu-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://sokilpack.com/zasib-dlya-chyshchennya-domestos-700ml-svizhist-okeanu-sht-1",
+    "imageSourceImageUrl": "https://sokilpack.com/image/cache/placeholder-500x500.png",
+    "imageSourceDomain": "sokilpack.com",
+    "imageStatus": "found"
   },
   {
     "id": 2329,
@@ -20074,7 +26377,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Доместос",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2330,
@@ -20082,7 +26387,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Доместос",
-    "image": ""
+    "image": "assets/products/2330-domestos-sprei-pina-dlia-chishch-unitaza-ta-vann.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/pina-sprei-domestos-dlia-chyshchennia-unitazu-ta-vannoi-dlia-vydalennia-nalotu-0-435-l.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/d0/c5/9949381_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2331,
@@ -20090,7 +26400,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Доместос",
-    "image": ""
+    "image": "assets/products/2331-domestos-sprei-pina-dlia-chishch-unitaza-ta-vann.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/pina-sprei-domestos-dlia-chyshchennia-unitazu-ta-vannoi-dlia-vydalennia-nalotu-0-435-l.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/d0/c5/9949381_1.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2332,
@@ -20098,7 +26413,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Доместос",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2333,
@@ -20106,7 +26423,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Доместос",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2334,
@@ -20114,7 +26433,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Коколіно",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2335,
@@ -20122,7 +26443,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Коколіно",
-    "image": ""
+    "image": "assets/products/2335-kokolino-konditsioner-d-bil-1-7l-liliia-troianda.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/kondytsioner-dlia-bilyzny-coccolino-blue-splash-1-7-l.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/72/a9/9269929_3.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2336,
@@ -20130,7 +26456,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Коколіно",
-    "image": ""
+    "image": "assets/products/2336-kokolino-konditsioner-d-bil-1-7l-iabluko-troiand.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/kondytsioner-dlia-bilyzny-coccolino-blue-splash-1-7-l.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/72/a9/9269929_3.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2337,
@@ -20168,7 +26499,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Полар",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2341,
@@ -20176,7 +26509,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Полар",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2342,
@@ -20184,7 +26519,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Полар",
-    "image": ""
+    "image": "assets/products/2342-polar-shain-pr-poroshok-400g-ruchne-prannia-univ.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ideal.zakaz.ua/uk/products/poroshok-pralnii-polar-shain-400g-ukrayina--04820268103222/",
+    "imageSourceImageUrl": "https://img2.zakaz.ua/a03a7aa6fc2347978fd2b272f9844266/1765874009-s350x350.jpg",
+    "imageSourceDomain": "ideal.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2343,
@@ -20192,7 +26532,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Прайд",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2344,
@@ -20200,7 +26542,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Прайд",
-    "image": ""
+    "image": "assets/products/2344-praid-zasib-dlia-vidalennia-zhiru-z-kukh-poverkh.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://feel-good.dp.ua/ua/p2443951089-sredstvo-dlya-udaleniya.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6410751632_w640_h640_sredstvo-dlya-udaleniya.jpg",
+    "imageSourceDomain": "feel-good.dp.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2345,
@@ -20208,7 +26555,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Прайд",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2346,
@@ -20216,7 +26565,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Прайд",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2347,
@@ -20224,7 +26575,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Прайд",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2348,
@@ -20232,7 +26585,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Прайд",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2349,
@@ -20240,7 +26595,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Прайд",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2350,
@@ -20248,7 +26605,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Прайд",
-    "image": ""
+    "image": "assets/products/2350-praid-soft-konditsioner-opoliskuvach-925ml-akvam.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/konditsioner-opolaskivatel-pride-soft-aquamarine-sky-925-ml",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2639579",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2351,
@@ -20256,7 +26618,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Прайд",
-    "image": ""
+    "image": "assets/products/2351-praid-soft-konditsioner-opoliskuvach-925ml-zolot.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://bigl.ua/ua/p2624212901-kontsentrovanij-konditsioneropoliskuvach-pride",
+    "imageSourceImageUrl": "https://bigl.ua/cloud-cgi/static/corgi/build/js/images/social-preview-/NDZYmd.jpg",
+    "imageSourceDomain": "bigl.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2352,
@@ -20264,7 +26631,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Прайд",
-    "image": ""
+    "image": "assets/products/2352-praid-soft-konditsioner-opoliskuvach-925ml-lotos.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/konditsioner-opolaskivatel-dlya-tkanej-pride-soft-golden-pearl-925-ml",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/2639578",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2353,
@@ -20272,7 +26644,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Прайд",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2354,
@@ -20280,7 +26654,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Прайд",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2355,
@@ -20288,7 +26664,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Прайд",
-    "image": ""
+    "image": "assets/products/2355-praid-ul-tra-dlia-unitaza-1l-okean-1-12.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/ru/product/gel-dla-cisenna-unitaziv-ta-primisen-1l-neo-pure-santehnicnogo-priznacenna-hvojnijlimon-pflakon",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/100045/catalog_product_main_100045.jpg",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 2356,
@@ -20296,7 +26677,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Саво",
-    "image": ""
+    "image": "assets/products/2356-savo-zasib-universal-nii-sprei-proti-plisniavi-5.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.kopiyochka.ua/catalog/zasoby-dlya-chyshhennya-ta-myttya/zasib-universalnyj-sprej-savo-proty-plisnyavy-500ml/",
+    "imageSourceImageUrl": "https://www.kopiyochka.ua/media/catalog-images/I_IMG_PRD_140056.jpg",
+    "imageSourceDomain": "www.kopiyochka.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2357,
@@ -20304,7 +26690,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Саво",
-    "image": ""
+    "image": "assets/products/2357-savo-sprei-dlia-ochishchennia-vapnianogo-nal-otu.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/m2624630206021255689-sprej-savo-dlya.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6278546148_w700_h500_sprej-savo-dlya.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2358,
@@ -20312,7 +26703,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Саво",
-    "image": ""
+    "image": "assets/products/2358-savo-sprei-dlia-ochishchennia-zabrudnen-vid-zhir.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://shop.vsesvit.pro/savo-500-ml-sprei-dlia-kukhni-dlia-ochyshchennia-zabrudnen-vid-zhyru/",
+    "imageSourceImageUrl": "https://shop.vsesvit.pro/content/images/31/700x700l80mc0/savo-500-ml-sprei-dlia-kukhni-dlia-ochyshchennia-zabrudnen-vid-zhyru-85680036165746.jpg",
+    "imageSourceDomain": "shop.vsesvit.pro",
+    "imageStatus": "found"
   },
   {
     "id": 2359,
@@ -20350,7 +26746,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Фа",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2363,
@@ -20358,7 +26756,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Фа",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2364,
@@ -20366,7 +26766,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Фа",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2365,
@@ -20374,7 +26776,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Фа",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2366,
@@ -20382,7 +26786,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Фа",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2367,
@@ -20390,7 +26796,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Фа",
-    "image": ""
+    "image": "assets/products/2367-fa-zhin-dezodorant-rolikovii-zelenii-chai-sklo-5.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/ru/dezodorant-rol-zhinochiy-prirodna-svizhist-biliy-chay-fa-50ml",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/282889",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2368,
@@ -20398,7 +26809,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Фа",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2369,
@@ -20406,7 +26819,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Фа",
-    "image": ""
+    "image": "assets/products/2369-fa-chol-dezodorant-aerozol-150ml-ekstrim-invizib.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metr.com.ua/shop/catalog/p/fa-dezod-aerozol-cholov-150-ml-ekstrym-00-00122033",
+    "imageSourceImageUrl": "https://metr.com.ua/1c-images/scraped/1bffa510-18ed-11f0-b968-ecb1d78aacf3/web_auto_1785557636973_0.webp",
+    "imageSourceDomain": "metr.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2370,
@@ -20414,7 +26832,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Фа",
-    "image": ""
+    "image": "assets/products/2370-fa-chol-dezodorant-aerozol-150ml-sport.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/m4551684775559775586-dezodorant-aerozol-cholovichij.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7580383719_w700_h500_dezodorant-aerozol-cholovichij.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2371,
@@ -20422,7 +26845,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Фа",
-    "image": ""
+    "image": "assets/products/2371-fa-chol-dezodorant-rolikovii-ekstrim-invizibl-50.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.atbmarket.com/product/dezodoranti-50-ml-fa-v-asortimenti-invisible-power-freshfree",
+    "imageSourceImageUrl": "https://src.zakaz.atbmarket.com/cache/photos/112669/catalog_product_main_112669.png",
+    "imageSourceDomain": "www.atbmarket.com",
+    "imageStatus": "found"
   },
   {
     "id": 2372,
@@ -20430,7 +26858,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Фа",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2373,
@@ -20438,7 +26868,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Антиперспіранти та дезодоранти",
     "manufacturer": "Фа",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2374,
@@ -20446,7 +26878,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Фа",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2375,
@@ -20454,7 +26888,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Фа",
-    "image": ""
+    "image": "assets/products/2375-fa-gel-dlia-dushu-250ml-zhin-chornichnii-iogurt.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/m1832180899803150818-gel-dlya-dusha.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6976153419_w700_h500_gel-dlya-dusha.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2376,
@@ -20462,7 +26901,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Фа",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2377,
@@ -20470,7 +26911,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Фа",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2378,
@@ -20478,7 +26921,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Мило та гелі для душу",
     "manufacturer": "Фа",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2379,
@@ -20486,7 +26931,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Хельман",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2380,
@@ -20494,7 +26941,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Хельман",
-    "image": ""
+    "image": "assets/products/2380-khel-man-gel-dlia-prannia-5l-ul-tra-klin-bil-ta-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://bigl.ua/ua/p3161379684-gel-dlya-stirki",
+    "imageSourceImageUrl": "https://bigl.ua/cloud-cgi/static/corgi/build/js/images/social-preview-/NDZYmd.jpg",
+    "imageSourceDomain": "bigl.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2381,
@@ -20502,7 +26954,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Хельман",
-    "image": ""
+    "image": "assets/products/2381-khel-man-gel-dlia-prannia-5l-universal.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://barihin.com/product/gel-dlya-prannya-helmann-universal-5l-p9175805.html",
+    "imageSourceImageUrl": "https://barihin.com/image/products/91758052.jpg",
+    "imageSourceDomain": "barihin.com",
+    "imageStatus": "found"
   },
   {
     "id": 2382,
@@ -20510,7 +26967,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Засоби для прання",
     "manufacturer": "Хельман",
-    "image": ""
+    "image": "assets/products/2382-khel-man-pr-poroshok-avtomat-9kg-dlia-vsikh-tipi.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hozsklad.ua/ua/product/972612",
+    "imageSourceImageUrl": "https://images.hozsklad.ua/images/products/MST-03925.jpg",
+    "imageSourceDomain": "hozsklad.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2383,
@@ -20728,7 +27190,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Шаума",
-    "image": ""
+    "image": "assets/products/2404-shampun-shauma-250ml-7-trav-dlia-norm-i-zhirnogo.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/shampun-schauma-7-trav-dlya-normalnykh-i-zhirnykh-volos-kotorye-trebuyut-chastogo-mytya-250-ml.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/55/29/415017_8.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2405,
@@ -20736,7 +27203,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Шаума",
-    "image": ""
+    "image": "assets/products/2405-shampun-shauma-250ml-dlia-cholovikiv-z-khmelem-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://varus.ua/shampun-schauma-dlya-muzhchin-s-hmelem-250-ml",
+    "imageSourceImageUrl": "https://varus.ua:443/img/product/670/670/103528",
+    "imageSourceDomain": "varus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2406,
@@ -20744,7 +27216,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Шаума",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2407,
@@ -20752,7 +27226,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Шаума",
-    "image": ""
+    "image": "assets/products/2407-shampun-shauma-400ml-dlia-cholovikiv-3v1-mor-min.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/shampun-schauma-dlya-muzhchin-3v1-morskie-mineraly-i-aloe-vera-400-ml.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/c0/8e/2539662_4.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2408,
@@ -20760,7 +27239,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Шаума",
-    "image": ""
+    "image": "assets/products/2408-shampun-shauma-400ml-dlia-cholovikiv-z-khmelem-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://metr.com.ua/shop/catalog/p/shauma-shampun-400-ml-d-cholovikiv-z-khmelem-00-00074354",
+    "imageSourceImageUrl": "https://metr.com.ua/1c-images/scraped/b8515174-69c1-11ec-8dd1-1c872c5dbe9b/web_auto_1785758549113_0.jpg",
+    "imageSourceDomain": "metr.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2409,
@@ -20768,7 +27252,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Шаума",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2410,
@@ -20776,7 +27262,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Шаума",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2411,
@@ -20784,7 +27272,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Шаума",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2412,
@@ -20792,7 +27282,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Шаума",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2413,
@@ -20800,7 +27292,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Шаума",
-    "image": ""
+    "image": "assets/products/2413-shampun-shauma-400ml-zhin-kolir-ta-blisk-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/search?text=schauma+400+мл",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-mpic/17662038/2a0000019cb98a8e253a97b676a2b56f1714/orig",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2414,
@@ -20808,7 +27305,9 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Шаума",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2415,
@@ -20816,7 +27315,12 @@ window.PRODUCTS = [
     "category": "Химия",
     "type": "Шампуні та засоби для волосся",
     "manufacturer": "Шаума",
-    "image": ""
+    "image": "assets/products/2415-shampun-shauma-400ml-zhin-svizhist-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/shampun-schauma-vosstanovlenie-i-ukhod-400-ml.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/799/41/90/2769296_4.jpeg",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2416,
@@ -20824,7 +27328,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Батарейки",
     "manufacturer": "GP",
-    "image": ""
+    "image": "assets/products/2416-batareika-gp-alkaline-r-03-mini-1-40-200-1000.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/p1804049588-batarejka-schelochnaya-super.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2417,
@@ -20832,7 +27341,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Батарейки",
     "manufacturer": "GP",
-    "image": ""
+    "image": "assets/products/2417-batareika-gp-alkaline-r-06-palets-1-40-200-1000.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://lmar.com.ua/ru/batarejki-gp/2438-batarejka-gp-super-alkaline-aa-lr6-palchikovye-40shtup.html",
+    "imageSourceImageUrl": "https://lmar.com.ua/4574-large_default/batarejka-gp-super-alkaline-aa-lr6-palchikovye-40shtup.jpg",
+    "imageSourceDomain": "lmar.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2418,
@@ -20840,7 +27354,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Батарейки",
     "manufacturer": "GP",
-    "image": ""
+    "image": "assets/products/2418-batareika-gp-r20-1-20.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/batareyki-r20-gp-super",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-mpic/5186016/2a00000199bdb1a416bd72101e549be6eb34/orig",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2419,
@@ -20848,7 +27367,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Батарейки",
     "manufacturer": "Варта",
-    "image": ""
+    "image": "assets/products/2419-batareika-varta-longlaif-zolota-shchilochna-r03-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/batareyki-varta-longlife",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-mpic/21080804/picffc5430f948ab7454fa0f723fea6424b/orig",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2420,
@@ -20856,7 +27380,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Батарейки",
     "manufacturer": "Варта",
-    "image": ""
+    "image": "assets/products/2420-batareika-varta-longlaif-zolota-shchilochna-r06-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://market.yandex.ru/category/batareyki-varta",
+    "imageSourceImageUrl": "https://avatars.mds.yandex.net/get-mpic/14331402/2a000001983765a6e43533546a0d70908bbf/orig",
+    "imageSourceDomain": "market.yandex.ru",
+    "imageStatus": "found"
   },
   {
     "id": 2421,
@@ -20864,7 +27393,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Батарейки",
     "manufacturer": "Відекс",
-    "image": ""
+    "image": "assets/products/2421-batareika-videks-alkalain-r-03-blister-1-2-60-72.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://lifebattery.com.ua/ru/catalog/2375-batareyka-videx-lr-03-blister-1h2sht-260720sht.html",
+    "imageSourceImageUrl": "https://lifebattery.com.ua/resizer/no_cache/?root=./upload/catalog/items/&image=a67e838164acfc863448ebee2e0d.png&type=c",
+    "imageSourceDomain": "lifebattery.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2422,
@@ -20872,7 +27406,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Батарейки",
     "manufacturer": "Відекс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2423,
@@ -20880,7 +27416,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Батарейки",
     "manufacturer": "Відекс",
-    "image": ""
+    "image": "assets/products/2423-batareika-videks-krona-1-24.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://videx.ua/catalog/batarejki-krona",
+    "imageSourceImageUrl": "https://videx.ua/files/products/c28b69cc-988b-11f0-84fd-78e7d1920002.330x300.jpeg",
+    "imageSourceDomain": "videx.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2424,
@@ -20888,7 +27429,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Батарейки",
     "manufacturer": "Відекс",
-    "image": ""
+    "image": "assets/products/2424-batareika-videks-soleva-r-03-1-4-60-1440.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://nbm.com.ua/ru/product/2793",
+    "imageSourceImageUrl": "https://nbm.com.ua/images/2793a.WEBP",
+    "imageSourceDomain": "nbm.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2425,
@@ -20896,7 +27442,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Батарейки",
     "manufacturer": "Відекс",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2426,
@@ -21204,7 +27752,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Освіжувачі повітря",
     "manufacturer": "Ева хоум",
-    "image": ""
+    "image": "assets/products/2456-eva-khoum-osvizhuvach-povitria-buzkova-melodiia.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://svitlochistoshop.com.ua/ua/p2974881245-osvezhitel-vozduha-evo.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7184315761_w640_h640_osvezhitel-vozduha-evo.jpg",
+    "imageSourceDomain": "svitlochistoshop.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2457,
@@ -21212,7 +27765,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Освіжувачі повітря",
     "manufacturer": "Ева хоум",
-    "image": ""
+    "image": "assets/products/2457-eva-khoum-osvizhuvach-povitria-karpats-ki-travi.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ta-da.ua/products/1270106",
+    "imageSourceImageUrl": "https://api.ta-da.net.ua/uploads/goods/8365d1d6-395c-11f1-a305-20677cef08b3.png",
+    "imageSourceDomain": "ta-da.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2458,
@@ -21220,7 +27778,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Освіжувачі повітря",
     "manufacturer": "Ева хоум",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2459,
@@ -21228,7 +27788,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Освіжувачі повітря",
     "manufacturer": "Ева хоум",
-    "image": ""
+    "image": "assets/products/2459-eva-khoum-osvizhuvach-povitria-mandarin.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://listex.info/uk/air-fresheners/tm-evo-home/",
+    "imageSourceImageUrl": "https://listex.info/img/share_logo.png",
+    "imageSourceDomain": "listex.info",
+    "imageStatus": "found"
   },
   {
     "id": 2460,
@@ -21236,7 +27801,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Освіжувачі повітря",
     "manufacturer": "Ева хоум",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2461,
@@ -21394,7 +27961,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "Сільвер",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2477,
@@ -21402,7 +27971,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "Сільвер",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2478,
@@ -21410,7 +27981,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Інші господарські товари",
     "manufacturer": "Сільвер",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2479,
@@ -21478,7 +28051,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2486,
@@ -21486,7 +28061,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2487,
@@ -21494,7 +28071,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "Віват",
-    "image": ""
+    "image": "assets/products/2487-gubka-kukhonna-aktsiina-midi-5sht-1-1-tm-vivat-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hoztorg.shop/ua/p834570852-gubka-dlya-mytya.html",
+    "imageSourceImageUrl": "https://images.prom.ua/3119737827_w640_h640_gubka-dlya-mytya.jpg",
+    "imageSourceDomain": "hoztorg.shop",
+    "imageStatus": "found"
   },
   {
     "id": 2488,
@@ -21512,7 +28094,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2490,
@@ -21520,7 +28104,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2490-gubka-kukhonna-porista-nais-prais-5sht-up-niki-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/catalog/gubki-kuhonni-ta-skrebki",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/images/logo.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2491,
@@ -21528,7 +28117,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2492,
@@ -21536,7 +28127,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2492-gubka-kukhonna-trisharova-mitsna-funny-bubbles-t.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/catalog/gubki-kuhonni-ta-skrebki/brand-tm-niki",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/images/logo.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2493,
@@ -21554,7 +28150,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2495,
@@ -21582,7 +28180,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2498,
@@ -21590,7 +28190,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2498-gubka-lazneva-masazhna-rollin-tm-niki-1-70.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/ru/products/gubka-lazneva-masazhna-rollin-tm-niki-70shtyasch-tm-niki",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/664ad294-2de7-11ed-bbec-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2499,
@@ -21598,7 +28203,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2499-gubka-masazhna-tm-niki-1-70.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/products/gubka-lazneva-masazhna-rollin-tm-niki-70shtyasch-tm-niki",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/664ad294-2de7-11ed-bbec-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2500,
@@ -21656,7 +28266,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "ITEX",
-    "image": ""
+    "image": "assets/products/2505-korreks-konteiner-odnoraz-it-10t-69kh131kh131-80.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://petrovka-horeca.com.ua/uk/konteyner-odnorazovyy-ret-800ml-it-10.html",
+    "imageSourceImageUrl": "https://petrovka-horeca.com.ua/images/detailed/16/4408732666_kontejner-odnorazovyj-ret.jpg",
+    "imageSourceDomain": "petrovka-horeca.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2506,
@@ -21784,7 +28399,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2518-mochalka-bant-jessika-odnokol-orova-tm-niki-1-60.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/products/gubka-lazneva-bant-jessika-odnokolorova-tm-niki",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/ad78ba79-3d7f-11ed-bbed-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2519,
@@ -21792,7 +28412,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2519-mochalka-bant-sandra-dvukhkol-orova-tm-niki-1-50.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/products/gubka-lazneva-bant-sandra-dvuhkolorova-tm-niki",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/c5fb4170-3d7f-11ed-bbed-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2520,
@@ -21840,7 +28465,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2524-nabir-posudu-odnoraz-stakan-175ml-paperovii-10sh.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/products/nabir-posudu-odnorazovij-stakan-175ml-paperovij-10shtup-tm-niki",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/ca991238-a4c4-11ee-bc15-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2525,
@@ -21848,7 +28478,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2526,
@@ -21856,7 +28488,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2526-nabir-posudu-odnoraz-stakan-440ml-plast-10sht-tm.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://navipack.ua/",
+    "imageSourceImageUrl": "https://navipack.ua/frontend-shell/assets/navipack-og.jpg",
+    "imageSourceDomain": "navipack.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2527,
@@ -21864,7 +28501,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2528,
@@ -21872,7 +28511,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2528-nabir-posudu-odnoraz-stakan-90ml-plast-10sht-tm-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/products/nabir-posudu-odnorazovij-stakan-90ml-plastikovij-10shtup-tm-niki",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/c1a4715c-a4c4-11ee-bc15-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2529,
@@ -21880,7 +28524,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2529-nabir-posudu-odnoraz-tarilka-205mm-plast-10sht-t.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/products/nabir-posudu-odnorazovij-tarilka-d-205mm-plastikova-10shtup-tm-niki",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/075b7a7b-a4c5-11ee-bc15-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2530,
@@ -21888,7 +28537,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2530-nabor-gubok-dlia-nerzhaveiki-tm-niki-2sht-up-1-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.21vek.by/washing_tools/chistjulja.html",
+    "imageSourceImageUrl": "https://cdn21vek.by/img/galleries/6892/928/chistjulja_62500795de83c.jpeg",
+    "imageSourceDomain": "www.21vek.by",
+    "imageStatus": "found"
   },
   {
     "id": 2531,
@@ -21896,7 +28550,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Інші господарські товари",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2532,
@@ -21904,7 +28560,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Інші господарські товари",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2533,
@@ -21912,7 +28570,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Інші господарські товари",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2533-nabor-gubok-kukhonnykh-poristykh-maksi-cherno-or.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://nasha-fishka.com.ua/view_goods/18210",
+    "imageSourceImageUrl": "https://nasha-fishka.com.ua/img/goods/695/Maksi_5_novaya.jpg",
+    "imageSourceDomain": "nasha-fishka.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2534,
@@ -21920,7 +28583,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2535,
@@ -21938,7 +28603,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Одноразовий посуд та контейнери",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2536-nabor-posudy-odnoraz-tarelka-320mm-plast-10sht-t.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/ru/products/nabir-posudu-odnorazovij-tarilka-gliboka-plastikova-10shtup-tm-niki",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/0e1eeebd-a4c5-11ee-bc15-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2537,
@@ -21946,7 +28616,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Освіжувачі повітря",
     "manufacturer": "Океанія",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2538,
@@ -21954,7 +28626,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Освіжувачі повітря",
     "manufacturer": "Океанія",
-    "image": ""
+    "image": "assets/products/2538-osvizhuvach-povitria-tm-okeaniia-300ml-dotik-pri.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://sokilpack.com/osvizhuvach-povitrya-oceania-300ml-dotyk-pryrody-sht",
+    "imageSourceImageUrl": "https://sokilpack.com/image/cache/catalog/products/113/113-06-500x500.jpg",
+    "imageSourceDomain": "sokilpack.com",
+    "imageStatus": "found"
   },
   {
     "id": 2539,
@@ -21962,7 +28639,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Освіжувачі повітря",
     "manufacturer": "Океанія",
-    "image": ""
+    "image": "assets/products/2539-osvizhuvach-povitria-tm-okeaniia-300ml-tropichni.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/m-2258598450260646576-osvezhitel-vozduha-300ml.html",
+    "imageSourceImageUrl": "https://images.prom.ua/6831350647_w700_h500_osvezhitel-vozduha-frau.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2540,
@@ -21970,7 +28652,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Освіжувачі повітря",
     "manufacturer": "Океанія",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2541,
@@ -21978,7 +28662,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Освіжувачі повітря",
     "manufacturer": "Океанія",
-    "image": ""
+    "image": "assets/products/2541-osvizhuvach-povitria-tm-okeaniia-300ml-iagidni-m.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://sokilpack.com/osvizhuvach-povitrya-oceania-300ml-yagidni-mriyi-sht",
+    "imageSourceImageUrl": "https://sokilpack.com/image/cache/catalog/products/113/113-00-500x500.jpg",
+    "imageSourceDomain": "sokilpack.com",
+    "imageStatus": "found"
   },
   {
     "id": 2542,
@@ -21986,7 +28675,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Освіжувачі повітря",
     "manufacturer": "Сіа Бриз",
-    "image": ""
+    "image": "assets/products/2542-osvizhuvach-povitria-tm-sia-briz-300ml-okeaniia-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://biox.com.ua/products/4820184442191",
+    "imageSourceImageUrl": "https://media.fozzyshop.ua/sku/941064/product/192fda09-72e1-51bc-d63a-ef24824aeebf.webp",
+    "imageSourceDomain": "biox.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2543,
@@ -22054,7 +28748,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Пакети для сміття",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2549-paketi-dlia-smittia-120l-10sht-niki-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.galecotrade.com/product-category/household_goods/smittyevi-pakety/pakety-dlya-smittya-120l/",
+    "imageSourceImageUrl": "https://www.galecotrade.com/galecofiles/uploaded/2017/12/logo-fb2.jpg",
+    "imageSourceDomain": "www.galecotrade.com",
+    "imageStatus": "found"
   },
   {
     "id": 2550,
@@ -22072,7 +28771,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Пакети для сміття",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2551-paketi-dlia-smittia-35l-15sht-niki-1-50.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/Pakety-35-litrov.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2552,
@@ -22080,7 +28784,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Пакети для сміття",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2552-paketi-dlia-smittia-35l-30sht-niki-1-50.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://martexgrup.com.ua/shop/tovary-dlya-domu/rizne/pakety/пакети-для-сміття-35л-30шт-hdpe/",
+    "imageSourceImageUrl": "https://martexgrup.com.ua/wp-content/uploads/2026/08/pak-sm.png",
+    "imageSourceDomain": "martexgrup.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2553,
@@ -22088,7 +28797,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Пакети для сміття",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2554,
@@ -22096,7 +28807,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Пакети для сміття",
     "manufacturer": "Помічниця",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2555,
@@ -22114,7 +28827,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Пакети для сміття",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2557,
@@ -22162,7 +28877,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2561-pergament-bilii-silikonizovanii-5m-niki-1-70.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p3256539287-pergament-silikonizovanij-dlya.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7848027188_w700_h500_pergament-5m-silikonizovanij.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2562,
@@ -22210,7 +28930,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2566-plivka-kharchova-20m-niki-1-70.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ideal.zakaz.ua/uk/categories/kitchen-packaging-ideal/tm=niki/",
+    "imageSourceImageUrl": "https://img01.zakaz.global/chains/ideal/opengraph.jpg",
+    "imageSourceDomain": "ideal.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2567,
@@ -22238,7 +28963,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Засоби для миття посуду",
     "manufacturer": "Рони",
-    "image": ""
+    "image": "assets/products/2569-roni-bal-zam-dlia-mittia-posudu-doi-pak-450ml-al.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hotline.ua/ua/pobutova_himiia-sredstva-dlya-mytya-posudy/roni-balzam-dlya-mittya-posudu-z-ekstraktom-aloe-dojpak-450-ml-4820210440016/",
+    "imageSourceImageUrl": "https://hotline.ua/public/i/img-265.gif",
+    "imageSourceDomain": "hotline.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2570,
@@ -22246,7 +28976,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Засоби для миття посуду",
     "manufacturer": "Рони",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2571,
@@ -22254,7 +28986,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Засоби для миття посуду",
     "manufacturer": "Рони",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2572,
@@ -22262,7 +28996,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Рони",
-    "image": ""
+    "image": "assets/products/2572-roni-gel-dlia-unitaza-ta-kakhel-nikh-poverkhon-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/p1855307362-sredstvo-gel-moyuschee.html",
+    "imageSourceImageUrl": "https://images.prom.ua/4551433308_w700_h500_sredstvo-gel-moyuschee-dlya.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2573,
@@ -22270,7 +29009,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Рони",
-    "image": ""
+    "image": "assets/products/2573-roni-gel-dlia-unitaza-ta-kakhel-nikh-poverkhon-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://www.bravopap.com.ua/6860",
+    "imageSourceImageUrl": "https://www.bravopap.com.ua/userdata/modules/wproducts/wprod_products_photo/22495.jpg",
+    "imageSourceDomain": "www.bravopap.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2574,
@@ -22278,7 +29022,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Рони",
-    "image": ""
+    "image": "assets/products/2574-roni-dlia-chishchennia-kukhni-ta-indukts-plit-ro.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://epicentrk.ua/ua/shop/mplc-ridina-roni-dla-cisenna-kuhni-ta-indukcijnih-plit-500-g-15223300-1eef447e-94c9-680a-8d00-33a541a867c9.html",
+    "imageSourceImageUrl": "https://cdn.27.ua/sc--media--prod/default/a5/ad/b5/a5adb5c0-1d16-475d-9b17-26d545bab1fd.png",
+    "imageSourceDomain": "epicentrk.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2575,
@@ -22286,7 +29035,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Рони",
-    "image": ""
+    "image": "assets/products/2575-roni-zasib-dlia-mittia-pidlogi-1l-girs-ka-sv-t-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://romus.ua/gospodars-ki-tovari/pobutova-himija/zasobi-dlja-mittja-pidlogi/zasib-dlya-myttya-pidlogy-roni-universalnyii-girska-svizhist-koncentrat-1-l-440528.html",
+    "imageSourceImageUrl": "https://romus.ua/image/cache/catalog/products/440528_-500x500.jpg",
+    "imageSourceDomain": "romus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2576,
@@ -22294,7 +29048,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Засоби для чищення та дезінфекції",
     "manufacturer": "Рони",
-    "image": ""
+    "image": "assets/products/2576-roni-zasib-dlia-mittia-pidlogi-1l-mors-ka-sv-t-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://podushka.com.ua/ua/dlya_uborki/roni/sredstvo_dlya_mytya_polov_kontsentrat_roni_s_aromatom_morskaya_svezhest_petbanka_1000_ml_pe_kanistra.html",
+    "imageSourceImageUrl": "https://podushka.com.ua/upload/catalogue/sredstvo_dlya_mytya_polov_kontsentrat_roni_s_aromatom_morskaya_svezhest_petbanka_1000_ml_pe_kanistra_1684352615.jpg",
+    "imageSourceDomain": "podushka.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2577,
@@ -22302,7 +29061,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Засоби для миття посуду",
     "manufacturer": "Рони",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2578,
@@ -22310,7 +29071,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Засоби для миття посуду",
     "manufacturer": "Рони",
-    "image": ""
+    "image": "assets/products/2578-roni-zasib-dlia-mittia-posudu-air-1l-iabluko-1-8.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hotline.ua/ua/pobutova_himiia-sredstva-dlya-mytya-posudy/roni-gel-dlya-mittya-posudu-air-z-aromatom-zelene-yabluko-1000-ml-push-pul-4820210440887/",
+    "imageSourceImageUrl": "https://hotline.ua/public/i/img-265.gif",
+    "imageSourceDomain": "hotline.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2579,
@@ -22318,7 +29084,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Засоби для миття посуду",
     "manufacturer": "Рони",
-    "image": ""
+    "image": "assets/products/2579-roni-zasib-dlia-mittia-posudu-air-500ml-iabluko-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://hotline.ua/ua/pobutova_himiia-sredstva-dlya-mytya-posudy/roni-gel-dlya-mittya-posudu-air-z-aromatom-zelene-yabluko-500-ml-push-pul-4820210440863/",
+    "imageSourceImageUrl": "https://hotline.ua/public/i/img-265.gif",
+    "imageSourceDomain": "hotline.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2580,
@@ -22326,7 +29097,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Рони",
-    "image": ""
+    "image": "assets/products/2580-roni-krem-milo-ridke-450ml-doi-pak-aloe-i-iogurt.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://bigl.ua/ua/p1402159113-zhidkoe-krem-mylo",
+    "imageSourceImageUrl": "https://bigl.ua/cloud-cgi/static/corgi/build/js/images/social-preview-/NDZYmd.jpg",
+    "imageSourceDomain": "bigl.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2581,
@@ -22334,7 +29110,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Рони",
-    "image": ""
+    "image": "assets/products/2581-roni-krem-milo-ridke-450ml-doi-pak-moloko-i-vani.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://romus.ua/gospodars-ki-tovari/kosmetuchni-zasobu-gigiena/ridke-milo/ridke-krem-milo-roni-moloko-vanil-450-ml-440047.html",
+    "imageSourceImageUrl": "https://romus.ua/image/cache/catalog/products/r_dke-krem-milo-roni-moloko-van_l-450-ml-440047-500x500.jpg",
+    "imageSourceDomain": "romus.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2582,
@@ -22342,7 +29123,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Антисептики та креми для рук",
     "manufacturer": "Рони",
-    "image": ""
+    "image": "assets/products/2582-roni-krem-milo-ridke-450ml-doi-pak-tropichni-mri.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://aplus.lviv.ua/mylo-krem-ridke-roni450ml-z-hlitserynom/",
+    "imageSourceImageUrl": "https://aplus.lviv.ua/content/images/39/565x620l80mc0/mylo-krem-ridke-roni450ml-z-hlitserynom-79382299256081.jpg",
+    "imageSourceDomain": "aplus.lviv.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2583,
@@ -22350,7 +29136,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Мило та гелі для душу",
     "manufacturer": "Рони",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2584,
@@ -22408,7 +29196,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2589-rukav-dlia-zapikannia-3m-niki-1-70.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://studiocup.com.ua/ua/p1113457868-rukav-dlya-zapikannya.html",
+    "imageSourceImageUrl": "https://images.prom.ua/7897295625_w640_h640_rukav-dlya-zapikannya.jpg",
+    "imageSourceDomain": "studiocup.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2590,
@@ -22416,7 +29209,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "Меркатор",
-    "image": ""
+    "image": "assets/products/2590-rukavichki-rezinovi-gosp-l-tm-merkator-1-50.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://apteka.rozetka.com.ua/ua/izdeliya-iz-reziny-i-lateksa/c4628884/producer=mercator-medical/",
+    "imageSourceImageUrl": "https://content2.rozetka.com.ua/goods/images/big_tile/687167170.jpg",
+    "imageSourceDomain": "apteka.rozetka.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2591,
@@ -22424,7 +29222,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2592,
@@ -22432,7 +29232,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2593,
@@ -22440,7 +29242,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Туалетний папір та рушники",
     "manufacturer": "Алінт",
-    "image": ""
+    "image": "assets/products/2593-rushnik-paperovii-bilii-2-sharovii-2sht-tm-alint.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ncpro.com.ua/product/rushnyk-tekhnichnyy-paperovyy-2-kh-sharovyy-2/",
+    "imageSourceImageUrl": "https://ncpro.com.ua/wp-content/uploads/2025/10/рушниук_2шаровий.jpg",
+    "imageSourceDomain": "ncpro.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2594,
@@ -22448,7 +29255,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Туалетний папір та рушники",
     "manufacturer": "Алінт",
-    "image": ""
+    "image": "assets/products/2594-rushnik-paperovii-bilii-plus-2-sharovii-1sht-tm-.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ncpro.com.ua/product/rushnyk-tekhnichnyy-paperovyy-2-kh-sharovyy-2/",
+    "imageSourceImageUrl": "https://ncpro.com.ua/wp-content/uploads/2025/10/рушниук_2шаровий.jpg",
+    "imageSourceDomain": "ncpro.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2595,
@@ -22486,7 +29298,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2598-servetka-vologopoglinaiucha-standart-tm-niki-3sh.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/products/servetka-vologopoglinayucha-standart-3sht-tm-niki",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/4d281064-15aa-11ea-bb32-00155d642305.330x300.jpeg",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2599,
@@ -22494,7 +29311,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2599-servetka-dlia-pribirannia-pidlogi-tm-niki-1-64.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/products/servetka-dlya-pribirannya-pidlogi-tm-niki_1",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/2e1fc9dc-7244-11ee-bc11-00155d77d906.330x300.jpeg",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2600,
@@ -22502,7 +29324,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2600-servetka-dlia-pribirannia-universal-na-lux-tm-ni.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://ideal.zakaz.ua/uk/products/servetka-niki--04820195240199/",
+    "imageSourceImageUrl": "https://img3.zakaz.ua/2a5e8a6b7fb2478a88fa46bc6ae196c3/1797104410-s350x350.jpg",
+    "imageSourceDomain": "ideal.zakaz.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2601,
@@ -22510,7 +29337,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2602,
@@ -22518,7 +29347,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2603,
@@ -22526,7 +29357,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2604,
@@ -22534,7 +29367,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2605,
@@ -22542,7 +29377,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2605-servetka-mikrofibrova-universal-na-tm-niki-1-300.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/products/servetka-mikrofibrova-universalna-tm-niki",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/a60a6e5b-a4c5-11ee-bc15-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2606,
@@ -22550,7 +29390,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "Сілкен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2607,
@@ -22558,7 +29400,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "Сілкен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2608,
@@ -22566,7 +29410,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "Сілкен",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2609,
@@ -22574,7 +29420,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "Сілкен",
-    "image": ""
+    "image": "assets/products/2609-servetka-paperova-tm-silken-33-33-2-sharova-poda.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://nika24.com/ua/servetka-silken-3333-sm-2-sharova-vbranyy-koshyk-12-sht",
+    "imageSourceImageUrl": "https://nika24.com/image/cache/catalog/products/000021462-400x400.jpg",
+    "imageSourceDomain": "nika24.com",
+    "imageStatus": "found"
   },
   {
     "id": 2610,
@@ -22582,7 +29433,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "Сілкен",
-    "image": ""
+    "image": "assets/products/2610-servetka-paperova-tm-silken-33-33-2-sharova-rizd.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://nika24.com/ua/servetka-silken-3333-sm-2-sharova-pashalni-motyvy-miks-12-sht",
+    "imageSourceImageUrl": "https://nika24.com/image/cache/catalog/products/000021467-400x400.jpg",
+    "imageSourceDomain": "nika24.com",
+    "imageStatus": "found"
   },
   {
     "id": 2611,
@@ -22590,7 +29446,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "Сілкен",
-    "image": ""
+    "image": "assets/products/2611-servetka-paperova-tm-silken-33-33-2-sharova-snig.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://nika24.com/ua/servetka-silken-3333-sm-2-sharova-pashalni-motyvy-miks-12-sht",
+    "imageSourceImageUrl": "https://nika24.com/image/cache/catalog/products/000021467-400x400.jpg",
+    "imageSourceDomain": "nika24.com",
+    "imageStatus": "found"
   },
   {
     "id": 2612,
@@ -22608,7 +29469,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Серветки та хустинки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2613-servetka-universal-na-standart-tm-niki-3sht-up-1.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/products/servetka-vologopoglinayucha-standart-3sht-tm-niki",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/4d281064-15aa-11ea-bb32-00155d642305.330x300.jpeg",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2614,
@@ -22616,7 +29482,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2614-skrebki-kukh-plastikovi-long-laif-tm-niki-2sht-u.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://prom.ua/ua/Skrebki-kuhonnye.html",
+    "imageSourceImageUrl": "https://prom.ua/cloud-cgi/static/catalog-ui/js/build/portal-portable/base_prom-73454d38.jpg",
+    "imageSourceDomain": "prom.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2615,
@@ -22624,7 +29495,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2616,
@@ -22632,7 +29505,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2617,
@@ -22640,7 +29515,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2617-skrebok-kukhonnii-metalevii-vel-vet-3sht-tm-niki.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/products/skrebok-kuhonnij-metalevij-velvet-3sht-tm-niki-tm-niki",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/4c9cb248-a00f-11ee-bc13-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2618,
@@ -22648,7 +29528,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2619,
@@ -22656,7 +29538,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Губки та мочалки",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "assets/products/2619-skrebok-kukhonnii-metalevii-tm-niki-1sht-up.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://fovetta.com.ua/products/skrebok-kuhonnij-metalevij-1sht-tm-niki",
+    "imageSourceImageUrl": "https://fovetta.com.ua/files/resized/products/1f0afb03-a00f-11ee-bc13-00155d77d906.330x300.png",
+    "imageSourceDomain": "fovetta.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2620,
@@ -22804,7 +29691,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Туалетний папір та рушники",
     "manufacturer": "Алінт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2635,
@@ -22812,7 +29701,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Туалетний папір та рушники",
     "manufacturer": "Алінт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2636,
@@ -22820,7 +29711,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Туалетний папір та рушники",
     "manufacturer": "Алінт",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2637,
@@ -22848,7 +29741,9 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Фольга, пергамент, плівка",
     "manufacturer": "Нікі",
-    "image": ""
+    "image": "",
+    "imageStatus": "needs_manual_review",
+    "imageReviewReason": "no_verified_product_image_found"
   },
   {
     "id": 2640,
@@ -22906,7 +29801,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Ватні вироби",
     "manufacturer": "Вінтаж",
-    "image": ""
+    "image": "assets/products/2645-vintazh-vatni-palichki-100sht-polietilen-1-50.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://office-centre.com.ua/product/vintage-vatni-palichki-100sht-polietilen-new-8984",
+    "imageSourceImageUrl": "https://sv1.office-centre.com.ua/public/752fee29-0a1a-11eb-80e6-0cc47aace875/344c64969634a06fc663506a05edb345/752fee29-0a1a-11eb-80e6-0cc47aace875-0_x100.webp",
+    "imageSourceDomain": "office-centre.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2646,
@@ -22914,7 +29814,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Ватні вироби",
     "manufacturer": "Вінтаж",
-    "image": ""
+    "image": "assets/products/2646-vintazh-vatni-palichki-200sht-polietilen-1-50.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://office-centre.com.ua/product/vintage-vatni-palichki-200sht-polietilen-new-3883",
+    "imageSourceImageUrl": "https://sv1.office-centre.com.ua/public/752fee2c-0a1a-11eb-80e6-0cc47aace875/344c64969634a06fc663506a05edb345/752fee2c-0a1a-11eb-80e6-0cc47aace875-0_x100.webp",
+    "imageSourceDomain": "office-centre.com.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2647,
@@ -22922,7 +29827,12 @@ window.PRODUCTS = [
     "category": "Хозтовары",
     "type": "Ватні вироби",
     "manufacturer": "Вінтаж",
-    "image": ""
+    "image": "assets/products/2647-vintazh-diski-vatni-150sht-1-30.webp",
+    "imageSourceType": "unofficial",
+    "imageSourceUrl": "https://tabletki.ua/uk/Vintage/1035627/",
+    "imageSourceImageUrl": "https://root.cdntbl.com/img/goods/9d5188a0-4073-11eb-bac4-0050569aacb6/1/img_0.webp?v=AAAAAA0b3sw",
+    "imageSourceDomain": "tabletki.ua",
+    "imageStatus": "found"
   },
   {
     "id": 2648,
